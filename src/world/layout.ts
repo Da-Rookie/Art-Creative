@@ -313,7 +313,7 @@ for (const fixture of bookshopV3.fixtures) {
     fixture.category === "entry" ? "stone" :
     fixture.category === "reading" ? "green" :
     fixture.category === "window-display" ? "brass" :
-    fixture.category === "archive" ? "glass" : "wood";
+    "wood"; // ARCH-01 uses a wood carcass, not a transparent glass volume.
   box(
     `bookstore.v3.${fixture.id}`,
     "bookshop",
