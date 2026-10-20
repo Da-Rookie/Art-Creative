@@ -1,0 +1,39 @@
+{
+  "schema": "deddrop.asset-provenance.v1",
+  "status": "PROTOTYPE_ONLY",
+  "assets": [
+    {
+      "id": "hq.identity_wall",
+      "source": "public/assets/brand/deddrop/deddrop-logo-original.jpeg",
+      "origin": "User supplied, unchanged existing repository asset",
+      "sha256": "b93279dc28105205aa8f6242b55b1f004f20056cae0a2a7f639a6ba11747542f",
+      "dimensions": [1536, 858],
+      "processing": "None; full UV frame, sRGB, unlit, tone mapping disabled",
+      "publicCommercialRights": "PENDING_OWNER_CONFIRMATION"
+    },
+    {
+      "id": "operative-engineering-proxy",
+      "source": "src/game/OperativeProxy.tsx",
+      "origin": "Original procedural geometry and skeleton authored for this project",
+      "animation": "Original procedural in-place joint motion driven by actual controller speed",
+      "status": "UNAPPROVED_VISUAL_PROXY_NOT_FINAL_CHARACTER",
+      "externalAssets": []
+    },
+    {
+      "id": "world-validation-geometry",
+      "source": "src/world/layout.ts",
+      "origin": "Original procedural candidate derived from project V1.1 proposals",
+      "status": "PROPOSED_NOT_FINAL_GEOMETRY",
+      "externalAssets": []
+    },
+    {
+      "id": "book-instances-and-signage",
+      "source": "src/world/World.tsx",
+      "origin": "Original procedural envelopes and CanvasTexture text using system fonts",
+      "status": "PROTOTYPE",
+      "externalAssets": []
+    }
+  ],
+  "paidServicesUsed": [],
+  "creditsConsumed": 0
+}

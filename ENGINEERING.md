@@ -1,0 +1,100 @@
+# DedDrop engineering prototype
+
+Status: **M0/M1 implementation + M2 evidence + M3 validation candidate**, 2026-10-20.
+Product Owner: Eko Prasetyo Pratomo. Function, Form and Runtime approvals remain pending.
+The V1.1 source documents and original logo are unchanged. This is not final art or a release.
+
+## Run
+
+Node 22.12+ (tested 24.19.0), npm 11.9.0:
+
+```sh
+npm ci
+npm run dev
+npm run typecheck
+npm run lint
+npm test
+npm run build
+npm run preview
+```
+
+Open the local URL printed by Vite. WASD moves relative to the camera; Shift runs,
+drag orbits, wheel zooms, E operates the unusual book, Escape pauses.
+The menu recovery action returns to the street; normal traversal never uses recovery.
+The shelf stays open for this **proposed** mechanism variant.
+
+Browser validation:
+
+```sh
+npx playwright install chromium
+npm run test:e2e
+```
+
+If an existing compatible Chromium is available, set `BROWSER_EXECUTABLE_PATH`
+to its executable. Tests launch their own localhost Vite process. No hosting
+credentials, backend, account, or paid services are required.
+
+## Module ownership
+
+- `src/world/layout.ts`: proposed physical geometry, apertures, stair and route; shared by render, colliders, tests and evidence export.
+- `src/game/movement.ts`: fixed-step Rapier character controller; used directly in browser and integration tests.
+- `src/game/mechanism.ts`: guarded, idempotent shelf state; physical clearance confirms OPEN.
+- `src/world/SecretShelf.tsx`: physics-tick adapter; visual shelf inherits the same kinematic body.
+- `src/game/Camera.tsx`: player-relative orbit/zoom and spherical collision sweep.
+- `src/game/OperativeProxy.tsx`: original skinned skeleton and procedural gait **proxy**, not final Operative.
+- `src/game/runtime.ts`: semantic Zustand UI state separated from transient simulation data.
+- `src/app/`: loading, error, pause, recovery, quality and accessible HTML controls.
+- `production/`: geometry-derived review package; explicitly pending approvals.
+
+## Verified baseline and decisions
+
+Baseline main: `6f91a6582ccf43f99323466db26bc3c863f3bb05`.
+Feature branch: `feat/engine-foundation`. The checkout was reconstructed through
+the authenticated GitHub connector after shell Git authentication failed;
+all original blobs, root tree and commit hashes were verified exactly.
+
+Dependencies were checked using current npm peer metadata and official R3F/Rapier/Vite
+documentation. React 19, Fiber 9 and Rapier 2 were selected as compatible majors;
+exact versions are in package.json and package-lock.json. No forced peer overrides.
+
+Locked: unchanged original logo, one continuous world, under-bookstore HQ, third-person
+exploration and physical return. Proposed: all dimensions, 30 risers, slide direction,
+stay-open behavior, controller/camera numbers and graphics targets. No proposal is ratified
+by passing a test. No paid asset generation, merge or public deployment is authorized.
+
+## Evidence reproduction
+
+```sh
+node --import tsx scripts/evidence-export.ts
+python scripts/evidence-build.py --skill-root /path/to/build-3d-game-rooms
+```
+
+The Python evidence builder requires Pillow, plus NumPy/OpenCV for the upstream
+opening-mask tracer. It projects the actual box mesh corners; it does not invent room
+rectangles as a substitute for the model. Review `production/review.html` and
+`production/evidence/geometry-checks.json`. A skill root can be omitted to regenerate
+local projections, but that is not a new skill-validator run.
+
+The unmodified upstream Function validator rejects pending approvals. It also mandates
+Meshy pricing/credit fields for the procedural-only candidate; the package records this
+limitation rather than inventing a price or approved spend. Zero credits were used.
+
+## Deliberate production limitations
+
+- Box-partition shells have genuine empty apertures but are not approved Blender Boolean
+  production meshes. No local Blender executable was available at intake.
+- Character/furniture are clearly marked engineering proxies. No final PBR maps, baked
+  lighting, animation retargeting, GLB tiers or production asset streaming are claimed.
+- Critical structural geometry stays resident. The shell/physics bundle loads lazily as a
+  unit; production zone streaming must follow approved asset authoring.
+- Low/Medium/High currently adjust DPR and shadows only, preserving every collider.
+- Software-rendered headless browser timings are environment evidence, not target-device FPS.
+- Core P0 has no required audio; environmental audio and cinematic cues remain P1.
+- Supplied art publication rights and final character design still require owner review.
+
+## Before M4 / release
+
+Review the measured layout, stair/headroom, shelf sweep, camera route and prop references.
+Record explicit Function approval before detailed production authoring. Then review
+Blender source, rig, PBR/GLB assets and Form evidence; validate representative hardware
+and Runtime evidence. Merge and public deployment require separate explicit approval.
