@@ -36,11 +36,14 @@
         "prompt": "Orthographic isometric projection of this actual runtime box envelope; not an AI concept or final prop reference.",
         "generator": "scripts/evidence-build.py / deterministic actual box-corner projection",
         "source": "images/shop.bookcase.-5.45.3.8.png",
-        "approved": false,
-        "approvedBy": ""
+        "approved": true,
+        "approvedBy": "Product Owner — Setujui M2 A-D (2026-10-20) (M2-D blockout only)",
+        "approvedAt": "2026-10-20",
+        "approvalScope": "M2-D procedural blockout reference only; no final mesh, texturing or rights approval"
       },
       "sourceType": "procedural_validation_proxy",
-      "attempts": []
+      "attempts": [],
+      "visualFinalApproved": false
     },
     {
       "id": "shop.bookcase.-5.45.7.4",
@@ -66,11 +69,14 @@
         "prompt": "Orthographic isometric projection of this actual runtime box envelope; not an AI concept or final prop reference.",
         "generator": "scripts/evidence-build.py / deterministic actual box-corner projection",
         "source": "images/shop.bookcase.-5.45.7.4.png",
-        "approved": false,
-        "approvedBy": ""
+        "approved": true,
+        "approvedBy": "Product Owner — Setujui M2 A-D (2026-10-20) (M2-D blockout only)",
+        "approvedAt": "2026-10-20",
+        "approvalScope": "M2-D procedural blockout reference only; no final mesh, texturing or rights approval"
       },
       "sourceType": "procedural_validation_proxy",
-      "attempts": []
+      "attempts": [],
+      "visualFinalApproved": false
     },
     {
       "id": "shop.bookcase.-5.45.11",
@@ -96,11 +102,14 @@
         "prompt": "Orthographic isometric projection of this actual runtime box envelope; not an AI concept or final prop reference.",
         "generator": "scripts/evidence-build.py / deterministic actual box-corner projection",
         "source": "images/shop.bookcase.-5.45.11.png",
-        "approved": false,
-        "approvedBy": ""
+        "approved": true,
+        "approvedBy": "Product Owner — Setujui M2 A-D (2026-10-20) (M2-D blockout only)",
+        "approvedAt": "2026-10-20",
+        "approvalScope": "M2-D procedural blockout reference only; no final mesh, texturing or rights approval"
       },
       "sourceType": "procedural_validation_proxy",
-      "attempts": []
+      "attempts": [],
+      "visualFinalApproved": false
     },
     {
       "id": "shop.bookcase.5.45.3.8",
@@ -126,11 +135,14 @@
         "prompt": "Orthographic isometric projection of this actual runtime box envelope; not an AI concept or final prop reference.",
         "generator": "scripts/evidence-build.py / deterministic actual box-corner projection",
         "source": "images/shop.bookcase.5.45.3.8.png",
-        "approved": false,
-        "approvedBy": ""
+        "approved": true,
+        "approvedBy": "Product Owner — Setujui M2 A-D (2026-10-20) (M2-D blockout only)",
+        "approvedAt": "2026-10-20",
+        "approvalScope": "M2-D procedural blockout reference only; no final mesh, texturing or rights approval"
       },
       "sourceType": "procedural_validation_proxy",
-      "attempts": []
+      "attempts": [],
+      "visualFinalApproved": false
     },
     {
       "id": "shop.bookcase.5.45.7.4",
@@ -156,11 +168,14 @@
         "prompt": "Orthographic isometric projection of this actual runtime box envelope; not an AI concept or final prop reference.",
         "generator": "scripts/evidence-build.py / deterministic actual box-corner projection",
         "source": "images/shop.bookcase.5.45.7.4.png",
-        "approved": false,
-        "approvedBy": ""
+        "approved": true,
+        "approvedBy": "Product Owner — Setujui M2 A-D (2026-10-20) (M2-D blockout only)",
+        "approvedAt": "2026-10-20",
+        "approvalScope": "M2-D procedural blockout reference only; no final mesh, texturing or rights approval"
       },
       "sourceType": "procedural_validation_proxy",
-      "attempts": []
+      "attempts": [],
+      "visualFinalApproved": false
     },
     {
       "id": "shop.bookcase.5.45.11",
@@ -186,11 +201,14 @@
         "prompt": "Orthographic isometric projection of this actual runtime box envelope; not an AI concept or final prop reference.",
         "generator": "scripts/evidence-build.py / deterministic actual box-corner projection",
         "source": "images/shop.bookcase.5.45.11.png",
-        "approved": false,
-        "approvedBy": ""
+        "approved": true,
+        "approvedBy": "Product Owner — Setujui M2 A-D (2026-10-20) (M2-D blockout only)",
+        "approvedAt": "2026-10-20",
+        "approvalScope": "M2-D procedural blockout reference only; no final mesh, texturing or rights approval"
       },
       "sourceType": "procedural_validation_proxy",
-      "attempts": []
+      "attempts": [],
+      "visualFinalApproved": false
     },
     {
       "id": "shop.table.6.5",
@@ -216,11 +234,14 @@
         "prompt": "Orthographic isometric projection of this actual runtime box envelope; not an AI concept or final prop reference.",
         "generator": "scripts/evidence-build.py / deterministic actual box-corner projection",
         "source": "images/shop.table.6.5.png",
-        "approved": false,
-        "approvedBy": ""
+        "approved": true,
+        "approvedBy": "Product Owner — Setujui M2 A-D (2026-10-20) (M2-D blockout only)",
+        "approvedAt": "2026-10-20",
+        "approvalScope": "M2-D procedural blockout reference only; no final mesh, texturing or rights approval"
       },
       "sourceType": "procedural_validation_proxy",
-      "attempts": []
+      "attempts": [],
+      "visualFinalApproved": false
     },
     {
       "id": "shop.table.11.5",
@@ -246,11 +267,14 @@
         "prompt": "Orthographic isometric projection of this actual runtime box envelope; not an AI concept or final prop reference.",
         "generator": "scripts/evidence-build.py / deterministic actual box-corner projection",
         "source": "images/shop.table.11.5.png",
-        "approved": false,
-        "approvedBy": ""
+        "approved": true,
+        "approvedBy": "Product Owner — Setujui M2 A-D (2026-10-20) (M2-D blockout only)",
+        "approvedAt": "2026-10-20",
+        "approvalScope": "M2-D procedural blockout reference only; no final mesh, texturing or rights approval"
       },
       "sourceType": "procedural_validation_proxy",
-      "attempts": []
+      "attempts": [],
+      "visualFinalApproved": false
     },
     {
       "id": "shop.cashier",
@@ -276,11 +300,14 @@
         "prompt": "Orthographic isometric projection of this actual runtime box envelope; not an AI concept or final prop reference.",
         "generator": "scripts/evidence-build.py / deterministic actual box-corner projection",
         "source": "images/shop.cashier.png",
-        "approved": false,
-        "approvedBy": ""
+        "approved": true,
+        "approvedBy": "Product Owner — Setujui M2 A-D (2026-10-20) (M2-D blockout only)",
+        "approvedAt": "2026-10-20",
+        "approvalScope": "M2-D procedural blockout reference only; no final mesh, texturing or rights approval"
       },
       "sourceType": "procedural_validation_proxy",
-      "attempts": []
+      "attempts": [],
+      "visualFinalApproved": false
     }
   ]
 }
