@@ -249,7 +249,7 @@ export function World() {
                   opacity={b.surface === "glass" ? 0.24 : 1}
                 />
               </mesh>
-            )
+            )}
             {b.collision && (
               <CuboidCollider
                 args={[b.size[0] / 2, b.size[1] / 2, b.size[2] / 2]}
