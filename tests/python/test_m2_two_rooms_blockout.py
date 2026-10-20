@@ -1,59 +1,55 @@
-"""Source-only QA for the approved paired-room Blender blockout pipeline.
+"""Regression gate for revised right-side Bookstore V3 → Stair V3 → HQ V2.
 
-Does not import bpy; can run before headless Blender in Work:
-python -m unittest discover -s tests/python -v
+Requires npm ci for node --import tsx. Does not require bpy; native output is a
+separate actual Blender 4.5.x run, never implied by a Python preflight.
 """
 import sys
 import unittest
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[2]
-sys.path.insert(0, str(ROOT / "scripts" / "blender"))
-import m4_blender_review as shell  # noqa: E402
-import m2_two_rooms_blockout as paired  # noqa: E402
+ROOT=Path(__file__).resolve().parents[2]
+sys.path.insert(0,str(ROOT/"scripts"/"blender"))
+import m2_two_rooms_blockout as paired
 
 
-class ApprovedTwoRoomBlockoutTests(unittest.TestCase):
+class ConnectedM2Blockout(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.book, cls.hq, cls.bookd, cls.hqd = paired.load_sources(ROOT)
+        cls.book,cls.hq,cls.dressing,cls.micro=paired.load_sources(ROOT)
+        cls.current=paired.read_runtime(ROOT)
 
-    def test_owner_approved_fixture_and_detail_counts(self):
-        self.assertEqual(len(self.book["fixtures"]), 20)
-        self.assertEqual(len(self.hq["fixtures"]), 29)
-        self.assertEqual(len(self.bookd["designGroups"]), 50)
-        self.assertEqual(len(self.hqd["groups"]), 188)
-        self.assertEqual(self.book["ownerReview"]["approvalDecisionId"], "DEC-021")
-        self.assertEqual(self.hq["ownerApproval"]["decisionId"], "DEC-020")
+    def test_preserved_fixtures_design(self):
+        self.assertEqual(len(self.book["fixtures"]),20)
+        self.assertEqual(len(self.hq["fixtures"]),29)
+        self.assertEqual(len(self.dressing["designGroups"]),50)
+        self.assertEqual(len(self.micro["groups"]),188)
+        self.assertEqual(self.book["ownerReview"]["approvalDecisionId"],"DEC-021")
+        self.assertEqual(self.hq["ownerApproval"]["decisionId"],"DEC-020")
 
-    def test_protected_corridors_and_original_logo(self):
-        boxes, openings, sha = shell.read_design(ROOT)
-        baseline = shell.preflight(boxes, openings, sha)
-        result = paired.preflight(
-            ROOT, self.book, self.hq, self.bookd, self.hqd, baseline
-        )
-        self.assertEqual(result["protectedBandIntrusions"], [])
-        self.assertEqual(result["existingArchitectureOpenings"], 5)
-        self.assertEqual(result["originalLogoSHA256Verified"], shell.LOGO_SHA)
-        self.assertFalse(result["nativeSceneGenerated"])
-        self.assertEqual(result["formGate"], "PENDING")
+    def test_new_connected_geometry_not_historical_packets(self):
+        receipt=paired.preflight(ROOT,self.book,self.hq,self.dressing,self.micro,self.current)
+        self.assertEqual(receipt["protectedBandIntrusions"],[])
+        self.assertEqual(len(receipt["openings"]),5)
+        self.assertGreaterEqual(receipt["stairV3Blocks"],180)
+        self.assertFalse(receipt["nativeSceneGenerated"])
+        self.assertEqual(receipt["formGate"],"PENDING")
+        self.assertEqual(receipt["runtimeGate"],"PENDING")
 
-    def test_real_door_gap_is_130cm_and_stays_in_server_enclosure(self):
-        door = self.hq["conceptChanges"]["newInternalServerDoor"]
-        self.assertAlmostEqual(door["nominalClearWidthM"], 1.30)
-        self.assertAlmostEqual(door["z"][1] - door["z"][0], 1.30)
-        self.assertEqual(door["x"], 6.25)
-        self.assertGreaterEqual(door["z"][0], 6.5)
-        self.assertLessEqual(door["z"][1], 14.6)
+    def test_player_view_orientation(self):
+        f={part["id"]:part for part in self.current["boxes"]}
+        self.assertGreater(f["bookstore.v3.CASH-01"]["position"][0],0)
+        self.assertGreater(f["bookstore.v3.READ-01"]["position"][0],0)
+        self.assertGreater(f["hq.v2.SRV-01"]["position"][0],0)
+        a={o["id"]:o for o in self.current["openings"]}
+        self.assertEqual(a["OP-SEC-01"]["centerMeters"][0],-4.55)
+        self.assertEqual(a["OP-HQ-01"]["centerMeters"][0],-2.45)
+        self.assertEqual(self.current["shelf"]["travel"],2.15)
 
-    def test_no_existing_secret_shelf_or_stairs_changed(self):
-        book_shell = self.book["approvedShell"]
-        self.assertEqual(book_shell["shelfTravelX"], -2.15)
-        self.assertEqual(book_shell["secretDoorX"], 4.55)
-        self.assertEqual(book_shell["secretDoorZ"], 18)
-        self.assertTrue(any(p["id"].startswith("stair.upper.tread") for p in shell.read_design(ROOT)[0]))
-        self.assertTrue(any(p["id"].startswith("stair.lower.tread") for p in shell.read_design(ROOT)[0]))
+    def test_server_glazing_kept_and_original_brand_locked(self):
+        receipt=paired.preflight(ROOT,self.book,self.hq,self.dressing,self.micro,self.current)
+        self.assertEqual(receipt["originalLogoSHA256Verified"],paired.LOGO_SHA)
+        self.assertEqual(len([b for b in self.current["boxes"] if b["id"].startswith("hq.v2.server.glass.")]),5)
 
 
-if __name__ == "__main__":
+if __name__=="__main__":
     unittest.main()
