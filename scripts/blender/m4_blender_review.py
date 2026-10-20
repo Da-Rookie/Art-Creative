@@ -86,7 +86,7 @@ def preflight(boxes, openings, source_sha):
             "sourceGeometrySha256":source_sha,
             "uniqueSourceBoxes":len(boxes),
             "reconstructedBooleanWalls":[w["id"] for w in walls],
-            "apertures":apertures,"functionGate":"PENDING",
+            "apertures":apertures,"functionGate":"OWNER_APPROVED_M2_A_D_FUNCTION_BLOCKOUT",
             "formGate":"PENDING","runtimeGate":"NOT_ATTEMPTED",
             "note":"Geometric preflight alone is not Blender proof or human approval."}
 
