@@ -98,6 +98,29 @@ def preflight(root,book,hq,dressing,micro,current):
     assert math.isclose(outer["position"][0]+outer["size"][0]/2,-1.25,abs_tol=.00001), "Outer shaft wall must seal at HQ right jamb"
     assert math.isclose(landing["position"][0],-2.45,abs_tol=.00001)
     assert math.isclose(openings["OP-HQ-01"]["centerMeters"][0],-2.45)
+    # Patch B: a too-long shaft roof used to pierce the storefront's rear
+    # wall at world Z=17.85..18.15 (reported as flicker/glitch in mobile).
+    # The roof must begin precisely BEHIND that wall, not inside the bookstore.
+    secret=openings["OP-SEC-01"]
+    shaft_roof=lookup["stair.v3.shaft.ceiling"]
+    shop_rear_z=secret["centerMeters"][2]+secret["depthMeters"]/2
+    roof_near=shaft_roof["position"][2]-shaft_roof["size"][2]/2
+    roof_far=shaft_roof["position"][2]+shaft_roof["size"][2]/2
+    assert math.isclose(shop_rear_z,18.15,abs_tol=.00001)
+    assert math.isclose(roof_near,shop_rear_z,abs_tol=.00001), "Roof clips bookstore rear doorway!"
+    assert math.isclose(roof_far,25.81,abs_tol=.00001), "Roof's far end must still enclose the turn landing"
+    assert math.isclose(secret["centerMeters"][0],-4.55)
+    assert math.isclose(secret["widthMeters"],1.6) and math.isclose(secret["heightMeters"],2.35)
+    left=lookup["stair.v3.portal.bookstore.left-reveal"]
+    right=lookup["stair.v3.portal.bookstore.right-reveal"]
+    head=lookup["stair.v3.portal.bookstore.head-reveal"]
+    for item in (left,right,head):
+        assert item["role"]=="prop" and not item["collision"], "Door reveals must never block player"
+        assert item["position"][2]-item["size"][2]/2>shop_rear_z, "Reveal intersects bookshop wall"
+        assert item["position"][2]-item["size"][2]/2>17.83, "Reveal must not hit closed shelf"
+    assert left["position"][0]+left["size"][0]/2<=-5.35
+    assert right["position"][0]-right["size"][0]/2>=-3.75
+    assert head["position"][1]-head["size"][1]/2>2.35, "Door header reduces 2.35m clear opening"
     detail=[x for x in v3 if x["id"].startswith("stair.v3.")]
     treads=[x for x in detail if ".tread." in x["id"]]
     assert len(treads)==28 and len(detail)>=180
@@ -124,6 +147,7 @@ def preflight(root,book,hq,dressing,micro,current):
        "hqDesignDetailGroups":188,"stairV3Blocks":len(detail),
        "stairV3CollisionBoxes":sum(bool(x["collision"]) for x in detail),
        "patchAStairToHQWall":"BLOCKOUT_SOURCE_CONTINUITY_VERIFIED_NOT_RAPIER_PROVEN",
+       "patchBBookstorePortal":"STATIC_ROOF_RECESSED_REVEALS_CLEAR_BROWSER_RETEST_PENDING",
        "originalLogoSHA256Verified":current["logoSha256"],
        "openings":{k:v["centerMeters"] for k,v in openings.items()},
        "protectedBandIntrusions":intrusions,
