@@ -17,6 +17,8 @@ import math
 import sys
 from pathlib import Path
 
+# Blender --python does not universally put its script directory on sys.path.
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 import m4_blender_review as shell
 
 APPROVALS = ("DEC-020", "DEC-021")
@@ -215,6 +217,7 @@ def blender_build(root, out, book, hq, receipt, base_boxes, base_openings, base_
     if intermediate.is_file():
         intermediate.unlink()
     receipt["nativeSceneGenerated"]=native.is_file()
+    receipt["status"]="M2_PAIRED_ROOM_BLENDER_BLOCKOUT_GENERATED_UNREVIEWED_FORM_RUNTIME_PENDING"
     receipt["nativeBlendPath"]=str(native.relative_to(root))
     receipt["blenderVersionObserved"]=bpy.app.version_string
     receipt["nativeFixtureMeshes"]={"bookstore":20,"hq":28,"logoPreservedSeparate":True}
