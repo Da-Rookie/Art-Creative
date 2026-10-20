@@ -173,6 +173,32 @@ describe("actual Rapier geometry and shared movement controller", () => {
       }
     },
   );
+  it("Patch A prevents the player escaping under the upper stair at the lower HQ landing", () => {
+    const sim = setup();
+    try {
+      // Real third-person KCC, real world cuboids, and real 30-riser route.
+      // No direct player teleport or collider/snapshot mocking.
+      for (const [x, , z] of route.slice(1, 8)) sim.go(x, z);
+      const onLanding = sim.body.translation();
+      expect(onLanding.z).toBeGreaterThan(18);
+      expect(onLanding.y).toBeGreaterThan(-4.7);
+      for (let i = 0; i < 180; i++) sim.tick(-1, 0, true);
+      const blocked = sim.body.translation();
+      // Infill's accessible face is x=-3.35. A 0.3m capsule must stop near x=-3.05.
+      expect(blocked.x).toBeGreaterThan(-3.16);
+      expect(blocked.y).toBeGreaterThan(-4.9);
+      // Both doors and the intentional route still work after the impact.
+      const insideHq = sim.go(-2.45, 16.85);
+      expect(insideHq.z).toBeLessThan(17);
+      expect(insideHq.y).toBeGreaterThan(-4.9);
+      const returned = sim.go(-2.45, 18.9);
+      expect(returned.z).toBeGreaterThan(18.7);
+      expect(returned.y).toBeGreaterThan(-4.9);
+    } finally {
+      sim.world.removeCharacterController(sim.controller);
+      sim.world.free();
+    }
+  });
   it("wall apertures and full original image are traceable", () => {
     expect(openings.find((o) => o.id === "OP-SEC-01")?.width).toBe(1.6);
     expect(logo.width / logo.height).toBeCloseTo(1.79020979);
