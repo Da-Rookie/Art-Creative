@@ -103,14 +103,15 @@ export function buildArtDirectionPlan(quality: Quality): readonly DetailFamily[]
     add(2, [x, 0.009, 9], [0.023, 0.018, 16.25]);
   }
   // Fixtures sit on visible aisle-facing sides of the preexisting bookcases.
-  for (const x of [-5.045, 5.045]) {
-    for (const z of [3.8, 7.4, 11]) {
-      for (const dz of [-1.14, 1.14]) {
+  // Owner-approved V3 has six book bays at z=5.95, 8.51, 11.07.
+  for (const x of [-5.18, 5.18]) {
+    for (const z of [5.95, 8.51, 11.07]) {
+      for (const dz of [-1.04, 1.04]) {
         add(1, [x, 1.46, z + dz], [0.072, 2.65, 0.087]);
       }
       if (quality !== "low") {
         for (const y of [0.35, 1.01, 1.67, 2.33]) {
-          add(2, [x, y, z], [0.045, 0.045, 2.42]);
+          add(2, [x, y, z], [0.045, 0.045, 2.10]);
         }
       }
     }
@@ -134,12 +135,13 @@ export function buildArtDirectionPlan(quality: Quality): readonly DetailFamily[]
   for (const x of [-4, 4]) {
     add(4, [x, -5.183, 8.5], [0.044, 0.028, 15.8]);
   }
-  for (const z of [5, 8, 11, 14]) {
+  // Six M2 HQ V2 rack anchors, no visual remnants at legacy z=5,8,11,14.
+  for (const z of [7.5, 8.75, 10, 11.25, 12.5, 13.75]) {
     for (let i = 0; i < 6; i++) {
       if (quality === "low" && i % 2 !== 0) continue;
-      add(4, [8.12, -4.95 + i * 0.32, z - 0.46], [0.035, 0.065, 0.22]);
+      add(4, [8.29, -4.95 + i * 0.32, z - 0.29], [0.035, 0.065, 0.22]);
       if (quality === "high") {
-        add(5, [8.12, -4.95 + i * 0.32, z + 0.43], [0.035, 0.065, 0.13]);
+        add(5, [8.29, -4.95 + i * 0.32, z + 0.29], [0.035, 0.065, 0.13]);
       }
     }
   }
