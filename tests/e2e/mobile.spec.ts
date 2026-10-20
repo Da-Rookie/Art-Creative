@@ -228,6 +228,9 @@ test("full mobile joystick journey and touch shelf interaction, HQ and return", 
   await expect
     .poll(async () => (await snapshot(page)).mechanism.state)
     .toBe("open");
+  // Patch B camera evidence from the same closed-shelf viewpoint that
+  // previously showed the shaft roof and sidewalls bleeding through the shop.
+  await page.screenshot({ path: capture + "/bookstore-secret-open-patch-b.png" });
   for (const [x, y, z] of route.slice(4)) {
     const s = await go(x, z);
     expect(Math.abs(s.position.y - 0.9 - y)).toBeLessThan(0.12);
