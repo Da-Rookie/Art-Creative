@@ -1,7 +1,7 @@
 {
   "schema": "deddrop.passage.stair-v3-connected-blockout",
-  "version": "3.0-review-candidate",
-  "status": "OWNER_REQUESTED_BLOCKOUT_REDESIGN_PENDING_PHYSICAL_BROWSER_ACCEPTANCE",
+  "version": "3.1-patch-a-hq-exit-enclosure",
+  "status": "PATCH_A_HQ_EXIT_GAP_ENCLOSED_SOURCE_CANDIDATE_BROWSER_RETEST_PENDING",
   "date": "2026-10-20",
   "decision": "DEC-023",
   "units": "meters",
@@ -3166,12 +3166,12 @@
       "id": "stair.v3.shaft.side.-1.45",
       "zone": "passage",
       "position": [
-        -1.45,
+        -1.4,
         -1.1,
         21.83
       ],
       "size": [
-        0.2,
+        0.3,
         8.6,
         7.96
       ],
@@ -3433,6 +3433,94 @@
       "surface": "brass",
       "role": "prop",
       "collision": false
+    },
+    {
+      "id": "stair.v3.hq.transition.divider-infill-wall",
+      "zone": "passage",
+      "position": [
+        -3.5,
+        -2.7,
+        18.825
+      ],
+      "size": [
+        0.3,
+        5.4,
+        1.95
+      ],
+      "surface": "concrete",
+      "role": "wall",
+      "collision": true
+    },
+    {
+      "id": "stair.v3.hq.transition.divider-foot-trim",
+      "zone": "passage",
+      "position": [
+        -3.327,
+        -5.08,
+        18.825
+      ],
+      "size": [
+        0.028,
+        0.13,
+        1.89
+      ],
+      "surface": "steel",
+      "role": "prop",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.hq.transition.return-wayfinding",
+      "zone": "passage",
+      "position": [
+        -3.327,
+        -3.47,
+        18.9
+      ],
+      "size": [
+        0.038,
+        0.22,
+        0.25
+      ],
+      "surface": "brass",
+      "role": "prop",
+      "collision": false
     }
-  ]
+  ],
+  "patchA": {
+    "date": "2026-10-20",
+    "scope": "Lower stair landing to real HQ door; only; bookstore doorway clipping is separate Patch B",
+    "userEvidence": "Mobile browser screenshot: player could enter unprotected cavity beside staircase at lower HQ approach",
+    "rootCauseHypothesis": "Main stair divider starts at Z=19.8, leaving the adjacent upper-flight undercroft exposed beside lower landing between Z=17.85 and19.8",
+    "newBarrier": "stair.v3.hq.transition.divider-infill-wall",
+    "barrierBounds": {
+      "x": [
+        -3.65,
+        -3.35
+      ],
+      "y": [
+        -5.4,
+        0
+      ],
+      "z": [
+        17.85,
+        19.8
+      ]
+    },
+    "outerWallJoinedToHQDoorEdge": true,
+    "lowerLandingRoutePreserved": {
+      "centerX": -2.45,
+      "z": [
+        18,
+        19.8
+      ],
+      "nominalWidthM": 1.8
+    },
+    "hqOpeningPreserved": {
+      "centerX": -2.45,
+      "z": 18,
+      "wallOpeningWidthM": 2.4
+    },
+    "collisionAndRenderSingleSource": true,
+    "proofStatus": "STATIC_PROOF_PENDING_PLAYER_RAPIER_AND_BROWSER_RETEST"
+  }
 }
