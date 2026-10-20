@@ -107,7 +107,7 @@ def preflight(root,book,hq,dressing,micro,current):
     roof_near=shaft_roof["position"][2]-shaft_roof["size"][2]/2
     roof_far=shaft_roof["position"][2]+shaft_roof["size"][2]/2
     assert math.isclose(shop_rear_z,18.15,abs_tol=.00001)
-    assert math.isclose(roof_near,shop_rear_z,abs_tol=.00001), "Roof clips bookstore rear doorway!"
+    assert roof_near-shop_rear_z>=0.039, "Roof must not be coplanar with bookstore rear wall!"
     assert math.isclose(roof_far,25.81,abs_tol=.00001), "Roof's far end must still enclose the turn landing"
     assert math.isclose(secret["centerMeters"][0],-4.55)
     assert math.isclose(secret["widthMeters"],1.6) and math.isclose(secret["heightMeters"],2.35)
@@ -135,7 +135,7 @@ def preflight(root,book,hq,dressing,micro,current):
         assert math.isclose(low["position"][1]+low["size"][1]/2,0,abs_tol=.00001)
         assert math.isclose(up["position"][1]-up["size"][1]/2,0,abs_tol=.00001)
         assert math.isclose(low["position"][2]-low["size"][2]/2,17.85,abs_tol=.00001), "Patch A lower side exposure removed"
-        assert math.isclose(up["position"][2]-up["size"][2]/2,shop_rear_z,abs_tol=.00001), "Upper sidewall clips bookstore"
+        assert up["position"][2]-up["size"][2]/2-shop_rear_z>=0.039, "Upper sidewall coplanar with bookstore wall"
         assert math.isclose(up["position"][2]+up["size"][2]/2,low["position"][2]+low["size"][2]/2,abs_tol=.00001)
     detail=[x for x in v3 if x["id"].startswith("stair.v3.")]
     treads=[x for x in detail if ".tread." in x["id"]]
@@ -163,7 +163,7 @@ def preflight(root,book,hq,dressing,micro,current):
        "hqDesignDetailGroups":188,"stairV3Blocks":len(detail),
        "stairV3CollisionBoxes":sum(bool(x["collision"]) for x in detail),
        "patchAStairToHQWall":"BLOCKOUT_SOURCE_CONTINUITY_VERIFIED_NOT_RAPIER_PROVEN",
-       "patchBBookstorePortal":"STATIC_ROOF_RECESSED_REVEALS_CLEAR_BROWSER_RETEST_PENDING",
+       "patchBBookstorePortal":"STATIC_4CM_ROOF_AND_SIDE_CLEARANCE_BROWSER_RETEST_PENDING",
        "originalLogoSHA256Verified":current["logoSha256"],
        "openings":{k:v["centerMeters"] for k,v in openings.items()},
        "protectedBandIntrusions":intrusions,
