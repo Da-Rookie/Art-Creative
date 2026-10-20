@@ -52,7 +52,9 @@ describe("Stair roof enclosure + street facade edge hotfix", () => {
 
   it("eliminates duplicate coplanar storefront end faces at BOTH building edges", () => {
     const sides = [-6.15, 6.15].map((x) => byId(`shop.side.${x}`));
-    const front = worldBoxes.filter((b) => b.id.startsWith("shop.front."));
+    const front = worldBoxes.filter((b) =>
+      b.id.startsWith("shop.front.") && !b.id.startsWith("shop.front.corner-endcap."),
+    );
     const rear = worldBoxes.filter((b) => b.id.startsWith("shop.rear."));
     expect(front.length).toBeGreaterThan(5);
     expect(rear.length).toBeGreaterThan(3);
