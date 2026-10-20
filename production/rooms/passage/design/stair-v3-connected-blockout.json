@@ -3537,7 +3537,7 @@
       "collision": false
     },
     {
-      "id": "stair.v3.shaft.side.upper.55",
+      "id": "stair.v3.shaft.side.upper.left",
       "zone": "passage",
       "position": [
         -5.55,
@@ -3554,7 +3554,7 @@
       "collision": true
     },
     {
-      "id": "stair.v3.shaft.side.upper.45",
+      "id": "stair.v3.shaft.side.upper.right",
       "zone": "passage",
       "position": [
         -1.4,
@@ -3678,7 +3678,7 @@
       "segments": [
         {
           "lowerId": "stair.v3.shaft.side.-5.55",
-          "upperId": "stair.v3.shaft.side.upper.55",
+          "upperId": "stair.v3.shaft.side.upper.left",
           "retainedLowerSpanY": [
             -5.4,
             0
@@ -3687,7 +3687,7 @@
         },
         {
           "lowerId": "stair.v3.shaft.side.-1.45",
-          "upperId": "stair.v3.shaft.side.upper.45",
+          "upperId": "stair.v3.shaft.side.upper.right",
           "retainedLowerSpanY": [
             -5.4,
             0
