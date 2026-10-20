@@ -118,7 +118,6 @@ function BookInstances() {
 function ArchiveCabinetBlockout({ size }: { size: V3 }) {
   const [w, h, d] = size;
   const rail = 0.085;
-  const glassWidth = (w - 3 * rail) / 2;
   const casing = "#553b2a";
   const interior = "#342d25";
   return (
@@ -126,7 +125,7 @@ function ArchiveCabinetBlockout({ size }: { size: V3 }) {
       name="bookstore.v3.ARCH-01.framed-cabinet"
       userData={{ approvedFixtureId: "ARCH-01", blockoutNotFinalArt: true }}
     >
-      <mesh position={[0, 0, d / 2 - 0.025]} castShadow>
+      <mesh position={[0, 0, d / 2 - 0.025]} receiveShadow castShadow>
         <boxGeometry args={[w - rail, h - rail, 0.05]} />
         <meshStandardMaterial color={interior} roughness={0.91} />
       </mesh>
@@ -170,23 +169,9 @@ function ArchiveCabinetBlockout({ size }: { size: V3 }) {
           ))}
         </group>
       ))}
-      {[-1, 1].map((side) => (
-        <mesh
-          key={side}
-          name="archive.cabinet.thin-front-pane"
-          position={[side * (glassWidth / 2 + rail / 2), 0, -d / 2 - 0.015]}
-        >
-          <boxGeometry args={[glassWidth, h - rail * 2, 0.012]} />
-          <meshStandardMaterial
-            color="#a3b9a9"
-            transparent
-            opacity={0.11}
-            depthWrite={false}
-            roughness={0.12}
-            metalness={0.02}
-          />
-        </mesh>
-      ))}
+      {/* M2 blockout: intentional OPEN shelves, not translucent full-volume
+          glass. Real glazed doors are deferred to properly authored M4 art.
+          This guarantees books/backboard remain legible on Android GPUs. */}
     </group>
   );
 }
