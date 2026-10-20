@@ -108,6 +108,14 @@ At each milestone, communicate:
 
 **Never label a greybox, mockup, single screenshot or passing TypeScript build as production-complete.**
 
-## First action for a new Work agent
+## First action for a new Work agent — CURRENT M4 (DEC-024)
 
-Read the sources above, perform a concise repository/status audit, then **begin the authorized playable-foundation implementation** (tooling, running Canvas, physics, controller, camera, safe scene scaffolding) on a feature branch while preparing dimensioned Function Gate evidence. Refer to `docs/IMPLEMENTATION_HANDOFF.md` for deliverables, sequencing and explicit stop conditions. Do not restart the PRD brainstorming process.
+**The previous instruction to create a new greybox from main is HISTORICAL ONLY.** The owner already accepted the connected M2 mobile walkthrough. Work must continue on existing `feat/engine-foundation`; do not reconstruct the player foundation, rerun PRD brainstorming or use old room-layout packets.
+
+1. Read `production/M4_ACTIVE_GEOMETRY_AUTHORITY.json` and `production/M4_WORK_BLENDER_PRODUCTION_HANDOFF.md` immediately after this file. Confirm latest branch HEAD and current 208-part Stair V3 source.
+2. Run `node scripts/verify-m4-source-authority.mjs` to reject old/incorrect room geometry before Blender.
+3. Run tests and the LIVE V3 exporter `node --import tsx scripts/export-connected-blockout.mts`; perform the native Blender preflight and build using `scripts/blender/m2_two_rooms_blockout.py` with Work's actual Blender binary.
+4. Save and inspect a REAL editable Blender `.blend`, review renders, 5 Boolean openings, original-logo SHA and export receipt. Start high-detail authoring with HQ V2's 16-zone, 188-group specification, then the 50 Bookstore groups and Stair V3 details.
+5. Protect all tested M2 passage/collider/shelf behavior; request separate owner Form Gate approval before replacing runtime assets. No paid provider, `main` merge, Vercel or public deploy without explicit instruction.
+
+Older paragraphs above describing M2 dimensions as PROPOSED are the historical V1 planning viewpoint, superseded for ACTIVE V3 geometry by DEC-020 through DEC-024. Real FPS and M4 Form/M5 Runtime are still pending.
