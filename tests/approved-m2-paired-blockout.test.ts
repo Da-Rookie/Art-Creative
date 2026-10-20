@@ -140,6 +140,23 @@ describe("Bookstore V3 → connected Stair V3 → HQ V2 blockout",()=>{
       expect(trim.position[2]-trim.size[2]/2).toBeGreaterThan(shopWallRearFace);
       expect(trim.position[2]-trim.size[2]/2).toBeGreaterThan(shelf.closed[2]+shelf.size[2]/2);
     }
+    // Upper shaft sides used to share the shop-rear wall's front face,
+    // creating flickering vertical edges; lower sections remain protective.
+    for(const [lowerId, upperId] of [
+      ["stair.v3.shaft.side.-5.55","stair.v3.shaft.side.upper.left"],
+      ["stair.v3.shaft.side.-1.45","stair.v3.shaft.side.upper.right"],
+    ]){
+      const lower=byId(lowerId);
+      const upper=byId(upperId);
+      expect(lower.collision && upper.collision).toBe(true);
+      expect(lower.position[0]).toBe(upper.position[0]);
+      expect(lower.size[0]).toBe(upper.size[0]);
+      expect(lower.position[1]+lower.size[1]/2).toBeCloseTo(0);
+      expect(upper.position[1]-upper.size[1]/2).toBeCloseTo(0);
+      expect(lower.position[2]-lower.size[2]/2).toBeCloseTo(17.85);
+      expect(upper.position[2]-upper.size[2]/2).toBeCloseTo(shopWallRearFace);
+      expect(upper.position[2]+upper.size[2]/2).toBeCloseTo(lower.position[2]+lower.size[2]/2);
+    }
     // Patch A remains active and fully collidable.
     expect(byId("stair.v3.hq.transition.divider-infill-wall").collision).toBe(true);
   });
