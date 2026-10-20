@@ -9,3 +9,10 @@ playwright-report/
 __pycache__/
 *.blend1
 *.blend2
+production/generated/m4-production/raw/
+# Only the native checkpoint and sealed review folder belong in the handoff.
+# Interrupted intermediate root exports/receipts are intentionally excluded.
+production/generated/m4-production/*
+!production/generated/m4-production/deddrop-M4-high-fidelity-review.blend
+!production/generated/m4-production/authoring-receipt.json
+!production/generated/m4-production/review/

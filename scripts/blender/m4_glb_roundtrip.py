@@ -2,7 +2,7 @@
 import bpy,json,hashlib,struct
 from pathlib import Path
 from mathutils import Vector
-ROOT=Path(__file__).resolve().parents[2];OUT=ROOT/'production/generated/m4-production'
+ROOT=Path(__file__).resolve().parents[2];OUT=ROOT/'production/generated/m4-production/review'
 reports=json.loads((OUT/'glb-receipt.json').read_text());results=[]
 for asset in reports:
  path=ROOT/asset['file'];raw=path.read_bytes();magic,version,length=struct.unpack_from('<4sII',raw,0)
@@ -15,6 +15,6 @@ for asset in reports:
  bounds=[[fn((o.matrix_world@v.co)[i] for o in meshes for v in o.data.vertices) for i in range(3)] for fn in [min,max]]
  delta=max(abs(bounds[j][i]-asset['worldBoundsBlender'][j][i]) for j in range(2) for i in range(3))
  assert tri==actual==asset['triangles'],(asset['asset'],tri,actual,asset['triangles'])
- assert delta<.0001,(asset['asset'],delta)
- result={'file':asset['file'],'sha256':hashlib.sha256(raw).hexdigest(),'tier':asset['tier'],'reimportedTriangles':actual,'boundsErrorM':delta,'meshCount':len(meshes),'materialCount':len(bpy.data.materials),'imageCount':len(bpy.data.images),'status':'PASS_STATIC_ROUNDTRIP_NOT_RUNTIME_OR_ART_ACCEPTANCE'};results.append(result);print('ROUNDTRIP',asset['asset'],asset['tier'],actual,flush=True)
+ assert delta<.001,(asset['asset'],delta)
+ result={'file':asset['file'],'sha256':hashlib.sha256(raw).hexdigest(),'tier':asset['tier'],'reimportedTriangles':actual,'boundsErrorM':delta,'meshCount':len(meshes),'materialCount':len(bpy.data.materials),'imageCount':len(bpy.data.images),'status':'PASS_STATIC_ROUNDTRIP_NOT_RUNTIME_OR_ART_ACCEPTANCE'};results.append(result);(OUT/'glb-roundtrip.json').write_text(json.dumps(results,indent=2)+'\n');print('ROUNDTRIP',asset['asset'],asset['tier'],actual,flush=True)
 (OUT/'glb-roundtrip.json').write_text(json.dumps(results,indent=2)+'\n')

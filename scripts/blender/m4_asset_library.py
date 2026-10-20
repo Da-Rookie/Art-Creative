@@ -47,6 +47,7 @@ def mesh(name,verts,faces,material='steel',smooth=False):
  return o
 
 def box(name,p,s,mat='steel',r=.006):
+ if any(v<=0 for v in s):raise ValueError(f'{name}: box dimensions must be positive, got {s}')
  verts=[(p[0]+i*s[0]/2,p[1]+j*s[1]/2,p[2]+k*s[2]/2) for i,j,k in [(-1,-1,-1),(-1,-1,1),(-1,1,1),(-1,1,-1),(1,-1,-1),(1,-1,1),(1,1,1),(1,1,-1)]]
  o=mesh(name,verts,[(0,1,2,3),(4,7,6,5),(0,4,5,1),(3,2,6,7),(0,3,7,4),(1,5,6,2)],mat)
  if r:
@@ -72,7 +73,10 @@ def text(name,content,p,size=.05,mat='paper',facing='front'):
  c=bpy.data.curves.new(name,'FONT');c.body=content;c.size=size;c.extrude=.0004;c.align_x='CENTER';c.space_line=1.15
  o=register(bpy.data.objects.new(name,c));o.location=XYZ(p)
  normal={'front':(0,1,0),'back':(0,-1,0),'east':(1,0,0),'west':(-1,0,0),'up':(0,0,1)}[facing]
- o.rotation_euler=Vector(normal).to_track_quat('Z','Y').to_euler();c.materials.append(MATERIALS[mat]);return o
+ # Set the complete matrix synchronously: immediate group rotations must not
+ # read a stale dependency-graph matrix from freshly located FONT objects.
+ o.matrix_world=Matrix.Translation(Vector(XYZ(p)))@Vector(normal).to_track_quat('Z','Y').to_matrix().to_4x4()
+ c.materials.append(MATERIALS[mat]);return o
 
 def torus(name,p,major=.04,minor=.008,mat='steel',axis='y'):
  verts=[];faces=[];n=24;q=8

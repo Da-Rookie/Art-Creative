@@ -22,8 +22,13 @@ blender -b -t 4 --python-exit-code 1 --python scripts/blender/m2_two_rooms_block
 python production/authoring/m4/material_tiles.py
 python production/authoring/m4/book_atlas.py
 blender -b -t 4 --python-exit-code 1 --python scripts/blender/m4_high_fidelity.py
+blender -b -t 4 --python-exit-code 1 --python scripts/blender/m4_detail_clearance.py
 blender -b -t 4 --python-exit-code 1 --python scripts/blender/m4_review.py -- --export
 blender -b -t 4 --python-exit-code 1 --python scripts/blender/m4_review.py -- --render --width 800 --samples 8
+blender -b -t 4 --python-exit-code 1 --python scripts/blender/m4_glb_roundtrip.py
+BLENDER_EXECUTABLE_PATH=/absolute/path/to/blender node scripts/m4-validate.mjs
+BROWSER_EXECUTABLE_PATH=/absolute/path/to/chromium node scripts/m4-asset-smoke.mjs
+python scripts/m4-package-review.py
 ```
 
 `material_tiles.py` uses NumPy/Pillow. These are authoring dependencies, not web
@@ -38,6 +43,26 @@ curves, bevels, weighted-normal/solidify modifiers, editable text and packed PBR
 resources. Accepted furniture envelopes remain hidden reference objects, excluded
 from detail delivery exports. Review GLBs contain semantic presentation layers;
 they do not replace Rapier colliders or the current runtime renderer.
+
+Current evidence lives under `production/generated/m4-production/review/`.
+The packager rejects mixed source hashes, missing camera coverage and stale GLB
+import checks. Historical/interrupted root exports are excluded from Git. Render
+and GLB receipts are written after each completed view/tier. Do not run concurrent
+writers to the same review folder; use one heavy Blender job at a time.
+
+High preserves full evaluated geometry. Medium reduces editable bevel/curve
+sampling in temporary evaluated copies; Low also removes tiny mesh details and
+small extruded lettering. Original book titles remain in the shared atlas.
+Medium/Low glass uses alpha instead of transmission to avoid a measured full-scene
+prepass. Textures retain shared resolution. These are review candidates, not
+accepted mobile presets. Draco compressed positions are checked within 1 mm.
+
+Native immediate-text-transform regressions run without a dependency-graph update
+to catch stale newly created FONT matrices. Detailed clearance uses evaluated mesh
+vertices, actual source floor/ceiling levels and protected circulation volumes.
+This found and corrected misplaced microtype, below-floor drawer faces/restock
+boxes and a Bezier cable elbow overshooting the ceiling. The native geometry and
+original source recipe were corrected together; no gameplay source changed.
 
 All 188 HQ and 50 bookstore design IDs are mapped in `authoring-receipt.json`.
 A mapped ID is not an artistic acceptance: some entries are clear-space rules,

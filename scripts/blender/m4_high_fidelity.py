@@ -85,8 +85,10 @@ def pcb(name,p):
  L.screws(name,(x,y+.009,z),.2,.14)
 def drawer(name,p,w=.5,h=.6,d=.45):
  x,y,z=p;L.box(name+'.body',(x,y+h/2,z),(w,h,d),'steel',.015)
- for i in range(4):
-  yy=y+.08+i*(h-.1)/4;L.box(name+'.front',(x,yy,z-d/2-.007),(w-.03,(h-.06)/4-.012,.02),'black',.004)
+ count=min(4,max(1,int(h/.14)));margin=min(.04,h*.12);slot=(h-2*margin)/count
+ for i in range(count):
+  yy=y+margin+(i+.5)*slot
+  L.box(name+'.front',(x,yy,z-d/2-.007),(w-.03,slot-min(.012,slot*.15),.02),'black',.004)
   L.tube(name+'.handle',(x-w*.18,yy,z-d/2-.032),(x+w*.18,yy,z-d/2-.032),.009,'aluminum')
 def coil(name,p,r=.08):
  for i in range(4):L.torus(name+'.coil',(p[0],p[1]+i*.012,p[2]),r,.006,'rubber')
@@ -375,7 +377,14 @@ def hq_detail(g):
    for xx in [-3.5,3.5]:
     L.box(n+'.backdrop',(xx,-2.8,-.986),(1,3.7,.015),'concrete',0)
     for k in range(12):L.box(n+'.stencil',(xx+(.2 if k%3 else -.2),-4.2+k*.23,-.974),(.24 if k%2 else .45,.015,.004),'cyan' if xx<0 else 'magenta',0)
-  elif id==174:L.cable(n+'.concealedFeed',[(-3.05,-4.9,-.97),(-3.05,-1.1,-.97),(3.05,-1.1,-.97)],.012)
+  elif id==174:
+   # A controlled quarter-circle elbow keeps the feed below the real ceiling.
+   # Unconstrained AUTO handles overshot above the ceiling at this long 90-degree turn.
+   feed=L.cable(n+'.concealedFeed',[(-3.05,-4.9,-.97),(-3.05,-1.28,-.97),(-2.87,-1.1,-.97),(3.05,-1.1,-.97)],.012)
+   points=feed.data.splines[0].bezier_points;k=.18*.5522847498
+   for b in points:b.handle_left_type='FREE';b.handle_right_type='FREE'
+   for b,left,right in zip(points,[(-3.05,-4.9,-.97),(-3.05,-2,-.97),(-2.87-k,-1.1,-.97),(1,-1.1,-.97)],[(-3.05,-3,-.97),(-3.05,-1.28+k,-.97),(-2,-1.1,-.97),(3.05,-1.1,-.97)]):
+    b.handle_left=L.XYZ(left);b.handle_right=L.XYZ(right)
  elif 177<=id<=188:
   if id==177:
    for zz in [2,6,10,14,17.6]:
@@ -461,7 +470,8 @@ def inventory(n,f,count=110,rare=False):
    # Local +Z-facing construction is turned toward the shop aisle after authoring.
    if side:
     startbook=before();L.book(n+f'.{row}.{k}',pos,spine,bh,.15+((v//8)%4)*.025,v)
-    if k%11==0:L.text(n+'.title',['QUIET CITIES','FIELD NOTES','THE LONG WAY','FORMS & LIGHT','NORTHERN LINES','INVENTED WORLDS','PAPER ATLAS','COMMON GROUND'][v%8],(pos[0],yy+bh*.57,pos[2]-.09),.009,'paper')
+    # Printed titles already exist in the original jacket atlas; avoid duplicate
+    # extruded microtype, which wastes geometry and complicates distant LODs.
     turn(before()-startbook,pos,math.pi/2 if x>0 else -math.pi/2)
    else:L.book(n+f'.{row}.{k}',pos,spine,bh,.2,v)
   if side and f['id'].startswith('ISLE'):
@@ -517,7 +527,7 @@ def book_detail(g):
    for k in range(4):L.box(n+'.foldedKraft',(x-.8+k*.2,y+.01,z+.2),(.17,.02,.2),'paper',.002)
    coil(n+'.twine',(x-.65,y+.02,z),.05);L.torus(n+'.tape',(x-.4,y+.025,z),.03,.012,'paper')
   else:
-   for k in range(5):L.box(n+'.restock',(x,.12+k*.32,z),(.48,.27,d*.7),'paper',.012);L.text(n+'.batch','ARRIVAL 024',(x,.2+k*.32,z-.145),.022,'black')
+   for k in range(5):L.box(n+'.restock',(x,.135+k*.32,z),(.48,.27,d*.7),'paper',.012);L.text(n+'.batch','ARRIVAL 024',(x,.2+k*.32,z-.145),.022,'black')
  elif id==38:
   for k in range(8):L.box(n+'.seatPatina',(x-.15+k*.04,.762,z),(.025,.001,.1),'oak',0)
  elif id==42:
