@@ -62,6 +62,19 @@ renders/
 
 Generated files **only exist after a successful actual run**. If rendering or exporting fails, report the traceback and keep the gates pending. Retain editable Blender source and review evidence; get explicit approval before adding final-quality 3D props.
 
+## Active HQ authority and camera-facing layout check (DEC-022)
+
+The Product Owner retired the *legacy* HQ layout. **HQ V2 is the only active HQ layout**; use `production/rooms/deddrop-hq/design/hq-v2-layout-proposal.json` with its 16 zones, 29 anchors and 188 design-only microdetail groups. Old browser/Blender HQ placement references are historical, not an alternate layout. Do not delete approved HQ V2 geometry or the original DedDrop identity art.
+
+**Critical reported mismatch — not runtime-verified:** The owner sees the bookstore cashier on the right instead of the requested left, a misplaced secret entry/stair relationship, and the HQ servers on the left instead of the expected right. Audit positions **from two specified reference views**, not arbitrary orbit angles:
+
+- Bookstore: character enters at `Z≈0` heading toward `+Z`; **cashier visually left**, secret rear bookshelf/door **visually right**, reading corner open from the entry. World positive-X can appear on the *screen's left* from this heading.
+- HQ: character emerges from the U-return stair into HQ near `Z≈18` heading toward `-Z`; **server room visually right**, with glass partition and 1.30m doorway. World positive-X can appear on the *screen's right* from this opposite heading.
+- Verify camera yaw, world-coordinate conventions, route markers, shelf motion, both flights/landings, HQ arrival opening, and static/kinematic collider parity **as one connected geometry contract**. Do not apply a blind global X mirror: the bookstore and HQ are entered in opposite facing directions.
+- Before marking blockout ready for owner review, capture player-camera evidence for **both** reference views and forward/reverse desktop/mobile traversal. Static anchor/count tests alone cannot prove screen-left and screen-right.
+
+**Gate: NOT VERIFIED / OWNER BLOCKOUT APPROVAL PENDING.** Changes to geometry must be rechecked against approved fixture locations, circulation, original logo integrity and the continuous physical journey. No full-detail production yet.
+
 ## Blockout owner acceptance requirements
 
 | Location | Check from character camera (not only top-down render) | Pass threshold |
