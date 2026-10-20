@@ -70,7 +70,7 @@ for (const [token,source,label] of [
   ['DEC-024', decisions, "M2 owner walkthrough decision"],
   ['production/M4_WORK_BLENDER_PRODUCTION_HANDOFF.md', agentInstructions, "Work instructions override"],
   ['STOP', oldRunbook, "old M4 runbook marked historical"],
-  ['direct native invocation is disabled', workHandoff, "old native CLI explicitly forbidden"]
+  ['direct native invocation remains disabled', workHandoff, "old native CLI explicitly forbidden"]
 ]) must(source.includes(token), label);
 
 must(mechanism.includes("openingRightEdge"), "shelf +X collider opening logic missing");
