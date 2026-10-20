@@ -45,3 +45,15 @@ The geometry proposal (`Y=-5.20 m` HQ, `4.40 m` clear height, 30 risers, shelvin
 ## Next engineering action
 
 Run the tracked GitHub validation workflow on `feat/engine-foundation` with the proper GitHub credentials or in a full Work development environment, fix actual test/build failures, and capture updated browser/GPU evidence. Then review physical plans and exact character/prop references to pass Function, author the M4 Blender/GLB source, and proceed to Form/Runtime validation. Do not submit paid Meshy/Tripo/Leonardo jobs without per-task pricing, approved reference and explicit spend ceiling.
+
+## Re-executed M4 preparatory authoring (2026-10-20)
+
+The Product Owner requested a new M4 execution and confirmed Blender 4.5.9 LTS already runs headlessly in the *separate Work session*. The available ChatGPT execution runtime cannot access that Work process or checkout.
+
+**Committed new M4 implementation:** `scripts/blender/m4_blender_review.py` is a reproducible headless Blender authored *review-candidate* tool (native editable `.blend`, three reconstructed walls with five evaluated `EXACT` Boolean openings, original full-frame logo with SHA-256 protection, six review cameras). Source-level Python contract tests are in `tests/python/test_m4_blender_geometry.py`. See `production/M4_HEADLESS_RUNBOOK.md`.
+
+**Actually checked:** the repository's three original room manifests agree on geometry source SHA; 84 unique boxes and five unique apertures; each scheduled aperture fits its reconstructed parent wall. Computed receipt: `production/evidence/m4-source-preflight.json`.
+
+**Not checked:** no actual Blender process or generated native scene/render was executed or inspected in this environment; no Form/Function approval; no finished realistic character/animation package; no GLB authoring or browser regression from this revision. Do not label M4 complete. A user report of Blender readiness is *environment availability*, not a successful modeling/render result.
+
+**Immediate Work command:** run the Python preflight and actual existing headless Blender 4.5.9 command documented in `production/M4_HEADLESS_RUNBOOK.md`, review generated files, then record real results and remaining gate decisions.
