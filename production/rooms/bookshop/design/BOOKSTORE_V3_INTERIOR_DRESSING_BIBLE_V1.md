@@ -3,6 +3,12 @@
 **Status:** OWNER-APPROVED M2 BOOKSTORE V3 DETAILING DESIGN (`DEC-021`, 2026-10-20) · NO MESH / NO BLENDER EXECUTED / NO RUNTIME CHANGE  
 **Owner approval:** The Bookstore V3 placement already feels like a real shop. Product Owner explicitly confirmed **“Approve M2 Detailing Bookstore V3.”** This accepts the established zoning, the 20 anchor placements, the open entrance-visible reading corner and the 50 detail families as **design targets**, not each final authored asset, texture, paper cover, Blender Form or browser Runtime gate.
 
+## DEC-023: active 3D blockout coordinates supersede old left/right wording
+
+Owner directed a connected Stair V3 replacing old positions. Keep the **same 12×18m bookstore, 20 fixture functions and 50 detailing groups**, but **mirror Bookstore X coordinate placements** to make cashier/reading corner appear on the player's LEFT and the secret passage appear on RIGHT when entering from street toward +Z. Thus cashier world +X≈4.35, open reading world +X≈4.72, rear secret bookcase/aperture world X=-4.55; the shelf now slides **+2.15m X** and reveals an actual stair V3 upper landing at X=-4.55. The stair continues to the HQ V2 lower arrival X=-2.45, not an old disconnected portal.
+
+The machine-readable `bookstore-v3-layout-proposal.json` is authoritative for current fixture positions, and `production/rooms/passage/design/stair-v3-connected-blockout.json` for active staircase meshes/colliders. Older SVG floorplans/left-right references must NOT be interpreted as live Blockout V3 coordinates. This is a spatial blockout revision, **not** final Form/Runtime or full-detail mesh approval.
+
 ## 0. Governing design and change boundary
 
 Sources: `docs/PRD.md` FR-004–009, `docs/WORLD_DESIGN.md` §5, `docs/ART_DIRECTION.md`, `docs/DECISION_REGISTER.md` M2 A–D, `production/M2_BOOKSTORE_SPATIAL_REDESIGN_V2_DRAFT.md`, and `production/rooms/bookshop/design/bookstore-v3-layout-proposal.json`.
