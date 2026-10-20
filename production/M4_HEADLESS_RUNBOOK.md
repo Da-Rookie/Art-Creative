@@ -1,6 +1,6 @@
 # DedDrop M4 — Blender 4.5.9 headless execution and review
 
-**Status:** Script and source preflight committed; **Blender process not executed from this ChatGPT session**. Function/Form approval pending.  
+**Status:** Script and source preflight committed; **Blender process not executed from this ChatGPT session**. M2 A–D Function blockout owner-approved 2026-10-20; Form and Runtime approvals pending.  
 **Environment:** Product Owner states Blender 4.5.9 LTS is connected and working headless in the **separate ChatGPT Work session**. Preserve that environment and reuse its existing executable. Do not reinstall Blender or invoke Vercel for M4.
 
 ## Branch and source
@@ -57,13 +57,13 @@ Check the generated receipt for `blenderVersionObserved`, `evaluatedExactBoolean
 
 | Gate / deliverable | State |
 |---|---|
-| Source manifests and geometry preflight | **PASS** (GitHub data / JS computation, not Blender execution) |
+| Source manifests and geometry preflight | **Static check previously measured; M2 A–D subsequently owner-approved. Not Blender execution** |
 | Headless Blender 4.5.9 LTS availability | **Reported available by Product Owner in Work** |
 | Blender `.blend` generation | **NOT EXECUTED HERE; command prepared** |
 | Exact Boolean evaluation in Blender | **NOT VERIFIED HERE** |
 | Render suite | **NOT EXECUTED HERE** |
 | Final Operative rig / realistic asset GLBs | **NOT CREATED** |
-| Function / Form / Runtime owner gates | **PENDING** |
+| Function / Form / Runtime owner gates | **Function A–D OWNER APPROVED; Form/Runtime PENDING** |
 | Production deploy and merge | **OUT OF SCOPE / NOT PERFORMED** |
 
 ### Lessons from current checkpoint
