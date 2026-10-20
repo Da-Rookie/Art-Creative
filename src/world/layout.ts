@@ -1,5 +1,6 @@
 import bookshopV3 from "../../production/rooms/bookshop/design/bookstore-v3-layout-proposal.json";
 import hqV2 from "../../production/rooms/deddrop-hq/design/hq-v2-layout-proposal.json";
+import stairV3 from "../../production/rooms/passage/design/stair-v3-connected-blockout.json";
 /** Owner-approved M2-A-D shell plus Bookstore V3/HQ V2 fixture blockout candidates; Form and Runtime pending. */
 export type V3 = [number, number, number];
 export type Zone = "street" | "bookshop" | "passage" | "hq";
@@ -32,7 +33,7 @@ export interface Opening {
   depth: number;
   destination: string;
 }
-export const geometryStatus = "M2_OWNER_APPROVED_BLOCKOUT_CANDIDATE_FORM_RUNTIME_PENDING";
+export const geometryStatus = "M2_V3_CONNECTED_LAYOUT_BLOCKOUT_CANDIDATE_OWNER_RUNTIME_REVIEW_PENDING";
 export const logo = {
   url: "/assets/brand/deddrop/deddrop-logo-original.jpeg",
   sha256: "b93279dc28105205aa8f6242b55b1f004f20056cae0a2a7f639a6ba11747542f",
@@ -47,16 +48,16 @@ export const stair = {
   startZ: 19.8,
   turnZ: 23.86,
   endZ: 25.66,
-  upperX: 4.55,
-  lowerX: 2.45,
+  upperX: -4.55,
+  lowerX: -2.45,
   laneWidth: 1.8,
 };
 export const shelf = {
-  closed: [4.55, 1.2, 17.48] as V3,
+  closed: [-4.55, 1.2, 17.48] as V3,
   size: [1.9, 2.4, 0.7] as V3,
-  travel: -2.15,
+  travel: 2.15,
   duration: 2.6,
-  target: [4.55, 1.35, 17.1] as V3,
+  target: [-4.55, 1.35, 17.1] as V3,
 };
 export const spawn: V3 = [0, 0.94, -6];
 export const openings: Opening[] = [
@@ -98,7 +99,7 @@ export const openings: Opening[] = [
     zone: "bookshop",
     type: "door",
     wall: "shop.rear",
-    center: [4.55, 1.175, 18],
+    center: [-4.55, 1.175, 18],
     width: 1.6,
     height: 2.35,
     depth: 0.3,
@@ -109,7 +110,7 @@ export const openings: Opening[] = [
     zone: "hq",
     type: "door",
     wall: "hq.rear",
-    center: [2.45, -3.95, 18],
+    center: [-2.45, -3.95, 18],
     width: 2.4,
     height: 2.5,
     depth: 0.3,
@@ -280,79 +281,23 @@ wallWithOpenings(
   openings.filter((h) => h.wall === "hq.rear"),
   "concrete",
 );
-slab("stair.upper.landing", "passage", 4.55, 18.9, 1.8, 1.8, 0, "concrete");
-slab("stair.lower.landing", "passage", 2.45, 18.9, 1.8, 1.8, -5.2, "concrete");
-slab("stair.turn.landing", "passage", 3.5, 24.76, 3.9, 1.8, -2.6, "concrete");
-for (let i = 1; i <= 14; i++) {
-  slab(
-    `stair.upper.tread.${i}`,
+/**
+ * V3 CONNECTED STAIR: ONE geometry manifest for browser colliders and Blender.
+ * These blockout objects explicitly REPLACE all old stair/shaft boxes, not
+ * overlaid visual props. Only structure uses collision; near-contact trims,
+ * wall lamps and rail caps stay non-physical until Form review.
+ */
+for (const part of stairV3.blocks) {
+  box(
+    part.id,
     "passage",
-    4.55,
-    19.8 + (i - 0.5) * 0.29,
-    1.8,
-    0.29,
-    -i * stair.rise,
-    "steel",
-    "stair",
-    0.18,
-  );
-  slab(
-    `stair.lower.tread.${i}`,
-    "passage",
-    2.45,
-    23.86 - (i - 0.5) * 0.29,
-    1.8,
-    0.29,
-    -2.6 - i * stair.rise,
-    "steel",
-    "stair",
-    0.18,
+    part.position as V3,
+    part.size as V3,
+    part.surface as Surface,
+    part.role as Box["role"],
+    part.collision,
   );
 }
-for (const x of [1.45, 5.55])
-  box(
-    `shaft.side.${x}`,
-    "passage",
-    [x, -1.1, 21.83],
-    [0.2, 8.6, 7.96],
-    "concrete",
-    "wall",
-  );
-box(
-  "shaft.end",
-  "passage",
-  [3.5, -1.1, 25.76],
-  [4.3, 8.6, 0.2],
-  "concrete",
-  "wall",
-);
-box(
-  "shaft.divider",
-  "passage",
-  [3.5, -1.9, 21.83],
-  [0.3, 6.6, 4.06],
-  "steel",
-  "railing",
-);
-box(
-  "shaft.top.landing.guard",
-  "passage",
-  [3.5, 0.55, 18.9],
-  [0.3, 1.1, 1.8],
-  "steel",
-  "railing",
-);
-slab(
-  "shaft.ceiling",
-  "passage",
-  3.5,
-  21.83,
-  4.3,
-  7.96,
-  3.4,
-  "concrete",
-  "ceiling",
-);
 /**
  * OWNER-APPROVED M2 FURNITURE ENVELOPES — BLOCKOUT ONLY, NOT FINAL ART.
  * Source coordinates are already Y-up and use meter footprints (X width, Z depth).
