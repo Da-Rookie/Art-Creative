@@ -1,12 +1,13 @@
 {
   "schema": "deddrop.bookstore.design-v3.proposal",
-  "status": "OWNER_ACCEPTED_SPATIAL_COMPOSITION_IN_PRINCIPLE_MICRODETAIL_PENDING_NO_MESH",
+  "status": "OWNER_APPROVED_M2_BOOKSTORE_V3_LAYOUT_AND_DETAILING_NO_MESH",
   "date": "2026-10-20",
   "sourceAuthority": [
     "docs/PRD.md FR-004..FR-009",
     "docs/WORLD_DESIGN.md §5",
     "docs/DECISION_REGISTER.md M2 A-D",
-    "production/M2_BOOKSTORE_SPATIAL_REDESIGN_V2_DRAFT.md"
+    "production/M2_BOOKSTORE_SPATIAL_REDESIGN_V2_DRAFT.md",
+    "docs/DECISION_REGISTER.md DEC-021 (M2 Bookstore V3 detailing approved 2026-10-20)"
   ],
   "coordinateSystem": {
     "unit": "meter",
@@ -473,9 +474,13 @@
   "noPaidGeneration": true,
   "ownerReview": {
     "date": "2026-10-20",
-    "decision": "Accepts furniture/zoning placement and realistic bookstore feel, with open left-front reading corner visible from entrance.",
-    "limit": "Only overall arrangement accepted; individual prop family selection, all exact placement tolerances, camera/runtime clearance, Form/Runtime and M4 mesh work not approved.",
+    "decision": "Owner approved all Bookstore V3 M2 detailing and previously accepted spatial arrangement; entrance-visible open reading corner and existing 20 fixture placements remain fixed.",
+    "limit": "M2 design approval only; no Form/Runtime certification, final mesh or copyrighted art/asset licensing, validated clearances, paid generation or deployment. Browser blockout owner review still required before full-detail production.",
     "dressingSpecification": "production/rooms/bookshop/design/BOOKSTORE_V3_INTERIOR_DRESSING_BIBLE_V1.md",
-    "dressingManifest": "production/rooms/bookshop/design/bookstore-v3-dressing-manifest.json"
+    "dressingManifest": "production/rooms/bookshop/design/bookstore-v3-dressing-manifest.json",
+    "approvalVerbatim": "Approve M2 Detailing Bookstore V3.",
+    "approvalDecisionId": "DEC-021",
+    "dressingDesignGroupsApproved": 50,
+    "nextStep": "Blender furniture/architecture blockout then real-browser walkthrough and owner approval"
   }
 }
