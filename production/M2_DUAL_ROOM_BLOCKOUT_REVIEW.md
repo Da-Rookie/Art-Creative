@@ -2,7 +2,7 @@
 
 **Last revised:** 2026-10-20  
 **Current branch:** `feat/engine-foundation` (no merge or Vercel action)  
-**Stage:** **V3 CODE AUTHORED + STATIC PLAN AUDITED**. Browser execution, real Rapier passage QA, native Blender .blend/.glb generation and owner approval **PENDING**.
+**Stage (latest DEC-024):** Latest connected **M2 MOBILE BROWSER WALKTHROUGH ACCEPTED BY OWNER** after the stair, doorway, archive and facade fixes. This is owner visual/navigation acceptance, NOT independent CI/FPS/Blender evidence and NOT automatic Form/Runtime Gate. M4 Blender authoring may start via `production/M4_WORK_BLENDER_PRODUCTION_HANDOFF.md`; code-level Rapier CI and native Blender file generation still need execution in Work.
 
 ## Stair roof and facade corner source hotfix — owner mobile retest pending (2026-10-20)
 
