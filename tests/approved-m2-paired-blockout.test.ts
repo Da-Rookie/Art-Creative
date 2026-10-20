@@ -76,6 +76,35 @@ describe("Bookstore V3 → connected Stair V3 → HQ V2 blockout",()=>{
     }
     expect(route.filter(p=>p[1]===-5.2).length).toBeGreaterThanOrEqual(5);
   });
+  it("Patch A closes the lower-stair undercroft with a real continuous visible collider",()=>{
+    const infill=byId("stair.v3.hq.transition.divider-infill-wall");
+    const divider=byId("stair.v3.shaft.divider");
+    const guard=byId("stair.v3.top.landing.guard");
+    const outer=byId("stair.v3.shaft.side.-1.45");
+    const lower=byId("stair.v3.lower.landing");
+    const entry=openings.find(o=>o.id==="OP-HQ-01")!;
+    expect(staircase.patchA?.scope).toContain("Lower stair landing");
+    expect(infill.role).toBe("wall");
+    expect(infill.surface).toBe("concrete");
+    expect(infill.collision).toBe(true);
+    const left=infill.position[0]-infill.size[0]/2;
+    const right=infill.position[0]+infill.size[0]/2;
+    const front=infill.position[2]-infill.size[2]/2;
+    const rear=infill.position[2]+infill.size[2]/2;
+    expect(left).toBeCloseTo(-3.65);
+    expect(right).toBeCloseTo(-3.35);
+    expect(front).toBeCloseTo(17.85);
+    expect(rear).toBeCloseTo(divider.position[2]-divider.size[2]/2);
+    expect(infill.position[1]-infill.size[1]/2).toBeLessThanOrEqual(-5.2);
+    expect(infill.position[1]+infill.size[1]/2).toBeGreaterThanOrEqual(0);
+    expect(guard.position[1]-guard.size[1]/2).toBeCloseTo(0);
+    // Outer shaft wall reaches the HQ opening's right jamb, without a slit.
+    expect(outer.position[0]+outer.size[0]/2).toBeCloseTo(entry.center[0]+entry.width/2);
+    expect(outer.position[0]-outer.size[0]/2).toBeCloseTo(lower.position[0]+lower.size[0]/2);
+    // Player route remains between real inner and outer walls at HQ floor.
+    expect(route.some(p=>p[0]===-2.45 && p[2]===19.1)).toBe(true);
+    expect(staircase.blocks.filter(b=>b.id.startsWith("stair.v3.hq.transition.")&&b.collision)).toHaveLength(1);
+  });
   it("still has a real 1.30m glazed server entrance rather than a painted fake door",()=>{
     const glass=worldBoxes.filter(b=>b.id.startsWith("hq.v2.server.glass."));
     expect(glass).toHaveLength(5);
