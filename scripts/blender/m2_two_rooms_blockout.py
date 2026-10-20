@@ -78,6 +78,26 @@ def preflight(root,book,hq,dressing,micro,current):
     assert openings["OP-SEC-01"]["centerMeters"][0]==-4.55
     assert openings["OP-HQ-01"]["centerMeters"][0]==-2.45
     assert current["shelf"]["closed"][0]==-4.55 and current["shelf"]["travel"]==2.15
+    # Patch A: actual visible wall and Rapier collider bridge the dangerous
+    # unguarded volume beside the lower landing into the existing divider.
+    # The outer side wall is sealed against the HQ opening's right jamb.
+    infill=lookup["stair.v3.hq.transition.divider-infill-wall"]
+    divider=lookup["stair.v3.shaft.divider"]
+    outer=lookup["stair.v3.shaft.side.-1.45"]
+    landing=lookup["stair.v3.lower.landing"]
+    low_y=infill["position"][1]-infill["size"][1]/2
+    high_y=infill["position"][1]+infill["size"][1]/2
+    front_z=infill["position"][2]-infill["size"][2]/2
+    back_z=infill["position"][2]+infill["size"][2]/2
+    divider_front=divider["position"][2]-divider["size"][2]/2
+    assert infill["role"]=="wall" and infill["collision"], "Patch A must be real collidable geometry"
+    assert math.isclose(low_y,-5.4,abs_tol=.00001) and high_y>=0, "Lower sidewall must span lower landing to top guard"
+    assert math.isclose(front_z,17.85,abs_tol=.00001) and math.isclose(back_z,divider_front,abs_tol=.00001), "Patch A wall must join HQ threshold and original divider without horizontal gap"
+    assert math.isclose(infill["position"][0]-infill["size"][0]/2,-3.65,abs_tol=.00001)
+    assert math.isclose(infill["position"][0]+infill["size"][0]/2,-3.35,abs_tol=.00001)
+    assert math.isclose(outer["position"][0]+outer["size"][0]/2,-1.25,abs_tol=.00001), "Outer shaft wall must seal at HQ right jamb"
+    assert math.isclose(landing["position"][0],-2.45,abs_tol=.00001)
+    assert math.isclose(openings["OP-HQ-01"]["centerMeters"][0],-2.45)
     detail=[x for x in v3 if x["id"].startswith("stair.v3.")]
     treads=[x for x in detail if ".tread." in x["id"]]
     assert len(treads)==28 and len(detail)>=180
@@ -103,6 +123,7 @@ def preflight(root,book,hq,dressing,micro,current):
        "bookstoreAnchors":20,"hqAnchors":29,"bookstoreDesignDetailGroups":50,
        "hqDesignDetailGroups":188,"stairV3Blocks":len(detail),
        "stairV3CollisionBoxes":sum(bool(x["collision"]) for x in detail),
+       "patchAStairToHQWall":"BLOCKOUT_SOURCE_CONTINUITY_VERIFIED_NOT_RAPIER_PROVEN",
        "originalLogoSHA256Verified":current["logoSha256"],
        "openings":{k:v["centerMeters"] for k,v in openings.items()},
        "protectedBandIntrusions":intrusions,
