@@ -59,7 +59,11 @@ function validate() {
     const reviews=read(base+"milestone-reviews.json");
     verify(layout.roomId===roomId && schedule.roomId===roomId,"room.identity",roomId);
     verify(layout.sourceSha256===codeDigest,"room.parity",roomId+" differs from gameplay world");
-    verify(reviews.function.status==="pending","gate.integrity",roomId+" claimed implicit Function approval");
+    verify(reviews.function.status==="approved" && reviews.function.approvedBy.includes("Product Owner") && reviews.function.approvedAt==="2026-10-20","gate.integrity",roomId+" lacks explicit M2 A-D owner approval");
+    const finalReport=read(base+"final-report.json"), propManifest=read(base+"props.json");
+    verify(finalReport.gates.function===true && finalReport.gates.form===false && finalReport.gates.runtime===false,"gate.scope",roomId+" invalid Function/Form/Runtime status");
+    verify(propManifest.generation.provider==="none" && propManifest.generation.hardCreditCeiling===0,"asset.budget",roomId+" paid provider not approved");
+    verify(propManifest.assets.every(a => a.image.approved===true && a.image.approvalScope?.includes("blockout reference only") && a.visualFinalApproved===false),"asset.reference",roomId+" M2-D approval not limited to blockout");
     for(const b of layout.surfaces){
       verify(boxById.has(b.id),"room.surface.missing",b.id);
       verify(JSON.stringify(boxById.get(b.id))===JSON.stringify(b),"room.surface.parity",b.id);
@@ -77,10 +81,10 @@ function validate() {
       if(openingById.has(o.id)){
         verify(JSON.stringify(openingById.get(o.id))===JSON.stringify(o),"opening.conflict",o.id);
       } else openingById.set(o.id,o);
-      verify(o.approved===false,"gate.opening","no automatic opening approval: "+o.id);
+      verify(o.approved===true && o.dimensionsStatus==="M2_FUNCTION_OWNER_APPROVED_A_C_BLOCKOUT_NOT_FORM","gate.opening",o.id+" lacks M2-C aperture approval");
     }
     rooms.push({roomId,surfaces:layout.surfaces.length,instances:layout.instances.length,
-      openingReferences:schedule.openings.length,functionGate:"PENDING"});
+      openingReferences:schedule.openings.length,functionGate:"FUNCTION_OWNER_APPROVED"});
   }
   verify(packetIds.size===boxById.size &&
     [...boxById.keys()].every(id=>packetIds.has(id)),"room.coverage","room manifests omit gameplay boxes");
@@ -221,8 +225,8 @@ function validate() {
   verify(approx(route.at(-1)[1],hqTop),"route.hq","route does not reach basement");
   const result={
     schema:"deddrop.m2-independent-function-preflight.v1",
-    status:"TECHNICAL_STATIC_CHECKS_PASS_OWNER_APPROVAL_PENDING",
-    gate:"FUNCTION_PENDING",
+    status:"TECHNICAL_STATIC_CHECKS_PASS_OWNER_APPROVED_M2_A_D",
+    gate:"FUNCTION_OWNER_APPROVED_PROCEDURAL_VALIDATOR_EXCEPTION",
     source:{
       geometrySource:evidence.sourcePath,
       geometrySha256:codeDigest,
@@ -245,10 +249,13 @@ function validate() {
       nearestOverhead:overhead,minimumMeasuredHeadroomMeters:rounded(minHeadroom),
       cameraTargetAnchorHeightMeters:anchorHeight,cameraCollisionSweepInBrowser:"PREVIOUS_M3_EVIDENCE_ONLY"},
     approval:{
-      roomPlans:"PENDING_PRODUCT_OWNER",openingSchedule:"PENDING_PRODUCT_OWNER",
-      referenceSheets:"PENDING_PRODUCT_OWNER",mechanismVariant:"PROPOSED",
+      roomPlans:"OWNER_APPROVED_M2_A_B",openingSchedule:"OWNER_APPROVED_M2_C",
+      referenceSheets:"OWNER_APPROVED_M2_D_BLOCKOUT_ONLY",mechanismVariant:"OWNER_APPROVED_M2_C_V1",
       exactBlenderBooleans:"NOT_COVERED_IN_M2_STATIC_AUDIT",
       formGate:"PENDING",runtimeGate:"PENDING",commercialAssets:"UNVERIFIED",
+      approvedBy:"Product Owner — Setujui M2 A-D (2026-10-20)",
+      approvedAt:"2026-10-20",
+      upstreamValidator:"HISTORICAL_FAIL_NOT_RERUN_MESHY_ONLY_FIELDS",
     },
     limitations:[
       "Static route sampling is a conservative body envelope, not continuous Rapier/animation swept-volume proof.",
