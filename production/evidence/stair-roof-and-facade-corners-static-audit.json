@@ -1,0 +1,105 @@
+{
+  "schema": "deddrop.m2.stair-roof-and-storefront-corners.audit.v1",
+  "date": "2026-10-20",
+  "sourceBranch": "feat/engine-foundation",
+  "ownerEvidence": [
+    "mobile 18:24: service stair partition below visible roof line",
+    "mobile 18:25: right store facade corner stippling",
+    "mobile 18:24: left store facade corner stippling"
+  ],
+  "status": "SOURCE_GEOMETRY_AUDIT_PASS_BROWSER_AND_RAPIER_PENDING",
+  "changes": {
+    "fullHeightStairPartition": {
+      "modifiedIds": [
+        "stair.v3.shaft.divider",
+        "stair.v3.top.landing.guard"
+      ],
+      "surfaces": "opaque concrete architectural walls (previous low-height steel guard/divider)",
+      "centralDividerY": [
+        -5.2,
+        3.2
+      ],
+      "topLandingUpperWallY": [
+        0,
+        3.2
+      ],
+      "upperWallFrontZ": 18.19,
+      "junctionZ": 19.8,
+      "roofUndersideY": 3.2,
+      "lowerLandingPatchAStillPresent": true,
+      "secretDoorStillWidthM": 1.6,
+      "two15RiserFlightsPreserved": true,
+      "stairManifestBlocks": 208
+    },
+    "bookstoreFrontAndRearCornerRepair": {
+      "previousFrontAndRearSpanX": [
+        -6.3,
+        6.3
+      ],
+      "newFrontAndRearSpanX": [
+        -6,
+        6
+      ],
+      "outerSideWallBoundsX": [
+        [
+          -6.3,
+          -6
+        ],
+        [
+          6,
+          6.3
+        ]
+      ],
+      "oldOverlapPerCornerMeters": 0.3,
+      "newOverlapMeters": 0,
+      "exteriorCornerEndcaps": [
+        {
+          "id": "shop.front.corner-endcap.left",
+          "x": -6.15,
+          "z": -0.173,
+          "size": [
+            0.3,
+            4,
+            0.035
+          ],
+          "collision": false
+        },
+        {
+          "id": "shop.front.corner-endcap.right",
+          "x": 6.15,
+          "z": -0.173,
+          "size": [
+            0.3,
+            4,
+            0.035
+          ],
+          "collision": false
+        }
+      ],
+      "separationBetweenEndcapAndSidewallFrontFaceM": 0.0055,
+      "endcapCastShadow": false,
+      "endcapReceiveShadow": false,
+      "windowAndShopDoorOpeningsPreserved": true,
+      "sideWallPhysicsPreserved": true
+    }
+  },
+  "sourceValidation": {
+    "geometryNumbersAndBoundariesVerified": true,
+    "originalBookstore20AndHq29FixtureAnchorsStillPresent": true,
+    "noNewInvisibleBlocker": true,
+    "blenderPreflightSourceUpdated": true,
+    "vitestRegressionSourceAdded": "tests/stair-roof-and-storefront-corners.test.ts",
+    "playableTestResults": "NOT_EXECUTED_IN_THIS_CHAT",
+    "nativeBlenderResults": "NOT_EXECUTED_IN_THIS_CHAT",
+    "mobileShadowAndRenderResult": "PENDING_OWNER_RETEST",
+    "ownerAcceptance": "PENDING"
+  },
+  "scopeExclusions": [
+    "unchanged logo file",
+    "unchanged secret book activation and shelf movement",
+    "unchanged Patch A lower stairs guard",
+    "unchanged Patch B doorway correction",
+    "unchanged HQ 16 zones and server-room glazing",
+    "no Vercel or main branch actions"
+  ]
+}
