@@ -70,7 +70,7 @@ for (const [token,source,label] of [
   ['DEC-024', decisions, "M2 owner walkthrough decision"],
   ['production/M4_WORK_BLENDER_PRODUCTION_HANDOFF.md', agentInstructions, "Work instructions override"],
   ['STOP', oldRunbook, "old M4 runbook marked historical"],
-  ['direct native CLI is disabled', workHandoff, "old native CLI explicitly forbidden"]
+  ['direct native invocation is disabled', workHandoff, "old native CLI explicitly forbidden"]
 ]) must(source.includes(token), label);
 
 must(mechanism.includes("openingRightEdge"), "shelf +X collider opening logic missing");
@@ -85,8 +85,8 @@ const sha = createHash("sha256")
   .update(readFileSync(w.asset.originalLogoPath))
   .digest("hex");
 must(sha === w.asset.originalLogoSHA256, "protected original DedDrop logo changed");
-must(layout.includes('  -6,\\n  6,') === false || layout.includes('shop.front.corner-endcap.'),
-     "source facade was unexpectedly reverted"); // reinforce explicit facade checks above
+must(/"shop\.front",\s*"bookshop",\s*-6,\s*6,/.test(layout), "Bookstore front wall returned to old mirrored overlaps");
+must(/"shop\.rear",\s*"bookshop",\s*-6,\s*6,/.test(layout), "Bookstore rear wall returned to old mirrored overlaps");
 
 const report = {
   status: "STATIC_M4_V3_SOURCE_AUTHORITY_PASS_NOT_FORM_OR_RUNTIME_PASS",
