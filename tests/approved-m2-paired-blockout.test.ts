@@ -166,7 +166,9 @@ describe("Bookstore V3 → connected Stair V3 → HQ V2 blockout",()=>{
     expect(archive.position).toEqual([2,1.39,17.5]);
     expect(archive.size).toEqual([3.3,2.78,0.6]);
     expect(archive.collision).toBe(true);
-    // Cabinet frame, shelves and thin glazing are visual dressing only.
+    // Blockout must use an opaque wood cabinet, never a volumetric glass box.
+    expect(archive.surface).toBe("wood");
+    // Cabinet frame, shelf boards and book spines are visual dressing only.
     // The unchanged physics proxy continues to protect the rear shop wall.
     expect(bookshop.fixtures.find(f=>f.id==="ARCH-01")?.category).toBe("archive");
     expect(staircase.blocks.some(b=>b.id.startsWith("bookstore.v3.ARCH"))).toBe(false);
