@@ -1,0 +1,33 @@
+{
+  "schema": "game-room.milestone-reviews.v1",
+  "roomId": "deddrop-hq",
+  "function": {
+    "status": "pending",
+    "approvedBy": "",
+    "approvedAt": "",
+    "evidence": [
+      "plans/lower-room.png",
+      "plans/reflected-ceiling.png",
+      "plans/wall-elevation.png",
+      "masks/contact-sheet.png"
+    ],
+    "strangestElement": "Primitive furniture and stair support promise a finished physical location; final structural/art assets are not yet produced.",
+    "notes": "Engineering prototype evidence does not approve the gate. Explicit owner review and complete final-design evidence remain required."
+  },
+  "form": {
+    "status": "pending",
+    "approvedBy": "",
+    "approvedAt": "",
+    "evidence": [],
+    "strangestElement": "Primitive furniture and stair support promise a finished physical location; final structural/art assets are not yet produced.",
+    "notes": "Engineering prototype evidence does not approve the gate. Explicit owner review and complete final-design evidence remain required."
+  },
+  "runtime": {
+    "status": "pending",
+    "approvedBy": "",
+    "approvedAt": "",
+    "evidence": [],
+    "strangestElement": "Primitive furniture and stair support promise a finished physical location; final structural/art assets are not yet produced.",
+    "notes": "Engineering prototype evidence does not approve the gate. Explicit owner review and complete final-design evidence remain required."
+  }
+}

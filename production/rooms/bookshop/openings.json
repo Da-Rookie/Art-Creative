@@ -1,0 +1,91 @@
+{
+  "schema": "game-room.opening-schedule.v1",
+  "roomId": "bookshop",
+  "primaryArrival": {
+    "openingId": "OP-EXT-01",
+    "exception": ""
+  },
+  "openings": [
+    {
+      "id": "OP-EXT-01",
+      "kind": "door",
+      "wall": "shop.front",
+      "centerMeters": [
+        0,
+        1.3,
+        0
+      ],
+      "widthMeters": 2.4,
+      "heightMeters": 2.6,
+      "depthMeters": 0.3,
+      "sillMeters": 0,
+      "thresholdWorldY": 0.0,
+      "destination": "street ↔ bookshop",
+      "mask": "masks/OP-EXT-01.png",
+      "cutter": "masks/OP-EXT-01.json",
+      "approved": false,
+      "dimensionsStatus": "PROPOSED_VALIDATION_ONLY"
+    },
+    {
+      "id": "OP-EXT-02",
+      "kind": "window",
+      "wall": "shop.front",
+      "centerMeters": [
+        -3.6,
+        1.65,
+        0
+      ],
+      "widthMeters": 2.8,
+      "heightMeters": 2,
+      "depthMeters": 0.3,
+      "sillMeters": 0.6499999999999999,
+      "thresholdWorldY": 0.6499999999999999,
+      "destination": "street display; glazing blocks travel",
+      "mask": "masks/OP-EXT-02.png",
+      "cutter": "masks/OP-EXT-02.json",
+      "approved": false,
+      "dimensionsStatus": "PROPOSED_VALIDATION_ONLY"
+    },
+    {
+      "id": "OP-EXT-03",
+      "kind": "window",
+      "wall": "shop.front",
+      "centerMeters": [
+        3.6,
+        1.65,
+        0
+      ],
+      "widthMeters": 2.8,
+      "heightMeters": 2,
+      "depthMeters": 0.3,
+      "sillMeters": 0.6499999999999999,
+      "thresholdWorldY": 0.6499999999999999,
+      "destination": "street display; glazing blocks travel",
+      "mask": "masks/OP-EXT-03.png",
+      "cutter": "masks/OP-EXT-03.json",
+      "approved": false,
+      "dimensionsStatus": "PROPOSED_VALIDATION_ONLY"
+    },
+    {
+      "id": "OP-SEC-01",
+      "kind": "door",
+      "wall": "shop.rear",
+      "centerMeters": [
+        4.55,
+        1.175,
+        18
+      ],
+      "widthMeters": 1.6,
+      "heightMeters": 2.35,
+      "depthMeters": 0.3,
+      "sillMeters": 0,
+      "thresholdWorldY": 0.0,
+      "destination": "bookshop ↔ upper landing",
+      "mask": "masks/OP-SEC-01.png",
+      "cutter": "masks/OP-SEC-01.json",
+      "approved": false,
+      "dimensionsStatus": "PROPOSED_VALIDATION_ONLY"
+    }
+  ],
+  "unscheduledVolumeNote": "Stair shaft is a full-height enclosure without an internal horizontal closure; OP-STAIR-01 is represented by actual tread/landing geometry, not an invented wall door."
+}

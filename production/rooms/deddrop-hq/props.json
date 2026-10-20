@@ -1,0 +1,346 @@
+{
+  "schema": "game-room.prop-manifest.v1",
+  "roomId": "deddrop-hq",
+  "generation": {
+    "provider": "none",
+    "apiModel": null,
+    "pricingSource": null,
+    "pricingVerifiedAt": null,
+    "creditsPerTexturedTask": null,
+    "hardCreditCeiling": 0,
+    "maxChargedAttemptsPerAsset": 2,
+    "note": "No paid generation requested or authorized. Unmodified upstream validator requires Meshy even for procedural work; failures preserved honestly."
+  },
+  "assets": [
+    {
+      "id": "hq.desk.-7.8.5",
+      "function": "Furniture envelope preserving circulation before approved production asset replacement",
+      "description": "Actual steel validation box; not final prop design",
+      "class": "reusable",
+      "dimensionsMeters": [
+        1.6,
+        0.84,
+        0.8
+      ],
+      "attachmentFace": "floor",
+      "semanticFront": "positive-z",
+      "targetPolycount": 100,
+      "targetPolycountStatus": "PROPOSED final proxy-replacement review target; actual box is 12 triangles",
+      "intendedInstances": 1,
+      "rejectionCriteria": [
+        "Blocks story circulation or original-logo sight line",
+        "Unsupported geometry or wrong metre scale",
+        "Mistaken for an approved production asset"
+      ],
+      "image": {
+        "prompt": "Orthographic isometric projection of this actual runtime box envelope; not an AI concept or final prop reference.",
+        "generator": "scripts/evidence-build.py / deterministic actual box-corner projection",
+        "source": "images/hq.desk.-7.8.5.png",
+        "approved": false,
+        "approvedBy": ""
+      },
+      "sourceType": "procedural_validation_proxy",
+      "attempts": []
+    },
+    {
+      "id": "hq.desk.-7.8.9",
+      "function": "Furniture envelope preserving circulation before approved production asset replacement",
+      "description": "Actual steel validation box; not final prop design",
+      "class": "reusable",
+      "dimensionsMeters": [
+        1.6,
+        0.84,
+        0.8
+      ],
+      "attachmentFace": "floor",
+      "semanticFront": "positive-z",
+      "targetPolycount": 100,
+      "targetPolycountStatus": "PROPOSED final proxy-replacement review target; actual box is 12 triangles",
+      "intendedInstances": 1,
+      "rejectionCriteria": [
+        "Blocks story circulation or original-logo sight line",
+        "Unsupported geometry or wrong metre scale",
+        "Mistaken for an approved production asset"
+      ],
+      "image": {
+        "prompt": "Orthographic isometric projection of this actual runtime box envelope; not an AI concept or final prop reference.",
+        "generator": "scripts/evidence-build.py / deterministic actual box-corner projection",
+        "source": "images/hq.desk.-7.8.9.png",
+        "approved": false,
+        "approvedBy": ""
+      },
+      "sourceType": "procedural_validation_proxy",
+      "attempts": []
+    },
+    {
+      "id": "hq.desk.-7.8.13",
+      "function": "Furniture envelope preserving circulation before approved production asset replacement",
+      "description": "Actual steel validation box; not final prop design",
+      "class": "reusable",
+      "dimensionsMeters": [
+        1.6,
+        0.84,
+        0.8
+      ],
+      "attachmentFace": "floor",
+      "semanticFront": "positive-z",
+      "targetPolycount": 100,
+      "targetPolycountStatus": "PROPOSED final proxy-replacement review target; actual box is 12 triangles",
+      "intendedInstances": 1,
+      "rejectionCriteria": [
+        "Blocks story circulation or original-logo sight line",
+        "Unsupported geometry or wrong metre scale",
+        "Mistaken for an approved production asset"
+      ],
+      "image": {
+        "prompt": "Orthographic isometric projection of this actual runtime box envelope; not an AI concept or final prop reference.",
+        "generator": "scripts/evidence-build.py / deterministic actual box-corner projection",
+        "source": "images/hq.desk.-7.8.13.png",
+        "approved": false,
+        "approvedBy": ""
+      },
+      "sourceType": "procedural_validation_proxy",
+      "attempts": []
+    },
+    {
+      "id": "hq.desk.-5.6.5",
+      "function": "Furniture envelope preserving circulation before approved production asset replacement",
+      "description": "Actual steel validation box; not final prop design",
+      "class": "reusable",
+      "dimensionsMeters": [
+        1.6,
+        0.84,
+        0.8
+      ],
+      "attachmentFace": "floor",
+      "semanticFront": "positive-z",
+      "targetPolycount": 100,
+      "targetPolycountStatus": "PROPOSED final proxy-replacement review target; actual box is 12 triangles",
+      "intendedInstances": 1,
+      "rejectionCriteria": [
+        "Blocks story circulation or original-logo sight line",
+        "Unsupported geometry or wrong metre scale",
+        "Mistaken for an approved production asset"
+      ],
+      "image": {
+        "prompt": "Orthographic isometric projection of this actual runtime box envelope; not an AI concept or final prop reference.",
+        "generator": "scripts/evidence-build.py / deterministic actual box-corner projection",
+        "source": "images/hq.desk.-5.6.5.png",
+        "approved": false,
+        "approvedBy": ""
+      },
+      "sourceType": "procedural_validation_proxy",
+      "attempts": []
+    },
+    {
+      "id": "hq.desk.-5.6.9",
+      "function": "Furniture envelope preserving circulation before approved production asset replacement",
+      "description": "Actual steel validation box; not final prop design",
+      "class": "reusable",
+      "dimensionsMeters": [
+        1.6,
+        0.84,
+        0.8
+      ],
+      "attachmentFace": "floor",
+      "semanticFront": "positive-z",
+      "targetPolycount": 100,
+      "targetPolycountStatus": "PROPOSED final proxy-replacement review target; actual box is 12 triangles",
+      "intendedInstances": 1,
+      "rejectionCriteria": [
+        "Blocks story circulation or original-logo sight line",
+        "Unsupported geometry or wrong metre scale",
+        "Mistaken for an approved production asset"
+      ],
+      "image": {
+        "prompt": "Orthographic isometric projection of this actual runtime box envelope; not an AI concept or final prop reference.",
+        "generator": "scripts/evidence-build.py / deterministic actual box-corner projection",
+        "source": "images/hq.desk.-5.6.9.png",
+        "approved": false,
+        "approvedBy": ""
+      },
+      "sourceType": "procedural_validation_proxy",
+      "attempts": []
+    },
+    {
+      "id": "hq.desk.-5.6.13",
+      "function": "Furniture envelope preserving circulation before approved production asset replacement",
+      "description": "Actual steel validation box; not final prop design",
+      "class": "reusable",
+      "dimensionsMeters": [
+        1.6,
+        0.84,
+        0.8
+      ],
+      "attachmentFace": "floor",
+      "semanticFront": "positive-z",
+      "targetPolycount": 100,
+      "targetPolycountStatus": "PROPOSED final proxy-replacement review target; actual box is 12 triangles",
+      "intendedInstances": 1,
+      "rejectionCriteria": [
+        "Blocks story circulation or original-logo sight line",
+        "Unsupported geometry or wrong metre scale",
+        "Mistaken for an approved production asset"
+      ],
+      "image": {
+        "prompt": "Orthographic isometric projection of this actual runtime box envelope; not an AI concept or final prop reference.",
+        "generator": "scripts/evidence-build.py / deterministic actual box-corner projection",
+        "source": "images/hq.desk.-5.6.13.png",
+        "approved": false,
+        "approvedBy": ""
+      },
+      "sourceType": "procedural_validation_proxy",
+      "attempts": []
+    },
+    {
+      "id": "hq.server.5",
+      "function": "Furniture envelope preserving circulation before approved production asset replacement",
+      "description": "Actual steel validation box; not final prop design",
+      "class": "reusable",
+      "dimensionsMeters": [
+        1.3,
+        2.5,
+        1
+      ],
+      "attachmentFace": "floor",
+      "semanticFront": "positive-z",
+      "targetPolycount": 100,
+      "targetPolycountStatus": "PROPOSED final proxy-replacement review target; actual box is 12 triangles",
+      "intendedInstances": 1,
+      "rejectionCriteria": [
+        "Blocks story circulation or original-logo sight line",
+        "Unsupported geometry or wrong metre scale",
+        "Mistaken for an approved production asset"
+      ],
+      "image": {
+        "prompt": "Orthographic isometric projection of this actual runtime box envelope; not an AI concept or final prop reference.",
+        "generator": "scripts/evidence-build.py / deterministic actual box-corner projection",
+        "source": "images/hq.server.5.png",
+        "approved": false,
+        "approvedBy": ""
+      },
+      "sourceType": "procedural_validation_proxy",
+      "attempts": []
+    },
+    {
+      "id": "hq.server.8",
+      "function": "Furniture envelope preserving circulation before approved production asset replacement",
+      "description": "Actual steel validation box; not final prop design",
+      "class": "reusable",
+      "dimensionsMeters": [
+        1.3,
+        2.5,
+        1
+      ],
+      "attachmentFace": "floor",
+      "semanticFront": "positive-z",
+      "targetPolycount": 100,
+      "targetPolycountStatus": "PROPOSED final proxy-replacement review target; actual box is 12 triangles",
+      "intendedInstances": 1,
+      "rejectionCriteria": [
+        "Blocks story circulation or original-logo sight line",
+        "Unsupported geometry or wrong metre scale",
+        "Mistaken for an approved production asset"
+      ],
+      "image": {
+        "prompt": "Orthographic isometric projection of this actual runtime box envelope; not an AI concept or final prop reference.",
+        "generator": "scripts/evidence-build.py / deterministic actual box-corner projection",
+        "source": "images/hq.server.8.png",
+        "approved": false,
+        "approvedBy": ""
+      },
+      "sourceType": "procedural_validation_proxy",
+      "attempts": []
+    },
+    {
+      "id": "hq.server.11",
+      "function": "Furniture envelope preserving circulation before approved production asset replacement",
+      "description": "Actual steel validation box; not final prop design",
+      "class": "reusable",
+      "dimensionsMeters": [
+        1.3,
+        2.5,
+        1
+      ],
+      "attachmentFace": "floor",
+      "semanticFront": "positive-z",
+      "targetPolycount": 100,
+      "targetPolycountStatus": "PROPOSED final proxy-replacement review target; actual box is 12 triangles",
+      "intendedInstances": 1,
+      "rejectionCriteria": [
+        "Blocks story circulation or original-logo sight line",
+        "Unsupported geometry or wrong metre scale",
+        "Mistaken for an approved production asset"
+      ],
+      "image": {
+        "prompt": "Orthographic isometric projection of this actual runtime box envelope; not an AI concept or final prop reference.",
+        "generator": "scripts/evidence-build.py / deterministic actual box-corner projection",
+        "source": "images/hq.server.11.png",
+        "approved": false,
+        "approvedBy": ""
+      },
+      "sourceType": "procedural_validation_proxy",
+      "attempts": []
+    },
+    {
+      "id": "hq.server.14",
+      "function": "Furniture envelope preserving circulation before approved production asset replacement",
+      "description": "Actual steel validation box; not final prop design",
+      "class": "reusable",
+      "dimensionsMeters": [
+        1.3,
+        2.5,
+        1
+      ],
+      "attachmentFace": "floor",
+      "semanticFront": "positive-z",
+      "targetPolycount": 100,
+      "targetPolycountStatus": "PROPOSED final proxy-replacement review target; actual box is 12 triangles",
+      "intendedInstances": 1,
+      "rejectionCriteria": [
+        "Blocks story circulation or original-logo sight line",
+        "Unsupported geometry or wrong metre scale",
+        "Mistaken for an approved production asset"
+      ],
+      "image": {
+        "prompt": "Orthographic isometric projection of this actual runtime box envelope; not an AI concept or final prop reference.",
+        "generator": "scripts/evidence-build.py / deterministic actual box-corner projection",
+        "source": "images/hq.server.14.png",
+        "approved": false,
+        "approvedBy": ""
+      },
+      "sourceType": "procedural_validation_proxy",
+      "attempts": []
+    },
+    {
+      "id": "hq.command",
+      "function": "Furniture envelope preserving circulation before approved production asset replacement",
+      "description": "Actual steel validation box; not final prop design",
+      "class": "hero",
+      "dimensionsMeters": [
+        2.8,
+        0.9,
+        2
+      ],
+      "attachmentFace": "floor",
+      "semanticFront": "positive-z",
+      "targetPolycount": 100,
+      "targetPolycountStatus": "PROPOSED final proxy-replacement review target; actual box is 12 triangles",
+      "intendedInstances": 1,
+      "rejectionCriteria": [
+        "Blocks story circulation or original-logo sight line",
+        "Unsupported geometry or wrong metre scale",
+        "Mistaken for an approved production asset"
+      ],
+      "image": {
+        "prompt": "Orthographic isometric projection of this actual runtime box envelope; not an AI concept or final prop reference.",
+        "generator": "scripts/evidence-build.py / deterministic actual box-corner projection",
+        "source": "images/hq.command.png",
+        "approved": false,
+        "approvedBy": ""
+      },
+      "sourceType": "procedural_validation_proxy",
+      "attempts": []
+    }
+  ]
+}

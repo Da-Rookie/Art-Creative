@@ -1,0 +1,80 @@
+{
+  "schema": "game-room.room-brief.v1",
+  "roomId": "deddrop-hq",
+  "family": "gameplay-room",
+  "status": "PROPOSED_VALIDATION_ONLY",
+  "purpose": "Spacious under-bookshop headquarters with command, workstations and server zones.",
+  "runtimeSurface": "Persistent React Three Fiber + Rapier browser validation world",
+  "boundsMeters": [
+    22.6,
+    4.8,
+    19.45
+  ],
+  "hero": {
+    "id": "hq.identity_wall",
+    "role": "Original complete DedDrop artwork visible without interaction",
+    "reservedBoundsMeters": [
+      5.6,
+      3.1281249999999994,
+      0.2
+    ]
+  },
+  "symmetry": {
+    "mode": "none",
+    "order": 1,
+    "appliesTo": [],
+    "exceptions": [
+      "Intentional rear-right stair and unequal bookstore/HQ equipment zones; repeated furniture follows aligned bays."
+    ]
+  },
+  "circulation": {
+    "description": "Street → bookshop → secret shelf → two-flight U-return → HQ; exact reverse route.",
+    "minimumClearanceMeters": 2.4,
+    "status": "PROPOSED / verify full live capsule and camera envelope"
+  },
+  "productionCamera": {
+    "viewport": [
+      1440,
+      900
+    ],
+    "location": [
+      2.45,
+      -3.6,
+      17
+    ],
+    "target": [
+      0,
+      -2.8,
+      -0.9
+    ],
+    "verticalFovDegrees": 60,
+    "status": "PROPOSED review camera; actual runtime follow camera remains authoritative"
+  },
+  "performanceBudget": {
+    "maxSceneTriangles": 1500000,
+    "maxVLowBytes": 26214400,
+    "maxHighTextureBytes": 1073741824,
+    "status": "PROPOSED investigative thresholds from Performance Budget; not measured or approved caps"
+  },
+  "creditBudget": {
+    "maximumCredits": 0,
+    "approvalRequired": true
+  },
+  "environment": {
+    "type": "none",
+    "identity": "",
+    "source": "",
+    "assignmentKey": ""
+  },
+  "artifacts": {
+    "floorPlan": "plans/lower-room.png",
+    "reflectedCeilingPlan": "plans/reflected-ceiling.png",
+    "planMetadata": "plan-metadata.json",
+    "wallElevations": [
+      "plans/wall-elevation.png"
+    ],
+    "visualTarget": "plans/geometry-isometric.png",
+    "visualTargetStatus": "Geometry-only proxy preview, NOT an approved visual target",
+    "openingContactSheet": "masks/contact-sheet.png"
+  }
+}

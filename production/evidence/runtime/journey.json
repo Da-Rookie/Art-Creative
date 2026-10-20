@@ -1,0 +1,1547 @@
+{
+  "status": "PROTOTYPE_BROWSER_TRAVERSAL_VERIFIED_NOT_GATE_APPROVAL",
+  "browser": "133.0.6943.0",
+  "viewport": {
+    "width": 960,
+    "height": 640
+  },
+  "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+  "initial": {
+    "playerHandle": 1e-323,
+    "position": {
+      "x": -0.000007750489203317557,
+      "y": 0.915086567401886,
+      "z": -6.000000476837158
+    },
+    "motion": {
+      "vx": 0,
+      "vz": 0,
+      "vy": -0.5,
+      "grounded": true,
+      "speed": 0.000012057398066644964,
+      "heading": 0
+    },
+    "mechanism": {
+      "state": "locked",
+      "progress": 0,
+      "accepted": 0,
+      "lastRequest": -1
+    },
+    "yaw": 0,
+    "pitch": 0.25,
+    "distance": 3.25,
+    "cameraPosition": {
+      "x": -0.000007750489203317557,
+      "y": 2.1752538540985356,
+      "z": -8.781240953530737
+    },
+    "cameraDistance": 2.8704766440946377,
+    "cameraBlocked": true,
+    "requestedInteraction": 0,
+    "consumedInteraction": 0,
+    "resetRequested": false,
+    "simulationTicks": 204,
+    "recoveries": 0,
+    "ready": true,
+    "canvasMounts": 1,
+    "shelfColliderX": 4.550000190734863,
+    "shelfVisualX": 4.550000190734863,
+    "stats": {
+      "fps": 4.989397530248029,
+      "p50": 176.60000000009313,
+      "p95": 814,
+      "drawCalls": 243,
+      "triangles": 8020,
+      "geometries": 243,
+      "textures": 6
+    },
+    "session": {
+      "mode": "playing",
+      "quality": "low",
+      "zone": "street",
+      "prompt": false,
+      "door": "locked",
+      "reducedMotion": false,
+      "error": "",
+      "debug": false
+    }
+  },
+  "end": {
+    "playerHandle": 1e-323,
+    "position": {
+      "x": -0.009136059321463108,
+      "y": 0.9150651693344116,
+      "z": -6.173997402191162
+    },
+    "motion": {
+      "vx": 0,
+      "vz": 0,
+      "vy": -0.5,
+      "grounded": true,
+      "speed": 0.0000404303057166544,
+      "heading": -15.709555921436593
+    },
+    "mechanism": {
+      "state": "open",
+      "progress": 1,
+      "accepted": 1,
+      "lastRequest": 1
+    },
+    "yaw": 3.140000000000002,
+    "pitch": 0.25,
+    "distance": 3.25,
+    "cameraPosition": {
+      "x": -0.014151268202795279,
+      "y": 2.269128036911611,
+      "z": -3.025036025377626
+    },
+    "cameraDistance": 3.2499999999999996,
+    "cameraBlocked": false,
+    "requestedInteraction": 1,
+    "consumedInteraction": 1,
+    "resetRequested": false,
+    "simulationTicks": 5683,
+    "recoveries": 0,
+    "ready": true,
+    "canvasMounts": 1,
+    "shelfColliderX": 2.4000000953674316,
+    "shelfVisualX": 2.4000000953674316,
+    "stats": {
+      "fps": 6.9522818547760945,
+      "p50": 129.10000000009313,
+      "p95": 329.5,
+      "drawCalls": 32,
+      "triangles": 5282,
+      "geometries": 243,
+      "textures": 6
+    },
+    "session": {
+      "mode": "playing",
+      "quality": "low",
+      "zone": "street",
+      "prompt": false,
+      "door": "open",
+      "reducedMotion": false,
+      "error": "",
+      "debug": false
+    }
+  },
+  "trace": [
+    {
+      "playerHandle": 1e-323,
+      "position": {
+        "x": -0.0018646444659680128,
+        "y": 0.91510009765625,
+        "z": 3.0732431411743164
+      },
+      "motion": {
+        "vx": 0,
+        "vz": 0,
+        "vy": -0.5,
+        "grounded": true,
+        "speed": 0,
+        "heading": -0.021523597544615275
+      },
+      "mechanism": {
+        "state": "locked",
+        "progress": 0,
+        "accepted": 0,
+        "lastRequest": -1
+      },
+      "yaw": 0,
+      "pitch": 0.25,
+      "distance": 3.25,
+      "cameraPosition": {
+        "x": -0.0018646444659680128,
+        "y": 2.2691629648974665,
+        "z": -0.07572222806946316
+      },
+      "cameraDistance": 3.2499999986419663,
+      "cameraBlocked": false,
+      "requestedInteraction": 0,
+      "consumedInteraction": 0,
+      "resetRequested": false,
+      "simulationTicks": 508,
+      "recoveries": 0,
+      "ready": true,
+      "canvasMounts": 1,
+      "shelfColliderX": 4.550000190734863,
+      "shelfVisualX": 4.550000190734863,
+      "stats": {
+        "fps": 4.9190407870465265,
+        "p50": 177.5,
+        "p95": 740.8000000002794,
+        "drawCalls": 217,
+        "triangles": 7708,
+        "geometries": 243,
+        "textures": 6
+      },
+      "session": {
+        "mode": "playing",
+        "quality": "low",
+        "zone": "bookshop",
+        "prompt": false,
+        "door": "locked",
+        "reducedMotion": false,
+        "error": "",
+        "debug": false
+      }
+    },
+    {
+      "playerHandle": 1e-323,
+      "position": {
+        "x": -0.002593391574919224,
+        "y": 0.9139096736907959,
+        "z": 14.987256050109863
+      },
+      "motion": {
+        "vx": 0,
+        "vz": 0,
+        "vy": -0.5,
+        "grounded": true,
+        "speed": 0.00009829119985617237,
+        "heading": 0.00006261932902716896
+      },
+      "mechanism": {
+        "state": "locked",
+        "progress": 0,
+        "accepted": 0,
+        "lastRequest": -1
+      },
+      "yaw": 0,
+      "pitch": 0.25,
+      "distance": 3.25,
+      "cameraPosition": {
+        "x": -0.002593391574919224,
+        "y": 2.267972541267995,
+        "z": 11.838290679550267
+      },
+      "cameraDistance": 3.25,
+      "cameraBlocked": false,
+      "requestedInteraction": 0,
+      "consumedInteraction": 0,
+      "resetRequested": false,
+      "simulationTicks": 742,
+      "recoveries": 0,
+      "ready": true,
+      "canvasMounts": 1,
+      "shelfColliderX": 4.550000190734863,
+      "shelfVisualX": 4.550000190734863,
+      "stats": {
+        "fps": 5.232593050087192,
+        "p50": 176.60000000009313,
+        "p95": 330.60000000009313,
+        "drawCalls": 130,
+        "triangles": 6520,
+        "geometries": 243,
+        "textures": 6
+      },
+      "session": {
+        "mode": "playing",
+        "quality": "low",
+        "zone": "bookshop",
+        "prompt": false,
+        "door": "locked",
+        "reducedMotion": false,
+        "error": "",
+        "debug": false
+      }
+    },
+    {
+      "playerHandle": 1e-323,
+      "position": {
+        "x": 4.514385223388672,
+        "y": 0.9139871597290039,
+        "z": 14.889532089233398
+      },
+      "motion": {
+        "vx": 0,
+        "vz": 0,
+        "vy": -0.5,
+        "grounded": true,
+        "speed": 0.000002171791493310593,
+        "heading": -0.6916130362495871
+      },
+      "mechanism": {
+        "state": "available",
+        "progress": 0,
+        "accepted": 0,
+        "lastRequest": -1
+      },
+      "yaw": 0,
+      "pitch": 0.25,
+      "distance": 3.25,
+      "cameraPosition": {
+        "x": 4.514385223388672,
+        "y": 2.268050027306203,
+        "z": 11.740566718673803
+      },
+      "cameraDistance": 3.25,
+      "cameraBlocked": false,
+      "requestedInteraction": 0,
+      "consumedInteraction": 0,
+      "resetRequested": false,
+      "simulationTicks": 906,
+      "recoveries": 0,
+      "ready": true,
+      "canvasMounts": 1,
+      "shelfColliderX": 4.550000190734863,
+      "shelfVisualX": 4.550000190734863,
+      "stats": {
+        "fps": 5.457919441109049,
+        "p50": 173.89999999990687,
+        "p95": 330.60000000009313,
+        "drawCalls": 130,
+        "triangles": 6468,
+        "geometries": 243,
+        "textures": 6
+      },
+      "session": {
+        "mode": "playing",
+        "quality": "low",
+        "zone": "bookshop",
+        "prompt": false,
+        "door": "available",
+        "reducedMotion": false,
+        "error": "",
+        "debug": false
+      }
+    },
+    {
+      "playerHandle": 1e-323,
+      "position": {
+        "x": 4.514218330383301,
+        "y": 0.9149866700172424,
+        "z": 15.810808181762695
+      },
+      "motion": {
+        "vx": 0,
+        "vz": 0.06666666666666637,
+        "vy": -0.5,
+        "grounded": true,
+        "speed": 0.06779054228605678,
+        "heading": 0.008272316236867337
+      },
+      "mechanism": {
+        "state": "available",
+        "progress": 0,
+        "accepted": 0,
+        "lastRequest": -1
+      },
+      "yaw": 0,
+      "pitch": 0.25,
+      "distance": 3.25,
+      "cameraPosition": {
+        "x": 4.514218330383301,
+        "y": 2.2690495375944417,
+        "z": 12.6618428112031
+      },
+      "cameraDistance": 3.25,
+      "cameraBlocked": false,
+      "requestedInteraction": 0,
+      "consumedInteraction": 0,
+      "resetRequested": false,
+      "simulationTicks": 948,
+      "recoveries": 0,
+      "ready": true,
+      "canvasMounts": 1,
+      "shelfColliderX": 4.550000190734863,
+      "shelfVisualX": 4.550000190734863,
+      "stats": {
+        "fps": 5.5881719271787835,
+        "p50": 169.8000000002794,
+        "p95": 319.39999999990687,
+        "drawCalls": 129,
+        "triangles": 6456,
+        "geometries": 243,
+        "textures": 6
+      },
+      "session": {
+        "mode": "playing",
+        "quality": "low",
+        "zone": "bookshop",
+        "prompt": true,
+        "door": "available",
+        "reducedMotion": false,
+        "error": "",
+        "debug": false
+      }
+    },
+    {
+      "playerHandle": 1e-323,
+      "position": {
+        "x": 4.513061046600342,
+        "y": 0.9150999188423157,
+        "z": 19.098833084106445
+      },
+      "motion": {
+        "vx": 0,
+        "vz": 0,
+        "vy": -0.5,
+        "grounded": true,
+        "speed": 0.000009689816484943198,
+        "heading": 3.141592653589793
+      },
+      "mechanism": {
+        "state": "open",
+        "progress": 1,
+        "accepted": 1,
+        "lastRequest": 1
+      },
+      "yaw": 0,
+      "pitch": 0.25,
+      "distance": 3.25,
+      "cameraPosition": {
+        "x": 4.513061046600342,
+        "y": 2.269162786419515,
+        "z": 15.94986771354685
+      },
+      "cameraDistance": 3.25,
+      "cameraBlocked": false,
+      "requestedInteraction": 1,
+      "consumedInteraction": 1,
+      "resetRequested": false,
+      "simulationTicks": 1565,
+      "recoveries": 0,
+      "ready": true,
+      "canvasMounts": 1,
+      "shelfColliderX": 2.4000000953674316,
+      "shelfVisualX": 2.4000000953674316,
+      "stats": {
+        "fps": 6.027005775547941,
+        "p50": 154.39999999990687,
+        "p95": 319.39999999990687,
+        "drawCalls": 69,
+        "triangles": 1140,
+        "geometries": 243,
+        "textures": 6
+      },
+      "session": {
+        "mode": "playing",
+        "quality": "low",
+        "zone": "passage",
+        "prompt": false,
+        "door": "open",
+        "reducedMotion": false,
+        "error": "",
+        "debug": false
+      }
+    },
+    {
+      "playerHandle": 1e-323,
+      "position": {
+        "x": 4.512906074523926,
+        "y": -1.6849701404571533,
+        "z": 24.655481338500977
+      },
+      "motion": {
+        "vx": 0,
+        "vz": 0,
+        "vy": -0.5,
+        "grounded": true,
+        "speed": 0,
+        "heading": -0.01793390442814091
+      },
+      "mechanism": {
+        "state": "open",
+        "progress": 1,
+        "accepted": 1,
+        "lastRequest": 1
+      },
+      "yaw": 0,
+      "pitch": 0.25,
+      "distance": 3.25,
+      "cameraPosition": {
+        "x": 4.512906074523926,
+        "y": -0.3309072728799537,
+        "z": 21.506515967941382
+      },
+      "cameraDistance": 3.25,
+      "cameraBlocked": false,
+      "requestedInteraction": 1,
+      "consumedInteraction": 1,
+      "resetRequested": false,
+      "simulationTicks": 1689,
+      "recoveries": 0,
+      "ready": true,
+      "canvasMounts": 1,
+      "shelfColliderX": 2.4000000953674316,
+      "shelfVisualX": 2.4000000953674316,
+      "stats": {
+        "fps": 6.201207020652234,
+        "p50": 151.89999999990687,
+        "p95": 309,
+        "drawCalls": 53,
+        "triangles": 948,
+        "geometries": 243,
+        "textures": 6
+      },
+      "session": {
+        "mode": "playing",
+        "quality": "low",
+        "zone": "passage",
+        "prompt": false,
+        "door": "open",
+        "reducedMotion": false,
+        "error": "",
+        "debug": false
+      }
+    },
+    {
+      "playerHandle": 1e-323,
+      "position": {
+        "x": 2.2883849143981934,
+        "y": -1.684900164604187,
+        "z": 24.65548324584961
+      },
+      "motion": {
+        "vx": 0,
+        "vz": 0,
+        "vy": -0.5,
+        "grounded": true,
+        "speed": 0.000003761905542660387,
+        "heading": -1.5697937532190673
+      },
+      "mechanism": {
+        "state": "open",
+        "progress": 1,
+        "accepted": 1,
+        "lastRequest": 1
+      },
+      "yaw": 0,
+      "pitch": 0.25,
+      "distance": 3.25,
+      "cameraPosition": {
+        "x": 2.2883849143981934,
+        "y": -0.3390276963377721,
+        "z": 21.538594078334224
+      },
+      "cameraDistance": 3.2168946312117885,
+      "cameraBlocked": false,
+      "requestedInteraction": 1,
+      "consumedInteraction": 1,
+      "resetRequested": false,
+      "simulationTicks": 1843,
+      "recoveries": 0,
+      "ready": true,
+      "canvasMounts": 1,
+      "shelfColliderX": 2.4000000953674316,
+      "shelfVisualX": 2.4000000953674316,
+      "stats": {
+        "fps": 6.682435449989248,
+        "p50": 143.89999999990687,
+        "p95": 293,
+        "drawCalls": 32,
+        "triangles": 696,
+        "geometries": 243,
+        "textures": 6
+      },
+      "session": {
+        "mode": "playing",
+        "quality": "low",
+        "zone": "passage",
+        "prompt": false,
+        "door": "open",
+        "reducedMotion": false,
+        "error": "",
+        "debug": false
+      }
+    },
+    {
+      "playerHandle": 1e-323,
+      "position": {
+        "x": 2.622446060180664,
+        "y": -4.284900188446045,
+        "z": 19.065275192260742
+      },
+      "motion": {
+        "vx": 0.04706531391367781,
+        "vz": 0.047215470670654236,
+        "vy": -0.5,
+        "grounded": true,
+        "speed": 0.06666666725207208,
+        "heading": -5.499379776711344
+      },
+      "mechanism": {
+        "state": "open",
+        "progress": 1,
+        "accepted": 1,
+        "lastRequest": 1
+      },
+      "yaw": 3.140000000000002,
+      "pitch": 0.25,
+      "distance": 3.25,
+      "cameraPosition": {
+        "x": 2.6174313529310815,
+        "y": -2.930917744929485,
+        "z": 22.213921603328522
+      },
+      "cameraDistance": 3.2496749281584587,
+      "cameraBlocked": false,
+      "requestedInteraction": 1,
+      "consumedInteraction": 1,
+      "resetRequested": false,
+      "simulationTicks": 2301,
+      "recoveries": 0,
+      "ready": true,
+      "canvasMounts": 1,
+      "shelfColliderX": 2.4000000953674316,
+      "shelfVisualX": 2.4000000953674316,
+      "stats": {
+        "fps": 6.933240538631118,
+        "p50": 136.1999999997206,
+        "p95": 283.39999999990687,
+        "drawCalls": 153,
+        "triangles": 6724,
+        "geometries": 243,
+        "textures": 6
+      },
+      "session": {
+        "mode": "playing",
+        "quality": "low",
+        "zone": "passage",
+        "prompt": false,
+        "door": "open",
+        "reducedMotion": false,
+        "error": "",
+        "debug": false
+      }
+    },
+    {
+      "playerHandle": 1e-323,
+      "position": {
+        "x": 2.3734095096588135,
+        "y": -4.285040378570557,
+        "z": 15.685738563537598
+      },
+      "motion": {
+        "vx": -0.00010617686109900268,
+        "vz": 0.0666665821151688,
+        "vy": -0.5,
+        "grounded": true,
+        "speed": 0.06666666901341689,
+        "heading": -0.001592653487628572
+      },
+      "mechanism": {
+        "state": "open",
+        "progress": 1,
+        "accepted": 1,
+        "lastRequest": 1
+      },
+      "yaw": 3.140000000000002,
+      "pitch": 0.25,
+      "distance": 3.25,
+      "cameraPosition": {
+        "x": 2.3683943007942316,
+        "y": -2.930977513678862,
+        "z": 18.83469992983386
+      },
+      "cameraDistance": 3.249999989145264,
+      "cameraBlocked": false,
+      "requestedInteraction": 1,
+      "consumedInteraction": 1,
+      "resetRequested": false,
+      "simulationTicks": 2452,
+      "recoveries": 0,
+      "ready": true,
+      "canvasMounts": 1,
+      "shelfColliderX": 2.4000000953674316,
+      "shelfVisualX": 2.4000000953674316,
+      "stats": {
+        "fps": 6.791222345118981,
+        "p50": 137.70000000018626,
+        "p95": 293,
+        "drawCalls": 114,
+        "triangles": 6256,
+        "geometries": 243,
+        "textures": 6
+      },
+      "session": {
+        "mode": "playing",
+        "quality": "low",
+        "zone": "hq",
+        "prompt": false,
+        "door": "open",
+        "reducedMotion": false,
+        "error": "",
+        "debug": false
+      }
+    },
+    {
+      "playerHandle": 1e-323,
+      "position": {
+        "x": -0.2013692855834961,
+        "y": -4.289677619934082,
+        "z": 12.958577156066895
+      },
+      "motion": {
+        "vx": -0.030901498928708332,
+        "vz": -0.08476033697472499,
+        "vy": -0.5,
+        "grounded": true,
+        "speed": 0.09021761457191761,
+        "heading": -2.7919929014918616
+      },
+      "mechanism": {
+        "state": "open",
+        "progress": 1,
+        "accepted": 1,
+        "lastRequest": 1
+      },
+      "yaw": 3.140000000000002,
+      "pitch": 0.25,
+      "distance": 3.25,
+      "cameraPosition": {
+        "x": -0.20638344847974766,
+        "y": -2.935782449811416,
+        "z": 16.10688177726018
+      },
+      "cameraDistance": 3.249322171500252,
+      "cameraBlocked": false,
+      "requestedInteraction": 1,
+      "consumedInteraction": 1,
+      "resetRequested": false,
+      "simulationTicks": 2655,
+      "recoveries": 0,
+      "ready": true,
+      "canvasMounts": 1,
+      "shelfColliderX": 2.4000000953674316,
+      "shelfVisualX": 2.4000000953674316,
+      "stats": {
+        "fps": 6.987861483000091,
+        "p50": 133.89999999990687,
+        "p95": 282.39999999990687,
+        "drawCalls": 102,
+        "triangles": 6112,
+        "geometries": 243,
+        "textures": 6
+      },
+      "session": {
+        "mode": "playing",
+        "quality": "low",
+        "zone": "hq",
+        "prompt": false,
+        "door": "open",
+        "reducedMotion": false,
+        "error": "",
+        "debug": false
+      }
+    },
+    {
+      "playerHandle": 1e-323,
+      "position": {
+        "x": 0.009571117348968983,
+        "y": -4.287921905517578,
+        "z": 2.923891305923462
+      },
+      "motion": {
+        "vx": 0,
+        "vz": 0,
+        "vy": -0.5,
+        "grounded": true,
+        "speed": 0,
+        "heading": -3.1434980488519995
+      },
+      "mechanism": {
+        "state": "open",
+        "progress": 1,
+        "accepted": 1,
+        "lastRequest": 1
+      },
+      "yaw": 3.140000000000002,
+      "pitch": 0.25,
+      "distance": 3.25,
+      "cameraPosition": {
+        "x": 0.004555908467636814,
+        "y": -2.9338590379403793,
+        "z": 6.072852682736997
+      },
+      "cameraDistance": 3.249999999999998,
+      "cameraBlocked": false,
+      "requestedInteraction": 1,
+      "consumedInteraction": 1,
+      "resetRequested": false,
+      "simulationTicks": 2865,
+      "recoveries": 0,
+      "ready": true,
+      "canvasMounts": 1,
+      "shelfColliderX": 2.4000000953674316,
+      "shelfVisualX": 2.4000000953674316,
+      "stats": {
+        "fps": 7.386519076579895,
+        "p50": 122.8000000002794,
+        "p95": 267.60000000009313,
+        "drawCalls": 39,
+        "triangles": 5366,
+        "geometries": 243,
+        "textures": 6
+      },
+      "session": {
+        "mode": "playing",
+        "quality": "low",
+        "zone": "hq",
+        "prompt": false,
+        "door": "open",
+        "reducedMotion": false,
+        "error": "",
+        "debug": false
+      }
+    },
+    {
+      "playerHandle": 1e-323,
+      "position": {
+        "x": -0.012463708408176899,
+        "y": -4.291244983673096,
+        "z": 13.068251609802246
+      },
+      "motion": {
+        "vx": 0,
+        "vz": 0,
+        "vy": -0.5,
+        "grounded": true,
+        "speed": 0,
+        "heading": -6.284324488438347
+      },
+      "mechanism": {
+        "state": "open",
+        "progress": 1,
+        "accepted": 1,
+        "lastRequest": 1
+      },
+      "yaw": 3.140000000000002,
+      "pitch": 0.25,
+      "distance": 3.25,
+      "cameraPosition": {
+        "x": -0.017478917289509073,
+        "y": -2.9371821160958964,
+        "z": 16.217212986615785
+      },
+      "cameraDistance": 3.25,
+      "cameraBlocked": false,
+      "requestedInteraction": 1,
+      "consumedInteraction": 1,
+      "resetRequested": false,
+      "simulationTicks": 4394,
+      "recoveries": 0,
+      "ready": true,
+      "canvasMounts": 1,
+      "shelfColliderX": 2.4000000953674316,
+      "shelfVisualX": 2.4000000953674316,
+      "stats": {
+        "fps": 6.762414288395663,
+        "p50": 129.79999999981374,
+        "p95": 361.20000000018626,
+        "drawCalls": 84,
+        "triangles": 5896,
+        "geometries": 243,
+        "textures": 6
+      },
+      "session": {
+        "mode": "playing",
+        "quality": "low",
+        "zone": "hq",
+        "prompt": false,
+        "door": "open",
+        "reducedMotion": false,
+        "error": "",
+        "debug": false
+      }
+    },
+    {
+      "playerHandle": 1e-323,
+      "position": {
+        "x": 2.4505038261413574,
+        "y": -4.284900188446045,
+        "z": 15.539688110351562
+      },
+      "motion": {
+        "vx": 0,
+        "vz": 0,
+        "vy": -0.5,
+        "grounded": true,
+        "speed": 0,
+        "heading": -5.483749890282782
+      },
+      "mechanism": {
+        "state": "open",
+        "progress": 1,
+        "accepted": 1,
+        "lastRequest": 1
+      },
+      "yaw": 3.140000000000002,
+      "pitch": 0.25,
+      "distance": 3.25,
+      "cameraPosition": {
+        "x": 2.445489664835137,
+        "y": -2.931005273244983,
+        "z": 18.68799173319221
+      },
+      "cameraDistance": 3.2493211411141374,
+      "cameraBlocked": false,
+      "requestedInteraction": 1,
+      "consumedInteraction": 1,
+      "resetRequested": false,
+      "simulationTicks": 4487,
+      "recoveries": 0,
+      "ready": true,
+      "canvasMounts": 1,
+      "shelfColliderX": 2.4000000953674316,
+      "shelfVisualX": 2.4000000953674316,
+      "stats": {
+        "fps": 6.800586583414192,
+        "p50": 129.10000000009313,
+        "p95": 361.20000000018626,
+        "drawCalls": 97,
+        "triangles": 6052,
+        "geometries": 243,
+        "textures": 6
+      },
+      "session": {
+        "mode": "playing",
+        "quality": "low",
+        "zone": "hq",
+        "prompt": false,
+        "door": "open",
+        "reducedMotion": false,
+        "error": "",
+        "debug": false
+      }
+    },
+    {
+      "playerHandle": 1e-323,
+      "position": {
+        "x": 2.444836139678955,
+        "y": -4.284911155700684,
+        "z": 18.77040672302246
+      },
+      "motion": {
+        "vx": 0,
+        "vz": 0,
+        "vy": -0.5,
+        "grounded": true,
+        "speed": 0.0000036313482750796306,
+        "heading": -9.43096237489528
+      },
+      "mechanism": {
+        "state": "open",
+        "progress": 1,
+        "accepted": 1,
+        "lastRequest": 1
+      },
+      "yaw": 3.140000000000002,
+      "pitch": 0.25,
+      "distance": 3.25,
+      "cameraPosition": {
+        "x": 2.4398209307985477,
+        "y": -2.9308482882717772,
+        "z": 21.919368099255234
+      },
+      "cameraDistance": 3.249999999400603,
+      "cameraBlocked": false,
+      "requestedInteraction": 1,
+      "consumedInteraction": 1,
+      "resetRequested": false,
+      "simulationTicks": 4633,
+      "recoveries": 0,
+      "ready": true,
+      "canvasMounts": 1,
+      "shelfColliderX": 2.4000000953674316,
+      "shelfVisualX": 2.4000000953674316,
+      "stats": {
+        "fps": 6.882110717867888,
+        "p50": 125.70000000018628,
+        "p95": 361.20000000018626,
+        "drawCalls": 150,
+        "triangles": 6688,
+        "geometries": 243,
+        "textures": 6
+      },
+      "session": {
+        "mode": "playing",
+        "quality": "low",
+        "zone": "passage",
+        "prompt": false,
+        "door": "open",
+        "reducedMotion": false,
+        "error": "",
+        "debug": false
+      }
+    },
+    {
+      "playerHandle": 1e-323,
+      "position": {
+        "x": 2.433990240097046,
+        "y": -1.684900164604187,
+        "z": 24.699726104736328
+      },
+      "motion": {
+        "vx": 0,
+        "vz": 0,
+        "vy": -0.5,
+        "grounded": true,
+        "speed": 0.000008066370082723778,
+        "heading": -12.567959717480122
+      },
+      "mechanism": {
+        "state": "open",
+        "progress": 1,
+        "accepted": 1,
+        "lastRequest": 1
+      },
+      "yaw": 3.140000000000002,
+      "pitch": 0.25,
+      "distance": 3.25,
+      "cameraPosition": {
+        "x": 2.432809653464053,
+        "y": -0.9456227295044833,
+        "z": 25.440995670419973
+      },
+      "cameraDistance": 0.7650541877746582,
+      "cameraBlocked": true,
+      "requestedInteraction": 1,
+      "consumedInteraction": 1,
+      "resetRequested": false,
+      "simulationTicks": 4770,
+      "recoveries": 0,
+      "ready": true,
+      "canvasMounts": 1,
+      "shelfColliderX": 2.4000000953674316,
+      "shelfVisualX": 2.4000000953674316,
+      "stats": {
+        "fps": 6.879490183261288,
+        "p50": 126.5,
+        "p95": 357.09999999962747,
+        "drawCalls": 226,
+        "triangles": 7744,
+        "geometries": 243,
+        "textures": 6
+      },
+      "session": {
+        "mode": "playing",
+        "quality": "low",
+        "zone": "passage",
+        "prompt": false,
+        "door": "open",
+        "reducedMotion": false,
+        "error": "",
+        "debug": false
+      }
+    },
+    {
+      "playerHandle": 1e-323,
+      "position": {
+        "x": 4.600000381469727,
+        "y": -1.6849000453948975,
+        "z": 24.70298957824707
+      },
+      "motion": {
+        "vx": 0,
+        "vz": 0,
+        "vy": -0.5,
+        "grounded": true,
+        "speed": 0.000014741786251775556,
+        "heading": -10.997580695057769
+      },
+      "mechanism": {
+        "state": "open",
+        "progress": 1,
+        "accepted": 1,
+        "lastRequest": 1
+      },
+      "yaw": 3.140000000000002,
+      "pitch": 0.25,
+      "distance": 3.25,
+      "cameraPosition": {
+        "x": 4.598824677693137,
+        "y": -0.9464054537648698,
+        "z": 25.441193284344976
+      },
+      "cameraDistance": 0.761889955997467,
+      "cameraBlocked": true,
+      "requestedInteraction": 1,
+      "consumedInteraction": 1,
+      "resetRequested": false,
+      "simulationTicks": 4836,
+      "recoveries": 0,
+      "ready": true,
+      "canvasMounts": 1,
+      "shelfColliderX": 2.4000000953674316,
+      "shelfVisualX": 2.4000000953674316,
+      "stats": {
+        "fps": 6.860508233213782,
+        "p50": 127.79999999981374,
+        "p95": 357.09999999962747,
+        "drawCalls": 224,
+        "triangles": 7720,
+        "geometries": 243,
+        "textures": 6
+      },
+      "session": {
+        "mode": "playing",
+        "quality": "low",
+        "zone": "passage",
+        "prompt": false,
+        "door": "open",
+        "reducedMotion": false,
+        "error": "",
+        "debug": false
+      }
+    },
+    {
+      "playerHandle": 1e-323,
+      "position": {
+        "x": 4.610715866088867,
+        "y": 0.9150994420051575,
+        "z": 18.900949478149414
+      },
+      "motion": {
+        "vx": 0,
+        "vz": 0,
+        "vy": -0.5,
+        "grounded": true,
+        "speed": 0.000004248933840853261,
+        "heading": -9.408363330298105
+      },
+      "mechanism": {
+        "state": "open",
+        "progress": 1,
+        "accepted": 1,
+        "lastRequest": 1
+      },
+      "yaw": 3.140000000000002,
+      "pitch": 0.25,
+      "distance": 3.25,
+      "cameraPosition": {
+        "x": 4.6057055504338225,
+        "y": 2.2683778035620596,
+        "z": 22.0468384843096
+      },
+      "cameraDistance": 3.2468290482389164,
+      "cameraBlocked": false,
+      "requestedInteraction": 1,
+      "consumedInteraction": 1,
+      "resetRequested": false,
+      "simulationTicks": 4978,
+      "recoveries": 0,
+      "ready": true,
+      "canvasMounts": 1,
+      "shelfColliderX": 2.4000000953674316,
+      "shelfVisualX": 2.4000000953674316,
+      "stats": {
+        "fps": 6.805837006091099,
+        "p50": 129.79999999981374,
+        "p95": 357.09999999962747,
+        "drawCalls": 210,
+        "triangles": 7624,
+        "geometries": 243,
+        "textures": 6
+      },
+      "session": {
+        "mode": "playing",
+        "quality": "low",
+        "zone": "passage",
+        "prompt": false,
+        "door": "open",
+        "reducedMotion": false,
+        "error": "",
+        "debug": false
+      }
+    },
+    {
+      "playerHandle": 1e-323,
+      "position": {
+        "x": 4.613982677459717,
+        "y": 0.9141157865524292,
+        "z": 15.966109275817871
+      },
+      "motion": {
+        "vx": 0,
+        "vz": 0,
+        "vy": -0.5,
+        "grounded": true,
+        "speed": 0.00003444427339245904,
+        "heading": -12.541514706704584
+      },
+      "mechanism": {
+        "state": "open",
+        "progress": 1,
+        "accepted": 1,
+        "lastRequest": 1
+      },
+      "yaw": 3.140000000000002,
+      "pitch": 0.25,
+      "distance": 3.25,
+      "cameraPosition": {
+        "x": 4.609062980111637,
+        "y": 2.2528657770130813,
+        "z": 19.055100642135596
+      },
+      "cameraDistance": 3.1881057717803394,
+      "cameraBlocked": false,
+      "requestedInteraction": 1,
+      "consumedInteraction": 1,
+      "resetRequested": false,
+      "simulationTicks": 5119,
+      "recoveries": 0,
+      "ready": true,
+      "canvasMounts": 1,
+      "shelfColliderX": 2.4000000953674316,
+      "shelfVisualX": 2.4000000953674316,
+      "stats": {
+        "fps": 6.738498140037008,
+        "p50": 130.6999999997206,
+        "p95": 357.09999999962747,
+        "drawCalls": 130,
+        "triangles": 6592,
+        "geometries": 243,
+        "textures": 6
+      },
+      "session": {
+        "mode": "playing",
+        "quality": "low",
+        "zone": "bookshop",
+        "prompt": false,
+        "door": "open",
+        "reducedMotion": false,
+        "error": "",
+        "debug": false
+      }
+    },
+    {
+      "playerHandle": 1e-323,
+      "position": {
+        "x": -0.04295334592461586,
+        "y": 0.9150394797325134,
+        "z": 14.613350868225098
+      },
+      "motion": {
+        "vx": 0.00037161901384651146,
+        "vz": -0.23333303740309205,
+        "vy": -0.5,
+        "grounded": true,
+        "speed": 0.23333332119004838,
+        "heading": -15.709538640601437
+      },
+      "mechanism": {
+        "state": "open",
+        "progress": 1,
+        "accepted": 1,
+        "lastRequest": 1
+      },
+      "yaw": 3.140000000000002,
+      "pitch": 0.25,
+      "distance": 3.25,
+      "cameraPosition": {
+        "x": -0.047506555460517304,
+        "y": 2.1950323479745815,
+        "z": 17.472230988345682
+      },
+      "cameraDistance": 2.9506110995219363,
+      "cameraBlocked": true,
+      "requestedInteraction": 1,
+      "consumedInteraction": 1,
+      "resetRequested": false,
+      "simulationTicks": 5264,
+      "recoveries": 0,
+      "ready": true,
+      "canvasMounts": 1,
+      "shelfColliderX": 2.4000000953674316,
+      "shelfVisualX": 2.4000000953674316,
+      "stats": {
+        "fps": 6.817515560979261,
+        "p50": 132.39999999990687,
+        "p95": 338.5,
+        "drawCalls": 124,
+        "triangles": 6520,
+        "geometries": 243,
+        "textures": 6
+      },
+      "session": {
+        "mode": "playing",
+        "quality": "low",
+        "zone": "bookshop",
+        "prompt": false,
+        "door": "open",
+        "reducedMotion": false,
+        "error": "",
+        "debug": false
+      }
+    },
+    {
+      "playerHandle": 1e-323,
+      "position": {
+        "x": -0.02360154315829277,
+        "y": 0.9150992035865784,
+        "z": 2.9792773723602295
+      },
+      "motion": {
+        "vx": 0,
+        "vz": 0,
+        "vy": -0.5,
+        "grounded": true,
+        "speed": 0.000037564026342806756,
+        "heading": -15.705523250694485
+      },
+      "mechanism": {
+        "state": "open",
+        "progress": 1,
+        "accepted": 1,
+        "lastRequest": 1
+      },
+      "yaw": 3.140000000000002,
+      "pitch": 0.25,
+      "distance": 3.25,
+      "cameraPosition": {
+        "x": -0.028616752035710805,
+        "y": 2.269162070536244,
+        "z": 6.12823874671615
+      },
+      "cameraDistance": 3.249999997463527,
+      "cameraBlocked": false,
+      "requestedInteraction": 1,
+      "consumedInteraction": 1,
+      "resetRequested": false,
+      "simulationTicks": 5498,
+      "recoveries": 0,
+      "ready": true,
+      "canvasMounts": 1,
+      "shelfColliderX": 2.4000000953674316,
+      "shelfVisualX": 2.4000000953674316,
+      "stats": {
+        "fps": 6.8623817954735955,
+        "p50": 130.39999999990687,
+        "p95": 338.5,
+        "drawCalls": 67,
+        "triangles": 5744,
+        "geometries": 243,
+        "textures": 6
+      },
+      "session": {
+        "mode": "playing",
+        "quality": "low",
+        "zone": "bookshop",
+        "prompt": false,
+        "door": "open",
+        "reducedMotion": false,
+        "error": "",
+        "debug": false
+      }
+    },
+    {
+      "playerHandle": 1e-323,
+      "position": {
+        "x": -0.009136059321463108,
+        "y": 0.9150651693344116,
+        "z": -6.173997402191162
+      },
+      "motion": {
+        "vx": 0,
+        "vz": 0,
+        "vy": -0.5,
+        "grounded": true,
+        "speed": 0.0000404303057166544,
+        "heading": -15.709555921436593
+      },
+      "mechanism": {
+        "state": "open",
+        "progress": 1,
+        "accepted": 1,
+        "lastRequest": 1
+      },
+      "yaw": 3.140000000000002,
+      "pitch": 0.25,
+      "distance": 3.25,
+      "cameraPosition": {
+        "x": -0.014151268202795279,
+        "y": 2.269128036911611,
+        "z": -3.025036025377626
+      },
+      "cameraDistance": 3.2499999999999996,
+      "cameraBlocked": false,
+      "requestedInteraction": 1,
+      "consumedInteraction": 1,
+      "resetRequested": false,
+      "simulationTicks": 5683,
+      "recoveries": 0,
+      "ready": true,
+      "canvasMounts": 1,
+      "shelfColliderX": 2.4000000953674316,
+      "shelfVisualX": 2.4000000953674316,
+      "stats": {
+        "fps": 6.9522818547760945,
+        "p50": 129.10000000009313,
+        "p95": 329.5,
+        "drawCalls": 32,
+        "triangles": 5282,
+        "geometries": 243,
+        "textures": 6
+      },
+      "session": {
+        "mode": "playing",
+        "quality": "low",
+        "zone": "street",
+        "prompt": false,
+        "door": "open",
+        "reducedMotion": false,
+        "error": "",
+        "debug": false
+      }
+    }
+  ],
+  "errors": [],
+  "benchmarks": [
+    {
+      "quality": "medium",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "durationMs": 6052.599999999904,
+      "sampleCount": 30,
+      "meanFps": 5.3893829156561575,
+      "p50Ms": 216.59999999999854,
+      "p95Ms": 249.90000000000146,
+      "render": {
+        "fps": 7.319387340170785,
+        "p50": 122.8000000002794,
+        "p95": 260.60000000009313,
+        "drawCalls": 155,
+        "triangles": 11666,
+        "geometries": 243,
+        "textures": 6
+      },
+      "rawFrameTimesMs": [
+        486.09999999990396,
+        233.40000000000146,
+        249.90000000000146,
+        233.40000000000146,
+        16.599999999998545,
+        16.69999999999709,
+        16.700000000004366,
+        216.59999999999854,
+        200,
+        200,
+        200,
+        216.59999999999854,
+        216.70000000000437,
+        183.29999999999563,
+        233.40000000000146,
+        199.90000000000146,
+        216.6999999999971,
+        233.3000000000029,
+        216.59999999999854,
+        33.400000000001455,
+        200,
+        200,
+        183.29999999999563,
+        183.3000000000029,
+        200.09999999999854,
+        216.59999999999854,
+        350,
+        216.60000000000582,
+        233.39999999999418,
+        33.30000000000291,
+        216.6999999999971
+      ],
+      "limitations": "Headless Chromium SwiftShader software renderer; short stationary HQ sample, not a representative device or production FPS guarantee."
+    },
+    {
+      "quality": "high",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "durationMs": 6034.800000000003,
+      "sampleCount": 15,
+      "meanFps": 2.593764589925816,
+      "p50Ms": 400,
+      "p95Ms": 1116.7000000000044,
+      "render": {
+        "fps": 6.8856798920325595,
+        "p50": 128.39999999990687,
+        "p95": 330.60000000009313,
+        "drawCalls": 155,
+        "triangles": 11666,
+        "geometries": 243,
+        "textures": 6
+      },
+      "rawFrameTimesMs": [
+        251.6999999999971,
+        1116.7000000000044,
+        383.29999999999563,
+        450,
+        399.90000000000146,
+        16.700000000004366,
+        16.599999999998545,
+        16.69999999999709,
+        383.3000000000029,
+        416.70000000000437,
+        350,
+        450,
+        400,
+        433.29999999998836,
+        433.3000000000029,
+        516.6000000000058
+      ],
+      "limitations": "Headless Chromium SwiftShader software renderer; short stationary HQ sample, not a representative device or production FPS guarantee."
+    },
+    {
+      "quality": "low",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "durationMs": 6136.100000000093,
+      "sampleCount": 33,
+      "meanFps": 5.5620164837943005,
+      "p50Ms": 166.5,
+      "p95Ms": 316.6000000000058,
+      "render": {
+        "fps": 6.6826836604728586,
+        "p50": 130.09999999962747,
+        "p95": 361.60000000009313,
+        "drawCalls": 39,
+        "triangles": 5366,
+        "geometries": 243,
+        "textures": 6
+      },
+      "rawFrameTimesMs": [
+        203.0000000000873,
+        1483.2000000000116,
+        16.79999999998836,
+        166.5,
+        183.40000000000873,
+        150,
+        16.59999999999127,
+        16.80000000000291,
+        16.60000000000582,
+        16.69999999999709,
+        133.3000000000029,
+        16.59999999999127,
+        166.70000000001164,
+        150,
+        166.6999999999971,
+        199.89999999999418,
+        150.10000000000582,
+        233.1999999999971,
+        183.5,
+        316.6000000000058,
+        166.59999999999127,
+        183.40000000000873,
+        166.59999999999127,
+        150,
+        33.30000000000291,
+        283.3999999999942,
+        16.60000000000582,
+        166.6999999999971,
+        150,
+        150,
+        166.6999999999971,
+        149.90000000000873,
+        183.39999999999418,
+        183.3000000000029
+      ],
+      "limitations": "Headless Chromium SwiftShader software renderer; short stationary HQ sample, not a representative device or production FPS guarantee."
+    }
+  ]
+}

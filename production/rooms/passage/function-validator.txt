@@ -1,0 +1,13 @@
+UNMODIFIED BUILD 3D GAME ROOMS VALIDATOR
+Command: validate_room.py <package> --gate function
+Exit code: 1
+
+FAIL: props.json: generation must use Meshy model meshy-5
+FAIL: props.json: current official Meshy pricing verification is required
+FAIL: props.json: positive creditsPerTexturedTask is required
+FAIL: props.json: hardCreditCeiling must be positive and no greater than the room credit budget
+FAIL: prop stair.turn.landing: reference image requires explicit approval
+FAIL: opening OP-SEC-01: mask/dimensions are not approved
+FAIL: opening OP-HQ-01: mask/dimensions are not approved
+FAIL: Function gate: explicit approval is required
+FAIL: final-report.json: gates.function must be true

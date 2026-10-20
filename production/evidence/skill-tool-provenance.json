@@ -1,0 +1,23 @@
+{
+  "skill": "build-3d-game-rooms",
+  "resourceRoot": "skill://plugins_6a9b2be86be881918c6773ae0d2c68aa/build-3d-game-rooms",
+  "execution": "Unmodified scripts downloaded into temporary execution directory; not vendored as project-owned code.",
+  "scripts": [
+    {
+      "path": "scripts/create_room.py",
+      "sha256": "a4daff36e61ca7e2dd8b423ae52b50ff13218017e45d49f713c26129ab5d8d70"
+    },
+    {
+      "path": "scripts/validate_room.py",
+      "sha256": "18a69f199d1ea7c15c3fb015fe15a6aa6e15e8c1abff8d4c96d4f4f1f3086768"
+    },
+    {
+      "path": "scripts/room_contracts.py",
+      "sha256": "f9a3a34183fa6f458723fbda3133ab32bcfad3b6675bcfa08212b8ff001a9e94"
+    },
+    {
+      "path": "scripts/trace_opening_mask.py",
+      "sha256": "ec28b70dff94da7e458e400b0633c1ccd72eaeddb28a9fa05637cc650e71037d"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "schema": "game-room.prop-manifest.v1",
+  "roomId": "passage",
+  "generation": {
+    "provider": "none",
+    "apiModel": null,
+    "pricingSource": null,
+    "pricingVerifiedAt": null,
+    "creditsPerTexturedTask": null,
+    "hardCreditCeiling": 0,
+    "maxChargedAttemptsPerAsset": 2,
+    "note": "No paid generation requested or authorized. Unmodified upstream validator requires Meshy even for procedural work; failures preserved honestly."
+  },
+  "assets": [
+    {
+      "id": "stair.turn.landing",
+      "function": "Full-width 180-degree turning landing connecting flights",
+      "description": "Actual prototype structural landing; treated as hero for review only",
+      "class": "hero",
+      "dimensionsMeters": [
+        3.9,
+        0.2,
+        1.8
+      ],
+      "attachmentFace": "freestanding",
+      "semanticFront": "positive-y",
+      "targetPolycount": 100,
+      "targetPolycountStatus": "PROPOSED production review only; actual box is 12 triangles",
+      "intendedInstances": 1,
+      "rejectionCriteria": [
+        "Insufficient route or camera turning clearance",
+        "No supporting structure in final authored model"
+      ],
+      "image": {
+        "prompt": "Actual geometric envelope of connecting landing; not final art.",
+        "generator": "scripts/evidence-build.py",
+        "source": "images/turn-landing.png",
+        "approved": false,
+        "approvedBy": ""
+      },
+      "sourceType": "procedural_validation_proxy",
+      "attempts": []
+    }
+  ]
+}

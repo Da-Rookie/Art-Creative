@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "stats": {
+    "total": 3,
+    "expected": 3,
+    "unexpected": 0,
+    "flaky": 0,
+    "skipped": 0,
+    "ok": true
+  },
+  "durationMs": 121764.553,
+  "tests": [
+    {
+      "title": "real keyboard journey, shelf pause/idempotency, stairs, HQ and return",
+      "durationMs": 107362,
+      "outcome": "expected"
+    },
+    {
+      "title": "camera zoom, keyboard stop, paused input and manual recovery",
+      "durationMs": 9675,
+      "outcome": "expected"
+    },
+    {
+      "title": "missing critical original image produces a recoverable error instead of playable void",
+      "durationMs": 3574,
+      "outcome": "expected"
+    }
+  ],
+  "note": "The missing-image test deliberately aborts a critical asset and verifies error recovery UI; its expected console error is not a normal journey error."
+}

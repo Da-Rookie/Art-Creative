@@ -1,0 +1,80 @@
+{
+  "schema": "game-room.room-brief.v1",
+  "roomId": "passage",
+  "family": "gameplay-room",
+  "status": "PROPOSED_VALIDATION_ONLY",
+  "purpose": "Physical U-return stairs joining bookshop and the HQ below it.",
+  "runtimeSurface": "Persistent React Three Fiber + Rapier browser validation world",
+  "boundsMeters": [
+    4.300000000000001,
+    8.8,
+    8.010000000000005
+  ],
+  "hero": {
+    "id": "stair.u-return",
+    "role": "Continuous two-way 5.2 m descent",
+    "reservedBoundsMeters": [
+      4.1,
+      5.2,
+      7.66
+    ]
+  },
+  "symmetry": {
+    "mode": "none",
+    "order": 1,
+    "appliesTo": [],
+    "exceptions": [
+      "Intentional rear-right stair and unequal bookstore/HQ equipment zones; repeated furniture follows aligned bays."
+    ]
+  },
+  "circulation": {
+    "description": "Street → bookshop → secret shelf → two-flight U-return → HQ; exact reverse route.",
+    "minimumClearanceMeters": 1.6,
+    "status": "PROPOSED / verify full live capsule and camera envelope"
+  },
+  "productionCamera": {
+    "viewport": [
+      1440,
+      900
+    ],
+    "location": [
+      4.55,
+      1.8,
+      18.6
+    ],
+    "target": [
+      4.55,
+      -1,
+      23
+    ],
+    "verticalFovDegrees": 60,
+    "status": "PROPOSED review camera; actual runtime follow camera remains authoritative"
+  },
+  "performanceBudget": {
+    "maxSceneTriangles": 1500000,
+    "maxVLowBytes": 26214400,
+    "maxHighTextureBytes": 1073741824,
+    "status": "PROPOSED investigative thresholds from Performance Budget; not measured or approved caps"
+  },
+  "creditBudget": {
+    "maximumCredits": 0,
+    "approvalRequired": true
+  },
+  "environment": {
+    "type": "none",
+    "identity": "",
+    "source": "",
+    "assignmentKey": ""
+  },
+  "artifacts": {
+    "floorPlan": "plans/lower-room.png",
+    "reflectedCeilingPlan": "plans/reflected-ceiling.png",
+    "planMetadata": "plan-metadata.json",
+    "wallElevations": [
+      "plans/wall-elevation.png"
+    ],
+    "visualTarget": "plans/geometry-isometric.png",
+    "visualTargetStatus": "Geometry-only proxy preview, NOT an approved visual target",
+    "openingContactSheet": "masks/contact-sheet.png"
+  }
+}

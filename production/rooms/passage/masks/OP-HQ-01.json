@@ -1,0 +1,39 @@
+{
+  "schema": "game-room.opening-cutter.v1",
+  "id": "OP-HQ-01",
+  "kind": "door",
+  "widthMeters": 2.4,
+  "heightMeters": 2.5,
+  "sillMeters": null,
+  "depthMeters": 0.3,
+  "source": "OP-HQ-01.png",
+  "sourceSha256": "79d34dc68748ce4cff5b005e34fd1c0362508dcdaf4e41ab3771ead031a28016",
+  "imageSize": [
+    256,
+    320
+  ],
+  "whitePixelRatio": 0.675,
+  "contours": [
+    {
+      "role": "outer",
+      "points": [
+        [
+          0.1254902,
+          0.8996865
+        ],
+        [
+          0.1254902,
+          0.0
+        ],
+        [
+          0.8745098,
+          0.0
+        ],
+        [
+          0.8745098,
+          0.8996865
+        ]
+      ]
+    }
+  ]
+}

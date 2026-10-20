@@ -1,0 +1,26 @@
+{
+  "schema": "deddrop.function-validation-summary.v1",
+  "status": "PENDING",
+  "rooms": [
+    {
+      "roomId": "bookshop",
+      "validatorExitCode": 1,
+      "gateStatus": "PENDING",
+      "expectedFailures": "Explicit owner approvals, production reference approvals, and upstream mandatory Meshy pricing/budget assumptions."
+    },
+    {
+      "roomId": "passage",
+      "validatorExitCode": 1,
+      "gateStatus": "PENDING",
+      "expectedFailures": "Explicit owner approvals, production reference approvals, and upstream mandatory Meshy pricing/budget assumptions."
+    },
+    {
+      "roomId": "deddrop-hq",
+      "validatorExitCode": 1,
+      "gateStatus": "PENDING",
+      "expectedFailures": "Explicit owner approvals, production reference approvals, and upstream mandatory Meshy pricing/budget assumptions."
+    }
+  ],
+  "paidCreditsUsed": 0,
+  "sourceSha256": "3f08a065e1c3f0e55b3f0bf7b33855d3ce81bd2563acd9c3c7414a6753cbcbad"
+}

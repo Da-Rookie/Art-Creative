@@ -1,0 +1,51 @@
+{
+  "schema": "game-room.opening-schedule.v1",
+  "roomId": "passage",
+  "primaryArrival": {
+    "openingId": "OP-SEC-01",
+    "exception": "Concealed 1.60 m service entry intentionally narrower than 2.40 m public entrance; prototype camera verification required."
+  },
+  "openings": [
+    {
+      "id": "OP-SEC-01",
+      "kind": "door",
+      "wall": "shop.rear",
+      "centerMeters": [
+        4.55,
+        1.175,
+        18
+      ],
+      "widthMeters": 1.6,
+      "heightMeters": 2.35,
+      "depthMeters": 0.3,
+      "sillMeters": 0,
+      "thresholdWorldY": 0.0,
+      "destination": "bookshop ↔ upper landing",
+      "mask": "masks/OP-SEC-01.png",
+      "cutter": "masks/OP-SEC-01.json",
+      "approved": false,
+      "dimensionsStatus": "PROPOSED_VALIDATION_ONLY"
+    },
+    {
+      "id": "OP-HQ-01",
+      "kind": "door",
+      "wall": "hq.rear",
+      "centerMeters": [
+        2.45,
+        -3.95,
+        18
+      ],
+      "widthMeters": 2.4,
+      "heightMeters": 2.5,
+      "depthMeters": 0.3,
+      "sillMeters": 0,
+      "thresholdWorldY": -5.2,
+      "destination": "lower landing ↔ HQ",
+      "mask": "masks/OP-HQ-01.png",
+      "cutter": "masks/OP-HQ-01.json",
+      "approved": false,
+      "dimensionsStatus": "PROPOSED_VALIDATION_ONLY"
+    }
+  ],
+  "unscheduledVolumeNote": "Stair shaft is a full-height enclosure without an internal horizontal closure; OP-STAIR-01 is represented by actual tread/landing geometry, not an invented wall door."
+}
