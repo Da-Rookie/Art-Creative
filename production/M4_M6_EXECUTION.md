@@ -57,3 +57,16 @@ The Product Owner requested a new M4 execution and confirmed Blender 4.5.9 LTS a
 **Not checked:** no actual Blender process or generated native scene/render was executed or inspected in this environment; no Form/Function approval; no finished realistic character/animation package; no GLB authoring or browser regression from this revision. Do not label M4 complete. A user report of Blender readiness is *environment availability*, not a successful modeling/render result.
 
 **Immediate Work command:** run the Python preflight and actual existing headless Blender 4.5.9 command documented in `production/M4_HEADLESS_RUNBOOK.md`, review generated files, then record real results and remaining gate decisions.
+
+## M2 technical review packet (2026-10-20)
+
+See `production/M2_FUNCTION_GATE_REVIEW.md`. Source-linked M2 checks now cover all
+104 runtime geometry objects (84 structural box surfaces and 20 furniture
+instances), 5 apertures, 30 proposed stair risers, 754 capsule-route samples,
+a measured minimum horizontal margin of approximately 0.49 m and minimum
+sampled route headroom of approximately 3.20 m. The implementation/evidence
+packet is ready for Product Owner review but **Function Gate is still PENDING**:
+the owner must explicitly ratify proposed room numbers, 1.60 m secret-opening
+exception, physical stair/shelf behavior, and the candidate prop/reference
+family before M4 authored geometry can be called production-final. GitHub
+Actions startup failures mean no new CI tests are claimed passed.
