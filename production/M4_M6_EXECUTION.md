@@ -5,6 +5,16 @@
 **Status:** Reversible implementation in progress. **M4/Form/M5/Runtime/M6 are NOT complete.**  
 **Authority:** `AGENTS.md`, `docs/DECISION_REGISTER.md`, `docs/IMPLEMENTATION_HANDOFF.md` and reviewed room evidence. This file is an engineering checkpoint, **not a new PRD**.
 
+## Latest M2 paired-room blockout implementation — 2026-10-20
+
+**This newer entry supersedes old PROPOSED labels for approved M2 layout and dressing:** `DEC-020` approves all HQ V2 16 zones / 29 anchors / 188 detailing design groups including glazed server partition and 1.30m west door; `DEC-021` approves Bookstore V3 arrangement / 20 anchors / 50 dressing design groups. M2 A–D is already owner-approved.
+
+**New actual source commits:** `src/world/layout.ts` imports the locked V3/V2 JSON and replaces the old browser furniture/collider envelopes. `src/world/World.tsx` and `src/world/art-pass-plan.ts` relocate book, workstation and six rack proxy visuals. The static glass server enclosure has a genuine 1.30m clear portal and visually folded-open noncolliding door leaf for blockout walking tests. Nothing replaces the single-world physical stair and secret-shelf state machine.
+
+**New Blender authoring pipeline:** `scripts/blender/m2_two_rooms_blockout.py` reuses the approved architecture/Boolean script, removes old furniture proxies, creates the 20+28 blockout geometries and glazed server perimeter and can output editable `.blend`, optional GLB/review cameras. See `production/M2_DUAL_ROOM_BLOCKOUT_REVIEW.md`. Blender 4.5.9 exists in Work per Product Owner, but **no Blender invocation, generated native file, screenshot, npm typecheck or browser E2E occurred in this chat**, so this is **source blockout implementation**, not an executed Form/Runtime PASS.
+
+**Next:** execute Work headless authoring, review the actual .blend/GLB, run npm/test/browser on desktop/mobile, check door/rack geometry/clearances and reverse route, then get a separate **blockout acceptance** before full-detail meshes/PBR production. M4 high-fidelity art, Form, Runtime and M6 remain PENDING. No Vercel check, purchases or merge.
+
 ## Latest Work continuity
 
 The conversation's latest Work session was not directly readable through the available session interface. The authenticated GitHub branch was inspected instead. The last verified pre-work branch commit included touch controls and mobile browser evidence in `production/MOBILE_CONTROLS.md`. This checkpoint extends that branch without merging or rewriting `main`.
