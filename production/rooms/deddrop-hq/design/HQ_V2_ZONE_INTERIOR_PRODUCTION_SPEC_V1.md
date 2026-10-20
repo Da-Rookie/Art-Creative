@@ -5,6 +5,12 @@
 **Primary sources:** `hq-v2-layout-proposal.json`, `hq-v2-microdetail-manifest.json`, `hq-v2-concept-floorplan.svg`, `hq-v2-concept-ceiling.svg`.  
 **Baseline:** 22 × 19 m = 418 m²; HQ Y = -5.20 m; nominal clear height 4.40 m; 16 zones, 29 fixture anchors, 188 distinct microdetail groups. Coordinates are meters, X/Z on HQ level.
 
+## DEC-023 spatial integration amendment (supersedes older arrival X, NOT HQ fixture arrangement)
+
+**20 October 2026, active blockout-only revision:** The legacy right-side stair/HQ arrival was replaced by **Stair V3** to correct entrance-view handedness. The bookstore secret right-side opening now has world X=-4.55; lower stair/HQ door now world X=-2.45. The **HQ-01 arrival zone** is X[-4.30,-0.80]/Z[14.80,17.80], and **HQ-16 reverse-buffer** is X[-4.10,-1.15]/Z[15.45,18.00]. A clear rear crossover X[-3.90,3.65]/Z[15.85,17.75] leads from the new lower landing into the unchanged HQ-02 central circulation spine. This replaces any historical X=+2.45 HQ-arrival instruction in this document.
+
+**Everything else remains:** all 16 named HQ zones and 29 furniture anchors (including 6 server racks at X=+8.85), all 188 design-only microdetail groups, the original full-image logo, and approved internal glazed server partition/1.30m door. A player emerging toward -Z sees server room on their RIGHT at +X. The updated machine-readable authority is `hq-v2-layout-proposal.json`; the only active passage source is `production/rooms/passage/design/stair-v3-connected-blockout.json`. Physics, camera, Blender Form and browser Runtime acceptance are still PENDING.
+
 ## Intent, design authority and strict locks
 
 - **Product Owner explicitly approved this HQ V2 M2 detailing**, including all 16 zone intentions, 29 anchor placement targets and all 188 microdetail design groups. Verbatim: **“Approve detailing M2 HQ V2, termasuk partisi kaca dan pintu ruang server 1,3 meter.”** Decision: `DEC-020`, 2026-10-20. This locks the detailing design for Blender **blockout authoring and browser testing**, not a production-final rendered or individually licensed mesh set.
@@ -24,7 +30,7 @@ Interior visual language: working industrial infrastructure with carefully local
 
 ## HQ-01 — Arrival and first reveal
 
-**Footprint:** X 0.8…4.3 m; Z 14.8…17.8 m. **Anchor count:** 0; **microdetail groups:** 8.
+**Footprint:** X -4.3…-0.8 m; Z 14.8…17.8 m. (DEC-023 relocated rear arrival.) **Anchor count:** 0; **microdetail groups:** 8.
 
 **Function / first impression:** Landing pertama harus mengungkap tiga arah cerita: operasi kiri, server kanan, identitas di depan. Threshold logam rendah tepat di sambungan konstruksi tangga; handrail punya cap, bracket, dan sambungan nyata. Tidak ada foyer palsu atau rak dekoratif pada mulut portal.
 
@@ -517,11 +523,11 @@ Interior visual language: working industrial infrastructure with carefully local
 
 ## HQ-16 — Reverse-route buffer
 
-**Footprint:** X 1.15…4.1 m; Z 15.45…18 m. **Anchor count:** 0; **microdetail groups:** 0.
+**Footprint:** X -4.1…-1.15 m; Z 15.45…18 m. (DEC-023 relocated reverse route.) **Anchor count:** 0; **microdetail groups:** 0.
 
 **Function / first impression:** Turnaround dan akses naik tangga ke Bookstore harus reversible secara fisik; ini ruang kosong fungsional yang mencegah pemain terjebak atau tersangkut furniture.
 
-**Object grammar / placement / dependency:** Pertahankan X 1,15…4,10/Z 15,45…18,00 sebagai reverse-route buffer. Jangan menambah crate, signage gantung rendah, station kerja atau cable coil. Gunakan pencahayaan/wayfinding yang dimount di struktur HQ-01/HQ-15.
+**Object grammar / placement / dependency:** Pertahankan X -4,10…-1,15/Z 15,45…18,00 sebagai reverse-route buffer. Jangan menambah crate, signage gantung rendah, station kerja atau cable coil. Gunakan pencahayaan/wayfinding yang dimount di struktur HQ-01/HQ-15.
 
 **Materials / illumination / usage traces:** Material meneruskan concrete/metal dari arrival; bekas sepatu hanya memperkuat pola traffic. Tidak boleh efek dekorasi yang berfungsi sebagai fake exit.
 
