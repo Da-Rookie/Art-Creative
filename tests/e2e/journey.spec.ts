@@ -108,8 +108,8 @@ test("real keyboard journey, shelf pause/idempotency, stairs, HQ and return", as
   // Walk and run, using the exact route shared by measured geometry evidence.
   trace.push(await go(page, 0, 3, false));
   trace.push(await go(page, 0, 14.8));
-  trace.push(await go(page, 4.55, 14.8));
-  trace.push(await go(page, 4.55, 15.7, false));
+  trace.push(await go(page, -4.55, 14.8));
+  trace.push(await go(page, -4.55, 15.7, false));
   await expect
     .poll(async () => (await snapshot(page)).session.prompt)
     .toBe(true);
@@ -154,7 +154,7 @@ test("real keyboard journey, shelf pause/idempotency, stairs, HQ and return", as
     if (z === 24.65) {
       await page.screenshot({
         path:
-          captures + (x > 3 ? "/04-upper-stair.png" : "/05-turn-landing.png"),
+          captures + (x < -3 ? "/04-upper-stair.png" : "/05-turn-landing.png"),
       });
       if (x < 3) {
         await page.mouse.move(800, 340);
