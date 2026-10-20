@@ -112,3 +112,12 @@ See [production/ENGINEERING_REPORT.md](production/ENGINEERING_REPORT.md) for obs
 results, measured timings, defects corrected and pending approvals. A manual GitHub
 Actions workflow is included; it has not been dispatched or billed by this work.
 No hosted preview was published. The tested preview is local (`npm run preview`).
+
+## Subsequent visual-pass and M4–M6 engineering checkpoint (2026-10-20)
+
+A reversible, **non-physical** instanced environment detail pass and a strict future
+authored-GLB evidence/admission policy have now been committed to this feature branch.
+This does not mean M4, Form, M5, Runtime or M6 has passed. The complete change list,
+gate blockers and unrun validation commands are documented in
+[production/M4_M6_EXECUTION.md](production/M4_M6_EXECUTION.md). These changes do not
+modify the original logo, authoritative world geometry, gameplay physics or input.
