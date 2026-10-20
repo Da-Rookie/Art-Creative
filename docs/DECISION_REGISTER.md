@@ -29,6 +29,7 @@
 | DEC-016 | Approve exact character concept and licensed animations | **OPEN** | Form/rigger and runtime tests needed |
 | DEC-017 | Upload/push docs to private GitHub repo | **NOT DONE** | Separate user-directed publication step required |
 | DEC-018 | Approve paid AI-generated mesh per submission | **NOT DONE / BUDGET UNAPPROVED** | Requires reviewed reference image + current pricing + explicit spend confirmation |
+| DEC-019 | Bookstore V3 overall furniture placement, zone arrangement and entrance-visible open reading corner | **OWNER ACCEPTED — SPATIAL COMPOSITION IN PRINCIPLE (2026-10-20)** | Owner says the bookstore placement already feels like a real shop; preserve 20 fixture locations during microdetail design. This is **not** approval of 50 new dressing families, individual asset art, mesh, or Form/Runtime gate. See `production/rooms/bookshop/design/BOOKSTORE_V3_INTERIOR_DRESSING_BIBLE_V1.md`. |
 
 ## Explicit Product Owner M2 approval — 20 October 2026
 
