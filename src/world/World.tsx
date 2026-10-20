@@ -66,7 +66,7 @@ function Sign({
 }
 function BookInstances() {
   const mesh = useMemo(() => {
-    const items = worldBoxes.filter((b) => b.id.startsWith("shop.bookcase"));
+    const items = worldBoxes.filter((b) => b.id.startsWith("bookstore.v3.LIB-"));
     const count = items.length * 4 * 16;
     const geo = new BoxGeometry(1, 1, 1),
       mat = new MeshStandardMaterial({ roughness: 0.9 });
@@ -245,7 +245,7 @@ export function World() {
         </mesh>
       ))}
       {worldBoxes
-        .filter((b) => b.id.startsWith("hq.desk"))
+        .filter((b) => b.id.startsWith("hq.v2.WORK-") || b.id === "hq.v2.CMD-01" || b.id === "hq.v2.CMD-02")
         .map((b) => (
           <group
             key={b.id}
@@ -265,20 +265,23 @@ export function World() {
             </mesh>
           </group>
         ))}
-      {[5, 8, 11, 14].map((z) => (
-        <group key={z} position={[8.8, -3.95, z - 0.51]}>
-          {Array.from({ length: 9 }, (_, i) => (
-            <mesh key={i} position={[0, -1 + i * 0.24, 0]}>
-              <boxGeometry args={[1.1, 0.08, 0.03]} />
-              <meshStandardMaterial
-                color="#678180"
-                emissive="#59a7ad"
-                emissiveIntensity={i % 3 === 0 ? 0.8 : 0.1}
-              />
-            </mesh>
-          ))}
-        </group>
-      ))}
+      {/* Six rack fronts now follow the OWNER-APPROVED positions (not old four proxies). */}
+      {worldBoxes
+        .filter((b) => b.id.startsWith("hq.v2.SRV-"))
+        .map((b) => (
+          <group key={b.id} position={b.position}>
+            {Array.from({ length: 9 }, (_, i) => (
+              <mesh key={i} position={[-b.size[0] / 2 - 0.024, -0.82 + i * 0.2, 0]}>
+                <boxGeometry args={[0.04, 0.075, b.size[2] * 0.84]} />
+                <meshStandardMaterial
+                  color="#678180"
+                  emissive="#59a7ad"
+                  emissiveIntensity={i % 3 === 0 ? 0.8 : 0.1}
+                />
+              </mesh>
+            ))}
+          </group>
+        ))}
       {/* Unnamed neighbour facade envelopes: readable containment, no playable false doors. */}
       {[-7.7, 7.7].map((x) => (
         <group key={x} position={[x, 3.5, 0.6]}>
