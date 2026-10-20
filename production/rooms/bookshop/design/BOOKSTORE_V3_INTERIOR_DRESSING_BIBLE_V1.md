@@ -1,7 +1,7 @@
 # DedDrop — Bookstore V3 · Interior Dressing & Microdetail Bible V1
 **Date:** 2026-10-20  
-**Status:** DESIGN SPECIFICATION FOR OWNER REVIEW · NO MESH / NO BLENDER / NO RUNTIME CHANGE  
-**Owner feedback:** The Bookstore V3 placement already feels like a real shop. Preserve its zoning and furniture placements; increase realism through stock, small props, material history, daily-use details, and believable arrangement. This is **approval of overall spatial composition in principle**, **not** sign-off on every prop or the Form/Runtime gates.
+**Status:** OWNER-APPROVED M2 BOOKSTORE V3 DETAILING DESIGN (`DEC-021`, 2026-10-20) · NO MESH / NO BLENDER EXECUTED / NO RUNTIME CHANGE  
+**Owner approval:** The Bookstore V3 placement already feels like a real shop. Product Owner explicitly confirmed **“Approve M2 Detailing Bookstore V3.”** This accepts the established zoning, the 20 anchor placements, the open entrance-visible reading corner and the 50 detail families as **design targets**, not each final authored asset, texture, paper cover, Blender Form or browser Runtime gate.
 
 ## 0. Governing design and change boundary
 
@@ -23,7 +23,7 @@ Sources: `docs/PRD.md` FR-004–009, `docs/WORLD_DESIGN.md` §5, `docs/ART_DIREC
 
 ## 2. Spatially anchored storytelling and contents
 
-The machine-readable companion `bookstore-v3-dressing-manifest.json` enumerates prop groups by the **existing V3 fixture IDs**; it is a design target, not an approved placement transform.
+The machine-readable companion `bookstore-v3-dressing-manifest.json` enumerates the **50 owner-approved M2 design groups** by the **existing V3 fixture IDs**; individual prop placement transforms and actual geometry remain unbuilt and await blockout/Form review.
 
 ### A · Shopfront and entry · ENT-01, WIN-L01, WIN-R01
 - **ENT-01:** recessed textured coir mat with irregular compression at footfall center; subtle timber threshold wear and a restrained door-side interior notice *mounted to existing joinery*. Keep walking surface flush and entrance clear; don't invent a second door or block sight lines.
@@ -115,11 +115,11 @@ Retain `LGT-01..03` warm pendants (~2850K), `LGT-04` reading lamp (~2700K), `LGT
 - **Tier C — distant support:** most packed background spines, subtle screws, label cards and surface wear; atlas/normal/roughness details instead of separate geometry, aggressive distance culling where invisible.
 - **Collision discipline:** walls, shelves, tables, seats, archive cabinet use simplified colliders after layout certification; tiny books, notes, cups, papers, handles and labels are presentation-only. Never compromise shelf animation/collider synchronization or traversal.
 - **Quality parity:** Low/Medium/High reduce material resolution and microdetail density without moving furniture, removing interactive clue, changing collision or making empty obvious racks. Mobile camera may need distance-based detail selection.
-- **Rights and cost:** all cover art, labels, textures and models must be original or licensed/provenance tracked. No Meshy submissions, paid assets, reference-image generation, Blender, GLB, or runtime changes are authorized by this file.
+- **Rights and cost:** all cover art, labels, textures and models must be original or licensed/provenance tracked. `DEC-021` permits progression to **Blender spatial/furniture blockout and browser owner review**, but this file alone does not authorize paid generation, purchases, unlicensed reference art, full-detail modeling before blockout approval, main merge or deployment.
 
-## 7. Acceptance rubric before M4 authoring
+## 7. Acceptance rubric for M2-to-M4 blockout and subsequent Form
 
-A future review passes **design** only when:
+The Owner has approved the **design intent** under `DEC-021`. The following checks must still pass through Blender blockout, close-up art verification, and real-browser review before claiming Form/Runtime acceptance:
 1. **Function:** entering reads as a normal operating bookshop within 3 seconds; from the main entrance the open reading corner is unmistakable without an obstruction.
 2. **Inventory:** all six wall bays have distinct catalogues and merchandising rules; a reviewer can explain why each book section exists.
 3. **Retail operations:** cashier tools, storage and wrapping imply a real daily workflow, with no floating pieces or counter clutter.
@@ -132,7 +132,7 @@ A future review passes **design** only when:
 
 ### Current honest status
 
-- **Accepted by Product Owner in conversation:** Bookstore V3 **overall fixture placement and lived-in retail feel**; open entrance-visible reading corner already chosen.
-- **New in this file:** more detailed **design-only proposal** for contents, micro-props, material patina, book variation and operational logic. **Pending owner review.**
-- **Not done:** final meshes, 3D asset production, actual Form/Runtime tests, performance benchmarks, replacement of `src/world/layout.ts`, or final Function Gate on detailed dressing.
-- **Next design review:** use a future annotated V3 2D dressing overlay and close-up reference boards; don't alter the underlying plan without specific owner instruction.
+- **Owner-approved (`DEC-021`, 2026-10-20):** Bookstore V3 spatial arrangement, all 20 fixed furniture anchors, open entrance-visible reading corner and **all 50 microdetail/dressing design groups**. Approval is for M2 design direction only.
+- **Document status:** M2 detailing direction **approved**: book contents, micro-props, material patina, stock differentiation, book variations and real-store operations. Precise individual mesh placement, artwork rights and final model quality are still subject to later review.
+- **Not done:** Blender spatial blockout, final meshes, 3D asset production, actual Form/Runtime tests, performance benchmarks, changes to `src/world/layout.ts`, or physical/camera clearance tests. Design signoff is **not** a claim of completed Function/Form validation.
+- **Next step:** author dimensionally faithful **Blender blockout** of architecture and the 20 furniture envelopes; keep 2.5m spine/secret shelf swept volume open, integrate into the existing Three.js world for desktop/mobile owner walkthrough, then request explicit **blockout approval**. Full microdetail model production follows that separate acceptance. Do not alter underlying V3 layout without owner direction.
