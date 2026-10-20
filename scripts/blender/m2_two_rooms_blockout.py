@@ -193,7 +193,7 @@ def preflight(root,book,hq,dressing,micro,current):
     assert len(aperture_receipt["apertures"])==5
     return {
        "status":"M2_CONNECTED_SOURCE_PREFLIGHT_PASS_NOT_BLENDER_OR_RUNTIME_PASS",
-       "ownerDecisions":["DEC-020","DEC-021","DEC-022","DEC-023"],
+       "ownerDecisions":["DEC-020","DEC-021","DEC-022","DEC-023","DEC-024"],
        "liveSourceSha256":current["sourceGeometrySha256"],
        "bookstoreAnchors":20,"hqAnchors":29,"bookstoreDesignDetailGroups":50,
        "hqDesignDetailGroups":188,"stairV3Blocks":len(detail),
@@ -206,8 +206,8 @@ def preflight(root,book,hq,dressing,micro,current):
        "protectedBandIntrusions":intrusions,
        "visibleFromArrival":{"bookstoreCashier":"LEFT","bookstoreSecret":"RIGHT","hqServers":"RIGHT"},
        "nativeSceneGenerated":False,"formGate":"PENDING","runtimeGate":"PENDING",
-       "ownerBlockoutReview":"PENDING",
-       "warnings":["Spatial and physics acceptance still need real desktop/mobile browser walkthrough",
+       "ownerBlockoutReview":"OWNER_ACCEPTED_M2_MOBILE_WALKTHROUGH_DEC_024",
+       "warnings":["Owner has accepted M2 mobile browser walkthrough; independently reproduced browser/Rapier/performance QA is not claimed here",
                    "This preflight does not prove camera FOV, hinge clearance or Blender evaluated geometry"]}
 
 def blender_build(root,out,current,receipt,render,export_glb):
@@ -245,7 +245,7 @@ def blender_build(root,out,current,receipt,render,export_glb):
     bpy.ops.wm.save_as_mainfile(filepath=str(native))
     if intermediary.is_file():intermediary.unlink()
     receipt["nativeSceneGenerated"]=native.is_file()
-    receipt["status"]="M2_V3_CONNECTED_BLENDER_SCENE_GENERATED_NOT_BROWSER_ACCEPTED"
+    receipt["status"]="M2_V3_CONNECTED_BLENDER_SCENE_GENERATED_M2_BROWSER_OWNER_ACCEPTED_M4_FORM_PENDING"
     receipt["blenderVersionObserved"]=bpy.app.version_string
     receipt["nativeBlendPath"]=str(native.relative_to(root))
     receipt["nativeStairV3Blocks"]=sum(obj.name.startswith("stair.v3.") for obj in bpy.data.objects)
