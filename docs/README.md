@@ -1,6 +1,17 @@
 # ART CREATIVE — DOCUMENTATION GOVERNANCE
 ## Master Source of Truth · DedDrop Underground Interactive 3D Experience
 
+## CURRENT GEOMETRY & WORK HANDOFF OVERRIDE — 20 Oct 2026
+
+**This is the CURRENT production instruction above the historic V1.1 governance and proposed-layout tables below.** DEC-024 records owner's successful mobile walkthrough of the latest Bookstore V3 → Stair V3 → HQ V2. M2 accepted for progression to Blender Form authoring; Blender Form and WebGL Runtime gates are separate, still PENDING.
+
+Start Work with `AGENTS.md`, `production/M4_ACTIVE_GEOMETRY_AUTHORITY.json`, `production/M4_WORK_BLENDER_PRODUCTION_HANDOFF.md`, DEC-020..024 in `docs/DECISION_REGISTER.md`, then LIVE `src/world/layout.ts` and current V3/V2 machine-readable manifests.
+
+**Historical, read-only:** old `production/rooms/*/room-layout.json` (mirrored/disconnected layout), `production/M4_HEADLESS_RUNBOOK.md`, `docs/WORLD_BLOCKOUT_PROPOSAL.json` and the standalone `scripts/blender/m4_blender_review.py` CLI. The current Blender driver is `scripts/blender/m2_two_rooms_blockout.py`, fed from `node --import tsx scripts/export-connected-blockout.mts` and guarded by `node scripts/verify-m4-source-authority.mjs`. Preserve the original brand asset and all accepted M2 travel/collider fixes.
+
+---
+
+
 | Field | Value |
 |---|---|
 | File | `docs/README.md` |
