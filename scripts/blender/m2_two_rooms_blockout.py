@@ -137,6 +137,42 @@ def preflight(root,book,hq,dressing,micro,current):
         assert math.isclose(low["position"][2]-low["size"][2]/2,17.85,abs_tol=.00001), "Patch A lower side exposure removed"
         assert up["position"][2]-up["size"][2]/2-shop_rear_z>=0.039, "Upper sidewall coplanar with bookstore wall"
         assert math.isclose(up["position"][2]+up["size"][2]/2,low["position"][2]+low["size"][2]/2,abs_tol=.00001)
+    # Patch D: full height central stair WALLS must meet the roof underside.
+    # The open top of the old 1.10m stair guard was never a real enclosure.
+    central=lookup["stair.v3.shaft.divider"]
+    entrance=lookup["stair.v3.top.landing.guard"]
+    roof=lookup["stair.v3.shaft.ceiling"]
+    barrier=lookup["stair.v3.hq.transition.divider-infill-wall"]
+    def bounds(box,idx):
+        return (box["position"][idx]-box["size"][idx]/2,
+                box["position"][idx]+box["size"][idx]/2)
+    roof_under=bounds(roof,1)[0]
+    for part in (central,entrance):
+        assert part["collision"] and part["role"]=="wall" and part["surface"]=="concrete"
+        assert math.isclose(bounds(part,1)[1],roof_under,abs_tol=1e-5), "Stair wall stops before actual ceiling"
+    assert math.isclose(bounds(central,1)[0],-5.2,abs_tol=1e-5)
+    assert math.isclose(bounds(entrance,1)[0],0,abs_tol=1e-5)
+    assert math.isclose(bounds(entrance,2)[0],bounds(roof,2)[0],abs_tol=1e-5)
+    assert math.isclose(bounds(entrance,2)[1],bounds(central,2)[0],abs_tol=1e-5)
+    assert math.isclose(bounds(barrier,1)[1],bounds(entrance,1)[0],abs_tol=1e-5)
+    assert math.isclose(bounds(barrier,2)[1],bounds(central,2)[0],abs_tol=1e-5)
+    # Patch D: old shop front/rear wall boxes had coplanar 30cm end surfaces
+    # in both shop sidewall corners, creating two mobile GPU z-fighting strips.
+    street_front=[b for b in v3 if b["id"].startswith("shop.front.") and not b["id"].startswith("shop.front.corner-endcap.")]
+    back=[b for b in v3 if b["id"].startswith("shop.rear.")]
+    assert street_front and back
+    sides=[lookup["shop.side.-6.15"],lookup["shop.side.6.15"]]
+    for src in street_front+back:
+        assert bounds(src,0)[0]>=-6.00001 and bounds(src,0)[1]<=6.00001
+        for side in sides:
+            if all(min(bounds(src,i)[1],bounds(side,i)[1])-
+                   max(bounds(src,i)[0],bounds(side,i)[0])>1e-5 for i in range(3)):
+                raise AssertionError("Facade sidewall and end wall 3D volumes overlap: "+src["id"])
+    for label,side in zip(("left","right"),sides):
+        cap=lookup["shop.front.corner-endcap."+label]
+        assert not cap["collision"] and cap["surface"]=="green"
+        assert bounds(cap,2)[1]<bounds(side,2)[0]-0.004, "Facade endcap is coplanar with side face"
+        assert all(math.isclose(a,b,abs_tol=1e-5) for a,b in zip(bounds(cap,0),bounds(side,0)))
     detail=[x for x in v3 if x["id"].startswith("stair.v3.")]
     treads=[x for x in detail if ".tread." in x["id"]]
     assert len(treads)==28 and len(detail)>=180
@@ -164,6 +200,7 @@ def preflight(root,book,hq,dressing,micro,current):
        "stairV3CollisionBoxes":sum(bool(x["collision"]) for x in detail),
        "patchAStairToHQWall":"BLOCKOUT_SOURCE_CONTINUITY_VERIFIED_NOT_RAPIER_PROVEN",
        "patchBBookstorePortal":"STATIC_4CM_ROOF_AND_SIDE_CLEARANCE_BROWSER_RETEST_PENDING",
+       "patchDStairWallAndFacade":"STATIC_FULL_HEIGHT_AND_NO_COPLANAR_CORNERS_PENDING_NATIVE_RUNTIME_REVIEW",
        "originalLogoSHA256Verified":current["logoSha256"],
        "openings":{k:v["centerMeters"] for k,v in openings.items()},
        "protectedBandIntrusions":intrusions,
