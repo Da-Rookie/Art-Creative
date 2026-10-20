@@ -105,6 +105,44 @@ describe("Bookstore V3 → connected Stair V3 → HQ V2 blockout",()=>{
     expect(route.some(p=>p[0]===-2.45 && p[2]===19.1)).toBe(true);
     expect(staircase.blocks.filter(b=>b.id.startsWith("stair.v3.hq.transition.")&&b.collision)).toHaveLength(1);
   });
+  it("Patch B eliminates the stair roof intersection with the bookshop rear door",()=>{
+    const roof=byId("stair.v3.shaft.ceiling");
+    const opening=openings.find(o=>o.id==="OP-SEC-01")!;
+    // Bookshop rear wall is 0.30m deep, centred at Z=18.
+    const shopWallRearFace=opening.center[2]+opening.depth/2;
+    const roofFront=roof.position[2]-roof.size[2]/2;
+    const roofBack=roof.position[2]+roof.size[2]/2;
+    expect(roofFront).toBeCloseTo(shopWallRearFace,5);
+    expect(roofBack).toBeCloseTo(25.81,5);
+    expect(staircase.patchB?.oldShaftCeiling.position[2]).toBe(21.83);
+    expect(staircase.patchB?.revisedShaftCeiling.position[2]).toBe(21.98);
+    // Open wall dimensions are not modified and remain traversable.
+    expect(opening.center[0]).toBe(-4.55);
+    expect(opening.width).toBe(1.6);
+    expect(opening.height).toBe(2.35);
+    const trims=stairBoxes.filter(b=>b.id.startsWith("stair.v3.portal.bookstore."));
+    expect(trims.map(b=>b.id).sort()).toEqual([
+      "stair.v3.portal.bookstore.head-reveal",
+      "stair.v3.portal.bookstore.left-reveal",
+      "stair.v3.portal.bookstore.right-reveal",
+    ]);
+    expect(trims.every(b=>!b.collision && b.role==="prop")).toBe(true);
+    const [left,right,head]=[
+      byId("stair.v3.portal.bookstore.left-reveal"),
+      byId("stair.v3.portal.bookstore.right-reveal"),
+      byId("stair.v3.portal.bookstore.head-reveal"),
+    ];
+    // Door clear rectangle world X[-5.35,-3.75], Y[0,2.35].
+    expect(left.position[0]+left.size[0]/2).toBeLessThanOrEqual(-5.35);
+    expect(right.position[0]-right.size[0]/2).toBeGreaterThanOrEqual(-3.75);
+    expect(head.position[1]-head.size[1]/2).toBeGreaterThan(2.35);
+    for(const trim of trims){
+      expect(trim.position[2]-trim.size[2]/2).toBeGreaterThan(shopWallRearFace);
+      expect(trim.position[2]-trim.size[2]/2).toBeGreaterThan(shelf.closed[2]+shelf.size[2]/2);
+    }
+    // Patch A remains active and fully collidable.
+    expect(byId("stair.v3.hq.transition.divider-infill-wall").collision).toBe(true);
+  });
   it("still has a real 1.30m glazed server entrance rather than a painted fake door",()=>{
     const glass=worldBoxes.filter(b=>b.id.startsWith("hq.v2.server.glass."));
     expect(glass).toHaveLength(5);
