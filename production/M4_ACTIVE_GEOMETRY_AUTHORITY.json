@@ -1,0 +1,130 @@
+{
+  "schema": "deddrop.m4.source-authority.v1",
+  "updatedAt": "2026-10-20",
+  "ownerDecision": "DEC-024",
+  "stage": "M2_OWNER_ACCEPTED_M4_FORM_AUTHORING_AUTHORIZED",
+  "repository": "Da-Rookie/Art-Creative",
+  "branch": "feat/engine-foundation",
+  "criticalWarning": "M4 Blender must consume live connected V3 geometry. Old room-layout snapshots and the m4_blender_review.py standalone CLI are HISTORICAL ONLY.",
+  "sourcePriority": [
+    {
+      "rank": 1,
+      "path": "src/world/layout.ts",
+      "purpose": "Actual current render/collider world geometry, 5 openings, secret shelf and route",
+      "mode": "ACTIVE"
+    },
+    {
+      "rank": 2,
+      "path": "production/rooms/bookshop/design/bookstore-v3-layout-proposal.json",
+      "purpose": "20 spatially approved Bookstore V3 fixtures; corrected left/right orientation",
+      "mode": "ACTIVE"
+    },
+    {
+      "rank": 3,
+      "path": "production/rooms/passage/design/stair-v3-connected-blockout.json",
+      "purpose": "208 fixed current 3D stair boxes, including owner-tested anti-fall/portal/roof fixes",
+      "mode": "ACTIVE"
+    },
+    {
+      "rank": 4,
+      "path": "production/rooms/deddrop-hq/design/hq-v2-layout-proposal.json",
+      "purpose": "16 HQ zones, 29 original fixture anchors, server on player-right, new arrival",
+      "mode": "ACTIVE"
+    },
+    {
+      "rank": 5,
+      "path": "src/world/World.tsx",
+      "purpose": "Current browser rendering for walls, facades and ARCH-01",
+      "mode": "ACTIVE"
+    },
+    {
+      "rank": 6,
+      "path": "src/game/mechanism.ts",
+      "purpose": "Mechanism state and collider slide +2.15m",
+      "mode": "ACTIVE"
+    },
+    {
+      "rank": 7,
+      "path": "production/rooms/bookshop/design/bookstore-v3-dressing-manifest.json",
+      "purpose": "50 design-only detail families for authored Bookstore production",
+      "mode": "ACTIVE"
+    },
+    {
+      "rank": 8,
+      "path": "production/rooms/deddrop-hq/design/hq-v2-microdetail-manifest.json",
+      "purpose": "188 approved design-detail groups for 16-zone HQ production",
+      "mode": "ACTIVE"
+    }
+  ],
+  "generators": {
+    "activeRuntimeExporter": "scripts/export-connected-blockout.mts",
+    "activeBlenderDriver": "scripts/blender/m2_two_rooms_blockout.py",
+    "sharedBooleanLibrary": "scripts/blender/m4_blender_review.py",
+    "generatedRuntimeExport": "production/generated/m2-pair/connected-world-source-v3.json",
+    "generatedNativeScene": "production/generated/m2-pair/deddrop-M2-V3-CONNECTED-BLOCKOUT.blend",
+    "optionalGLBReview": "production/generated/m2-pair/deddrop-M2-V3-CONNECTED-BLOCKOUT-REVIEW.glb",
+    "controlScript": "scripts/verify-m4-source-authority.mjs",
+    "phase": "Source-parity Blender review first; real high-fidelity modeling thereafter"
+  },
+  "historicalReadOnly": [
+    "production/rooms/bookshop/room-layout.json",
+    "production/rooms/passage/room-layout.json",
+    "production/rooms/deddrop-hq/room-layout.json",
+    "production/M4_HEADLESS_RUNBOOK.md",
+    "production/M4_M6_EXECUTION.md",
+    "docs/WORLD_BLOCKOUT_PROPOSAL.json",
+    "scripts/blender/m4_blender_review.py __main__ historical direct CLI (its build_blender helper is still active as a library)"
+  ],
+  "invariants": {
+    "geometry": {
+      "bookstoreWidthM": 12,
+      "bookstoreDepthM": 18,
+      "hqWidthM": 22,
+      "hqDepthM": 19,
+      "hqFloorY": -5.2,
+      "hqClearHeightM": 4.4,
+      "stairTotalRisers": 30,
+      "stairFlightCount": 2,
+      "stairLaneNominalWidthM": 1.8,
+      "stairBlockoutParts": 208,
+      "secretOpeningWorldX": -4.55,
+      "secretShelfSlideWorldX": 2.15,
+      "hqArrivalWorldX": -2.45,
+      "secretDoorWidthM": 1.6,
+      "secretDoorHeightM": 2.35,
+      "numberOfOpenings": 5
+    },
+    "fixtures": {
+      "bookstore": 20,
+      "hq": 29,
+      "hqZones": 16,
+      "bookstoreDetailDesignGroups": 50,
+      "hqDetailDesignGroups": 188
+    },
+    "asset": {
+      "originalLogoPath": "public/assets/brand/deddrop/deddrop-logo-original.jpeg",
+      "originalLogoSHA256": "b93279dc28105205aa8f6242b55b1f004f20056cae0a2a7f639a6ba11747542f"
+    },
+    "safety": "Preserve all accepted mobile M2 collision/visual patches A/B, archive cabinet, full-height stair partition, facade corner seams and bidirectional route",
+    "orientation": "Street->Bookstore faces +Z; visible LEFT cashier/reading at world +X, visible RIGHT secret at -X. HQ arrival faces -Z; visible RIGHT server at world +X.",
+    "process": "Form Gate is M4 and final Runtime Gate M5; neither passes by M2 owner walkthrough alone. No paid providers, original logo edits, main merge or Vercel changes."
+  },
+  "verifiedByOwner": "2026-10-20 mobile browser walkthrough and specific safety/visual patch retests",
+  "notVerifiedInChat": [
+    "native Blender import",
+    "exact Blender Boolean result",
+    "high detail .blend and GLB outputs",
+    "full automated E2E / measured FPS",
+    "Form Gate",
+    "M5 Runtime Gate"
+  ],
+  "workFirstRun": [
+    "git fetch origin && git switch feat/engine-foundation && git pull --ff-only",
+    "node scripts/verify-m4-source-authority.mjs",
+    "npm ci && npm run typecheck && npm run lint && npm test && npm run build",
+    "node --import tsx scripts/export-connected-blockout.mts",
+    "python scripts/blender/m2_two_rooms_blockout.py --repo-root . --preflight-only",
+    "blender -b -t 4 --python-exit-code 1 --python scripts/blender/m2_two_rooms_blockout.py -- --repo-root . --export-glb --render"
+  ],
+  "directOldBlenderEntryPointForbidden": true
+}
