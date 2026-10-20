@@ -237,8 +237,8 @@ for (const x of [-6.15, 6.15])
 wallWithOpenings(
   "shop.front",
   "bookshop",
-  -6.3,
-  6.3,
+  -6,
+  6,
   0,
   4,
   0,
@@ -248,14 +248,33 @@ wallWithOpenings(
 wallWithOpenings(
   "shop.rear",
   "bookshop",
-  -6.3,
-  6.3,
+  -6,
+  6,
   0,
   4,
   18,
   openings.filter((h) => h.wall === "shop.rear"),
   "plaster",
 );
+/**
+ * Exterior corner stitch: the old front/rear wall generator spanned X±6.3,
+ * physically overlapping the existing side walls X[6,6.3] / [-6.3,-6]
+ * by 30cm and drawing duplicate coplanar storefront surfaces at Z=-0.15.
+ * Endcap faces intentionally sit 5mm IN FRONT of the structural wall surface,
+ * not coincident with it. Side walls retain all collision authority.
+ * These are the only front-end trims and do not form false entrances.
+ */
+for (const x of [-6.15, 6.15]) {
+  box(
+    `shop.front.corner-endcap.${x < 0 ? "left" : "right"}`,
+    "bookshop",
+    [x, 2, -0.173],
+    [0.3, 4, 0.035],
+    "green",
+    "prop",
+    false,
+  );
+}
 for (const h of openings.filter((h) => h.type === "window"))
   box(
     h.id + ".glazing",
