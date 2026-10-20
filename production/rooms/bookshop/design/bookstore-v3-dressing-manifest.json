@@ -10,7 +10,7 @@
   "strictNoRuntimeEdit": true,
   "strictNoPaidGeneration": true,
   "placementPolicy": {
-    "coordinates": "Anchors are existing V3 fixture IDs. No new free-floor coordinates. Exact local transforms must be derived and verified at Form, not guessed.",
+    "coordinates": "Use exact existing V3 fixture IDs for the 20 furniture anchors. Five explicit architectural/system anchors defined below are semantic design references only and are NOT additional floor fixtures, coordinates, or new room-layout IDs. Exact prop-local transforms are a future Form task.",
     "circulation": "Maintain 2.5m nominal main spine and all additional keep-clear regions.",
     "secretShelfSweep": {
       "x": [
@@ -738,5 +738,27 @@
       "approval": "PROPOSED",
       "meshStatus": "NOT_STARTED"
     }
-  ]
+  ],
+  "architecturalSystemAnchors": {
+    "SECRET-SHELF-EXISTING": {
+      "source": "M2-C existing rear-right secret shelf mechanism and OP-SEC-01 aperture",
+      "constraint": "No change to approved shelf slide or its swept volume; no free-floor props."
+    },
+    "LIGHTS-EXISTING": {
+      "source": "bookstore-v3-layout-proposal.json lightingConcept LGT-01 through LGT-05",
+      "constraint": "Dress fixtures only, without adding light sources or changing their positions."
+    },
+    "WINDOWS-EXISTING": {
+      "source": "M2-C existing bookshop facade glazing OP-EXT-02 and OP-EXT-03",
+      "constraint": "Only existing glazing surface finishes."
+    },
+    "WALLS-EXISTING": {
+      "source": "Existing 12×18m bookshop shell and approved wall joinery",
+      "constraint": "Surface finish/decals only; no new walls or openings."
+    },
+    "FLOOR-EXISTING": {
+      "source": "Existing shop finished floor at Y=0",
+      "constraint": "Surface finish only; preserve floor physics and accessible route."
+    }
+  }
 }
