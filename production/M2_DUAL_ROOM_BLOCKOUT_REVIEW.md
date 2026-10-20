@@ -4,13 +4,31 @@
 **Current branch:** `feat/engine-foundation` (no merge or Vercel action)  
 **Stage:** **V3 CODE AUTHORED + STATIC PLAN AUDITED**. Browser execution, real Rapier passage QA, native Blender .blend/.glb generation and owner approval **PENDING**.
 
+## PATCH B — Secret bookstore doorway clipping cleanup (2026-10-20)
+
+**Owner acceptance of Patch A:** The mobile browser shows the previously unprotected lower stair exit is now enclosed; Patch A is not subject to redesign. **New issue:** owner's screenshot 2 shows a broad horizontal flickering/overlapping concrete shelf/beam above the opened bookshelf doorway and shimmer near a vertical corner.
+
+**Geometry diagnosis, based on measured AABBs rather than assumptions:** `stair.v3.shaft.ceiling` previously occupied **Z[17.85,25.81], Y[3.2,3.4]**. The Bookstore rear wall, including the actual opening, occupies **Z[17.85,18.15]**. Thus the shaft roof stuck **30cm into the wall itself**, with coincident front faces. Both side shaft walls also extended **to Z=17.85 across the upper bookstore level**, sharing an overlap with the rear wall. This is the plausible cause of the owner's visual glitch; browser proof still required.
+
+**Actual Patch B source modifications** in `production/rooms/passage/design/stair-v3-connected-blockout.json`, version 3.2 (now **208 blocks / 40 collidable structural boxes**):
+- Move the front of the concrete stair shaft roof **Z=17.85 → Z=18.15**. The far end stays at Z=25.81; the stair turning landing retains its overhead enclosure.
+- Split each stair side shaft wall at Bookstore floor height **Y=0**. The **upper** new sidewall segments (Y=0..3.2) begin at **Z=18.15**, not within the rear wall. The **lower** portions (Y=-5.4..0) keep the original protected span **Z=17.85..25.81**; Patch A wall, HQ lower landing corridor and exit stay intact.
+- Add three thin, visually restrained *interior-facing doorway reveal* trims: left jamb, right jamb and head. All render as mesh via the canonical worldBoxes but have **zero collider**. They are entirely behind the rear wall (Z≥18.175), do not intersect the closed bookshelf (its back face Z=17.83), do not shrink the approved **1.60m × 2.35m opening**, and do not block the shelf movement (+2.15m X).
+- Both browser Three.js and native Blender source exporter read exactly the same `stairV3.blocks`, so no duplicate static doorway shell should be added.
+
+**Verification added:** `tests/approved-m2-paired-blockout.test.ts` checks roof and both split sidewalls meet the bookstore wall BACK face and that doorway trims never shrink physical clearance or collide with the shelf. The Blender authoring preflight enforces the same invariant. `tests/e2e/mobile.spec.ts` will save **`bookstore-secret-open-patch-b.png`** for side-by-side comparison of the originally reported view.
+
+**Current source-level audit:** roof and upper sidewalls begin exactly Z=18.15; lower sidewalls still begin Z=17.85; portal clear volume contains no structural obstacle; Patch A's lower HQ infill stays present and collidable. Evidence: `production/evidence/patch-b-bookstore-secret-portal-static-audit.json`. **No npm unit/physics/E2E, browser render, Blender execution, Vercel check, deployment or main merge happened in this chat.**
+
+**Required owner mobile retest:** open the shelf, stand on the Bookstore side at the same angle as screenshot 2, rotate camera and zoom: no ghost stripe above opening, no shimmering wall side, no floating frame; then cross the original 1.60m portal, traverse stairs, ensure Patch A wall still blocks the side fall, enter HQ and return. Browser and Form/Runtime gates remain PENDING until verified; do not call Patch B closed based on JSON alone.
+
 ## PATCH A — Lower stair → HQ enclosure hotfix (2026-10-20)
 
 **Owner mobile-browser finding:** At the lower U-return landing facing back toward the stairs from HQ, the player could enter an uncovered void beside the staircase and fall. The main descent and return path otherwise worked. This request is **Patch A only**; bookstore secret doorway mesh/clipping from screenshot 2 is **Patch B, not changed**.
 
 **Root-cause hypothesis from geometry:** The concrete shaft divider began at Z=19.80 while the lower landing occupies Z=18.00…19.80, leaving a full-height undercroft gap beside the lower corridor at X≈−3.5, Z=17.85…19.8. The side shaft wall's rightmost X boundary also stopped 0.10m short of the HQ jamb. This is inferred from geometry and browser screenshots; real repro is pending.
 
-**Implemented in the SAME canonical V3 stair manifest** (`production/rooms/passage/design/stair-v3-connected-blockout.json`, now **203 blocks**):
+**Implemented in the SAME canonical V3 stair manifest** (`production/rooms/passage/design/stair-v3-connected-blockout.json`, **203 blocks immediately after Patch A**; Patch B later increases the active total to **208**):
 - New **visible, collidable concrete infill** `stair.v3.hq.transition.divider-infill-wall` bounding **X[-3.65,-3.35], Y[-5.40,0], Z[17.85,19.80]**. It joins the lower landing, existing main stair divider and upper landing guard; leaves no empty corridor from landing into upper-flight undercroft.
 - Existing outer shaft wall `stair.v3.shaft.side.-1.45` expanded **from X[-1.55,-1.35] to X[-1.55,-1.25]**, meeting the right boundary of `OP-HQ-01` instead of leaving a visible hairline gap.
 - New *visual-only* lower wall foot trim and wayfinding detail, without new player collision.
@@ -36,7 +54,7 @@
 
 ## Changes in active 3D implementation
 
-1. `production/rooms/passage/design/stair-v3-connected-blockout.json` **203 blockout objects**, collision-tagged. Includes all three floor landings, 28 intermediate treads (2×14 between two sets of 15 risers), enclosed side walls, turning divider, top guard, structural shaft ceiling and noncollision riser/nosing trim, actual supported rail posts, discreet luminaire housings and wayfinding marks. This is a **walkable 30-riser U-return**, NOT a final detailed modeled staircase.
+1. `production/rooms/passage/design/stair-v3-connected-blockout.json` **208 current blockout objects**, collision-tagged. Includes all three floor landings, 28 intermediate treads (2×14 between two sets of 15 risers), enclosed side walls, turning divider, top guard, structural shaft ceiling and noncollision riser/nosing trim, actual supported rail posts, discreet luminaire housings and wayfinding marks. This is a **walkable 30-riser U-return**, NOT a final detailed modeled staircase.
 2. `src/world/layout.ts` imports the exact new staircase geometry JSON and the reoriented approved Bookstore fixture JSON. **No historical `stair.upper.*`, `shaft.*` or `hq.desk.*` placeholder geometry is emitted**. The 5 main room openings and walls use current centers. Both visual meshes and Rapier CuboidColliders are driven by the same `worldBoxes`.
 3. `src/game/mechanism.ts` detects the new +X swept clearance; `src/game/runtime.ts` takes initial shelf positions from the relocated canonical layout. `src/world/World.tsx` aligns stair wall lights to the new shaft.
 4. `production/rooms/bookshop/design/bookstore-v3-layout-proposal.json`: 20 bookshop anchors mirror their X coordinate without changing category or 50 dressing families. Reading corner now on player-left and secret entry on player-right.
