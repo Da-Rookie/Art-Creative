@@ -1,0 +1,124 @@
+{
+  "schema": "art-creative.spatial-proposal.v1",
+  "status": "PROPOSED_NUMERIC_BLOCKOUT_NOT_FUNCTION_GATE",
+  "userApprovedIntent": [
+    "main DedDrop HQ directly beneath bookstore",
+    "retain spacious high-ceiling HQ",
+    "real bidirectional continuous stair traversal"
+  ],
+  "units": "meters",
+  "coordinateSystem": {
+    "up": "+Y",
+    "inward": "+Z",
+    "origin": "bookstore front threshold"
+  },
+  "areas": {
+    "street": {
+      "x": [
+        -9,
+        9
+      ],
+      "z": [
+        -9,
+        0
+      ],
+      "floorY": 0
+    },
+    "bookshop": {
+      "x": [
+        -6,
+        6
+      ],
+      "z": [
+        0,
+        18
+      ],
+      "floorY": 0,
+      "clearHeightM": 4.0
+    },
+    "vestibule": {
+      "x": [
+        2,
+        5.5
+      ],
+      "z": [
+        18,
+        20
+      ],
+      "floorY": 0
+    },
+    "stair_core": {
+      "x": [
+        1.45,
+        5.55
+      ],
+      "z": [
+        18,
+        25.7
+      ],
+      "topFloorY": 0,
+      "bottomFloorY": -5.2,
+      "nominalClearWidthEachFlightM": 1.6
+    },
+    "deddrop_hq": {
+      "x": [
+        -11,
+        11
+      ],
+      "z": [
+        -1,
+        18
+      ],
+      "floorY": -5.2,
+      "clearHeightM": 4.4,
+      "ceilingUndersideY": -0.8
+    }
+  },
+  "stairConcept": {
+    "type": "U_RETURN_TWO_FLIGHT",
+    "risersPerFlight": 15,
+    "flights": 2,
+    "totalRisers": 30,
+    "riseM": 0.17333333333333334,
+    "intermediateTreadsPerFlight": 14,
+    "proposedTreadRunM": 0.29,
+    "runPerFlightM": 4.06,
+    "topLandingLengthM": 1.8,
+    "farLandingLengthM": 1.8,
+    "totalLongitudinalEnvelopeM": 7.659999999999999,
+    "upperTravelZDirection": "+Z",
+    "lowerTravelZDirection": "-Z",
+    "requiresHeadroomBooleanSafetyValidation": true
+  },
+  "criticalAnchors": {
+    "bookshop_secret_aperture": {
+      "z": 18,
+      "floorY": 0,
+      "nominalClearWidthM": 1.6,
+      "nominalClearHeightM": 2.35
+    },
+    "basement_hq_entry": {
+      "z": 18,
+      "floorY": -5.2,
+      "travelDirection": "-Z",
+      "nominalClearWidthM": 2.4,
+      "nominalClearHeightM": 2.5
+    },
+    "logo_focal_wall": {
+      "z": -1,
+      "faceTowards": "+Z",
+      "assetSha256": "b93279dc28105205aa8f6242b55b1f004f20056cae0a2a7f639a6ba11747542f"
+    }
+  },
+  "engineeringValidationStillRequired": [
+    "actual Blender floor and reflected-ceiling plans",
+    "dimensioned staircase longitudinal/cross sections",
+    "tread/riser count and regulation/accessibility safety check",
+    "head clearance under slabs and through landings",
+    "wall/substrate opening Booleans",
+    "entrance geometry and character/camera sweep",
+    "Rapier collider and actual runtime traversal"
+  ],
+  "sourceOfTruth": "docs/WORLD_DESIGN.md v1.1",
+  "generatedForDocumentationOnly": true
+}
