@@ -4,6 +4,19 @@
 **Current branch:** `feat/engine-foundation` (no merge or Vercel action)  
 **Stage:** **V3 CODE AUTHORED + STATIC PLAN AUDITED**. Browser execution, real Rapier passage QA, native Blender .blend/.glb generation and owner approval **PENDING**.
 
+## PATCH B follow-up — residual vertical interference + milky archive proxy (2026-10-20)
+
+**Owner's second visual report:** The first Patch B reduces the upper beam intrusion but two stippled vertical faces persist at the secret bookcase doorway. Separately, the large pale/translucent rectangular block to the side is **not a new room or a broken secret-wall portal**: it is approved `bookstore.v3.ARCH-01` (rare-book archival cabinet) being rendered with the generic `surface: "glass"` whole-volume proxy. Its original 3.3m × 2.78m × 0.6m envelope is in the approved fixture plan. This is an unfinished *visual placeholder*, not approved cabinet art.
+
+**Follow-up changes:**
+1. Three **upper** structural passage objects (`stair.v3.shaft.ceiling`, `stair.v3.shaft.side.upper.left`, `stair.v3.shaft.side.upper.right`) now start at **Z=18.19** instead of Z=18.15. Bookstore rear wall has back face at Z=18.15: they are deliberately **0.04m separated**, not coplanar. Their far end Z=25.81 remains unchanged. Lower protective shaft walls and Patch A anti-fall wall remain untouched. This targets plausible z-fighting/shadow-striping but is NOT yet a verified mobile-render fix.
+2. In `src/world/World.tsx`, the approved `ARCH-01` category is rendered as a readable **framed rare-book cabinet**, with wooden frame/back/shelves, colored low-poly book spines, center brass mullion and **two thin 11% alpha glass door panes** instead of an empty whole-volume transparent glass block. The independent `CuboidCollider` under the original fixture's unchanged worldBox stays active; no furniture reposition, collision removal, book art license or Form approval. This browser visual dressing is not automatically a production-grade Blender-authored final cabinet.
+3. `tests/approved-m2-paired-blockout.test.ts` and the Blender preflight now require **at least 0.039m** separation at both roof and upper sidewall front faces; prior tests that asserted exact Z=18.15 were updated. The archive enclosure and all 20 approved Bookstore anchors remain unchanged.
+
+**Retest on current branch/build:** Start from same camera angle as user image 1 after the secret shelf is open. Inspect both exposed doorway jambs for shimmer, dark vertical noise and floating crossbars; also orbit/zoom. Walk from Bookstore into passage, ascend and descend, and confirm Patch A remains sealed. Then face `ARCH-01` at rear of the bookstore (user image 2): it should now look like a wooden **cabinet with shelves and books** rather than a blank translucent cuboid. If the stripe persists, gather a fresh close-up with a slightly rotated camera: the next focus would be shadow bias/material/wall mesh interpenetration, not further arbitrary moving of the HQ door.
+
+**Execution honesty:** no local `npm ci`, browser render, GitHub Actions completion, Rapier full E2E or Blender headless session occurred in this chat. Source patch and static audits are not a Runtime Gate PASS. `feat/engine-foundation` only; no Vercel deployment, merge, logo edit or full-detail production.
+
 ## PATCH B — Secret bookstore doorway clipping cleanup (2026-10-20)
 
 **Owner acceptance of Patch A:** The mobile browser shows the previously unprotected lower stair exit is now enclosed; Patch A is not subject to redesign. **New issue:** owner's screenshot 2 shows a broad horizontal flickering/overlapping concrete shelf/beam above the opened bookshelf doorway and shimmer near a vertical corner.
