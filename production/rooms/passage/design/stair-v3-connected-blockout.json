@@ -3209,8 +3209,8 @@
         8.4,
         4.06
       ],
-      "surface": "steel",
-      "role": "railing",
+      "surface": "concrete",
+      "role": "wall",
       "collision": true
     },
     {
@@ -3226,8 +3226,8 @@
         3.2,
         1.61
       ],
-      "surface": "steel",
-      "role": "railing",
+      "surface": "concrete",
+      "role": "wall",
       "collision": true
     },
     {
@@ -3759,6 +3759,7 @@
       "Patch B 4cm separation from bookstore rear wall",
       "Bookstore V3 / HQ V2 fixture coordinates"
     ],
-    "browserAndFormValidation": "PENDING"
+    "browserAndFormValidation": "PENDING",
+    "newFinish": "Full-height structural concrete partitions, not unsupported steel railing panels; maintain identical collision solids."
   }
 }
