@@ -5,6 +5,14 @@
 **Repository:** private https://github.com/Da-Rookie/Art-Creative
 **Only working branch:** feat/engine-foundation. Preserve main; no merge/deployment/Vercel actions without explicit approval.
 
+## HARD START — Source authority gate prevents old Blender layout regressions
+
+Read `production/M4_ACTIVE_GEOMETRY_AUTHORITY.json` before doing any M4 Blender work. The machine-readable file is the CURRENT mapping of active Bookstore V3, 208-part Stair V3, HQ V2 and their original owner-accepted fixes. Run `node scripts/verify-m4-source-authority.mjs` before any native import/render and stop on mismatches. It is a **static-source audit**, not an M4 Form Gate PASS.
+
+The native driver `scripts/blender/m2_two_rooms_blockout.py` regenerates geometry from live runtime source exported by `scripts/export-connected-blockout.mts`. It may reuse `build_blender` from `scripts/blender/m4_blender_review.py` **as a helper function**; that does NOT authorize running the legacy standalone CLI, which is forbidden and still points to old room-layout packets. The old direct native invocation remains disabled.
+
+Do not model from old `production/rooms/{bookshop,passage,deddrop-hq}/room-layout.json`, even when a historical floorplan seems aesthetically preferable. Build high-fidelity HQ and bookstore models on ACTUAL V3 geometry, and preserve all accepted player collision volumes and portals. Source green lights do not certify topology, mobile render, FPS, or owner Form/Runtime approval.
+
 ## Critical first reads
 
 1. AGENTS.md and docs/DECISION_REGISTER.md, particularly decisions DEC-020 through DEC-024 (current owner acceptance supersedes historic pending labels).
@@ -46,6 +54,7 @@ git fetch origin
 git switch feat/engine-foundation
 git pull --ff-only
 git status --short
+node scripts/verify-m4-source-authority.mjs
 blender --version
 node --version
 npm ci
