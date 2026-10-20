@@ -1,16 +1,16 @@
 # DedDrop HQ V2 — 16-Zone Interior Production Specification V1
 
-**Status:** M2 DETAILED DESIGN PROPOSAL — not an approval of Form, Blender assets, paid generation, or runtime. **No 3D meshes have been produced by this document.**
+**Status:** M2 HQ V2 OWNER-APPROVED DESIGN LOCK (2026-10-20), including glazed server partition and 1.30 m clear-width access door. Form, Runtime and final-detail production remain unapproved. **No 3D meshes have been produced by this document.**
 **Date:** 20 October 2026  
 **Primary sources:** `hq-v2-layout-proposal.json`, `hq-v2-microdetail-manifest.json`, `hq-v2-concept-floorplan.svg`, `hq-v2-concept-ceiling.svg`.  
 **Baseline:** 22 × 19 m = 418 m²; HQ Y = -5.20 m; nominal clear height 4.40 m; 16 zones, 29 fixture anchors, 188 distinct microdetail groups. Coordinates are meters, X/Z on HQ level.
 
 ## Intent, design authority and strict locks
 
-- Owner accepts HQ V2 zone arrangement in principle and requests maximum plausible detail at touch-distance, without changing anchor placements. This is not approval of every proposed small prop, internal server room door, texture or mesh.
+- **Product Owner explicitly approved this HQ V2 M2 detailing**, including all 16 zone intentions, 29 anchor placement targets and all 188 microdetail design groups. Verbatim: **“Approve detailing M2 HQ V2, termasuk partisi kaca dan pintu ruang server 1,3 meter.”** Decision: `DEC-020`, 2026-10-20. This locks the detailing design for Blender **blockout authoring and browser testing**, not a production-final rendered or individually licensed mesh set.
 - HQ is physically below the Bookstore; reverse travel must remain genuinely possible along the approved stairs. Preserve OP-HQ-01 opening and all protected bands in source layout.
 - **Original DedDrop logo locked:** unchanged `public/assets/brand/deddrop/deddrop-logo-original.jpeg` 1536×858, SHA256 `b93279dc28105205aa8f6242b55b1f004f20056cae0a2a7f639a6ba11747542f`. Surrounding wall mural only outside exact image boundaries.
-- **Server enclosure internal glass wall and 1.30 m west-side door remain PROPOSED** and require targeted owner approval before opening geometry.
+- **Internal glass server partition and 1.30 m clear-width west-side door are OWNER APPROVED for M2 design and next blockout.** Real hinge/swing placement, sufficient rack/service clearances and player/camera collision are NOT yet validated; revise only on documented blockout finding.
 - Detail must express a reason for existence, reach, support, power, material, wear and maintenance. Not every zone should be full of clutter; some circulation zones deliberately stay empty.
 - This markdown converts existing detail manifest to **Blender-authoring intent after future blockout review**, not a new procurement/license authorization.
 
@@ -263,7 +263,7 @@ Interior visual language: working industrial infrastructure with carefully local
 
 **Materials / illumination / usage traces:** Rack powder-coated dark metal, perforated front mesh, plastic port caps, sleeved CAT/fiber visual dan indicator diffusers. LED low emission dan tidak berkedip agresif. Glass partition memiliki mullion, sill, seal dan refleksi terkendali agar isi server terbaca.
 
-**Close-up and interaction acceptance:** Perhatian: partisi kaca interior beserta pintu 1,30 m di sisi barat adalah PROPOSAL yang belum menerima persetujuan khusus. Jangan memotong bukaan, menjadikan geometry approved, atau menyatakan aman sebelum review. Front aisle nominal 1,79 m dan rear aisle 1,23 m dari layout hanya proxy; cek ayunan pintu, akses rack, airflow dan servis pada Form.
+**Close-up and interaction acceptance:** Partisi kaca interior dan pintu lebar bersih 1,30 m di sisi barat **telah disetujui Product Owner untuk desain M2**. Model bukaan geometrisnya boleh dibuat dalam blockout Blender, namun belum lulus Form/Runtime. Front aisle nominal 1,79 m dan rear aisle 1,23 m dari layout masih proxy; cek ayunan pintu, akses rack, airflow, collision dan servis saat blockout/Form.
 
 **All itemized microdetail groups from source manifest (do not silently omit):**
 
@@ -543,21 +543,21 @@ Interior visual language: working industrial infrastructure with carefully local
 
 ## M2 → Blender blockout → owner review → final-detail gate
 
-1. **M2 closeout:** review this 16-zone specification and 188 groups; confirm acceptance or enumerate changes. Approval of HQ V2 layout alone does not equal complete microdetail approval.
-2. **Targeted unresolved decision:** approve/decline proposed glass server partition and 1.30 m internal door; coordinate safe ingress/egress, swing and rack service clearances.
-3. **Blockout authoring in Blender (only after M2 design lock):** architecture first, then simplified furniture envelopes; preserve 29 anchors, camera sightline and real stairs, including all service clearances. No need for bolt-level modeling here.
+1. **M2 closeout — OWNER APPROVED 2026-10-20:** 16 zones, 29 fixture anchors and 188 mapped microdetail targets are now locked as design direction under `DEC-020`. Additional Form and runtime testing remains mandatory.
+2. **Server door decision — APPROVED FOR BLOCKOUT:** glazed internal partition and 1.30 m clear-width west-side door are approved as design intent; real access, hinged opening, collisions and rack-service envelopes must still pass blockout review.
+3. **Next — blockout authoring in Blender (M2 design lock now obtained):** architecture first, then simplified furniture envelopes; preserve 29 anchors, camera sightline and real stairs, including all service clearances. No need for bolt-level modeling here.
 4. **Browser blockout review:** export to GLB/glTF and test on actual Three.js runtime including mobile controls; validate collision, camera zoom/rotate and reversible Bookstore ↔ HQ route. Owner explicitly approves or requests revision.
 5. **Full-detail production after owner blockout sign-off:** high-quality modular assets, rack equipment, props, surface wear, original mural around original logo, PBR authoring and lighting. Assign performance budget and LOD per zone/target device; do not confuse Blender render with in-browser acceptance.
 6. **Runtime acceptance:** test original logo pixel conservation/source SHA, near-camera prop quality, shader correctness, acceptable frame time on desktop/mobile, draw-call/texture budgets, no intersections, readability of screens and safe circulation. Record owner review separately.
 
 ## Before any asset production — review checklist
 
-- [ ] Owner explicitly reviews the 16 per-zone intentions and 188 mapped groups.
+- [x] Owner approved the 16 per-zone intentions, 29 anchors and 188 design microdetail groups on 2026-10-20 (`DEC-020`).
 - [ ] Any gap between master floorplan and final chosen wall mounting, especially CMD-04, is resolved.
-- [ ] Server room glass door/partition decision taken separately.
-- [ ] Original logo input, aspect, and SHA checked; mural boundaries approved.
+- [x] Owner explicitly approved the internal server glazed partition and 1.30 m clear-width door for blockout.
+- [ ] At Blender/runtime, independently verify original logo bytes/SHA, aspect and lighting; keep the mural entirely outside the image frame as owner requested.
 - [ ] Stair landing, 3.10 m main spine, 1.79/1.23 m proposed rack aisles and camera constraints checked with physical blockout, not assumed validated by 2D drawing.
 - [ ] Bookstore ↔ HQ reversible travel in a real browser approved prior to detail production.
 - [ ] All external models, textures, fonts and decals have tracked commercial-use rights or are original; spending requires separate authorization.
 
-**This document authorizes no new opening, licensed asset purchase, paid generation, or Blender modeling.**
+**Authority limit:** Explicit `DEC-020` approval allows the proposed **internal server door geometry in a Blender blockout**, not public deployment or full-detail production. No paid generation or licensed-asset purchase is authorized. Blockout owner review is required before final-detail modeling.
