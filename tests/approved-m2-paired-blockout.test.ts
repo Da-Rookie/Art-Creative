@@ -112,10 +112,11 @@ describe("Bookstore V3 → connected Stair V3 → HQ V2 blockout",()=>{
     const shopWallRearFace=opening.center[2]+opening.depth/2;
     const roofFront=roof.position[2]-roof.size[2]/2;
     const roofBack=roof.position[2]+roof.size[2]/2;
-    expect(roofFront).toBeCloseTo(shopWallRearFace,5);
+    expect(roofFront-shopWallRearFace).toBeGreaterThanOrEqual(0.039);
     expect(roofBack).toBeCloseTo(25.81,5);
     expect(staircase.patchB?.oldShaftCeiling.position[2]).toBe(21.83);
     expect(staircase.patchB?.revisedShaftCeiling.position[2]).toBe(21.98);
+    expect(staircase.patchB?.followupFromOwner?.shaftsNewFrontZ).toBe(18.19);
     // Open wall dimensions are not modified and remain traversable.
     expect(opening.center[0]).toBe(-4.55);
     expect(opening.width).toBe(1.6);
@@ -154,11 +155,21 @@ describe("Bookstore V3 → connected Stair V3 → HQ V2 blockout",()=>{
       expect(lower.position[1]+lower.size[1]/2).toBeCloseTo(0);
       expect(upper.position[1]-upper.size[1]/2).toBeCloseTo(0);
       expect(lower.position[2]-lower.size[2]/2).toBeCloseTo(17.85);
-      expect(upper.position[2]-upper.size[2]/2).toBeCloseTo(shopWallRearFace);
+      expect(upper.position[2]-upper.size[2]/2-shopWallRearFace).toBeGreaterThanOrEqual(0.039);
       expect(upper.position[2]+upper.size[2]/2).toBeCloseTo(lower.position[2]+lower.size[2]/2);
     }
     // Patch A remains active and fully collidable.
     expect(byId("stair.v3.hq.transition.divider-infill-wall").collision).toBe(true);
+  });
+  it("the archive's semi-transparent placeholder is replaced visually without moving its collision envelope",()=>{
+    const archive=byId("bookstore.v3.ARCH-01");
+    expect(archive.position).toEqual([2,1.39,17.5]);
+    expect(archive.size).toEqual([3.3,2.78,0.6]);
+    expect(archive.collision).toBe(true);
+    // Cabinet frame, shelves and thin glazing are visual dressing only.
+    // The unchanged physics proxy continues to protect the rear shop wall.
+    expect(bookshop.fixtures.find(f=>f.id==="ARCH-01")?.category).toBe("archive");
+    expect(staircase.blocks.some(b=>b.id.startsWith("bookstore.v3.ARCH"))).toBe(false);
   });
   it("still has a real 1.30m glazed server entrance rather than a painted fake door",()=>{
     const glass=worldBoxes.filter(b=>b.id.startsWith("hq.v2.server.glass."));
