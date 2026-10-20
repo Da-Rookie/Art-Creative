@@ -1,7 +1,7 @@
 {
   "schema": "deddrop.passage.stair-v3-connected-blockout",
-  "version": "3.2-patch-b-recess-roof-and-upper-side-walls",
-  "status": "PATCH_A_AND_B_3D_SOURCE_CANDIDATE_BROWSER_RETEST_PENDING",
+  "version": "3.3-patch-b-followup-depth-separated-shaft",
+  "status": "PATCH_A_PRESERVED_PATCH_B_FOLLOWUP_SOURCE_READY_BROWSER_VISUAL_REVIEW_PENDING",
   "date": "2026-10-20",
   "decision": "DEC-023",
   "units": "meters",
@@ -3236,12 +3236,12 @@
       "position": [
         -3.5,
         3.3,
-        21.98
+        22
       ],
       "size": [
         4.3,
         0.2,
-        7.66
+        7.62
       ],
       "surface": "concrete",
       "role": "ceiling",
@@ -3542,12 +3542,12 @@
       "position": [
         -5.55,
         1.6,
-        21.98
+        22
       ],
       "size": [
         0.2,
         3.2,
-        7.66
+        7.62
       ],
       "surface": "concrete",
       "role": "wall",
@@ -3559,12 +3559,12 @@
       "position": [
         -1.4,
         1.6,
-        21.98
+        22
       ],
       "size": [
         0.3,
         3.2,
-        7.66
+        7.62
       ],
       "surface": "concrete",
       "role": "wall",
@@ -3612,7 +3612,7 @@
     "date": "2026-10-20",
     "ownerEvidence": "Second mobile screenshot after secret shelf opened: protruding/glitching 3D component near bookshop-to-stair rear doorway",
     "probableSource": "stair.v3.shaft.ceiling originally spans world Z[17.85,25.81] and Y[3.2,3.4], penetrating the bookshop rear wall's thickness Z[17.85,18.15]",
-    "noOverlapStrategy": "Start shaft roof at Z=18.15 (back face of 0.30m rear bookstore wall); do not let architectural roof enter bookshop viewing volume.",
+    "noOverlapStrategy": "Separate overlapping/coplanar upper shaft roof and sidewalls from bookstore rear wall by 0.04m (rear face Z=18.15; shaft front Z=18.19). Lower full-height Patch A safety walls stay unchanged.",
     "oldShaftCeiling": {
       "position": [
         -3.5,
@@ -3672,7 +3672,7 @@
       "all 29 HQ V2 anchors and server glazing",
       "other structural stairs and HQ access"
     ],
-    "proof": "Static roof and upper-side penetration checks pending; mobile/browser and Rapier retest pending",
+    "proof": "Upper shaft and roof actual 0.04m gap statically documented; screenshot/browser validation still pending.",
     "sideWallJambRepair": {
       "strategy": "Split upper and lower portions at bookstore floor Y=0. Upper side walls now begin at Z=18.15, behind the rear wall; lower portions retain original Z=17.85 to protect the HQ lower entry and Patch A.",
       "segments": [
@@ -3698,6 +3698,41 @@
       "originalShaftWallsLowerBoundZ": 17.85,
       "upperShaftWallsNewBoundZ": 18.15,
       "preservesPatchAHQEdge": true
+    },
+    "followupFromOwner": {
+      "date": "2026-10-20",
+      "finding": "Latest mobile screenshot shows residual shimmering/stippling on both secret-portal flanks despite former upper walls starting exactly on the bookshop rear wall's backside Z=18.15",
+      "fix": "Make a measurable 4cm air gap between bookstore rear wall (rear face Z=18.15) and upper stair shaft roof/walls, to eliminate coincident rear-facing surfaces. Never leave coplanar contact.",
+      "worldSpaceShopRearWallZBack": 18.15,
+      "shaftsNewFrontZ": 18.19,
+      "renderSeparationMeters": 0.0400000000000027,
+      "shiftedPieces": [
+        {
+          "id": "stair.v3.shaft.ceiling",
+          "previousZFront": 18.15,
+          "newZFront": 18.19,
+          "zBack": 25.81,
+          "structuralCollision": true
+        },
+        {
+          "id": "stair.v3.shaft.side.upper.left",
+          "previousZFront": 18.15,
+          "newZFront": 18.19,
+          "zBack": 25.81,
+          "structuralCollision": true
+        },
+        {
+          "id": "stair.v3.shaft.side.upper.right",
+          "previousZFront": 18.15,
+          "newZFront": 18.19,
+          "zBack": 25.81,
+          "structuralCollision": true
+        }
+      ],
+      "patchAExteriorAndHQGuardUnchanged": true,
+      "portalOpeningUnchanged": true,
+      "retainedUpperRoofFarZ": 25.81,
+      "physicalTransitionTolerance": "0.04m seam smaller than avatar capsule; retain 1.60m width and 2.35m height; retest actual camera and KCC"
     }
   }
 }
