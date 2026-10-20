@@ -222,8 +222,12 @@ export function World() {
             ) : (
               <mesh
                 name={b.id}
-                receiveShadow
-                castShadow={b.role !== "floor" && b.surface !== "glass"}
+                receiveShadow={!b.id.startsWith("shop.front.corner-endcap.")}
+                castShadow={
+                  b.role !== "floor" &&
+                  b.surface !== "glass" &&
+                  !b.id.startsWith("shop.front.corner-endcap.")
+                }
               >
                 <boxGeometry args={b.size} />
                 <meshStandardMaterial
