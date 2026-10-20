@@ -4,6 +4,14 @@
 **Current branch:** `feat/engine-foundation` (no merge or Vercel action)  
 **Stage:** **V3 CODE AUTHORED + STATIC PLAN AUDITED**. Browser execution, real Rapier passage QA, native Blender .blend/.glb generation and owner approval **PENDING**.
 
+## Archive opaque blockout follow-up — owner mobile verification needed (2026-10-20)
+
+**Owner confirms Patch B (secret opening graphics) now safe**, but still sees the old **milky/translucent full-volume cuboid** near the rear archive fixture. Earlier `ARCH-01` wooden cabinet implementation contained an invalid TSX JSX conditional closing token (`)\n{b.collision` instead of `)}\n{b.collision`), which could prevent a fresh browser build from using the new authored mesh. The correction has now been pushed; the live browser state cannot be inferred from a repository commit alone.
+
+**Blockout behavior corrected:** In `src/world/layout.ts`, `bookstore.v3.ARCH-01` (3.30×2.78×0.60m, center X=2/Z=17.5) now uses the **opaque `wood` material token**, never a whole-volume `glass` proxy. In `src/world/World.tsx`, the ARCH-01 conditional correctly renders `ArchiveCabinetBlockout`, with wooden carcass, open shelves and books and **NO alpha-blended glass sheet** at the M2 level. The approved visual intention of glazed rare bookshelves remains for later properly authored M4 glass geometry. **Collision envelope and all furniture placements are unchanged.**
+
+**Mandatory QA:** Run `npm run typecheck && npm run build && npm test` (not run in this chat). Test actual browser reload after a successful updated build; the rear archive must now show visible wooden shelves/spines rather than a single translucent beige solid. If the entire block is still translucent, first verify the browser is actually loading the updated source; do not repeatedly move the approved physical fixture or alter camera physics. No deployment or Vercel inspection authorized/performed here.
+
 ## PATCH B follow-up — residual vertical interference + milky archive proxy (2026-10-20)
 
 **Owner's second visual report:** The first Patch B reduces the upper beam intrusion but two stippled vertical faces persist at the secret bookcase doorway. Separately, the large pale/translucent rectangular block to the side is **not a new room or a broken secret-wall portal**: it is approved `bookstore.v3.ARCH-01` (rare-book archival cabinet) being rendered with the generic `surface: "glass"` whole-volume proxy. Its original 3.3m × 2.78m × 0.6m envelope is in the approved fixture plan. This is an unfinished *visual placeholder*, not approved cabinet art.
