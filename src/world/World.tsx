@@ -108,6 +108,88 @@ function BookInstances() {
   );
   return <primitive object={mesh} />;
 }
+/**
+ * ARCH-01 is the approved rare-book archive fixture, NOT an empty room.
+ * The previous solid transparent 3.3×2.78×0.6m proxy looked like a floating
+ * white block on mobile. Dress its SAME collision envelope as a readable
+ * low-poly cabinet, with thin front panes rather than a filled glass cuboid.
+ * High-detail book variants and final materials remain M4 work.
+ */
+function ArchiveCabinetBlockout({ size }: { size: V3 }) {
+  const [w, h, d] = size;
+  const rail = 0.085;
+  const glassWidth = (w - 3 * rail) / 2;
+  const casing = "#553b2a";
+  const interior = "#342d25";
+  return (
+    <group
+      name="bookstore.v3.ARCH-01.framed-cabinet"
+      userData={{ approvedFixtureId: "ARCH-01", blockoutNotFinalArt: true }}
+    >
+      <mesh position={[0, 0, d / 2 - 0.025]} castShadow>
+        <boxGeometry args={[w - rail, h - rail, 0.05]} />
+        <meshStandardMaterial color={interior} roughness={0.91} />
+      </mesh>
+      {[-1, 1].map((side) => (
+        <mesh key={side} position={[side * (w / 2 - rail / 2), 0, 0]} castShadow>
+          <boxGeometry args={[rail, h, d]} />
+          <meshStandardMaterial color={casing} roughness={0.76} />
+        </mesh>
+      ))}
+      {[-1, 1].map((end) => (
+        <mesh key={end} position={[0, end * (h / 2 - rail / 2), 0]} castShadow>
+          <boxGeometry args={[w, rail, d]} />
+          <meshStandardMaterial color={casing} roughness={0.76} />
+        </mesh>
+      ))}
+      <mesh position={[0, 0, -d / 2 - 0.01]} castShadow>
+        <boxGeometry args={[rail, h - rail, rail]} />
+        <meshStandardMaterial color="#8a704c" metalness={0.55} roughness={0.4} />
+      </mesh>
+      {[-1, 0, 1].map((row) => (
+        <group key={row} position={[0, row * 0.62 - 0.13, 0]}>
+          <mesh position={[0, -0.12, 0]} castShadow>
+            <boxGeometry args={[w - rail * 2, 0.06, d - rail]} />
+            <meshStandardMaterial color={casing} roughness={0.77} />
+          </mesh>
+          {Array.from({ length: 14 }, (_, i) => (
+            <mesh
+              key={i}
+              position={[
+                -w / 2 + 0.24 + i * ((w - 0.48) / 13),
+                0.13 + (i % 3) * 0.025,
+                -0.045,
+              ]}
+            >
+              <boxGeometry args={[0.12 + (i % 2) * 0.035, 0.36 + (i % 3) * 0.05, 0.19]} />
+              <meshStandardMaterial
+                color={["#81704d", "#465e4c", "#67453b", "#57514a"][i % 4]}
+                roughness={0.91}
+              />
+            </mesh>
+          ))}
+        </group>
+      ))}
+      {[-1, 1].map((side) => (
+        <mesh
+          key={side}
+          name="archive.cabinet.thin-front-pane"
+          position={[side * (glassWidth / 2 + rail / 2), 0, -d / 2 - 0.015]}
+        >
+          <boxGeometry args={[glassWidth, h - rail * 2, 0.012]} />
+          <meshStandardMaterial
+            color="#a3b9a9"
+            transparent
+            opacity={0.11}
+            depthWrite={false}
+            roughness={0.12}
+            metalness={0.02}
+          />
+        </mesh>
+      ))}
+    </group>
+  );
+}
 function IdentityWall() {
   const texture = useTexture(logo.url);
   texture.colorSpace = SRGBColorSpace;
@@ -150,20 +232,24 @@ export function World() {
       <RigidBody type="fixed" colliders={false}>
         {worldBoxes.map((b) => (
           <group key={b.id} position={b.position}>
-            <mesh
-              name={b.id}
-              receiveShadow
-              castShadow={b.role !== "floor" && b.surface !== "glass"}
-            >
-              <boxGeometry args={b.size} />
-              <meshStandardMaterial
-                color={palette[b.surface]}
-                roughness={b.surface === "steel" ? 0.5 : 0.88}
-                metalness={b.surface === "steel" ? 0.45 : 0}
-                transparent={b.surface === "glass"}
-                opacity={b.surface === "glass" ? 0.24 : 1}
-              />
-            </mesh>
+            {b.id === "bookstore.v3.ARCH-01" ? (
+              <ArchiveCabinetBlockout size={b.size} />
+            ) : (
+              <mesh
+                name={b.id}
+                receiveShadow
+                castShadow={b.role !== "floor" && b.surface !== "glass"}
+              >
+                <boxGeometry args={b.size} />
+                <meshStandardMaterial
+                  color={palette[b.surface]}
+                  roughness={b.surface === "steel" ? 0.5 : 0.88}
+                  metalness={b.surface === "steel" ? 0.45 : 0}
+                  transparent={b.surface === "glass"}
+                  opacity={b.surface === "glass" ? 0.24 : 1}
+                />
+              </mesh>
+            )
             {b.collision && (
               <CuboidCollider
                 args={[b.size[0] / 2, b.size[1] / 2, b.size[2] / 2]}
