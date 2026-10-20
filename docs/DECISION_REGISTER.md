@@ -3,7 +3,7 @@
 | Metadata | Value |
 |---|---|
 | File | `docs/DECISION_REGISTER.md` |
-| Status | **Living ledger — owner-approved M2 A–D and HQ V2 detailing on 2026-10-20; Form/Runtime still pending** |
+| Status | **Living ledger — owner-approved M2 A–D, HQ V2 and Bookstore V3 detailing on 2026-10-20; Form/Runtime still pending** |
 | Date | 20 October 2026 |
 | Scope | Records locked product intent, revised proposals, outstanding production approvals |
 
@@ -32,6 +32,8 @@
 | DEC-019 | Bookstore V3 overall furniture placement, zone arrangement and entrance-visible open reading corner | **OWNER ACCEPTED — SPATIAL COMPOSITION IN PRINCIPLE (2026-10-20)** | Owner says the bookstore placement already feels like a real shop; preserve 20 fixture locations during microdetail design. This is **not** approval of 50 new dressing families, individual asset art, mesh, or Form/Runtime gate. See `production/rooms/bookshop/design/BOOKSTORE_V3_INTERIOR_DRESSING_BIBLE_V1.md`. |
 | DEC-020 | **DedDrop HQ V2 detailing approved**, including the **internal glazed server enclosure and a 1.30 m clear-width server access door** on the west partition | **OWNER APPROVED — M2 HQ DESIGN LOCK (2026-10-20)** | Verbatim: “Approve detailing M2 HQ V2, termasuk partisi kaca dan pintu ruang server 1,3 meter.” Design authority covers all 16 functional zones, the planned 29 major anchors and 188 microdetail groups; maintain the V2 room arrangement. See `production/rooms/deddrop-hq/design/HQ_V2_ZONE_INTERIOR_PRODUCTION_SPEC_V1.md`. Approves progression to **Blender blockout and browser testing**, NOT Form evidence, actual door swing/accessibility/clearance, purchased assets, full-detail modeling, automatic merge, or deployment. |
 
+| DEC-021 | **Bookstore V3 M2 detailing approved**, preserving 20 original furniture anchors, the open entrance-visible reading corner, and all 50 design-only dressing groups | **OWNER APPROVED — M2 BOOKSTORE V3 DESIGN LOCK (2026-10-20)** | Verbatim: “Approve M2 Detailing Bookstore V3.” Scope: `production/rooms/bookshop/design/BOOKSTORE_V3_INTERIOR_DRESSING_BIBLE_V1.md`, `bookstore-v3-dressing-manifest.json`, V3 spatial layout. Authorizes progressing to **Blender spatial/furniture blockout for browser owner review**, NOT full-detail modeling, final book-cover artwork, licensing/spend, gameplay alterations, Form or Runtime approval. Preserve 12×18 m shell, 2.5 m main spine, secret-shelf full -2.15 m slide/sweep and physical reversible stairs. |
+
 ## Explicit Product Owner M2 approval — 20 October 2026
 
 User's verbatim approval: **“Setujui M2 A-D.”** This ratifies the four choices presented in `production/M2_FUNCTION_GATE_REVIEW.md`, not any other pending project decision.
@@ -52,6 +54,14 @@ The Product Owner explicitly confirmed: **“Approve detailing M2 HQ V2, termasu
 **Design-authority effect:** HQ V2 zoning/positions, 16 per-zone production intentions, all 29 fixture anchors and 188 listed microdetail design targets are **M2-owner-approved**. The server room may be **planned** with a physical glass partition and **1.30 m clear-width internal door** in the blockout. The exact west-side placement proposed in layout JSON is the current authoring target, but swing/hinge geometry, rack maintenance access and player/camera collision still require real verification; correct those if the blockout reveals a conflict, with owner review for meaningful layout changes.
 
 **Still NOT passed:** Blender Form validation, proof of aperture correctness, browser Runtime Gate, budget/third-party assets, texture license, final-detail production, or public deployment. Continue with Blender blockout and player-test review before final detailing; preserve original logo SHA and the reversible staircase.
+
+## Explicit Bookstore V3 detailing approval — 20 October 2026
+
+The Product Owner explicitly confirmed: **“Approve M2 Detailing Bookstore V3.”**
+
+**Design-authority effect:** Bookstore V3 keeps its **12 × 18 m** shell, previously accepted furniture distribution and **20 anchored fixtures**, six genre-differentiated perimeter book bays, entrance-visible open reading corner, dedicated rear-left cashier, rear archives and concealed bookcase. All **50 dressing design groups** in the companion manifest are approved **as M2 design intent** (inventory/merchandising, operations, materials, patina, variation and small-object storytelling). Draft book library targets (24–36 reusable forms; 80–120 original/licensed jacket/title treatments) are design targets, **not existing models or approval to purchase intellectual property**.
+
+**Authorized next:** physically accurate **Blender blockout**, simplified furniture envelopes, then **browser tests and explicit owner blockout approval** before high-fidelity meshes. Never infer that this sign-off approves fabricated commercial covers, room Form, live browser performance, full-detail production, main merge or deployment. Preserve entrance reading sightline, 2.50 m circulation, secret shelf collider/sweep, original brand asset and under-bookstore reversible route.
 
 ## Required next approvals before expensive production
 
