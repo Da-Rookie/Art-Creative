@@ -3,6 +3,8 @@
 **Do not run this runbook's direct native Blender authoring command for the accepted V3 world.** It uses OLD `production/rooms/{bookshop,passage,deddrop-hq}/room-layout.json` packet geometry and `scripts/blender/m4_blender_review.py`, whose direct native CLI was explicitly disabled after the Bookstore V3 / Stair V3 / HQ V2 connectivity fixes. Using it would reintroduce the deprecated stair and mirrored rooms.
 
 **Current authoritative Work production guide:** `production/M4_WORK_BLENDER_PRODUCTION_HANDOFF.md`.
+**Current machine-readable source authority:** `production/M4_ACTIVE_GEOMETRY_AUTHORITY.json`.
+**Required Work guard:** `node scripts/verify-m4-source-authority.mjs`. Never execute the historical native Blender command below.
 **Current code pipeline:** `node --import tsx scripts/export-connected-blockout.mts`, then `python scripts/blender/m2_two_rooms_blockout.py --repo-root . --preflight-only` and `blender -b -t 4 --python-exit-code 1 --python scripts/blender/m2_two_rooms_blockout.py -- --repo-root . --export-glb --render`. Validate that Blender executable really exists in the Work session. Owner accepted the latest M2 mobile walkthrough, but M4 Blender Form and final Runtime remain PENDING.
 
 This older document is preserved below only as historical research/evidence. Its earlier pending-M2 commentary has been superseded by DEC-024.
