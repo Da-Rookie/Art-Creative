@@ -1,0 +1,195 @@
+{
+  "schema": "deddrop.m2-independent-function-preflight.v1",
+  "status": "TECHNICAL_STATIC_CHECKS_PASS_OWNER_APPROVAL_PENDING",
+  "gate": "FUNCTION_PENDING",
+  "source": {
+    "geometrySource": "src/world/layout.ts",
+    "geometrySha256": "3f08a065e1c3f0e55b3f0bf7b33855d3ce81bd2563acd9c3c7414a6753cbcbad",
+    "gameController": "src/game/config.ts",
+    "controllerSha256": "fe570714962a5b42d13ad0466bd866ab101302a36bbe3e0536160d31e572c9c9",
+    "immutableLogoSha256": "b93279dc28105205aa8f6242b55b1f004f20056cae0a2a7f639a6ba11747542f"
+  },
+  "auditScope": "Immutable geometry/collider source, room-manifest parity, aperture cuts, stair and sampled capsule + camera target clearances",
+  "world": {
+    "runtimeBoxes": 104,
+    "roomPacketBoxes": 104,
+    "rooms": [
+      {
+        "roomId": "bookshop",
+        "surfaces": 37,
+        "instances": 9,
+        "openingReferences": 4,
+        "functionGate": "PENDING"
+      },
+      {
+        "roomId": "passage",
+        "surfaces": 37,
+        "instances": 1,
+        "openingReferences": 2,
+        "functionGate": "PENDING"
+      },
+      {
+        "roomId": "deddrop-hq",
+        "surfaces": 10,
+        "instances": 11,
+        "openingReferences": 1,
+        "functionGate": "PENDING"
+      }
+    ],
+    "shopFloorSquareMeters": 216,
+    "hqFloorSquareMeters": 418,
+    "areaOverlapSquareMeters": 216,
+    "hqClearHeightMeters": 4.4,
+    "proposedDescentMeters": 5.2
+  },
+  "openings": {
+    "unique": 5,
+    "details": [
+      {
+        "id": "OP-EXT-01",
+        "kind": "door",
+        "widthMeters": 2.4,
+        "heightMeters": 2.6,
+        "wallCellsTested": 22,
+        "emptyInParentWall": true,
+        "thresholdCorrect": true,
+        "playerClearWidthMeters": 1.8
+      },
+      {
+        "id": "OP-EXT-02",
+        "kind": "window",
+        "widthMeters": 2.8,
+        "heightMeters": 2,
+        "wallCellsTested": 22,
+        "emptyInParentWall": true,
+        "thresholdCorrect": true,
+        "playerClearWidthMeters": null
+      },
+      {
+        "id": "OP-EXT-03",
+        "kind": "window",
+        "widthMeters": 2.8,
+        "heightMeters": 2,
+        "wallCellsTested": 22,
+        "emptyInParentWall": true,
+        "thresholdCorrect": true,
+        "playerClearWidthMeters": null
+      },
+      {
+        "id": "OP-SEC-01",
+        "kind": "door",
+        "widthMeters": 1.6,
+        "heightMeters": 2.35,
+        "wallCellsTested": 5,
+        "emptyInParentWall": true,
+        "thresholdCorrect": true,
+        "playerClearWidthMeters": 1
+      },
+      {
+        "id": "OP-HQ-01",
+        "kind": "door",
+        "widthMeters": 2.4,
+        "heightMeters": 2.5,
+        "wallCellsTested": 5,
+        "emptyInParentWall": true,
+        "thresholdCorrect": true,
+        "playerClearWidthMeters": 1.8
+      }
+    ]
+  },
+  "stair": {
+    "risersPerFlight": 15,
+    "totalRisers": 30,
+    "intermediateTreads": 28,
+    "riseMeters": 0.173333,
+    "treadMeters": 0.29,
+    "laneWidthMeters": 1.8,
+    "clearWalkingWidthMeters": 1.2
+  },
+  "route": {
+    "sampleSpacingMaxMeters": 0.08,
+    "samples": 754,
+    "segments": [
+      {
+        "index": 0,
+        "capsuleClearanceMarginMeters": 0.9
+      },
+      {
+        "index": 1,
+        "capsuleClearanceMarginMeters": 1.3
+      },
+      {
+        "index": 2,
+        "capsuleClearanceMarginMeters": 1.15
+      },
+      {
+        "index": 3,
+        "capsuleClearanceMarginMeters": 0.5
+      },
+      {
+        "index": 4,
+        "capsuleClearanceMarginMeters": 0.6
+      },
+      {
+        "index": 5,
+        "capsuleClearanceMarginMeters": 0.49
+      },
+      {
+        "index": 6,
+        "capsuleClearanceMarginMeters": 0.6
+      },
+      {
+        "index": 7,
+        "capsuleClearanceMarginMeters": 0.6
+      },
+      {
+        "index": 8,
+        "capsuleClearanceMarginMeters": 2.216446
+      },
+      {
+        "index": 9,
+        "capsuleClearanceMarginMeters": 0.9
+      }
+    ],
+    "playerRadiusMeters": 0.3,
+    "playerHeightMeters": 1.8,
+    "nearestSolid": {
+      "segment": 5,
+      "object": "shaft.divider",
+      "at": [
+        3.616667,
+        -2.6,
+        24.65
+      ]
+    },
+    "minimumMeasuredHorizontalMarginMeters": 0.49,
+    "nearestOverhead": {
+      "segment": 3,
+      "object": "shaft.ceiling",
+      "at": [
+        4.55,
+        0,
+        17.609091
+      ]
+    },
+    "minimumMeasuredHeadroomMeters": 3.2,
+    "cameraTargetAnchorHeightMeters": 1.45,
+    "cameraCollisionSweepInBrowser": "PREVIOUS_M3_EVIDENCE_ONLY"
+  },
+  "approval": {
+    "roomPlans": "PENDING_PRODUCT_OWNER",
+    "openingSchedule": "PENDING_PRODUCT_OWNER",
+    "referenceSheets": "PENDING_PRODUCT_OWNER",
+    "mechanismVariant": "PROPOSED",
+    "exactBlenderBooleans": "NOT_COVERED_IN_M2_STATIC_AUDIT",
+    "formGate": "PENDING",
+    "runtimeGate": "PENDING",
+    "commercialAssets": "UNVERIFIED"
+  },
+  "limitations": [
+    "Static route sampling is a conservative body envelope, not continuous Rapier/animation swept-volume proof.",
+    "Camera anchor clearance is not the full third-person boom sweep; real browser camera tests remain authoritative.",
+    "Architectural codes, structural engineering, egress, accessibility and building safety have not been certified.",
+    "Function approval cannot be inferred from passing checks or previous playable test evidence."
+  ]
+}
