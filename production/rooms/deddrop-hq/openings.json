@@ -23,8 +23,11 @@
       "destination": "lower landing ↔ HQ",
       "mask": "masks/OP-HQ-01.png",
       "cutter": "masks/OP-HQ-01.json",
-      "approved": false,
-      "dimensionsStatus": "PROPOSED_VALIDATION_ONLY"
+      "approved": true,
+      "dimensionsStatus": "M2_FUNCTION_OWNER_APPROVED_A_C_BLOCKOUT_NOT_FORM",
+      "approvedBy": "Product Owner — Setujui M2 A-D (2026-10-20)",
+      "approvedAt": "2026-10-20",
+      "approvalScope": "Dimensions, mask and passage semantics only; final Blender Boolean and geometry audit pending Form approval."
     }
   ],
   "unscheduledVolumeNote": "Stair shaft is a full-height enclosure without an internal horizontal closure; OP-STAIR-01 is represented by actual tread/landing geometry, not an invented wall door."
