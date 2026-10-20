@@ -2,7 +2,7 @@ import { create } from "zustand";
 import { clearInput, prefersTouchControls } from "./input-state";
 import { newMechanism, type ShelfState } from "./mechanism";
 import { newMotion } from "./movement";
-import { spawn, type Zone } from "../world/layout";
+import { spawn, shelf, type Zone } from "../world/layout";
 import type { Quality } from "./config";
 export type Mode = "loading" | "ready" | "playing" | "paused" | "error";
 interface Session {
@@ -47,8 +47,8 @@ export const runtime = {
   recoveries: 0,
   ready: false,
   canvasMounts: 0,
-  shelfColliderX: 4.55,
-  shelfVisualX: 4.55,
+  shelfColliderX: shelf.closed[0],
+  shelfVisualX: shelf.closed[0],
   stats: {
     fps: 0,
     p50: 0,
