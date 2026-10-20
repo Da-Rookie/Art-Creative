@@ -1,6 +1,19 @@
 # ART CREATIVE — IMPLEMENTATION HANDOFF
 ## DedDrop Production Engineering · V1.0
 
+## CURRENT M4 WORK ENTRYPOINT — DEC-024 (2026-10-20)
+
+**STOP: Older foundation and new-branch instructions below are HISTORICAL V1 handoff, not the current executable source of truth.** The Product Owner has accepted the current connected Bookstore V3 → Stair V3 → HQ V2 M2 blockout after mobile forward/reverse walkthrough and safety/visual fixes. This authorizes M4 Blender asset authoring, not Form PASS or final Runtime certification.
+
+Current authority, in order: `production/M4_ACTIVE_GEOMETRY_AUTHORITY.json` → `production/M4_WORK_BLENDER_PRODUCTION_HANDOFF.md` → `docs/DECISION_REGISTER.md` DEC-020..024 → LIVE `src/world/layout.ts` → active Bookstore V3 / Stair V3 / HQ V2 manifests. Keep current feature branch `feat/engine-foundation`; do not start from old `main` or rebuild the greybox.
+
+Mandatory current source gate: `node scripts/verify-m4-source-authority.mjs`. For Blender, export the LIVE browser geometry with `node --import tsx scripts/export-connected-blockout.mts`, preflight the active `scripts/blender/m2_two_rooms_blockout.py` driver and call it through Blender headless as specified in the M4 Work handoff.
+
+Old `production/rooms/*/room-layout.json`, `production/M4_HEADLESS_RUNBOOK.md`, and standalone `scripts/blender/m4_blender_review.py` CLI describe retired geometry and **MUST NOT** generate new `.blend` rooms. The last script still supplies a helper library for the CURRENT V3 wrapper only. Original logo and accepted collision-tested route are locked. No provider spending, main merge or deployment without explicit approval.
+
+---
+
+
 | Field | Value |
 |---|---|
 | File | `docs/IMPLEMENTATION_HANDOFF.md` |
