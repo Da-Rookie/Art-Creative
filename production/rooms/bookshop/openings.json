@@ -19,12 +19,15 @@
       "heightMeters": 2.6,
       "depthMeters": 0.3,
       "sillMeters": 0,
-      "thresholdWorldY": 0.0,
+      "thresholdWorldY": 0,
       "destination": "street ↔ bookshop",
       "mask": "masks/OP-EXT-01.png",
       "cutter": "masks/OP-EXT-01.json",
-      "approved": false,
-      "dimensionsStatus": "PROPOSED_VALIDATION_ONLY"
+      "approved": true,
+      "dimensionsStatus": "M2_FUNCTION_OWNER_APPROVED_A_C_BLOCKOUT_NOT_FORM",
+      "approvedBy": "Product Owner — Setujui M2 A-D (2026-10-20)",
+      "approvedAt": "2026-10-20",
+      "approvalScope": "Dimensions, mask and passage semantics only; final Blender Boolean and geometry audit pending Form approval."
     },
     {
       "id": "OP-EXT-02",
@@ -43,8 +46,11 @@
       "destination": "street display; glazing blocks travel",
       "mask": "masks/OP-EXT-02.png",
       "cutter": "masks/OP-EXT-02.json",
-      "approved": false,
-      "dimensionsStatus": "PROPOSED_VALIDATION_ONLY"
+      "approved": true,
+      "dimensionsStatus": "M2_FUNCTION_OWNER_APPROVED_A_C_BLOCKOUT_NOT_FORM",
+      "approvedBy": "Product Owner — Setujui M2 A-D (2026-10-20)",
+      "approvedAt": "2026-10-20",
+      "approvalScope": "Dimensions, mask and passage semantics only; final Blender Boolean and geometry audit pending Form approval."
     },
     {
       "id": "OP-EXT-03",
@@ -63,8 +69,11 @@
       "destination": "street display; glazing blocks travel",
       "mask": "masks/OP-EXT-03.png",
       "cutter": "masks/OP-EXT-03.json",
-      "approved": false,
-      "dimensionsStatus": "PROPOSED_VALIDATION_ONLY"
+      "approved": true,
+      "dimensionsStatus": "M2_FUNCTION_OWNER_APPROVED_A_C_BLOCKOUT_NOT_FORM",
+      "approvedBy": "Product Owner — Setujui M2 A-D (2026-10-20)",
+      "approvedAt": "2026-10-20",
+      "approvalScope": "Dimensions, mask and passage semantics only; final Blender Boolean and geometry audit pending Form approval."
     },
     {
       "id": "OP-SEC-01",
@@ -79,12 +88,15 @@
       "heightMeters": 2.35,
       "depthMeters": 0.3,
       "sillMeters": 0,
-      "thresholdWorldY": 0.0,
+      "thresholdWorldY": 0,
       "destination": "bookshop ↔ upper landing",
       "mask": "masks/OP-SEC-01.png",
       "cutter": "masks/OP-SEC-01.json",
-      "approved": false,
-      "dimensionsStatus": "PROPOSED_VALIDATION_ONLY"
+      "approved": true,
+      "dimensionsStatus": "M2_FUNCTION_OWNER_APPROVED_A_C_BLOCKOUT_NOT_FORM",
+      "approvedBy": "Product Owner — Setujui M2 A-D (2026-10-20)",
+      "approvedAt": "2026-10-20",
+      "approvalScope": "Dimensions, mask and passage semantics only; final Blender Boolean and geometry audit pending Form approval."
     }
   ],
   "unscheduledVolumeNote": "Stair shaft is a full-height enclosure without an internal horizontal closure; OP-STAIR-01 is represented by actual tread/landing geometry, not an invented wall door."
