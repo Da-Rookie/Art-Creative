@@ -5,6 +5,14 @@
 **Status:** Reversible implementation in progress. **M4/Form/M5/Runtime/M6 are NOT complete.**  
 **Authority:** `AGENTS.md`, `docs/DECISION_REGISTER.md`, `docs/IMPLEMENTATION_HANDOFF.md` and reviewed room evidence. This file is an engineering checkpoint, **not a new PRD**.
 
+## CURRENT M2 V3 connected blockout revision — supersedes older checkpoint details
+
+**Latest Product Owner directive: DEC-023.** The *old physical stair* and retired HQ spatial prototype must not be used. Runtime source now uses a single canonical 200-object **`stair-v3-connected-blockout.json`** with 37 collision-bearing structure/tread objects, replaced rather than overlaid. Bookstore V3 20 fixture anchors have mirrored X to correct entrance-view LEFT cashier/reading and RIGHT hidden door (world X=-4.55); shelf slides **+2.15m** with updated state/collider threshold. New U-return stair lands at HQ V2 **X=-2.45**, then uses an open rear crossover to the existing central HQ spine. Server X>0 remains player-RIGHT in HQ; all 16 zones, 29 HQ fixture placements, 188 microdetails and the original image remain intact.
+
+**Active browser/Blender geometry parity:** `src/world/layout.ts` renders and collides the current geometry, and `scripts/export-connected-blockout.mts` exports it for `scripts/blender/m2_two_rooms_blockout.py` (which no longer reads historical M2 room packets). Direct standalone old M4 composer native render has been deliberately retired. The full updated runbook is `production/M2_DUAL_ROOM_BLOCKOUT_REVIEW.md`. Unit, Rapier and desktop/mobile E2E test source adapted; workflow inputs updated.
+
+**Verification boundary:** Source patches/branch commits and static coordinate+protected-clearance inspection only. Native `.blend`/`.glb`, Playwright browser results, CI pass, GPU performance, rail/body/headroom and owner V3 blockout signoff **not yet evidenced in this session**. Form/Runtime and final production remain **PENDING**. Do not deploy Vercel, purchase models, or merge `main`.
+
 ## Latest M2 paired-room blockout implementation — 2026-10-20
 
 **This newer entry supersedes old PROPOSED labels for approved M2 layout and dressing:** `DEC-020` approves all HQ V2 16 zones / 29 anchors / 188 detailing design groups including glazed server partition and 1.30m west door; `DEC-021` approves Bookstore V3 arrangement / 20 anchors / 50 dressing design groups. M2 A–D is already owner-approved.
