@@ -18,7 +18,7 @@ if(stairs.length<100||worldBoxes.filter(b=>b.id.startsWith("stair.v3.upper.tread
 const schedule=openings.map(o=>({id:o.id,wall:o.wall,centerMeters:o.center,widthMeters:o.width,heightMeters:o.height,depthMeters:o.depth,approved:true}));
 const result={
  schema:"deddrop.m2.connected-world-source.v3",
- status:"BLOCKOUT_REVIEW_CANDIDATE_NOT_FORM_OR_RUNTIME_VERIFIED",
+ status:"M2_OWNER_ACCEPTED_MOBILE_WALKTHROUGH_FORM_AND_FINAL_RUNTIME_UNVERIFIED",
  date:"2026-10-20",
  sourcePath:sourceFile,
  sourceGeometrySha256,
@@ -31,7 +31,7 @@ const result={
    ...worldBoxes,
    {id:"bookstore.review-only.hidden-shelf-closed",zone:"bookshop",position:shelf.closed,size:shelf.size,surface:"wood",role:"prop",collision:false},
  ],
- gates:{design:"OWNER_DIRECTED_CONNECTED_LAYOUT_REVISION",form:"PENDING",runtime:"PENDING"},
+ gates:{design:"M2_OWNER_ACCEPTED_DEC_024",form:"PENDING",runtime:"PENDING"},
  note:"All collidable browser boxes and one additional visual-only closed shelf pose for Blender. Do not add duplicate shelf to browser or treat GLB as a validated collider source."
 };
 const out="production/generated/m2-pair/connected-world-source-v3.json";
