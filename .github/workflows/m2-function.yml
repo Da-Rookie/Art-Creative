@@ -1,17 +1,5 @@
 name: M2 Function Preflight
 on:
-  push:
-    branches:
-      - feat/engine-foundation
-    paths:
-      - scripts/m2-function-audit.mjs
-      - scripts/blender/m4_blender_review.py
-      - tests/python/**
-      - production/evidence/world-geometry.json
-      - production/rooms/**
-      - src/world/layout.ts
-      - src/game/config.ts
-      - .github/workflows/m2-function.yml
   workflow_dispatch:
 permissions:
   contents: read
