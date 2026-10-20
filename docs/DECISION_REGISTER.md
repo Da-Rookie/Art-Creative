@@ -3,7 +3,7 @@
 | Metadata | Value |
 |---|---|
 | File | `docs/DECISION_REGISTER.md` |
-| Status | **Draft coordination ledger, not automatic approval** |
+| Status | **Living ledger — owner-approved M2 A–D on 2026-10-20; Form/Runtime still pending** |
 | Date | 20 October 2026 |
 | Scope | Records locked product intent, revised proposals, outstanding production approvals |
 
@@ -16,11 +16,11 @@
 | DEC-003 | Preserve original full user-provided DedDrop logo byte-for-byte | **USER LOCKED** | SHA-256 `b93279dc28105205aa8f6242b55b1f004f20056cae0a2a7f639a6ba11747542f` |
 | DEC-004 | Use masked, dark-hoodie third-person DedDrop Operative | **USER APPROVED** | Exact mask shape/rig/model remains for visual review |
 | DEC-005 | Continuous bookstore/secret stair/HQ route with return path | **USER LOCKED** | No scene teleport replacing physical route |
-| DEC-006 | Room blockout: shop X[-6,6]/Z[0,18]; HQ X[-11,11]/Z[-1,18] | **PROPOSED NUMBERS** | Geometry corrected for overlap; Function Gate still pending |
-| DEC-007 | HQ level `Y=-5.20m`; clear height `4.40m`; underside `-0.80m` | **PROPOSED NUMBERS** | Arithmetically non-overlapping; slab/structure not validated |
-| DEC-008 | 30 risers / 2×15, U-return, lower entry near Z≈18 | **PROPOSED ENGINEERING** | Longitudinal section and stair safety validation pending |
-| DEC-009 | Hidden book trigger + one `E` press | **PROPOSED MECHANIC** | Physical secret shelf is core; activation detail unapproved |
-| DEC-010 | Side-sliding shelf, held open through V1 | **PROPOSED MECHANIC** | Collider and physical return constraints mandatory regardless |
+| DEC-006 | Room blockout: shop X[-6,6]/Z[0,18]; HQ X[-11,11]/Z[-1,18] | **USER APPROVED — M2-A FUNCTION BASELINE** | Explicit M2 A–D approval 2026-10-20; Form/structural safety not certified |
+| DEC-007 | HQ level `Y=-5.20m`; clear height `4.40m`; underside `-0.80m` | **USER APPROVED — M2-A FUNCTION BASELINE** | Authoring scale approved, not structural construction approval |
+| DEC-008 | 30 risers / 2×15, U-return, lower entry near Z≈18 | **USER APPROVED — M2-B FUNCTION BASELINE** | 1.80m nominal lanes; runtime/architectural safety still requires checks |
+| DEC-009 | Hidden book trigger + one `E` press | **USER APPROVED — M2-C V1** | Existing tested interaction contract, physical collider authority unchanged |
+| DEC-010 | Side-sliding shelf -2.15m X, held open through V1 | **USER APPROVED — M2-C V1** | Collider and unrestricted reverse journey mandatory |
 | DEC-011 | P0 original logo visible; P1 optional HQ lore overlay | **DOCUMENTARY CORRECTION** | Removes scope creep; consistent with PRD's core brand display |
 | DEC-012 | Domain state drives both collider and visual via progress `p` | **REQUIRED TECHNICAL CONSISTENCY** | Corrects contradictory sequence diagram, pending runtime verification |
 | DEC-013 | Priority: locked → Scope → PRD → Blueprint → domain → gate evidence → code | **DOCUMENTARY HARMONIZATION** | Subject to formal scope/PRD ratification |
@@ -30,12 +30,25 @@
 | DEC-017 | Upload/push docs to private GitHub repo | **NOT DONE** | Separate user-directed publication step required |
 | DEC-018 | Approve paid AI-generated mesh per submission | **NOT DONE / BUDGET UNAPPROVED** | Requires reviewed reference image + current pricing + explicit spend confirmation |
 
+## Explicit Product Owner M2 approval — 20 October 2026
+
+User's verbatim approval: **“Setujui M2 A-D.”** This ratifies the four choices presented in `production/M2_FUNCTION_GATE_REVIEW.md`, not any other pending project decision.
+
+| ID | Approved M2 scope | Limits |
+|---|---|---|
+| **M2-A** | Bookshop 12×18m; HQ 22×19m physically below shop (overlap 216m²), floor Y=-5.20m and clear 4.40m | Function spatial authoring baseline; not structural certification |
+| **M2-B** | Two U-return flights of 15 risers each, 1.80m nominal lanes and reversible physical route, previous sampled minimum headroom ~3.20m | Not regulatory/accessibility or final animation/camera certification |
+| **M2-C** | Five openings, two glazed windows, 1.60m concealed door, hidden-book/E activation and shelf sliding -2.15m X, held open for V1 | Exact Boolean Form evaluation still pending |
+| **M2-D** | Existing procedural prop/contact-sheet references as blockout and authoring targets | Does not approve final art, licensed GLBs, characters or paid generation |
+
+The room package `milestone-reviews.json` and `final-report.json` record Function owner approval; the upstream Build 3D Game Rooms validator's historical Meshy-only provider/pricing failures are **not** converted into a validator PASS. The procedural no-spend route remains active, with Form and Runtime gated independently.
+
 ## Required next approvals before expensive production
 
 1. Ratify reconstructed **Scope V2.1**, **Blueprint V1.1**, **PRD V1.1** as faithful updated product documents (prior complete originals were not available as standalone files).
-2. Approve dimensioned architectural shop/HQ floor plans, stair sections, opening schedule, camera envelope and player circulation, with geometric evidence.
-3. Approve precise book/door activation mechanism, side slide versus hinge and stay-open/return policy.
+2. **M2 A/B/C Function blockout approved.** Re-validate authored geometry/rig/camera after Blender and in runtime before final acceptance.
+3. **M2-C V1 activation and slide/stay-open behavior approved.** New variants or closing behavior need a new decision.
 4. Approve final character visual turnaround/rig plan and asset rights.
-5. Pass **Function Gate** with actual room manifests, prop list, plans and opening-mask evidence; further Form/Runtime gates require actual meshes/browser builds.
+5. **M2 Function owner approval recorded.** Retain upstream Meshy-specific schema exception without fabricated credits. Separate Form/Runtime approvals still require meshes and browser validation.
 
-No decision marked PROPOSED is transformed into a locked rule by inclusion in this register.
+Only M2 A–D entries with explicit owner approval above supersede their earlier proposed states. Other PROPOSED decisions remain pending.
