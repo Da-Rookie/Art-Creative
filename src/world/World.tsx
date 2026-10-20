@@ -200,7 +200,7 @@ export function World() {
         </group>
       ))}
       {[20, 24.8].map((z, i) => (
-        <group key={z} position={[5.38, i === 0 ? 1 : -0.6, z]}>
+        <group key={z} position={[-5.38, i === 0 ? 1 : -0.6, z]}>
           <mesh>
             <boxGeometry args={[0.08, 0.16, 0.6]} />
             <meshStandardMaterial
