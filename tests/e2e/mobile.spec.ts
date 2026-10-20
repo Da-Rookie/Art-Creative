@@ -219,8 +219,8 @@ test("full mobile joystick journey and touch shelf interaction, HQ and return", 
   }
   await go(0, 3);
   await go(0, 14.8);
-  await go(4.55, 14.8);
-  await go(4.55, 15.7);
+  await go(-4.55, 14.8);
+  await go(-4.55, 15.7);
   await expect(
     page.getByRole("button", { name: "Inspect unusual book" }),
   ).toBeEnabled();
