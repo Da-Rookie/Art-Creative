@@ -1,7 +1,7 @@
 {
   "schema": "deddrop.passage.stair-v3-connected-blockout",
-  "version": "3.3-patch-b-followup-depth-separated-shaft",
-  "status": "PATCH_A_PRESERVED_PATCH_B_FOLLOWUP_SOURCE_READY_BROWSER_VISUAL_REVIEW_PENDING",
+  "version": "3.4-closed-stair-core-to-ceiling-and-storefront-corner-fix",
+  "status": "PATCH_A_B_PRESERVED_STAIR_FULL_HEIGHT_AND_FACADE_CORNER_BLOCKOUT_PENDING_OWNER_RUNTIME_REVIEW",
   "date": "2026-10-20",
   "decision": "DEC-023",
   "units": "meters",
@@ -3201,12 +3201,12 @@
       "zone": "passage",
       "position": [
         -3.5,
-        -1.9,
+        -1,
         21.83
       ],
       "size": [
         0.3,
-        6.6,
+        8.4,
         4.06
       ],
       "surface": "steel",
@@ -3218,13 +3218,13 @@
       "zone": "passage",
       "position": [
         -3.5,
-        0.55,
-        18.9
+        1.6,
+        18.995
       ],
       "size": [
         0.3,
-        1.1,
-        1.8
+        3.2,
+        1.61
       ],
       "surface": "steel",
       "role": "railing",
@@ -3734,5 +3734,31 @@
       "retainedUpperRoofFarZ": 25.81,
       "physicalTransitionTolerance": "0.04m seam smaller than avatar capsule; retain 1.60m width and 2.35m height; retest actual camera and KCC"
     }
+  },
+  "patchD": {
+    "date": "2026-10-20",
+    "reference": "Owner mobile staircase picture shows a low central stair partition beneath the roof",
+    "scope": "Full-height enclosed U-return central wall, connected to roof underside at Y=3.2 with original lower bounds and travel lanes preserved",
+    "heightY": {
+      "divider": [
+        -5.2,
+        3.2
+      ],
+      "upperLandingPartition": [
+        0,
+        3.2
+      ]
+    },
+    "zJoin": 19.8,
+    "upperPartitionFrontZ": 18.19,
+    "roofUndersideY": 3.2,
+    "collision": true,
+    "retains": [
+      "stair footfall and both 15-riser flights",
+      "lower Patch A anti-fall infill and HQ opening",
+      "Patch B 4cm separation from bookstore rear wall",
+      "Bookstore V3 / HQ V2 fixture coordinates"
+    ],
+    "browserAndFormValidation": "PENDING"
   }
 }
