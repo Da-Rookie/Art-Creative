@@ -1,0 +1,742 @@
+{
+  "schema": "deddrop.bookstore.dressing.v1",
+  "version": 1,
+  "date": "2026-10-20",
+  "status": "DESIGN_ONLY_OWNER_SPATIAL_DIRECTION_ACCEPTED_DETAILS_PENDING",
+  "sourceLayout": "production/rooms/bookshop/design/bookstore-v3-layout-proposal.json",
+  "sourceBible": "production/rooms/bookshop/design/BOOKSTORE_V3_INTERIOR_DRESSING_BIBLE_V1.md",
+  "authority": "Latest owner comment accepts overall bookstore furniture placement; does not approve each dressing family or passing Function/Form/Runtime",
+  "strictNoMesh": true,
+  "strictNoRuntimeEdit": true,
+  "strictNoPaidGeneration": true,
+  "placementPolicy": {
+    "coordinates": "Anchors are existing V3 fixture IDs. No new free-floor coordinates. Exact local transforms must be derived and verified at Form, not guessed.",
+    "circulation": "Maintain 2.5m nominal main spine and all additional keep-clear regions.",
+    "secretShelfSweep": {
+      "x": [
+        1.45,
+        5.5
+      ],
+      "z": [
+        17.13,
+        17.83
+      ],
+      "independentPropsAllowed": false
+    },
+    "individualMicropropCollision": false,
+    "bookQuantityInterpretation": "Target visible volumes per relevant anchored bay, not number of distinct GLB meshes",
+    "bookLibrary": {
+      "reusableDimensionalArchetypesTarget": [
+        24,
+        36
+      ],
+      "originalOrLicensedTitleJacketTreatmentsTarget": [
+        80,
+        120
+      ],
+      "perBookCollider": false
+    }
+  },
+  "designGroups": [
+    {
+      "id": "BD-001",
+      "anchor": "ENT-01",
+      "name": "Entry threshold wear",
+      "components": "compressed coir fibers; subtle footfall dirt gradient; narrow entry notice",
+      "quantity": {
+        "min": 1,
+        "max": 1
+      },
+      "placementRule": "mat surface and existing joinery; flush",
+      "visualPriority": "medium",
+      "approval": "PROPOSED",
+      "meshStatus": "NOT_STARTED"
+    },
+    {
+      "id": "BD-002",
+      "anchor": "WIN-L01",
+      "name": "Travel window titles",
+      "components": "travel guides; atlases; 1 supported open spread",
+      "quantity": {
+        "min": 10,
+        "max": 18
+      },
+      "placementRule": "curated supported stacks and face-outs; no blocked glass sightline",
+      "visualPriority": "high",
+      "approval": "PROPOSED",
+      "meshStatus": "NOT_STARTED"
+    },
+    {
+      "id": "BD-003",
+      "anchor": "WIN-L01",
+      "name": "Travel price and curator cards",
+      "components": "original small printed labels; 1 staff pick card",
+      "quantity": {
+        "min": 2,
+        "max": 4
+      },
+      "placementRule": "attached to podium/bookstands, no floor clutter",
+      "visualPriority": "medium",
+      "approval": "PROPOSED",
+      "meshStatus": "NOT_STARTED"
+    },
+    {
+      "id": "BD-004",
+      "anchor": "WIN-R01",
+      "name": "Featured edition window titles",
+      "components": "clothbound feature editions; 1 face-out cover; paired short stacks",
+      "quantity": {
+        "min": 10,
+        "max": 20
+      },
+      "placementRule": "different silhouette and palette from left window",
+      "visualPriority": "high",
+      "approval": "PROPOSED",
+      "meshStatus": "NOT_STARTED"
+    },
+    {
+      "id": "BD-005",
+      "anchor": "WIN-R01",
+      "name": "Window announcement",
+      "components": "1 restrained featured-set handwritten sign; discrete price tag",
+      "quantity": {
+        "min": 1,
+        "max": 2
+      },
+      "placementRule": "on podium card holder",
+      "visualPriority": "medium",
+      "approval": "PROPOSED",
+      "meshStatus": "NOT_STARTED"
+    },
+    {
+      "id": "BD-006",
+      "anchor": "READ-01",
+      "name": "Armchair A upholstery",
+      "components": "piping; crease at front seat edge; worn wood feet",
+      "quantity": {
+        "min": 1,
+        "max": 1
+      },
+      "placementRule": "surface-only on chair, no footprint change",
+      "visualPriority": "high",
+      "approval": "PROPOSED",
+      "meshStatus": "NOT_STARTED"
+    },
+    {
+      "id": "BD-007",
+      "anchor": "READ-02",
+      "name": "Armchair B upholstery",
+      "components": "different compression and fabric texture; slight sun fade",
+      "quantity": {
+        "min": 1,
+        "max": 1
+      },
+      "placementRule": "surface-only on chair; preserve view from entrance",
+      "visualPriority": "high",
+      "approval": "PROPOSED",
+      "meshStatus": "NOT_STARTED"
+    },
+    {
+      "id": "BD-008",
+      "anchor": "READ-03",
+      "name": "Open reading book",
+      "components": "curved spine; layered pages; 1 visible reading passage",
+      "quantity": {
+        "min": 1,
+        "max": 1
+      },
+      "placementRule": "on table, not clipping lamp or cup",
+      "visualPriority": "hero",
+      "approval": "PROPOSED",
+      "meshStatus": "NOT_STARTED"
+    },
+    {
+      "id": "BD-009",
+      "anchor": "READ-03",
+      "name": "Closed reading book",
+      "components": "paper bookmark; subtle cover creasing",
+      "quantity": {
+        "min": 1,
+        "max": 1
+      },
+      "placementRule": "on table with real support",
+      "visualPriority": "high",
+      "approval": "PROPOSED",
+      "meshStatus": "NOT_STARTED"
+    },
+    {
+      "id": "BD-010",
+      "anchor": "READ-03",
+      "name": "Ceramic cup and coaster",
+      "components": "tea cup; coaster; very light ring on coaster only",
+      "quantity": {
+        "min": 0,
+        "max": 1
+      },
+      "placementRule": "well away from paper and table edge",
+      "visualPriority": "high",
+      "approval": "PROPOSED",
+      "meshStatus": "NOT_STARTED"
+    },
+    {
+      "id": "BD-011",
+      "anchor": "READ-03",
+      "name": "Task lamp dressing",
+      "components": "shaded reading lamp with brass base, cable/attachment logic",
+      "quantity": {
+        "min": 1,
+        "max": 1
+      },
+      "placementRule": "coupled with LGT-04 design anchor; exact photometrics pending",
+      "visualPriority": "hero",
+      "approval": "PROPOSED",
+      "meshStatus": "NOT_STARTED"
+    },
+    {
+      "id": "BD-012",
+      "anchor": "LIB-L01",
+      "name": "Travel and culture books",
+      "components": "mixed travel pocketbacks; regional guides; low atlases",
+      "quantity": {
+        "min": 100,
+        "max": 180
+      },
+      "placementRule": "classify runs by region, heavy atlas at low levels",
+      "visualPriority": "medium",
+      "approval": "PROPOSED",
+      "meshStatus": "NOT_STARTED"
+    },
+    {
+      "id": "BD-013",
+      "anchor": "LIB-L01",
+      "name": "Travel section labels",
+      "components": "1–3 shelf-edge region dividers; 1 restrained face-out feature",
+      "quantity": {
+        "min": 2,
+        "max": 4
+      },
+      "placementRule": "on shelving not an aisle fixture",
+      "visualPriority": "medium",
+      "approval": "PROPOSED",
+      "meshStatus": "NOT_STARTED"
+    },
+    {
+      "id": "BD-014",
+      "anchor": "LIB-L02",
+      "name": "Classics book runs",
+      "components": "clothbound classics; matching author series; uneven reprints",
+      "quantity": {
+        "min": 100,
+        "max": 180
+      },
+      "placementRule": "series grouped with controlled gaps",
+      "visualPriority": "medium",
+      "approval": "PROPOSED",
+      "meshStatus": "NOT_STARTED"
+    },
+    {
+      "id": "BD-015",
+      "anchor": "LIB-L02",
+      "name": "Classics bookends and cards",
+      "components": "wood/brass bookends; small 'staff favorite' paper card",
+      "quantity": {
+        "min": 2,
+        "max": 4
+      },
+      "placementRule": "contact shelf support; no floating sign",
+      "visualPriority": "medium",
+      "approval": "PROPOSED",
+      "meshStatus": "NOT_STARTED"
+    },
+    {
+      "id": "BD-016",
+      "anchor": "LIB-L03",
+      "name": "History and biography books",
+      "components": "hardbacks; biography paperbacks; documentary titles",
+      "quantity": {
+        "min": 100,
+        "max": 180
+      },
+      "placementRule": "author/subject sections with book thickness variety",
+      "visualPriority": "medium",
+      "approval": "PROPOSED",
+      "meshStatus": "NOT_STARTED"
+    },
+    {
+      "id": "BD-017",
+      "anchor": "LIB-L03",
+      "name": "History review card",
+      "components": "editorial shelf talker; subtle replacement label",
+      "quantity": {
+        "min": 1,
+        "max": 3
+      },
+      "placementRule": "attached near genuinely recommended book",
+      "visualPriority": "medium",
+      "approval": "PROPOSED",
+      "meshStatus": "NOT_STARTED"
+    },
+    {
+      "id": "BD-018",
+      "anchor": "LIB-R01",
+      "name": "Science and design books",
+      "components": "reference hardbacks; technical paperbacks; monographs",
+      "quantity": {
+        "min": 100,
+        "max": 180
+      },
+      "placementRule": "vary large/small books with labeled subgenres",
+      "visualPriority": "medium",
+      "approval": "PROPOSED",
+      "meshStatus": "NOT_STARTED"
+    },
+    {
+      "id": "BD-019",
+      "anchor": "LIB-R01",
+      "name": "Genre dividers",
+      "components": "small wooden labelled divider cards",
+      "quantity": {
+        "min": 2,
+        "max": 4
+      },
+      "placementRule": "shelf-mounted and legible at close view",
+      "visualPriority": "medium",
+      "approval": "PROPOSED",
+      "meshStatus": "NOT_STARTED"
+    },
+    {
+      "id": "BD-020",
+      "anchor": "LIB-R02",
+      "name": "Art and photography books",
+      "components": "large-format illustrated folios; supported face-out books",
+      "quantity": {
+        "min": 100,
+        "max": 180
+      },
+      "placementRule": "oversize and heavy volumes low",
+      "visualPriority": "medium",
+      "approval": "PROPOSED",
+      "meshStatus": "NOT_STARTED"
+    },
+    {
+      "id": "BD-021",
+      "anchor": "LIB-R02",
+      "name": "Archive photography feature",
+      "components": "1 original book jacket; stand and museum-style subtitle card",
+      "quantity": {
+        "min": 1,
+        "max": 2
+      },
+      "placementRule": "inside shelving depth with real support",
+      "visualPriority": "high",
+      "approval": "PROPOSED",
+      "meshStatus": "NOT_STARTED"
+    },
+    {
+      "id": "BD-022",
+      "anchor": "LIB-R03",
+      "name": "Contemporary fiction books",
+      "components": "current fiction and organized author series",
+      "quantity": {
+        "min": 100,
+        "max": 180
+      },
+      "placementRule": "some consistent series; curated higher-turnover empty gaps",
+      "visualPriority": "medium",
+      "approval": "PROPOSED",
+      "meshStatus": "NOT_STARTED"
+    },
+    {
+      "id": "BD-023",
+      "anchor": "LIB-R03",
+      "name": "New releases cards",
+      "components": "subtle small handwritten new-title markers",
+      "quantity": {
+        "min": 2,
+        "max": 4
+      },
+      "placementRule": "no signs taller than shelf unit",
+      "visualPriority": "medium",
+      "approval": "PROPOSED",
+      "meshStatus": "NOT_STARTED"
+    },
+    {
+      "id": "BD-024",
+      "anchor": "ISLE-L01",
+      "name": "Curated fiction island books",
+      "components": "double-sided paperback assortment",
+      "quantity": {
+        "min": 80,
+        "max": 140
+      },
+      "placementRule": "short logical stack groups, easy browse flow",
+      "visualPriority": "medium",
+      "approval": "PROPOSED",
+      "meshStatus": "NOT_STARTED"
+    },
+    {
+      "id": "BD-025",
+      "anchor": "ISLE-L01",
+      "name": "Island category labels",
+      "components": "two small shelf-edge dividers; no freestanding signs",
+      "quantity": {
+        "min": 2,
+        "max": 3
+      },
+      "placementRule": "mounted within fixture footprint",
+      "visualPriority": "medium",
+      "approval": "PROPOSED",
+      "meshStatus": "NOT_STARTED"
+    },
+    {
+      "id": "BD-026",
+      "anchor": "ISLE-L02",
+      "name": "Mystery and poetry island books",
+      "components": "poetry thin-spines; mystery hardback sets",
+      "quantity": {
+        "min": 80,
+        "max": 140
+      },
+      "placementRule": "visible different rhythm from first island",
+      "visualPriority": "medium",
+      "approval": "PROPOSED",
+      "meshStatus": "NOT_STARTED"
+    },
+    {
+      "id": "BD-027",
+      "anchor": "ISLE-L02",
+      "name": "Staff picks feature card",
+      "components": "single recommendation with original graphic language",
+      "quantity": {
+        "min": 1,
+        "max": 1
+      },
+      "placementRule": "clip-on to rack, no aisle protrusion",
+      "visualPriority": "medium",
+      "approval": "PROPOSED",
+      "meshStatus": "NOT_STARTED"
+    },
+    {
+      "id": "BD-028",
+      "anchor": "ISLE-R01",
+      "name": "Design and architecture books",
+      "components": "compact field guides; large-format lower shelf items",
+      "quantity": {
+        "min": 80,
+        "max": 140
+      },
+      "placementRule": "do not place huge heavy books on high narrow shelf",
+      "visualPriority": "medium",
+      "approval": "PROPOSED",
+      "meshStatus": "NOT_STARTED"
+    },
+    {
+      "id": "BD-029",
+      "anchor": "ISLE-R01",
+      "name": "Architecture dividers",
+      "components": "genre label cards and bookends",
+      "quantity": {
+        "min": 2,
+        "max": 4
+      },
+      "placementRule": "shelf-mounted",
+      "visualPriority": "medium",
+      "approval": "PROPOSED",
+      "meshStatus": "NOT_STARTED"
+    },
+    {
+      "id": "BD-030",
+      "anchor": "FEATURE-R01",
+      "name": "Illustrated display table stock",
+      "components": "face-up illustrated editions; two small themed piles",
+      "quantity": {
+        "min": 8,
+        "max": 20
+      },
+      "placementRule": "supported stacks; keep negative tabletop space",
+      "visualPriority": "high",
+      "approval": "PROPOSED",
+      "meshStatus": "NOT_STARTED"
+    },
+    {
+      "id": "BD-031",
+      "anchor": "FEATURE-R01",
+      "name": "Single hero book stand",
+      "components": "one angled display book and real support",
+      "quantity": {
+        "min": 1,
+        "max": 1
+      },
+      "placementRule": "within table footprint, sight line from spine",
+      "visualPriority": "hero",
+      "approval": "PROPOSED",
+      "meshStatus": "NOT_STARTED"
+    },
+    {
+      "id": "BD-032",
+      "anchor": "FEATURE-R01",
+      "name": "Feature price/signage",
+      "components": "1 curator card; 1 discreet price tag",
+      "quantity": {
+        "min": 2,
+        "max": 2
+      },
+      "placementRule": "anchored cards on table, not flying",
+      "visualPriority": "medium",
+      "approval": "PROPOSED",
+      "meshStatus": "NOT_STARTED"
+    },
+    {
+      "id": "BD-033",
+      "anchor": "CASH-01",
+      "name": "Functional point of sale",
+      "components": "register or compact POS; separate drawer; compact terminal; scanner",
+      "quantity": {
+        "min": 3,
+        "max": 4
+      },
+      "placementRule": "employee work side within counter footprint",
+      "visualPriority": "hero",
+      "approval": "PROPOSED",
+      "meshStatus": "NOT_STARTED"
+    },
+    {
+      "id": "BD-034",
+      "anchor": "CASH-01",
+      "name": "Receipt and inventory papers",
+      "components": "short receipt roll; dated ledger; order slips; pencil and two pens",
+      "quantity": {
+        "min": 5,
+        "max": 10
+      },
+      "placementRule": "behind transaction edge, staged like daily work",
+      "visualPriority": "high",
+      "approval": "PROPOSED",
+      "meshStatus": "NOT_STARTED"
+    },
+    {
+      "id": "BD-035",
+      "anchor": "CASH-01",
+      "name": "Gift wrap kit",
+      "components": "tissue; kraft paper; folded box; string; tape; folding bone; scissors",
+      "quantity": {
+        "min": 6,
+        "max": 9
+      },
+      "placementRule": "employee accessible grouped by action, scissors safe",
+      "visualPriority": "high",
+      "approval": "PROPOSED",
+      "meshStatus": "NOT_STARTED"
+    },
+    {
+      "id": "BD-036",
+      "anchor": "CASH-01",
+      "name": "Small shop consumables",
+      "components": "paper bags; price stickers; parcel twine; branded only after identity agreed",
+      "quantity": {
+        "min": 4,
+        "max": 12
+      },
+      "placementRule": "bags stored behind/below counter, not floor aisle",
+      "visualPriority": "medium",
+      "approval": "PROPOSED",
+      "meshStatus": "NOT_STARTED"
+    },
+    {
+      "id": "BD-037",
+      "anchor": "CASH-01",
+      "name": "Customer service edge",
+      "components": "payment notice; bell optional; small order collection card",
+      "quantity": {
+        "min": 1,
+        "max": 3
+      },
+      "placementRule": "front edge never completely cluttered",
+      "visualPriority": "medium",
+      "approval": "PROPOSED",
+      "meshStatus": "NOT_STARTED"
+    },
+    {
+      "id": "BD-038",
+      "anchor": "CASH-02",
+      "name": "Stool wear and construction",
+      "components": "visible footrest; seat scuff/creased pad; four supported legs",
+      "quantity": {
+        "min": 1,
+        "max": 1
+      },
+      "placementRule": "no changes to stool collision footprint",
+      "visualPriority": "medium",
+      "approval": "PROPOSED",
+      "meshStatus": "NOT_STARTED"
+    },
+    {
+      "id": "BD-039",
+      "anchor": "STOCK-01",
+      "name": "Restock inventory",
+      "components": "fresh cartons; grouped spare book editions; inbound delivery docket",
+      "quantity": {
+        "min": 3,
+        "max": 9
+      },
+      "placementRule": "inside/atop cabinet shelving not aisle",
+      "visualPriority": "high",
+      "approval": "PROPOSED",
+      "meshStatus": "NOT_STARTED"
+    },
+    {
+      "id": "BD-040",
+      "anchor": "STOCK-01",
+      "name": "Admin consumables",
+      "components": "reserve sticker rolls; packing paper; labels; stock check note",
+      "quantity": {
+        "min": 3,
+        "max": 6
+      },
+      "placementRule": "cabinet interior on supported slots",
+      "visualPriority": "medium",
+      "approval": "PROPOSED",
+      "meshStatus": "NOT_STARTED"
+    },
+    {
+      "id": "BD-041",
+      "anchor": "ARCH-01",
+      "name": "Rare archive volumes",
+      "components": "individual aged clothbound/leatherbound editions with credible variation",
+      "quantity": {
+        "min": 28,
+        "max": 55
+      },
+      "placementRule": "low density, supported display, accessible cabinet",
+      "visualPriority": "hero",
+      "approval": "PROPOSED",
+      "meshStatus": "NOT_STARTED"
+    },
+    {
+      "id": "BD-042",
+      "anchor": "ARCH-01",
+      "name": "Archival hardware",
+      "components": "glass thickness; hinged door; discrete lock; brass corner fitting",
+      "quantity": {
+        "min": 3,
+        "max": 8
+      },
+      "placementRule": "built into fixture geometry, don't imply phantom opening",
+      "visualPriority": "high",
+      "approval": "PROPOSED",
+      "meshStatus": "NOT_STARTED"
+    },
+    {
+      "id": "BD-043",
+      "anchor": "ARCH-01",
+      "name": "Curator cards and book rests",
+      "components": "original catalog cards; padded stands; protective sleeves",
+      "quantity": {
+        "min": 4,
+        "max": 10
+      },
+      "placementRule": "support every displayed rare book",
+      "visualPriority": "high",
+      "approval": "PROPOSED",
+      "meshStatus": "NOT_STARTED"
+    },
+    {
+      "id": "BD-044",
+      "anchor": "SECRET-SHELF-EXISTING",
+      "name": "Ordinary rear-shelf book field",
+      "components": "varied older titles with same store taxonomy and retail appearance",
+      "quantity": {
+        "min": 75,
+        "max": 130
+      },
+      "placementRule": "moves with one existing shelf assembly only, no stationary bridge",
+      "visualPriority": "medium",
+      "approval": "PROPOSED",
+      "meshStatus": "NOT_STARTED"
+    },
+    {
+      "id": "BD-045",
+      "anchor": "SECRET-SHELF-EXISTING",
+      "name": "Subtle interactive book",
+      "components": "single gently handled grip-spine; slightly displaced dust line",
+      "quantity": {
+        "min": 1,
+        "max": 1
+      },
+      "placementRule": "fixed to moving assembly; no neon or revealing brand mark",
+      "visualPriority": "hero",
+      "approval": "PROPOSED",
+      "meshStatus": "NOT_STARTED"
+    },
+    {
+      "id": "BD-046",
+      "anchor": "SECRET-SHELF-EXISTING",
+      "name": "Joinery/track plausibility",
+      "components": "matched wood veneer; concealed mechanical seam; hidden weight-bearing rail",
+      "quantity": {
+        "min": 1,
+        "max": 2
+      },
+      "placementRule": "inside existing mechanical volume only; no swept collision intrusion",
+      "visualPriority": "high",
+      "approval": "PROPOSED",
+      "meshStatus": "NOT_STARTED"
+    },
+    {
+      "id": "BD-047",
+      "anchor": "LIGHTS-EXISTING",
+      "name": "Pendant construction trim",
+      "components": "ceiling rose; suspended cord/chain, minor brass aging",
+      "quantity": {
+        "min": 3,
+        "max": 3
+      },
+      "placementRule": "LGT-01–03 existing concepts only; no new lamp placements",
+      "visualPriority": "high",
+      "approval": "PROPOSED",
+      "meshStatus": "NOT_STARTED"
+    },
+    {
+      "id": "BD-048",
+      "anchor": "WINDOWS-EXISTING",
+      "name": "Localized glass patina",
+      "components": "subtle edge specks; low-opacity touch smudges at grasp height",
+      "quantity": {
+        "min": 2,
+        "max": 2
+      },
+      "placementRule": "within glazing surfaces, keep view readable",
+      "visualPriority": "medium",
+      "approval": "PROPOSED",
+      "meshStatus": "NOT_STARTED"
+    },
+    {
+      "id": "BD-049",
+      "anchor": "WALLS-EXISTING",
+      "name": "Localized architectural wear",
+      "components": "minor edge scratches/paint repairs near drawer/door contact",
+      "quantity": {
+        "min": 4,
+        "max": 8
+      },
+      "placementRule": "decal/macro material only, no added wall/floor fixtures",
+      "visualPriority": "medium",
+      "approval": "PROPOSED",
+      "meshStatus": "NOT_STARTED"
+    },
+    {
+      "id": "BD-050",
+      "anchor": "FLOOR-EXISTING",
+      "name": "Footfall use pattern",
+      "components": "subtle parquet polish and transitions at main aisle and cashier approach",
+      "quantity": {
+        "min": 2,
+        "max": 3
+      },
+      "placementRule": "surface material only; preserve walking collision",
+      "visualPriority": "medium",
+      "approval": "PROPOSED",
+      "meshStatus": "NOT_STARTED"
+    }
+  ]
+}
