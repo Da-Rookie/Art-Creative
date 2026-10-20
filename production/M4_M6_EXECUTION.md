@@ -1,5 +1,14 @@
 # DedDrop · M4–M6 execution checkpoint (GitHub only)
 
+## HISTORICAL CHECKPOINT — NOT M4 BLENDER SOURCE (DEC-024)
+
+**STOP FOR NEW WORK:** This engineering log is a dated sequence of previous snapshots. Counts such as **200 stair components / 37 collision objects**, V1 pending owner acceptance and direct historic room-packet references are **superseded** by the current **208-part owner-accepted Stair V3**, current Bookstore V3, HQ V2 and all mobile-tested patches. Preserve this log for audit only; do not derive geometry or new Form Gate decisions from old entries.
+
+**Authoritative Work starting points:** `production/M4_ACTIVE_GEOMETRY_AUTHORITY.json` and `production/M4_WORK_BLENDER_PRODUCTION_HANDOFF.md`. Run `npm run verify:m4-source`; export from live `src/world/layout.ts` with `scripts/export-connected-blockout.mts`; run native current wrapper `scripts/blender/m2_two_rooms_blockout.py`. Do not invoke the retired standalone `scripts/blender/m4_blender_review.py` CLI. M4 Blender Form and M5 Runtime still PENDING.
+
+---
+
+
 **Date:** 2026-10-20  
 **Branch:** `feat/engine-foundation`  
 **Status:** Reversible implementation in progress. **M4/Form/M5/Runtime/M6 are NOT complete.**  
