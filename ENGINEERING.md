@@ -121,3 +121,20 @@ This does not mean M4, Form, M5, Runtime or M6 has passed. The complete change l
 gate blockers and unrun validation commands are documented in
 [production/M4_M6_EXECUTION.md](production/M4_M6_EXECUTION.md). These changes do not
 modify the original logo, authoritative world geometry, gameplay physics or input.
+
+## M2 Function evidence completion checkpoint (2026-10-20)
+
+M2 has a new, deterministic, source-linked spatial audit and Product Owner decision packet:
+[production/M2_FUNCTION_GATE_REVIEW.md](production/M2_FUNCTION_GATE_REVIEW.md).
+Observed checks use all 104 runtime boxes, 5 scheduled apertures, 30 stair risers
+and 754 route samples; the recorded minimum horizontal clearance margin is 0.49 m
+and minimum sampled route headroom is 3.20 m. Measurements are **static
+engineering evidence, not human gate approval**. Source and reproducible checks:
+`scripts/m2-function-audit.mjs` and
+`production/evidence/m2-independent-function-preflight.json`.
+
+The Build 3D Game Rooms Function validator still requires owner approvals and its
+Meshy-specific positive credit configuration. This procedural asset pipeline has no
+approved paid Meshy budget and will not fabricate one. Function Gate remains PENDING.
+GitHub Actions attempts stopped at `startup_failure` before tests ran; the new
+QA commands remain unverified on GitHub runner.
