@@ -3,7 +3,7 @@
 | Metadata | Value |
 |---|---|
 | File | `docs/DECISION_REGISTER.md` |
-| Status | **Living ledger — owner-approved M2 A–D, HQ V2 and Bookstore V3 detailing on 2026-10-20; Form/Runtime still pending** |
+| Status | **Living ledger — connected M2 mobile walkthrough owner-accepted; Blender M4 authoring authorized; Form/Runtime still pending (2026-10-20)** |
 | Date | 20 October 2026 |
 | Scope | Records locked product intent, revised proposals, outstanding production approvals |
 
@@ -36,6 +36,8 @@
 
 | DEC-023 | **Replace legacy passage stair and reorient connected blockout**, as a single Bookstore V3 → Stair V3 → HQ V2 playable geometry contract | **OWNER DIRECTIVE — V3 BLOCKOUT REVISION (2026-10-20), RUNTIME ACCEPTANCE PENDING** | User: “buat si tangga nya juga lebih detail ... semua yang lama kita ganti yang baru. Dan posisikan semuanya nyambung, dan pastikan semua perubahan ruang bener2 keluar di 3d Blackout.” Mirrored **Bookstore fixture X** so +Z entering player sees cashier and open reading on LEFT, hidden passage on RIGHT. New **secret OP-SEC-01 X=-4.55**, sliding shelf **+2.15m X**, mirrored physical stair U-return: upper center X=-4.55 / lower X=-2.45, and relocated **HQ arrival OP-HQ-01 X=-2.45**, physically crossing into unchanged central spine. HQ V2 servers stay +X (player RIGHT entering toward -Z), with 16 zones/29 fixture anchors and logo intact. Stair V3 adds 200 engineered blockout elements from one shared JSON manifest, with detailed visual-only fittings. Supersedes DEC-010's former **-2.15 X shelf travel** and the former +X doorway/landing coordinates; preserves mechanism behavior/5 apertures/30 risers/5.2m drop/1.8m lanes. Not a Form/Runtime PASS or permission for final meshes. |
 | DEC-022 | **Retire/supersede the old HQ layout** and use **HQ V2 only** as the production/blockout design, alongside Bookstore V3 | **OWNER DIRECTIVE — SUPERSEDES LEGACY HQ SPATIAL REFERENCES (2026-10-20)** | Owner: “terkait desain layout yang lama, HQ yang lama nggak apa-apa, buang aja udah, kita fokus aja ke yang baru.” Ignore historical HQ layout, old rack/furniture coordinates and prototypes when authoring; keep Git history for audit. Preserve approved HQ V2 16 zones/29 anchors/188 microdetail targets, original logo and bookstore ↔ stairs ↔ HQ physical continuity. No premature mirrored geometry or Form/Runtime approval. |
+
+| DEC-024 | Product Owner confirms **the latest connected M2 mobile-browser walkthrough is safe** and requests transition to **ChatGPT Work/Blender for actual M4 high-fidelity 3D asset production** | **OWNER-ACCEPTED M2 BLOCKOUT WALKTHROUGH; M4 BLENDER AUTHORING AUTHORIZED (2026-10-20)** | User: “Oke gua udah walkthrough M2, dan aman. Kayanya untuk produksi aset 3D nya kita pindah ke Work ya, supaya bisa akses blender”. Includes accepted repairs: Patch A lower stairs anti-fall; Patch B bookstore secret door edge; opaque ARCH-01, closed full-height central stair wall, and clean storefront L/R corners. This is acceptance of **the owner's mobile walkthrough** (not independently run CI or measured FPS), and authorization for local Blender asset authoring on `feat/engine-foundation`; not approval of paid generators, final meshes/rights, Blender Form Gate, Runtime Gate or merge/deployment. Source: `production/M4_WORK_BLENDER_PRODUCTION_HANDOFF.md`. |
 
 ## Explicit Product Owner M2 approval — 20 October 2026
 
@@ -87,6 +89,14 @@ The Product Owner explicitly confirmed: **“Approve M2 Detailing Bookstore V3.�
 - `scripts/export-connected-blockout.mts` and `scripts/blender/m2_two_rooms_blockout.py` (current source geometry, not historical room packets)
 
 **Hard gates:** the new coordinates are a newly authored blockout *candidate*, not a physical navigation PASS. Re-run actual Rapier tests, check both physical directions, E-interaction, shelf visual/collider synchronization, avatar/camera clearance and stair rail interactions, and Blender view/export before owner signoff. Prior approved M2 function evidence documents the historical 30-riser geometry only; do not claim it certifies relocated stairs. No Form/Runtime gate has been passed.
+
+## M2 mobile walkthrough accepted; M4 Blender authoring handoff — DEC-024
+
+The Product Owner reported completing the latest connected M2 walkthrough safely on mobile, after directly retesting and accepting the patched lower-stair safety wall, secret bookstore portal, archive wooden cabinet, full-height stair walls and both Heritage-Green storefront corner glitches. The owner explicitly elected to move **actual 3D asset production to ChatGPT Work to use Blender**.
+
+**Approval granularity:** spatial/visual blockout walkthrough **accepted by Product Owner** for starting M4. This does NOT mean this chat executed automated Rapier tests or proved real FPS, Blender Booleans, UV/PBR/model quality, asset licenses, or final WebGL Runtime Gate. Form and Runtime remain independently reviewable. Earlier notes saying the V3 blockout was not owner-accepted are historical as of DEC-024.
+
+**Active M4 instruction:** `production/M4_WORK_BLENDER_PRODUCTION_HANDOFF.md` is the first-run guide. It points to LIVE `src/world/layout.ts` and `production/rooms/passage/design/stair-v3-connected-blockout.json`; never regenerate final Blender rooms from deprecated historic room-layout snapshots or the retired direct M4 script. Work should inspect its real headless Blender binary first and generate actual editable .blend, review renders and receipts. Keep the original full-image DedDrop logo bytes and the entire collision-tested physical route intact. HQ V2 16 zones / 188 design groups get higher art-detail priority than Bookstore V3 50 groups. No paid assets/third-party services, main merge or deployment without explicit later authorization.
 
 ## Required next approvals before expensive production
 
