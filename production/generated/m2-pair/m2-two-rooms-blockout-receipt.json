@@ -1,0 +1,84 @@
+{
+  "blenderVersionObserved": "4.5.9 LTS",
+  "bookstoreAnchors": 20,
+  "bookstoreDesignDetailGroups": 50,
+  "brandSourcePresent": true,
+  "evaluatedExactBooleans": [
+    "OP-EXT-01",
+    "OP-EXT-02",
+    "OP-EXT-03",
+    "OP-SEC-01",
+    "OP-HQ-01"
+  ],
+  "formGate": "PENDING",
+  "glbNotRuntimeColliderReplacement": true,
+  "hqAnchors": 29,
+  "hqDesignDetailGroups": 188,
+  "liveSourceSha256": "2ab67d0d6e9bd5f861339b5bc9490ff933639b87fd80f899e36505d0d7071a80",
+  "nativeBlendPath": "production/generated/m2-pair/deddrop-M2-V3-CONNECTED-BLOCKOUT.blend",
+  "nativeSceneGenerated": true,
+  "nativeSourceFile": "/workspace/scratch/d38ada68905a/Art-Creative/production/generated/m2-pair/deddrop-M4-CANDIDATE.blend",
+  "nativeStairV3Blocks": 208,
+  "openings": {
+    "OP-EXT-01": [
+      0,
+      1.3,
+      0
+    ],
+    "OP-EXT-02": [
+      -3.6,
+      1.65,
+      0
+    ],
+    "OP-EXT-03": [
+      3.6,
+      1.65,
+      0
+    ],
+    "OP-HQ-01": [
+      -2.45,
+      -3.95,
+      18
+    ],
+    "OP-SEC-01": [
+      -4.55,
+      1.175,
+      18
+    ]
+  },
+  "originalLogoSHA256Verified": "b93279dc28105205aa8f6242b55b1f004f20056cae0a2a7f639a6ba11747542f",
+  "ownerBlockoutReview": "OWNER_ACCEPTED_M2_MOBILE_WALKTHROUGH_DEC_024",
+  "ownerDecisions": [
+    "DEC-020",
+    "DEC-021",
+    "DEC-022",
+    "DEC-023",
+    "DEC-024"
+  ],
+  "patchAStairToHQWall": "BLOCKOUT_SOURCE_CONTINUITY_VERIFIED_NOT_RAPIER_PROVEN",
+  "patchBBookstorePortal": "STATIC_4CM_ROOF_AND_SIDE_CLEARANCE_BROWSER_RETEST_PENDING",
+  "patchDStairWallAndFacade": "STATIC_FULL_HEIGHT_AND_NO_COPLANAR_CORNERS_PENDING_NATIVE_RUNTIME_REVIEW",
+  "protectedBandIntrusions": [],
+  "renderFiles": [
+    "production/generated/m2-pair/renders/V3-bookstore-enter-see-left-cashier.png",
+    "production/generated/m2-pair/renders/V3-bookstore-right-secret-passage.png",
+    "production/generated/m2-pair/renders/V3-stair-upper-landing.png",
+    "production/generated/m2-pair/renders/V3-stair-turn-landing.png",
+    "production/generated/m2-pair/renders/V3-HQ-arrival-servers-on-right.png",
+    "production/generated/m2-pair/renders/V3-HQ-arrival-to-main-spine.png"
+  ],
+  "reviewGlbPath": "production/generated/m2-pair/deddrop-M2-V3-CONNECTED-BLOCKOUT-REVIEW.glb",
+  "runtimeGate": "PENDING",
+  "stairV3Blocks": 208,
+  "stairV3CollisionBoxes": 40,
+  "status": "M2_V3_CONNECTED_BLENDER_SCENE_GENERATED_M2_BROWSER_OWNER_ACCEPTED_M4_FORM_PENDING",
+  "visibleFromArrival": {
+    "bookstoreCashier": "LEFT",
+    "bookstoreSecret": "RIGHT",
+    "hqServers": "RIGHT"
+  },
+  "warnings": [
+    "Owner has accepted M2 mobile browser walkthrough; independently reproduced browser/Rapier/performance QA is not claimed here",
+    "This preflight does not prove camera FOV, hinge clearance or Blender evaluated geometry"
+  ]
+}

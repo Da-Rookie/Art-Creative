@@ -1,0 +1,291 @@
+{
+  "schema": "deddrop.m4.execution-recovery.v1",
+  "status": "BLOCKED_EXECUTION_ENVIRONMENT_UNAVAILABLE",
+  "reportedOn": "2026-10-20",
+  "repository": "Da-Rookie/Art-Creative",
+  "branch": "feat/engine-foundation",
+  "savedSourceCommit": "8b07f2cd806c8045ed568b781848ea73dafaf739",
+  "native": {
+    "file": "production/generated/m4-production/deddrop-M4-high-fidelity-review.blend",
+    "bytes": 12371656,
+    "gitBlobSha": "5190905b326848deb1af2b724cea8963a28553df",
+    "sha256": "3a91dab1c2f1989090e2e01de374667c29f736a551f40747c7e2013d2df814ab",
+    "blender": "4.5.9 LTS",
+    "status": "PERSISTED_EDITABLE_REVIEW_CANDIDATE"
+  },
+  "sourceGeometrySha256": "2ab67d0d6e9bd5f861339b5bc9490ff933639b87fd80f899e36505d0d7071a80",
+  "recoveredGitBlobs": [
+    {
+      "file": "production/generated/m2-pair/m2-two-rooms-blockout-receipt.json",
+      "gitBlobSha": "fd6a3b5886f7a97e607a3200acbe164c6ab6cc78"
+    },
+    {
+      "file": "production/generated/m2-pair/renders/V3-HQ-arrival-servers-on-right.png",
+      "gitBlobSha": "e225fa1a64f06a88960a7953d3c43c8221ca4e79"
+    },
+    {
+      "file": "production/generated/m2-pair/renders/V3-HQ-arrival-to-main-spine.png",
+      "gitBlobSha": "64bb01c33e605f466869ed06338e96feca08b336"
+    },
+    {
+      "file": "production/generated/m2-pair/renders/V3-bookstore-enter-see-left-cashier.png",
+      "gitBlobSha": "c4f05d932ee8baf85bbf5bd5887f0548a0cf072e"
+    },
+    {
+      "file": "production/generated/m2-pair/renders/V3-bookstore-right-secret-passage.png",
+      "gitBlobSha": "81c2372dd3e0f71c8942b7d259b973a1b5330350"
+    },
+    {
+      "file": "production/generated/m2-pair/renders/V3-stair-turn-landing.png",
+      "gitBlobSha": "42f60b9552eb386ad176c85093b1c303cb8789ea"
+    },
+    {
+      "file": "production/generated/m4-production/review/authoring-receipt.json",
+      "gitBlobSha": "c736cc5ce537c4d2128037e8a470579590439b8e"
+    }
+  ],
+  "unrecoveredGitBlobs": [
+    {
+      "file": "production/generated/m2-pair/renders/V3-stair-upper-landing.png",
+      "expectedGitBlobSha": "b00eeec5c9507f8eeaaed68d85dd6b002e42dad7",
+      "status": "NOT_FOUND_IN_REPOSITORY_OBJECT_STORE_AT_RECOVERY"
+    },
+    {
+      "file": "production/generated/m4-production/review/detail-clearance.json",
+      "expectedGitBlobSha": "a5c4ce056b9a33b394e7e0c694f1344ff82f3a6c",
+      "status": "NOT_FOUND_IN_REPOSITORY_OBJECT_STORE_AT_RECOVERY"
+    },
+    {
+      "file": "production/generated/m4-production/review/glb-receipt.json",
+      "expectedGitBlobSha": "5c61343a958c5851eecf0ddfbd49e0228faaca97",
+      "status": "NOT_FOUND_IN_REPOSITORY_OBJECT_STORE_AT_RECOVERY"
+    },
+    {
+      "file": "production/generated/m4-production/review/glb-webgl-smoke.json",
+      "expectedGitBlobSha": "d2f38ef981723c8b0f3945c31e85bff951fa90be",
+      "status": "NOT_FOUND_IN_REPOSITORY_OBJECT_STORE_AT_RECOVERY"
+    },
+    {
+      "file": "production/generated/m4-production/review/glb/bookstore-high-DETAIL-REVIEW.glb",
+      "expectedGitBlobSha": "a64f9372e7bd100ed98582d48e52a402de9acdb0",
+      "status": "NOT_FOUND_IN_REPOSITORY_OBJECT_STORE_AT_RECOVERY"
+    },
+    {
+      "file": "production/generated/m4-production/review/glb/bookstore-low-DETAIL-REVIEW.glb",
+      "expectedGitBlobSha": "13fe6a03fe64c182792a7ec1e5920886d6e13180",
+      "status": "NOT_FOUND_IN_REPOSITORY_OBJECT_STORE_AT_RECOVERY"
+    },
+    {
+      "file": "production/generated/m4-production/review/glb/bookstore-medium-DETAIL-REVIEW.glb",
+      "expectedGitBlobSha": "6d993649587e7f52e5745f6d3cdcbf518622575c",
+      "status": "NOT_FOUND_IN_REPOSITORY_OBJECT_STORE_AT_RECOVERY"
+    },
+    {
+      "file": "production/generated/m4-production/review/glb/facade-high-DETAIL-REVIEW.glb",
+      "expectedGitBlobSha": "82b48cdeacd62a26d2ab742e7827017eece9728e",
+      "status": "NOT_FOUND_IN_REPOSITORY_OBJECT_STORE_AT_RECOVERY"
+    },
+    {
+      "file": "production/generated/m4-production/review/glb/facade-low-DETAIL-REVIEW.glb",
+      "expectedGitBlobSha": "cc5c7531c93732e983a3b8ff8f4e1d66926c43df",
+      "status": "NOT_FOUND_IN_REPOSITORY_OBJECT_STORE_AT_RECOVERY"
+    },
+    {
+      "file": "production/generated/m4-production/review/glb/facade-medium-DETAIL-REVIEW.glb",
+      "expectedGitBlobSha": "ce58f1570020c7c97a4f0e3b111479bdec33bd6a",
+      "status": "NOT_FOUND_IN_REPOSITORY_OBJECT_STORE_AT_RECOVERY"
+    },
+    {
+      "file": "production/generated/m4-production/review/glb/hq-high-DETAIL-REVIEW.glb",
+      "expectedGitBlobSha": "26576928b17fbd52352d696f5dff60d2fdda521f",
+      "status": "NOT_FOUND_IN_REPOSITORY_OBJECT_STORE_AT_RECOVERY"
+    },
+    {
+      "file": "production/generated/m4-production/review/glb/hq-low-DETAIL-REVIEW.glb",
+      "expectedGitBlobSha": "905ca9702cd7efd47d3b0a80e0d8386ac0f12a37",
+      "status": "NOT_FOUND_IN_REPOSITORY_OBJECT_STORE_AT_RECOVERY"
+    },
+    {
+      "file": "production/generated/m4-production/review/glb/hq-medium-DETAIL-REVIEW.glb",
+      "expectedGitBlobSha": "28396860b46e30eda86493f592a862abf6e7b38f",
+      "status": "NOT_FOUND_IN_REPOSITORY_OBJECT_STORE_AT_RECOVERY"
+    },
+    {
+      "file": "production/generated/m4-production/review/glb/shelf-high-DETAIL-REVIEW.glb",
+      "expectedGitBlobSha": "732e0bd6af94944e5c0b54b81b95fe93d1a3b209",
+      "status": "NOT_FOUND_IN_REPOSITORY_OBJECT_STORE_AT_RECOVERY"
+    },
+    {
+      "file": "production/generated/m4-production/review/glb/shelf-low-DETAIL-REVIEW.glb",
+      "expectedGitBlobSha": "9f906406bd97959c1ae8d943467799124458ca75",
+      "status": "NOT_FOUND_IN_REPOSITORY_OBJECT_STORE_AT_RECOVERY"
+    },
+    {
+      "file": "production/generated/m4-production/review/glb/shelf-medium-DETAIL-REVIEW.glb",
+      "expectedGitBlobSha": "b4b550d663a192e8c777160874dbfa241c5b4a15",
+      "status": "NOT_FOUND_IN_REPOSITORY_OBJECT_STORE_AT_RECOVERY"
+    },
+    {
+      "file": "production/generated/m4-production/review/glb/stairs-high-DETAIL-REVIEW.glb",
+      "expectedGitBlobSha": "9ffd28d0cbf52ae132d748e4d0d39d3cb7ede30c",
+      "status": "NOT_FOUND_IN_REPOSITORY_OBJECT_STORE_AT_RECOVERY"
+    },
+    {
+      "file": "production/generated/m4-production/review/glb/stairs-low-DETAIL-REVIEW.glb",
+      "expectedGitBlobSha": "5d08c3ed7fd070b2a07aff76a533758b0e9ed24b",
+      "status": "NOT_FOUND_IN_REPOSITORY_OBJECT_STORE_AT_RECOVERY"
+    },
+    {
+      "file": "production/generated/m4-production/review/glb/stairs-medium-DETAIL-REVIEW.glb",
+      "expectedGitBlobSha": "7d6962a40a06e0a7bdcf799482d2b1f62adaf02d",
+      "status": "NOT_FOUND_IN_REPOSITORY_OBJECT_STORE_AT_RECOVERY"
+    },
+    {
+      "file": "production/generated/m4-production/review/lighting-manifest.json",
+      "expectedGitBlobSha": "6790f492ee8fb8c76d13b329ddda4f5b5a9ec359",
+      "status": "NOT_FOUND_IN_REPOSITORY_OBJECT_STORE_AT_RECOVERY"
+    },
+    {
+      "file": "production/generated/m4-production/review/native-audit.json",
+      "expectedGitBlobSha": "24ac1f1e1bf4ddff7d56a4b528c5a7f67f57fbb5",
+      "status": "NOT_FOUND_IN_REPOSITORY_OBJECT_STORE_AT_RECOVERY"
+    },
+    {
+      "file": "production/generated/m4-production/review/validation-results.json",
+      "expectedGitBlobSha": "c6ae204dedffcc837e9bebaad6593d4e1d8fb1f1",
+      "status": "NOT_FOUND_IN_REPOSITORY_OBJECT_STORE_AT_RECOVERY"
+    }
+  ],
+  "observationsBeforeInterruption": {
+    "evidenceStrength": "Observed execution tool outputs; detailed matching local machine receipts were not fully uploaded. This journal is not a replacement machine receipt.",
+    "nativeParity": {
+      "sourceBoxesChecked": 280,
+      "toleranceM": 0.00001,
+      "stairParts": 208,
+      "errors": 0
+    },
+    "booleanWalls": {
+      "apertures": 5,
+      "clearGridRays": 125,
+      "testedRays": 125,
+      "nonManifoldEdges": 0
+    },
+    "nativeLogo": {
+      "packedOriginalBytes": true,
+      "fullFrameUV": true,
+      "aspectPreserved": true,
+      "sourceSha256": "b93279dc28105205aa8f6242b55b1f004f20056cae0a2a7f639a6ba11747542f"
+    },
+    "detailAABB": {
+      "checkedObjects": 16968,
+      "protectedCirculationFindings": 0,
+      "lateralShellFindings": 0,
+      "verticalShellFindings": 0,
+      "toleranceM": 0.001,
+      "status": "SCOPED_CHECK_ONLY_NOT_EXHAUSTIVE_SUPPORT_OR_SWEEP"
+    },
+    "engineering": {
+      "typecheck": "PASS",
+      "eslint": "PASS",
+      "vitestTestsPassed": 39,
+      "pythonTestsPassed": 10,
+      "nativeImmediateTextTransformCasesPassed": 6,
+      "productionBuild": "PASS"
+    },
+    "isolatedWebGL": {
+      "assetsImported": 15,
+      "pageErrors": 0,
+      "glErrors": 0,
+      "browser": "133.0.6943.0",
+      "gpu": "ANGLE / Vulkan SwiftShader Device (Subzero)",
+      "scope": "Software WebGL2 import/compile/render; no physical-device FPS claim"
+    },
+    "measuredReviewLayers": [
+      {
+        "asset": "hq",
+        "tier": "high",
+        "triangles": 488698,
+        "bytes": 6761672,
+        "drawCalls": 42,
+        "renderedTriangles": 977396
+      },
+      {
+        "asset": "hq",
+        "tier": "medium",
+        "triangles": 214618,
+        "bytes": 5377308,
+        "drawCalls": 22,
+        "renderedTriangles": 214662
+      },
+      {
+        "asset": "hq",
+        "tier": "low",
+        "triangles": 107474,
+        "bytes": 4766656,
+        "drawCalls": 22,
+        "renderedTriangles": 107486
+      },
+      {
+        "asset": "bookstore",
+        "tier": "high",
+        "triangles": 1226158,
+        "bytes": 7768368,
+        "drawCalls": 46,
+        "renderedTriangles": 2452316
+      },
+      {
+        "asset": "bookstore",
+        "tier": "medium",
+        "triangles": 349486,
+        "bytes": 3204304,
+        "drawCalls": 24,
+        "renderedTriangles": 349642
+      },
+      {
+        "asset": "bookstore",
+        "tier": "low",
+        "triangles": 134066,
+        "bytes": 1675388,
+        "drawCalls": 24,
+        "renderedTriangles": 134126
+      }
+    ],
+    "finalM4Renders": {
+      "planned": 36,
+      "completedAtLastObservedPoll": 4,
+      "completedCameras": [
+        "HQ-corner-1",
+        "HQ-corner-2",
+        "HQ-corner-3",
+        "HQ-corner-4"
+      ],
+      "filesRecoveredToGitHub": 0,
+      "completionAfterInterruption": "UNKNOWN"
+    },
+    "m2BaseRenders": {
+      "listedByOriginalReceipt": 6,
+      "recoveredToRepository": 5,
+      "missing": "V3-stair-upper-landing.png"
+    }
+  },
+  "unresolved": [
+    "Restore usable local execution environment",
+    "Regenerate or recover matching 15 GLBs and raw WebGL/native/test receipts",
+    "Complete 36 current-native renders",
+    "Execute Blender GLB roundtrip checks",
+    "Complete remaining BVH support, shelf sweep, camera and finish reviews",
+    "Seal matching review package",
+    "Separate owner Operative visual-reference approval",
+    "Explicit owner Form approval before M5"
+  ],
+  "gates": {
+    "function": "OWNER_ACCEPTED_DEC_024",
+    "form": "PENDING",
+    "runtime": "NOT_ATTEMPTED"
+  },
+  "runtimeAssetsReplaced": false,
+  "mainMerged": false,
+  "paidProvidersUsed": false,
+  "vercelInspected": false,
+  "deployed": false
+}
