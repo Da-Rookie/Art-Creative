@@ -1,7 +1,7 @@
 {
   "schema": "deddrop.hq.microdetail-manifest.v2",
   "date": "2026-10-20",
-  "status": "DESIGN_ONLY_PENDING_OWNER_REVIEW_NO_MESH",
+  "status": "OWNER_APPROVED_M2_DESIGN_ONLY_NOT_MODELED",
   "sourceLayout": "production/rooms/deddrop-hq/design/hq-v2-layout-proposal.json",
   "guardrails": {
     "paidCredits": 0,
@@ -13,7 +13,8 @@
     "allScreenContent": "fictional_and_original",
     "microDetailsAreSeparateMeshes": false,
     "LOD": "hero closeup / medium semantic / distant baked-or-atlased",
-    "trafficAndHeroSightlineMustRemainClear": true
+    "trafficAndHeroSightlineMustRemainClear": true,
+    "appliesTo": "This is the M2 design-only microdetail manifest; noMesh/noBlender declare its current authored state, not a permanent prohibition against an approved future Blender blockout."
   },
   "counts": {
     "groups": 188,
@@ -2470,5 +2471,14 @@
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
       "mesh": false
     }
-  ]
+  ],
+  "ownerApproval": {
+    "date": "2026-10-20",
+    "decisionId": "DEC-020",
+    "quote": "Approve detailing M2 HQ V2, termasuk partisi kaca dan pintu ruang server 1,3 meter.",
+    "designTargetsApproved": true,
+    "serverGlazedPartitionApproved": true,
+    "serverDoorClearWidthM": 1.3,
+    "authorizesNext": "Blender blockout and in-browser review only; full-detail production waits for separate blockout signoff"
+  }
 }
