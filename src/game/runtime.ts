@@ -1,4 +1,5 @@
 import { create } from "zustand";
+import { clearInput, prefersTouchControls } from "./input-state";
 import { newMechanism, type ShelfState } from "./mechanism";
 import { newMotion } from "./movement";
 import { spawn, type Zone } from "../world/layout";
@@ -13,10 +14,12 @@ interface Session {
   reducedMotion: boolean;
   error: string;
   debug: boolean;
+  touchControls: boolean;
 }
 export const useSession = create<Session>(() => ({
   mode: "loading",
-  quality: "medium",
+  quality: prefersTouchControls() ? "low" : "medium",
+  touchControls: prefersTouchControls(),
   zone: "street",
   prompt: false,
   door: "locked",
@@ -56,17 +59,16 @@ export const runtime = {
     textures: 0,
   },
 };
-export const keys = new Set<string>();
 export function pause() {
-  keys.clear();
+  clearInput();
   if (useSession.getState().mode === "playing")
     useSession.setState({ mode: "paused" });
 }
 export function resume() {
-  keys.clear();
+  clearInput();
   if (runtime.ready) useSession.setState({ mode: "playing" });
 }
 export function fatal(message: string) {
-  keys.clear();
+  clearInput();
   useSession.setState({ mode: "error", error: message });
 }

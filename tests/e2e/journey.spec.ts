@@ -4,6 +4,7 @@ import { route, worldBoxes } from "../../src/world/layout";
 interface Snapshot {
   position: { x: number; y: number; z: number };
   yaw: number;
+  motion: { vx: number; vz: number; speed: number };
   simulationTicks: number;
   canvasMounts: number;
   recoveries: number;
@@ -91,7 +92,8 @@ test("real keyboard journey, shelf pause/idempotency, stairs, HQ and return", as
   page.on("console", (m) => {
     if (m.type() === "error") errors.push(m.text());
   });
-  const captures = "production/evidence/runtime";
+  const captures =
+    process.env.DEDDROP_RUNTIME_EVIDENCE_DIR ?? "production/evidence/runtime";
   mkdirSync(captures, { recursive: true });
   await page.goto("/");
   await expect(

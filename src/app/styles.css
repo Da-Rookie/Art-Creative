@@ -346,3 +346,254 @@ kbd {
     scroll-behavior: auto;
   }
 }
+
+/* Touch UI leaves the world visible and separates the two pointer owners. */
+body {
+  overscroll-behavior: none;
+}
+.scrim {
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+.menu {
+  flex-shrink: 0;
+  max-height: 100%;
+}
+.location {
+  pointer-events: none;
+}
+.touch-controls {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+}
+.touch-controls button,
+.joystick,
+.touch-look {
+  pointer-events: auto;
+  touch-action: none;
+}
+.touch-look {
+  position: absolute;
+  top: 150px;
+  bottom: 188px;
+  left: 44%;
+  right: max(12px, env(safe-area-inset-right));
+}
+.touch-look > span {
+  position: absolute;
+  right: 8px;
+  top: 12px;
+  font-size: 9px;
+  letter-spacing: 0.15em;
+  color: #f3f0d9a6;
+  text-shadow: 0 1px 4px #000;
+  pointer-events: none;
+}
+.touch-move {
+  position: absolute;
+  left: max(20px, env(safe-area-inset-left));
+  bottom: calc(28px + env(safe-area-inset-bottom));
+  text-align: center;
+}
+.joystick {
+  position: relative;
+  width: 140px;
+  height: 140px;
+  display: grid;
+  place-items: center;
+  border: 1px solid #e5dfb94d;
+  border-radius: 50%;
+  background: #142a2666;
+  box-shadow: inset 0 0 20px #142a2644;
+}
+.joystick-ring {
+  position: absolute;
+  width: 90px;
+  height: 90px;
+  border: 1px solid #e5dfb926;
+  border-radius: 50%;
+  pointer-events: none;
+}
+.joystick-knob {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: 1px solid #ebe4bd9c;
+  background: #d5d3ae99;
+  box-shadow: 0 3px 12px #0003;
+  pointer-events: none;
+}
+.touch-caption {
+  display: block;
+  margin-top: 8px;
+  font-size: 9px;
+  letter-spacing: 0.18em;
+  text-shadow: 0 1px 4px #000;
+}
+.touch-actions {
+  position: absolute;
+  right: max(20px, env(safe-area-inset-right));
+  bottom: calc(28px + env(safe-area-inset-bottom));
+  width: 124px;
+  display: grid;
+  gap: 8px;
+}
+.touch-actions button {
+  min-height: 46px;
+  border: 1px solid #d5d9b466;
+  border-radius: 8px;
+  background: #142b27cf;
+  color: #f0eddf;
+  font-size: 12px;
+  font-weight: 600;
+}
+.touch-actions button:disabled {
+  cursor: default;
+  opacity: 0.45;
+}
+.touch-actions button[aria-pressed="true"],
+.touch-actions .touch-interact:not(:disabled) {
+  background: #d9d4b7;
+  color: #1d3027;
+}
+.touch-zoom {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+.touch-zoom button {
+  font-size: 22px;
+}
+.touch-mode .hud {
+  display: none;
+}
+.touch-mode .interaction {
+  bottom: calc(210px + env(safe-area-inset-bottom));
+  max-width: 90vw;
+  width: max-content;
+  font-size: 12px;
+}
+.touch-mode .pause {
+  min-width: 48px;
+  min-height: 48px;
+  z-index: 1;
+  right: max(20px, env(safe-area-inset-right));
+}
+.touch-mode .topbar {
+  padding-left: max(22px, env(safe-area-inset-left));
+  padding-top: calc(18px + env(safe-area-inset-top));
+}
+.touch-mode .diagnostics {
+  bottom: calc(5px + env(safe-area-inset-bottom));
+}
+.touch-mode .location {
+  max-width: min(65vw, 300px);
+}
+.touch-mode .location > p:last-child {
+  max-width: 240px;
+}
+.touch-mode .setting {
+  min-height: 34px;
+}
+.touch-mode .setting input {
+  width: 22px;
+  height: 22px;
+}
+.touch-mode .controls-grid {
+  grid-template-columns: 1fr 1fr;
+}
+@media (max-width: 400px) {
+  .touch-mode .scrim {
+    padding: 70px 22px 24px;
+  }
+  .touch-mode .menu h1 {
+    font-size: 36px;
+  }
+  .touch-mode .controls-grid {
+    margin: 18px 0;
+  }
+  .touch-mode .location h2 {
+    font-size: 22px;
+  }
+  .joystick {
+    width: 124px;
+    height: 124px;
+  }
+  .touch-actions {
+    width: 116px;
+  }
+}
+@media (max-height: 540px) and (orientation: landscape) {
+  .touch-mode .scrim {
+    padding: max(14px, env(safe-area-inset-top))
+      max(26px, env(safe-area-inset-right))
+      max(14px, env(safe-area-inset-bottom))
+      max(26px, env(safe-area-inset-left));
+    align-items: flex-start;
+  }
+  .touch-mode .menu {
+    width: min(100%, 600px);
+    max-width: 600px;
+    margin: auto;
+  }
+  .touch-mode .menu h1 {
+    font-size: 30px;
+    margin-bottom: 12px;
+  }
+  .touch-mode .menu .eyebrow {
+    margin-bottom: 12px;
+  }
+  .touch-mode .intro {
+    font-size: 12px;
+    margin: 8px 0;
+    max-width: 100%;
+  }
+  .touch-mode .controls-grid {
+    grid-template-columns: repeat(3, 1fr);
+    margin: 14px 0;
+    gap: 10px;
+  }
+  .touch-mode .setting {
+    margin: 6px 0;
+  }
+  .touch-mode .prototype-note {
+    margin: 12px 0;
+  }
+  .touch-mode .location {
+    top: calc(54px + env(safe-area-inset-top));
+    left: max(22px, env(safe-area-inset-left));
+  }
+  .touch-mode .location .eyebrow,
+  .touch-mode .location > p:last-child {
+    display: none;
+  }
+  .touch-mode .location h2 {
+    font-size: 20px;
+  }
+  .touch-mode .pause {
+    top: calc(54px + env(safe-area-inset-top));
+  }
+  .touch-mode .interaction {
+    bottom: 30px;
+    max-width: calc(100vw - 350px);
+    white-space: normal;
+    text-align: center;
+  }
+  .touch-look {
+    top: 106px;
+    bottom: 180px;
+    min-height: 70px;
+  }
+  .touch-look > span {
+    top: 0;
+    right: 140px;
+    white-space: nowrap;
+  }
+  .touch-mode .status {
+    display: none;
+  }
+}

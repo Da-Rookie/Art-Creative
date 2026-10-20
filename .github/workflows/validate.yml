@@ -27,6 +27,7 @@ jobs:
           name: prototype-validation
           path: |
             production/evidence/runtime/
+            production/evidence/mobile/
             playwright-report/
             test-results/
           retention-days: 14

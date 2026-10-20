@@ -3,6 +3,7 @@ import { useFrame, useThree } from "@react-three/fiber";
 import { useRapier } from "@react-three/rapier";
 import { Vector3 } from "three";
 import { cameraConfig } from "./config";
+import { orbitCamera, zoomCamera } from "./camera-input";
 import { runtime, useSession } from "./runtime";
 
 export function FollowCamera() {
@@ -18,41 +19,45 @@ export function FollowCamera() {
   );
   useEffect(() => {
     const canvas = gl.domElement;
-    let dragging = false;
+    let pointer: { id: number; x: number; y: number } | null = null;
     const down = (e: PointerEvent) => {
+      if (pointer || (e.pointerType === "mouse" && e.button !== 0)) return;
+      if (e.pointerType === "touch" && useSession.getState().touchControls)
+        return;
       if (useSession.getState().mode === "playing") {
-        dragging = true;
+        pointer = { id: e.pointerId, x: e.clientX, y: e.clientY };
         canvas.setPointerCapture(e.pointerId);
       }
     };
-    const up = () => {
-      dragging = false;
+    const up = (e: PointerEvent) => {
+      if (pointer?.id === e.pointerId) pointer = null;
     };
+    const unsubscribe = useSession.subscribe((state) => {
+      if (state.mode !== "playing") pointer = null;
+    });
     const move = (e: PointerEvent) => {
-      if (!dragging || useSession.getState().mode !== "playing") return;
-      runtime.yaw -= e.movementX * 0.004;
-      runtime.pitch = Math.max(
-        -0.35,
-        Math.min(1.1, runtime.pitch + e.movementY * 0.003),
-      );
+      if (!pointer || pointer.id !== e.pointerId) return;
+      orbitCamera(e.clientX - pointer.x, e.clientY - pointer.y);
+      pointer.x = e.clientX;
+      pointer.y = e.clientY;
     };
     const wheel = (e: WheelEvent) => {
       if (useSession.getState().mode !== "playing") return;
       e.preventDefault();
-      runtime.distance = Math.max(
-        cameraConfig.min,
-        Math.min(cameraConfig.max, runtime.distance + e.deltaY * 0.002),
-      );
+      zoomCamera(e.deltaY * 0.002);
     };
     canvas.addEventListener("pointerdown", down);
     canvas.addEventListener("pointermove", move);
     canvas.addEventListener("pointerup", up);
+    canvas.addEventListener("pointercancel", up);
     canvas.addEventListener("lostpointercapture", up);
     canvas.addEventListener("wheel", wheel, { passive: false });
     return () => {
       canvas.removeEventListener("pointerdown", down);
       canvas.removeEventListener("pointermove", move);
       canvas.removeEventListener("pointerup", up);
+      canvas.removeEventListener("pointercancel", up);
+      unsubscribe();
       canvas.removeEventListener("lostpointercapture", up);
       canvas.removeEventListener("wheel", wheel);
     };

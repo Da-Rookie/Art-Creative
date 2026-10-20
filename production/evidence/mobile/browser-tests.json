@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "stats": {
+    "total": 2,
+    "expected": 2,
+    "unexpected": 0,
+    "flaky": 0,
+    "skipped": 0,
+    "ok": true
+  },
+  "durationMs": 114353.453,
+  "startTime": 1792469720525,
+  "tests": [
+    {
+      "title": "mobile simultaneous fingers, cancellation, zoom, focus and orientation",
+      "durationMs": 16268,
+      "outcome": "expected"
+    },
+    {
+      "title": "full mobile joystick journey and touch shelf interaction, HQ and return",
+      "durationMs": 96718,
+      "outcome": "expected"
+    }
+  ]
+}

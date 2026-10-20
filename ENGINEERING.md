@@ -23,6 +23,11 @@ drag orbits, wheel zooms, E operates the unusual book, Escape pauses.
 The menu recovery action returns to the street; normal traversal never uses recovery.
 The shelf stays open for this **proposed** mechanism variant.
 
+Mobile: left joystick moves, right swipe orbits, Run toggles sprint, Inspect book
+interacts, +/− zoom, and Pause opens settings. Touch controls auto-enable on touch-capable
+devices with Low graphics; the menu also provides a manual toggle. Landscape is recommended.
+See [mobile controls and evidence](production/MOBILE_CONTROLS.md).
+
 Browser validation:
 
 ```sh

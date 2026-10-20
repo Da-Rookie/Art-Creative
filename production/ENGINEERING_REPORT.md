@@ -74,8 +74,8 @@ fatal browser errors. No external asset or font service is required at runtime.
 
 A manual GitHub Actions workflow is included but has not been dispatched. No hosted
 preview was published; the verified build is available via `npm ci`, `npm run build`,
-`npm run preview` after checking out this branch. Desktop keyboard/mouse controls only;
-touch gameplay is not delivered in this milestone.
+`npm run preview` after checking out this branch. The initial milestone delivered desktop keyboard/mouse controls. The subsequent
+[mobile controls update](MOBILE_CONTROLS.md) adds touch gameplay for owner review.
 
 ## Decisions needed before final authoring
 

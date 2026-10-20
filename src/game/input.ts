@@ -1,5 +1,6 @@
 import { useEffect } from "react";
-import { keys, pause, resume, runtime, useSession } from "./runtime";
+import { pause, resume, runtime, useSession } from "./runtime";
+import { clearInput, keys } from "./input-state";
 const movement = new Set([
   "KeyW",
   "KeyA",
@@ -39,13 +40,15 @@ export function useInput() {
     addEventListener("keydown", down);
     addEventListener("keyup", up);
     addEventListener("blur", pause);
+    addEventListener("orientationchange", pause);
     document.addEventListener("visibilitychange", visibility);
     return () => {
       removeEventListener("keydown", down);
       removeEventListener("keyup", up);
       removeEventListener("blur", pause);
+      removeEventListener("orientationchange", pause);
       document.removeEventListener("visibilitychange", visibility);
-      keys.clear();
+      clearInput();
     };
   }, []);
 }

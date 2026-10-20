@@ -12,7 +12,8 @@ import { useFrame } from "@react-three/fiber";
 import { Group } from "three";
 import { controllerConfig as c } from "./config";
 import { configureController, moveCharacter, newMotion } from "./movement";
-import { keys, runtime, useSession } from "./runtime";
+import { runtime, useSession } from "./runtime";
+import { movementIntent } from "./input-state";
 import { spawn, zoneAt } from "../world/layout";
 import { OperativeProxy } from "./OperativeProxy";
 
@@ -51,20 +52,12 @@ export function Player() {
       return;
     }
     const playing = useSession.getState().mode === "playing";
-    const forward = playing
-      ? Number(keys.has("KeyW")) - Number(keys.has("KeyS"))
-      : 0;
-    const right = playing
-      ? Number(keys.has("KeyD")) - Number(keys.has("KeyA"))
-      : 0;
-    const x = forward * Math.sin(runtime.yaw) - right * Math.cos(runtime.yaw);
-    const z = forward * Math.cos(runtime.yaw) + right * Math.sin(runtime.yaw);
     moveCharacter(
       body.current,
       body.current.collider(0),
       controller.current,
       runtime.motion,
-      { x, z, run: keys.has("ShiftLeft") || keys.has("ShiftRight") },
+      movementIntent(runtime.yaw, playing),
     );
     runtime.simulationTicks++;
   });

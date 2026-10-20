@@ -7,6 +7,7 @@ import {
   useState,
   type ReactNode,
 } from "react";
+import { TouchControls } from "./TouchControls";
 import { useInput } from "../game/input";
 import { fatal, pause, resume, runtime, useSession } from "../game/runtime";
 import type { Quality } from "../game/config";
@@ -43,7 +44,7 @@ function Diagnostics() {
   );
 }
 function Menu() {
-  const { mode, quality, reducedMotion, error } = useSession();
+  const { mode, quality, reducedMotion, error, touchControls } = useSession();
   const primary = useRef<HTMLButtonElement>(null);
   useEffect(() => {
     if (mode === "ready" || mode === "paused" || mode === "error")
@@ -70,26 +71,47 @@ function Menu() {
         </p>
         {mode !== "error" && (
           <>
-            <div className="controls-grid">
-              <span>
-                <kbd>W A S D</kbd> Move
-              </span>
-              <span>
-                <kbd>SHIFT</kbd> Run
-              </span>
-              <span>
-                <kbd>DRAG</kbd> Orbit
-              </span>
-              <span>
-                <kbd>SCROLL</kbd> Zoom
-              </span>
-              <span>
-                <kbd>E</kbd> Interact
-              </span>
-              <span>
-                <kbd>ESC</kbd> Pause
-              </span>
-            </div>
+            {touchControls ? (
+              <div className="controls-grid touch-instructions">
+                <span>Left stick · Move</span>
+                <span>Right swipe · Look</span>
+                <span>Run · Toggle</span>
+                <span>+ / − · Zoom</span>
+                <span>Inspect · Interact</span>
+                <span>Ⅱ · Pause</span>
+              </div>
+            ) : (
+              <div className="controls-grid">
+                <span>
+                  <kbd>W A S D</kbd> Move
+                </span>
+                <span>
+                  <kbd>SHIFT</kbd> Run
+                </span>
+                <span>
+                  <kbd>DRAG</kbd> Orbit
+                </span>
+                <span>
+                  <kbd>SCROLL</kbd> Zoom
+                </span>
+                <span>
+                  <kbd>E</kbd> Interact
+                </span>
+                <span>
+                  <kbd>ESC</kbd> Pause
+                </span>
+              </div>
+            )}
+            <label className="setting">
+              <span>Touch controls</span>
+              <input
+                type="checkbox"
+                checked={touchControls}
+                onChange={(e) =>
+                  useSession.setState({ touchControls: e.target.checked })
+                }
+              />
+            </label>
             <label className="setting">
               Graphics{" "}
               <select
@@ -144,7 +166,11 @@ function Menu() {
         <p className="prototype-note">
           Engineering prototype · provisional spaces & skinned proxy
           <br />
-          Desktop keyboard + mouse · final art and production approval pending
+          {touchControls
+            ? "Touch controls · Landscape recommended"
+            : "Desktop keyboard + mouse"}
+          <br />
+          Final art and production approval pending
         </p>
       </section>
     </div>
@@ -152,13 +178,13 @@ function Menu() {
 }
 export default function App() {
   useInput();
-  const { zone, mode, prompt, door } = useSession();
+  const { zone, mode, prompt, door, touchControls } = useSession();
   useEffect(() => {
     const canvas = document.createElement("canvas");
     const context = canvas.getContext("webgl2");
     if (!context)
       fatal(
-        "WebGL2 is unavailable. Enable hardware acceleration or try a supported desktop browser.",
+        "WebGL2 is unavailable. Enable hardware acceleration or try a browser with WebGL2 support.",
       );
     else context.getExtension("WEBGL_lose_context")?.loseContext();
     const timeout = setTimeout(() => {
@@ -170,7 +196,7 @@ export default function App() {
     return () => clearTimeout(timeout);
   }, []);
   return (
-    <main>
+    <main className={touchControls ? "touch-mode" : undefined}>
       <div className="viewport">
         <Boundary>
           <Suspense fallback={null}>
@@ -222,12 +248,14 @@ export default function App() {
           <div className="interaction" aria-live="polite">
             {prompt ? (
               <>
-                <kbd>E</kbd> Inspect unusual book
+                {!touchControls && <kbd>E</kbd>}{" "}
+                {touchControls ? "Tap Inspect book" : "Inspect unusual book"}
               </>
             ) : door === "opening" ? (
               "Opening the hidden passage…"
             ) : null}
           </div>
+          {touchControls && <TouchControls />}
           <footer className="hud">
             <span>
               <kbd>WASD</kbd> Move <kbd>SHIFT</kbd> Run <kbd>DRAG</kbd> Look{" "}
