@@ -1,7 +1,7 @@
 {
   "schema": "deddrop.m2-independent-function-preflight.v1",
-  "status": "TECHNICAL_STATIC_CHECKS_PASS_OWNER_APPROVAL_PENDING",
-  "gate": "FUNCTION_PENDING",
+  "status": "TECHNICAL_STATIC_CHECKS_PASS_OWNER_APPROVED_M2_A_D",
+  "gate": "FUNCTION_OWNER_APPROVED_PROCEDURAL_VALIDATOR_EXCEPTION",
   "source": {
     "geometrySource": "src/world/layout.ts",
     "geometrySha256": "3f08a065e1c3f0e55b3f0bf7b33855d3ce81bd2563acd9c3c7414a6753cbcbad",
@@ -19,21 +19,21 @@
         "surfaces": 37,
         "instances": 9,
         "openingReferences": 4,
-        "functionGate": "PENDING"
+        "functionGate": "FUNCTION_OWNER_APPROVED"
       },
       {
         "roomId": "passage",
         "surfaces": 37,
         "instances": 1,
         "openingReferences": 2,
-        "functionGate": "PENDING"
+        "functionGate": "FUNCTION_OWNER_APPROVED"
       },
       {
         "roomId": "deddrop-hq",
         "surfaces": 10,
         "instances": 11,
         "openingReferences": 1,
-        "functionGate": "PENDING"
+        "functionGate": "FUNCTION_OWNER_APPROVED"
       }
     ],
     "shopFloorSquareMeters": 216,
@@ -177,14 +177,17 @@
     "cameraCollisionSweepInBrowser": "PREVIOUS_M3_EVIDENCE_ONLY"
   },
   "approval": {
-    "roomPlans": "PENDING_PRODUCT_OWNER",
-    "openingSchedule": "PENDING_PRODUCT_OWNER",
-    "referenceSheets": "PENDING_PRODUCT_OWNER",
-    "mechanismVariant": "PROPOSED",
+    "roomPlans": "OWNER_APPROVED_M2_A_B",
+    "openingSchedule": "OWNER_APPROVED_M2_C",
+    "referenceSheets": "OWNER_APPROVED_M2_D_BLOCKOUT_ONLY",
+    "mechanismVariant": "OWNER_APPROVED_M2_C_V1",
     "exactBlenderBooleans": "NOT_COVERED_IN_M2_STATIC_AUDIT",
     "formGate": "PENDING",
     "runtimeGate": "PENDING",
-    "commercialAssets": "UNVERIFIED"
+    "commercialAssets": "UNVERIFIED",
+    "approvedBy": "Product Owner — Setujui M2 A-D (2026-10-20)",
+    "approvedAt": "2026-10-20",
+    "upstreamValidator": "HISTORICAL_FAIL_NOT_RERUN_MESHY_ONLY_FIELDS"
   },
   "limitations": [
     "Static route sampling is a conservative body envelope, not continuous Rapier/animation swept-volume proof.",
