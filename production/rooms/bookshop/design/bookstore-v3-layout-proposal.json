@@ -1,6 +1,6 @@
 {
   "schema": "deddrop.bookstore.design-v3.proposal",
-  "status": "DESIGN_ONLY_PENDING_OWNER_REVIEW_NO_MESH",
+  "status": "OWNER_ACCEPTED_SPATIAL_COMPOSITION_IN_PRINCIPLE_MICRODETAIL_PENDING_NO_MESH",
   "date": "2026-10-20",
   "sourceAuthority": [
     "docs/PRD.md FR-004..FR-009",
@@ -470,5 +470,12 @@
   "noMesh": true,
   "noRuntimeModification": true,
   "noBlenderExecution": true,
-  "noPaidGeneration": true
+  "noPaidGeneration": true,
+  "ownerReview": {
+    "date": "2026-10-20",
+    "decision": "Accepts furniture/zoning placement and realistic bookstore feel, with open left-front reading corner visible from entrance.",
+    "limit": "Only overall arrangement accepted; individual prop family selection, all exact placement tolerances, camera/runtime clearance, Form/Runtime and M4 mesh work not approved.",
+    "dressingSpecification": "production/rooms/bookshop/design/BOOKSTORE_V3_INTERIOR_DRESSING_BIBLE_V1.md",
+    "dressingManifest": "production/rooms/bookshop/design/bookstore-v3-dressing-manifest.json"
+  }
 }
