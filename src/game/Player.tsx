@@ -27,10 +27,12 @@ export function Player() {
       if (controller.current)
         world.removeCharacterController(controller.current);
       controller.current = null;
+      runtime.playerHandle = null;
     };
   }, [world]);
   useBeforePhysicsStep(() => {
     if (!body.current || !controller.current) return;
+    runtime.playerHandle = body.current.handle;
     if (runtime.resetRequested || body.current.translation().y < -12) {
       body.current.setTranslation(
         { x: spawn[0], y: spawn[1], z: spawn[2] },

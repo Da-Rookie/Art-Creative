@@ -52,11 +52,10 @@ export function SecretShelf() {
       true,
       undefined,
       undefined,
-      undefined,
-      undefined,
-      (col) =>
-        (col.parent()?.userData as { kind?: string })?.kind !== "player" &&
-        col.parent()?.handle !== body.current?.handle,
+      body.current.collider(0),
+      runtime.playerHandle === null
+        ? undefined
+        : world.getRigidBody(runtime.playerHandle),
     );
     const lineOfSight = !hit;
     discover(m, distance < 3 && p.z < 18 && p.y > -1, runtime.ready);

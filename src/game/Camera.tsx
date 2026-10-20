@@ -76,13 +76,11 @@ export function FollowCamera() {
       undefined,
       undefined,
       undefined,
-      undefined,
-      (col) =>
-        col.parent()?.userData !== undefined
-          ? (col.parent()?.userData as { kind?: string })?.kind !== "player"
-          : true,
+      runtime.playerHandle === null
+        ? undefined
+        : world.getRigidBody(runtime.playerHandle),
     );
-    // Exclude player through collider parent userData; every structural collider remains queryable.
+    // Native body exclusion avoids re-entrant WASM queries in a JS filter callback.
     const safe = hit
       ? Math.max(0.04, hit.time_of_impact - 0.04)
       : runtime.distance;

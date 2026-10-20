@@ -1,7 +1,7 @@
 {
   "name": "deddrop",
   "version": "0.1.0",
-  "description": "DedDrop playable validation prototype — production gates pending",
+  "description": "DedDrop playable validation prototype \u2014 production gates pending",
   "scripts": {
     "dev": "vite",
     "typecheck": "tsc --noEmit",
@@ -11,7 +11,8 @@
     "preview": "vite preview",
     "verify:brand": "node scripts/verify-brand.mjs",
     "test:e2e": "playwright test",
-    "evidence:export": "tsx scripts/evidence-export.ts"
+    "evidence:export": "node --import tsx scripts/evidence-export.ts",
+    "test:production": "node scripts/production-smoke.mjs"
   },
   "license": "UNLICENSED",
   "type": "module",

@@ -5,6 +5,7 @@ import type {
   World,
 } from "@dimforge/rapier3d-compat";
 import { controllerConfig as c } from "./config";
+import { QueryFilterFlags } from "@dimforge/rapier3d-compat";
 export interface MoveIntent {
   x: number;
   z: number;
@@ -64,9 +65,7 @@ export function moveCharacter(
   cc.computeColliderMovement(
     collider,
     { x: motion.vx * dt, y: motion.vy * dt, z: motion.vz * dt },
-    undefined,
-    undefined,
-    (col) => col.parent()?.handle !== body.handle && !col.isSensor(),
+    QueryFilterFlags.EXCLUDE_SENSORS,
   );
   const delta = cc.computedMovement(),
     p = body.translation();

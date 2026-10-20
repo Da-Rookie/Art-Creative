@@ -1,5 +1,5 @@
 import { create } from "zustand";
-import { newMechanism } from "./mechanism";
+import { newMechanism, type ShelfState } from "./mechanism";
 import { newMotion } from "./movement";
 import { spawn, type Zone } from "../world/layout";
 import type { Quality } from "./config";
@@ -9,7 +9,7 @@ interface Session {
   quality: Quality;
   zone: Zone;
   prompt: boolean;
-  door: string;
+  door: ShelfState;
   reducedMotion: boolean;
   error: string;
   debug: boolean;
@@ -27,6 +27,7 @@ export const useSession = create<Session>(() => ({
   debug: false,
 }));
 export const runtime = {
+  playerHandle: null as number | null,
   position: { x: spawn[0], y: spawn[1], z: spawn[2] },
   motion: newMotion(),
   mechanism: newMechanism(),

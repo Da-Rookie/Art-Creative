@@ -391,7 +391,8 @@ for (const x of [-7.8, -5.6])
     );
 for (const z of [5, 8, 11, 14])
   box(`hq.server.${z}`, "hq", [8.8, -3.95, z], [1.3, 2.5, 1], "steel", "prop");
-box("hq.command", "hq", [-1.7, -4.75, 9], [2.8, 0.9, 2], "steel", "prop");
+// Widen the central return lane after browser orbit/reverse testing exposed a corner snag.
+box("hq.command", "hq", [-2.6, -4.75, 9], [2.8, 0.9, 2], "steel", "prop");
 export const worldBoxes: readonly Box[] = boxes;
 export const route: V3[] = [
   [0, 0, -6],

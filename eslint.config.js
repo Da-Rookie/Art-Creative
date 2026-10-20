@@ -8,6 +8,8 @@ export default tseslint.config(
       "dist/**",
       "node_modules/**",
       "production/**",
+      "playwright-report/**",
+      "test-results/**",
       "scripts/evidence_vendor/**",
     ],
   },
@@ -23,4 +25,8 @@ export default tseslint.config(
     },
   },
   { files: ["**/*.{js,mjs}"], languageOptions: { globals: globals.node } },
+  {
+    files: ["scripts/production-smoke.mjs"],
+    languageOptions: { globals: { ...globals.node, ...globals.browser } },
+  },
 );

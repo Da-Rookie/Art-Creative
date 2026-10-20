@@ -113,11 +113,8 @@ describe("actual Rapier geometry and shared movement controller", () => {
       console.error("Physics failure", e);
       throw e;
     } finally {
-      try {
-        sim.world.free();
-      } catch {
-        /* Preserve root exception during WASM unwind. */
-      }
+      sim.world.removeCharacterController(sim.controller);
+      sim.world.free();
     }
   });
   it("closed shelf blocks; same collider translated open restores passage", () => {
@@ -139,11 +136,8 @@ describe("actual Rapier geometry and shared movement controller", () => {
       console.error("Physics failure", e);
       throw e;
     } finally {
-      try {
-        sim.world.free();
-      } catch {
-        /* Preserve root exception during WASM unwind. */
-      }
+      sim.world.removeCharacterController(sim.controller);
+      sim.world.free();
     }
   });
   it("bounds contain the operative and stop motion against a side wall", () => {
@@ -158,13 +152,27 @@ describe("actual Rapier geometry and shared movement controller", () => {
       console.error("Physics failure", e);
       throw e;
     } finally {
-      try {
-        sim.world.free();
-      } catch {
-        /* Preserve root exception during WASM unwind. */
-      }
+      sim.world.removeCharacterController(sim.controller);
+      sim.world.free();
     }
   });
+  it.each([-0.35, 0, 0.35])(
+    "HQ return lane has capsule clearance at x=%s",
+    (x) => {
+      const sim = setup();
+      try {
+        // Reach HQ through the actual stairs before probing near-centre parallel routes.
+        for (const [rx, , rz] of route.slice(1, 9)) sim.go(rx, rz);
+        sim.go(x, 13);
+        sim.go(x, 3);
+        const back = sim.go(x, 13);
+        expect(back.z).toBeGreaterThan(12.5);
+      } finally {
+        sim.world.removeCharacterController(sim.controller);
+        sim.world.free();
+      }
+    },
+  );
   it("wall apertures and full original image are traceable", () => {
     expect(openings.find((o) => o.id === "OP-SEC-01")?.width).toBe(1.6);
     expect(logo.width / logo.height).toBeCloseTo(1.79020979);

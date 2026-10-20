@@ -7,6 +7,7 @@ import { FollowCamera } from "./Camera";
 import { RuntimeTelemetry } from "./Telemetry";
 import { useSession } from "./runtime";
 import { cameraConfig, qualityPresets } from "./config";
+import { PCFShadowMap } from "three";
 export default function Game() {
   const quality = useSession((s) => s.quality),
     mode = useSession((s) => s.mode),
@@ -14,7 +15,7 @@ export default function Game() {
   const preset = qualityPresets[quality];
   return (
     <Canvas
-      shadows={preset.shadows}
+      shadows={preset.shadows ? { type: PCFShadowMap } : false}
       dpr={preset.dpr}
       camera={{
         position: [0, 2, -9],

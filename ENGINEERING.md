@@ -28,6 +28,8 @@ Browser validation:
 ```sh
 npx playwright install chromium
 npm run test:e2e
+npm run build
+npm run test:production
 ```
 
 If an existing compatible Chromium is available, set `BROWSER_EXECUTABLE_PATH`
@@ -98,3 +100,10 @@ Review the measured layout, stair/headroom, shelf sweep, camera route and prop r
 Record explicit Function approval before detailed production authoring. Then review
 Blender source, rig, PBR/GLB assets and Form evidence; validate representative hardware
 and Runtime evidence. Merge and public deployment require separate explicit approval.
+
+## Current verification record
+
+See [production/ENGINEERING_REPORT.md](production/ENGINEERING_REPORT.md) for observed
+results, measured timings, defects corrected and pending approvals. A manual GitHub
+Actions workflow is included; it has not been dispatched or billed by this work.
+No hosted preview was published. The tested preview is local (`npm run preview`).
