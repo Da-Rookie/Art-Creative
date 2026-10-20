@@ -138,3 +138,8 @@ Meshy-specific positive credit configuration. This procedural asset pipeline has
 approved paid Meshy budget and will not fabricate one. Function Gate remains PENDING.
 GitHub Actions attempts stopped at `startup_failure` before tests ran; the new
 QA commands remain unverified on GitHub runner.
+
+
+## M2 Function approval recorded — 2026-10-20
+
+Product Owner explicitly wrote **“Setujui M2 A-D”** and the repository now records M2 Function owner approval for bookshop, passage and HQ. See `production/evidence/m2-owner-approval.json` and `production/M2_FUNCTION_GATE_REVIEW.md`. This supersedes the historical statements above calling M2 *owner approval pending*. The old upstream Build 3D Game Rooms Function validator **did not pass** due to its mandatory Meshy-only paid/provider schema and has not been rerun; this provider exception is preserved. Form, Runtime, external spending, public release and merge to `main` still require separate approval.
