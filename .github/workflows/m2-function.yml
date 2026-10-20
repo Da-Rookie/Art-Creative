@@ -1,0 +1,40 @@
+name: M2 Function Preflight
+on:
+  push:
+    branches:
+      - feat/engine-foundation
+    paths:
+      - scripts/m2-function-audit.mjs
+      - scripts/blender/m4_blender_review.py
+      - tests/python/**
+      - production/evidence/world-geometry.json
+      - production/rooms/**
+      - src/world/layout.ts
+      - src/game/config.ts
+      - .github/workflows/m2-function.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  geometry-preflight:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Audit canonical geometry and clearance samples
+        run: node scripts/m2-function-audit.mjs
+      - name: Run Blender geometry source tests without Blender
+        run: python -m unittest discover -s tests/python -v
+      - name: Print concise evidence to CI log
+        run: |
+          node --input-type=module -e 'import fs from "node:fs"; const x=JSON.parse(fs.readFileSync("production/evidence/m2-independent-function-preflight.json","utf8")); console.log(JSON.stringify({status:x.status,boxes:x.world.runtimeBoxes,apertures:x.openings.unique,samples:x.route.samples,minHorizontalMargin:x.route.minimumMeasuredHorizontalMarginMeters,minHeadroom:x.route.minimumMeasuredHeadroomMeters,gate:x.gate}))'
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: m2-function-preflight
+          path: production/evidence/m2-independent-function-preflight.json
+          if-no-files-found: warn
+          retention-days: 14
