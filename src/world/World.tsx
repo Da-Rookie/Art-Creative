@@ -12,6 +12,7 @@ import {
 } from "three";
 import { logo, worldBoxes, type Surface, type V3 } from "./layout";
 import { SecretShelf } from "./SecretShelf";
+import { ArtDirectionPass } from "./ArtDirectionPass";
 import { useSession } from "../game/runtime";
 import { qualityPresets } from "../game/config";
 
@@ -172,6 +173,7 @@ export function World() {
         ))}
       </RigidBody>
       <BookInstances />
+      <ArtDirectionPass quality={quality} />
       <SecretShelf />
       <IdentityWall />
       <Sign
