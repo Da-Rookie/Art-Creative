@@ -1,0 +1,47 @@
+# DedDrop · M4–M6 execution checkpoint (GitHub only)
+
+**Date:** 2026-10-20  
+**Branch:** `feat/engine-foundation`  
+**Status:** Reversible implementation in progress. **M4/Form/M5/Runtime/M6 are NOT complete.**  
+**Authority:** `AGENTS.md`, `docs/DECISION_REGISTER.md`, `docs/IMPLEMENTATION_HANDOFF.md` and reviewed room evidence. This file is an engineering checkpoint, **not a new PRD**.
+
+## Latest Work continuity
+
+The conversation's latest Work session was not directly readable through the available session interface. The authenticated GitHub branch was inspected instead. The last verified pre-work branch commit included touch controls and mobile browser evidence in `production/MOBILE_CONTROLS.md`. This checkpoint extends that branch without merging or rewriting `main`.
+
+## Implemented in this pass
+
+| Scope | Changed files | What was actually done |
+|---|---|---|
+| Visual pass candidate | `src/world/art-pass-plan.ts` | Deterministic, architecture-aligned visual dressing with quality-specific instance limits |
+| Rendering | `src/world/ArtDirectionPass.tsx`, `src/world/World.tsx` | Six material families, static instancing, geometry/material disposal, no extra colliders, retained existing single Canvas |
+| Unit test coverage | `tests/art-pass-plan.test.ts` | Quality ordering, instance ceilings, finite transforms, deterministic output, existing layout unchanged |
+| Future M4 assets admission | `src/game/asset-admission.ts` | Explicit policy for repository-local GLB, valid hash, rights/provenance, gate approvals, model/material/collision/rig evidence |
+| Asset policy tests | `tests/asset-admission.test.ts` | Reject pending Function/Form/reference approvals, remote/traversal paths, unknown rights, missing rig evidence |
+| Provenance | `ASSET_PROVENANCE.json` | Discloses procedural visual-only scope; no paid/third-party assets introduced |
+
+The new visual geometry is **decorative only**, must not change the canonical structural mesh or physical route, and is not a replacement for Blender-authored final architecture. Existing original DedDrop logo, collisions, secret shelf authority and touch controls were not edited. The new code does not load an external model.
+
+### Verification honesty
+
+- **Done:** GitHub source inspection, file creation/update, branch commits and content re-fetch.
+- **Not run in this execution environment:** `npm ci`, `npm run typecheck`, `npm run lint`, `npm test`, `npm run build`, browser E2E or target-device FPS. The environment had no access to clone the private repository, and the connected GitHub tool has no dispatch workflow action. The new tests exist but **PASS is unverified**.
+- **Previous evidence:** The existing `production/MOBILE_CONTROLS.md` and `production/ENGINEERING_REPORT.md` record earlier browser tests. Those results do not prove the changes in this checkpoint pass.
+- **3D authoring:** Neither Blender nor the `game-dev` CLI was installed in the available local runtime; no native `.blend`, GLB authoring or visual/GPU validation was performed.
+- **Plugin skills read:** Build 3D Game Rooms (gameplay-room/function→form→runtime), Game Development Studio (asset production/vendoring/performance), Contour3D (editable Blender geometry).
+- **Vercel:** Not inspected, modified or deployed in this pass.
+
+## Production milestones and hard acceptance gates
+
+| Milestone | Work remaining | State |
+|---|---|---|
+| **M4 · Authored environment and character** | Explicitly review and approve dimensioned bookstore/HQ/stair/openings and prop contact sheets. Produce real editable `.blend`, Boolean apertures, source/UV/PBR/rig/animations, authored GLB and four corner plus ceiling review renders. Validate geometry, license and Form approval before calling assets final. | **BLOCKED by pending Function/asset-reference approvals and missing Blender workflow** |
+| **M5 · Runtime fidelity and optimization** | After approved assets exist: asset LOD/streaming, texture tiers/bakes, shared lighting, animation retargeting, presentation polish and hardware-specific optimization. Keep route/colliders authoritative and mobile controls functional. | **PENDING M4 assets** |
+| **M6 · QA and release gate** | Re-run lint/type-check/unit/build, desktop and genuine mobile E2E full physical round trip, original full-logo hash, screenshots/review, browser errors, FPS percentiles on representative GPUs, rights audit, human Runtime approval. | **PENDING QA and explicit approvals** |
+| Merge to `main` / public production | Reviewable PR, explicit owner merge permission and separate approved release. | **NOT AUTHORIZED by this checkpoint** |
+
+The geometry proposal (`Y=-5.20 m` HQ, `4.40 m` clear height, 30 risers, shelving motion) remains PROPOSED. A previous prototype traversal or a decorative render cannot silently ratify it. Existing room validators return `PENDING`; do not change flags to green to suppress blockers.
+
+## Next engineering action
+
+Run the tracked GitHub validation workflow on `feat/engine-foundation` with the proper GitHub credentials or in a full Work development environment, fix actual test/build failures, and capture updated browser/GPU evidence. Then review physical plans and exact character/prop references to pass Function, author the M4 Blender/GLB source, and proceed to Form/Runtime validation. Do not submit paid Meshy/Tripo/Leonardo jobs without per-task pricing, approved reference and explicit spend ceiling.
