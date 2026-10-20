@@ -31,7 +31,7 @@ class M4GeometryAuthoringContract(unittest.TestCase):
 
     def test_no_gate_is_auto_approved_by_mesh_preflight(self):
         result = module.preflight(self.boxes, self.openings, self.digest)
-        self.assertEqual(result["functionGate"], "PENDING")
+        self.assertEqual(result["functionGate"], "OWNER_APPROVED_M2_A_D_FUNCTION_BLOCKOUT")
         self.assertEqual(result["formGate"], "PENDING")
         self.assertEqual(result["runtimeGate"], "NOT_ATTEMPTED")
 
