@@ -27,7 +27,10 @@ describe("Stair roof enclosure + street facade edge hotfix", () => {
     const antiFall = byId("stair.v3.hq.transition.divider-infill-wall");
     const secret = openings.find((o) => o.id === "OP-SEC-01")!;
     expect(staircase.patchD?.collision).toBe(true);
-    expect(divider.role).toBe("railing");
+    expect(divider.role).toBe("wall");
+    expect(upper.role).toBe("wall");
+    expect(divider.surface).toBe("concrete");
+    expect(upper.surface).toBe("concrete");
     expect(divider.collision).toBe(true);
     expect(upper.collision).toBe(true);
     expect(antiFall.collision).toBe(true);
