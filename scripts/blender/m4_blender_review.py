@@ -56,7 +56,10 @@ def bounds(box):
 def restore_full_walls(boxes):
     pieces, others = defaultdict(list), []
     for box in boxes:
-        parent = next((w for w in BOOLEAN_WALLS if box["id"].startswith(w+".")), None)
+        # Applied corner caps are separate finish layers, not structural wall cells.
+        # Including them restores a too-wide wall and reintroduces the V3 corner overlap.
+        parent = next((w for w in BOOLEAN_WALLS if box["id"].startswith(w+".")
+                       and not box["id"].startswith(w+".corner-endcap.")), None)
         if parent: pieces[parent].append(box)
         else: others.append(box)
     walls = []

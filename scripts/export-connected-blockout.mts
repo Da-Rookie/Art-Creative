@@ -4,7 +4,7 @@
  */
 import { createHash } from "node:crypto";
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
-import { dirname, join } from "node:path";
+import { dirname } from "node:path";
 import { worldBoxes, openings, shelf, stair, geometryStatus, logo } from "../src/world/layout.ts";
 
 const sourceFile = "src/world/layout.ts";

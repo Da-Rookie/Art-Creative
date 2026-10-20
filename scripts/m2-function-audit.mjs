@@ -139,8 +139,8 @@ function validate() {
     "stair.count","missing tread or flight riser");
   verify(approx(rise*st.count*2,shopTop-hqTop),"stair.descent","wrong total elevation");
   const treadSteps=[];
-  for(const [lane,steps,startY,xCoord,sign] of [
-    ["upper",upper,0,st.upperX,1],["lower",lower,-st.count*rise,st.lowerX,-1]
+  for(const [steps,startY,xCoord,sign] of [
+    [upper,0,st.upperX,1],[lower,-st.count*rise,st.lowerX,-1]
   ]){
     for(let i=0;i<steps.length;i++){
       const top=boxBounds(steps[i])[1][1],expectedTop=startY-(i+1)*rise;
@@ -181,8 +181,7 @@ function validate() {
   verify(approx(route[0][0],evidence.spawn[0]) && approx(route[0][2],evidence.spawn[2]),
     "route.spawn","route start differs from player spawn");
   let sampleCount=0,minimumMargin=Infinity,nearest=null,
-      minHeadroom=Infinity,overhead=null,minimumAnchorMargin=Infinity,
-      minAnchorObstacle=null;
+      minHeadroom=Infinity,overhead=null,minimumAnchorMargin=Infinity;
   const segments=[];
   for(let i=0;i<route.length-1;i++){
     const a=route[i],b=route[i+1];
@@ -213,7 +212,6 @@ function validate() {
         }
         if(overlap([anchorY-0.18,anchorY+0.18],q[1])>1e-5 && d-0.18<minimumAnchorMargin){
           minimumAnchorMargin=d-0.18;
-          minAnchorObstacle={segment:i,object:solid.id};
         }
       }
     }

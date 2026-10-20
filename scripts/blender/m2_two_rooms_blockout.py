@@ -224,6 +224,23 @@ def blender_build(root,out,current,receipt,render,export_glb):
         shader.inputs["Alpha"].default_value=.23
         translucent.surface_render_method="DITHERED"
     scene=bpy.context.scene
+    # A sun outside the sealed basement produces black HQ review frames.
+    # Neutral inspection lights are diagnostic only, never a production bake.
+    for zone,floor,xs,zs,power in (
+        ("HQ",-5.2,(-7,2,8),(4,10,16),160),
+        ("BOOK",0,(0,),(3,9,15),180),
+        ("STAIR",-2.6,(-4.5,-2.45),(21,24.8),45),
+    ):
+        for x in xs:
+            for z in zs:
+                data=bpy.data.lights.new(f"V3-review-light-{zone}-{x}-{z}","AREA")
+                data.energy=power
+                data.shape="DISK"
+                data.size=2.0
+                obj=bpy.data.objects.new(data.name,data)
+                scene.collection.objects.link(obj)
+                obj.location=shell.xyz((x,floor+3.3,z))
+                obj["purpose"]="Neutral geometry inspection, not production lighting"
     def cam(name,eye,look):
         lens=bpy.data.cameras.new(name)
         obj=bpy.data.objects.new(name,lens)
