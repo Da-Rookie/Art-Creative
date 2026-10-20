@@ -27,7 +27,7 @@ The new visual geometry is **decorative only**, must not change the canonical st
 - **Done:** GitHub source inspection, file creation/update, branch commits and content re-fetch.
 - **Not run in this execution environment:** `npm ci`, `npm run typecheck`, `npm run lint`, `npm test`, `npm run build`, browser E2E or target-device FPS. The environment had no access to clone the private repository, and the connected GitHub tool has no dispatch workflow action. The new tests exist but **PASS is unverified**.
 - **Previous evidence:** The existing `production/MOBILE_CONTROLS.md` and `production/ENGINEERING_REPORT.md` record earlier browser tests. Those results do not prove the changes in this checkpoint pass.
-- **3D authoring:** Neither Blender nor the `game-dev` CLI was installed in the available local runtime; no native `.blend`, GLB authoring or visual/GPU validation was performed.
+- **3D authoring environment:** Product Owner confirms **Blender 4.5.9 LTS is connected and operational headlessly in the separate ChatGPT Work session**. This chat's local execution runtime does not expose that Work filesystem or Blender process. Therefore the prior checkpoint's tooling limitation applies only to the local runtime used for that pass, **not to the Work environment**. No `.blend`/GLB/Blender validation results from that Work session were inspected during this pass, and none are claimed here. Do not reinstall Blender in Work; first inspect the existing executable/path and previously generated outputs.
 - **Plugin skills read:** Build 3D Game Rooms (gameplay-room/function→form→runtime), Game Development Studio (asset production/vendoring/performance), Contour3D (editable Blender geometry).
 - **Vercel:** Not inspected, modified or deployed in this pass.
 
