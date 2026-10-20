@@ -33,7 +33,7 @@ export interface Opening {
   depth: number;
   destination: string;
 }
-export const geometryStatus = "M2_V3_CONNECTED_LAYOUT_BLOCKOUT_CANDIDATE_OWNER_RUNTIME_REVIEW_PENDING";
+export const geometryStatus = "M2_V3_CONNECTED_LAYOUT_M2_OWNER_ACCEPTED_MOBILE_WALKTHROUGH_M4_FORM_M5_RUNTIME_PENDING";
 export const logo = {
   url: "/assets/brand/deddrop/deddrop-logo-original.jpeg",
   sha256: "b93279dc28105205aa8f6242b55b1f004f20056cae0a2a7f639a6ba11747542f",
