@@ -1,0 +1,970 @@
+{
+  "schema": "deddrop.hq.spatial-v2.design-proposal",
+  "version": "2.0-draft",
+  "date": "2026-10-20",
+  "status": "PROPOSED_OWNER_REVIEW_NO_MESH_NO_RUNTIME_CHANGE",
+  "authority": [
+    "docs/PRD.md FR-009..FR-015",
+    "docs/WORLD_DESIGN.md §7",
+    "docs/ART_DIRECTION.md §08",
+    "docs/DECISION_REGISTER.md M2 A-D",
+    "production/rooms/deddrop-hq/room-layout.json approved blockout only"
+  ],
+  "architecturalBaseline": {
+    "widthM": 22,
+    "depthM": 19,
+    "areaSqM": 418,
+    "x": [
+      -11,
+      11
+    ],
+    "z": [
+      -1,
+      18
+    ],
+    "floorY": -5.2,
+    "clearHeightM": 4.4,
+    "ceilingUndersideY": -0.8,
+    "underBookstoreFootprint": {
+      "x": [
+        -6,
+        6
+      ],
+      "z": [
+        0,
+        18
+      ]
+    },
+    "logoImage": "public/assets/brand/deddrop/deddrop-logo-original.jpeg",
+    "logoSha256": "b93279dc28105205aa8f6242b55b1f004f20056cae0a2a7f639a6ba11747542f",
+    "existingArrivalOpening": "OP-HQ-01",
+    "existingArrivalOpeningX": 2.45,
+    "existingArrivalZ": 18,
+    "existingArrivalClearWidthM": 2.4,
+    "existingArrivalClearHeightM": 2.5
+  },
+  "conceptChanges": {
+    "newInternalServerPartition": true,
+    "newInternalServerDoor": {
+      "wall": "west side of server room",
+      "x": 6.25,
+      "z": [
+        13.15,
+        14.45
+      ],
+      "nominalClearWidthM": 1.3,
+      "openingType": "internal door / glass frame",
+      "status": "PROPOSED_NEW_INTERIOR_OPENING_NOT_M2_C_APPROVED"
+    },
+    "newFullHeightExternalOpening": false,
+    "existingHQRoomLayoutUpdated": false
+  },
+  "zones": [
+    {
+      "id": "HQ-01",
+      "name": "Arrival and first reveal",
+      "bounds": {
+        "x": [
+          0.8,
+          4.3
+        ],
+        "z": [
+          14.8,
+          17.8
+        ]
+      },
+      "purpose": "Player enters from the actual OP-HQ-01 lower landing facing -Z.",
+      "notes": "Sparse utility threshold, expansion into a high ceiling, no decor standing in arrival path.",
+      "priority": "P0"
+    },
+    {
+      "id": "HQ-02",
+      "name": "Protected identity sightline and main circulation",
+      "bounds": {
+        "x": [
+          0.55,
+          3.65
+        ],
+        "z": [
+          1,
+          15.8
+        ]
+      },
+      "purpose": "Main reversible walking spine from HQ arrival to brand-wall viewing pocket.",
+      "notes": "Keep clear of all furniture, server doors, hanging cables and tall display screens. Concept band only; camera cone wider.",
+      "priority": "P0"
+    },
+    {
+      "id": "HQ-03",
+      "name": "Central command control island",
+      "bounds": {
+        "x": [
+          -4.3,
+          -0.6
+        ],
+        "z": [
+          6.5,
+          13.3
+        ]
+      },
+      "purpose": "Active operations supervision, maps and coordination, directly beneath shop footprint.",
+      "notes": "Low-profile multi-operator command desks and credible display mounts. No blocking focal logo.",
+      "priority": "P0"
+    },
+    {
+      "id": "HQ-04",
+      "name": "Operations reference and planning",
+      "bounds": {
+        "x": [
+          -4.3,
+          -0.8
+        ],
+        "z": [
+          3.5,
+          6.3
+        ]
+      },
+      "purpose": "Fictional incident timeline and planning wall supporting command activity.",
+      "notes": "Wall-positioned content on west end of command; no tall freestanding central screens.",
+      "priority": "P1"
+    },
+    {
+      "id": "HQ-05",
+      "name": "Maker/analyst workstations west",
+      "bounds": {
+        "x": [
+          -10.4,
+          -7.4
+        ],
+        "z": [
+          4,
+          14.5
+        ]
+      },
+      "purpose": "Three individual technical workpoints with credible use histories.",
+      "notes": "Functional east/west chair clearance, utilities routed to perimeter.",
+      "priority": "P0"
+    },
+    {
+      "id": "HQ-06",
+      "name": "Research/workstation bank interior west",
+      "bounds": {
+        "x": [
+          -7.2,
+          -4.65
+        ],
+        "z": [
+          4,
+          14.5
+        ]
+      },
+      "purpose": "Three complementary research desks with different setups.",
+      "notes": "Avoid mirrored copies and keep cross aisles clear.",
+      "priority": "P0"
+    },
+    {
+      "id": "HQ-07",
+      "name": "Electronics maintenance bench",
+      "bounds": {
+        "x": [
+          -10.4,
+          -5
+        ],
+        "z": [
+          14.6,
+          17.5
+        ]
+      },
+      "purpose": "Repair/replacement of fictional equipment, safe electronics storage.",
+      "notes": "Dedicated antistatic surface and wall toolboard; not a dangerous real hack workspace.",
+      "priority": "P1"
+    },
+    {
+      "id": "HQ-08",
+      "name": "Glazed server room east wing",
+      "bounds": {
+        "x": [
+          6.25,
+          10.75
+        ],
+        "z": [
+          6.5,
+          14.6
+        ]
+      },
+      "purpose": "A spatially legible, walk-in climate-controlled equipment room, not decorative racks.",
+      "notes": "NEW interior partition and closable access proposed; requires additional M2 opening review, not in M2-C five approved external apertures.",
+      "priority": "P0"
+    },
+    {
+      "id": "HQ-09",
+      "name": "UPS / utility service alcove",
+      "bounds": {
+        "x": [
+          6,
+          10.5
+        ],
+        "z": [
+          14.7,
+          17.4
+        ]
+      },
+      "purpose": "Mechanical/electrical distribution with labels and maintenance access.",
+      "notes": "Keep right of entry; not an independent full room until opening and service clearances are approved.",
+      "priority": "P1"
+    },
+    {
+      "id": "HQ-10",
+      "name": "Lounge and decompression east-forward",
+      "bounds": {
+        "x": [
+          4.5,
+          10.5
+        ],
+        "z": [
+          0.2,
+          5.6
+        ]
+      },
+      "purpose": "Actual shared resting point with scale, acoustic softness and low light.",
+      "notes": "No direct visual conflict with wall image at X about ±2.8.",
+      "priority": "P1"
+    },
+    {
+      "id": "HQ-11",
+      "name": "Lounge pantry/service counter",
+      "bounds": {
+        "x": [
+          8.1,
+          10.5
+        ],
+        "z": [
+          0.2,
+          2
+        ]
+      },
+      "purpose": "Tea/coffee, snacks, personal effects and housekeeping.",
+      "notes": "A subzone nested inside lounge, not an extra partitioned room.",
+      "priority": "P1"
+    },
+    {
+      "id": "HQ-12",
+      "name": "Supply and secure storage west-forward",
+      "bounds": {
+        "x": [
+          -10.45,
+          -5.5
+        ],
+        "z": [
+          0.25,
+          3.55
+        ]
+      },
+      "purpose": "Spare peripherals, cleaning gear, cable stock and documentation.",
+      "notes": "Ordered storage; no cartoon piles that cross circulation.",
+      "priority": "P1"
+    },
+    {
+      "id": "HQ-13",
+      "name": "History and planning boards west-forward",
+      "bounds": {
+        "x": [
+          -5,
+          -3.2
+        ],
+        "z": [
+          0.3,
+          3.2
+        ]
+      },
+      "purpose": "Original fictional stories, project maps and brief history of the collective.",
+      "notes": "No real passwords, intrusion procedure or borrowed game art. Wall surface only.",
+      "priority": "P1"
+    },
+    {
+      "id": "HQ-14",
+      "name": "Original DedDrop identity wall",
+      "bounds": {
+        "x": [
+          -3.15,
+          3.15
+        ],
+        "z": [
+          -0.98,
+          2.4
+        ]
+      },
+      "purpose": "Full-frame unchanged original user-provided logo, visible without interaction.",
+      "notes": "Reserve x ±2.8 image composition on wall Z≈-1; viewing zone is open, screen mounts external.",
+      "priority": "P0"
+    },
+    {
+      "id": "HQ-15",
+      "name": "Attached ceiling and service network",
+      "bounds": {
+        "x": [
+          -11,
+          11
+        ],
+        "z": [
+          -1,
+          18
+        ]
+      },
+      "purpose": "Coherent structural beams, supported ductwork, cable trays, light rails and sprinklers where justified.",
+      "notes": "Overhead only; reflected-ceiling plan and section needed; preserve 4.4m baseline clear height.",
+      "priority": "P1"
+    },
+    {
+      "id": "HQ-16",
+      "name": "Reverse-route buffer",
+      "bounds": {
+        "x": [
+          1.15,
+          4.1
+        ],
+        "z": [
+          15.45,
+          18
+        ]
+      },
+      "purpose": "Return to existing HQ door at X2.45 Z18 and physical stairs.",
+      "notes": "OP-HQ-01 stays 2.4m×2.5m. Stop/turn space protected; no one-way fiction.",
+      "priority": "P0"
+    }
+  ],
+  "fixtures": [
+    {
+      "id": "CMD-01",
+      "zoneId": "HQ-03",
+      "name": "Primary command desk",
+      "centerXZ": [
+        -2.72,
+        9.1
+      ],
+      "footprintM": [
+        3.05,
+        1.6
+      ],
+      "proposedHeightM": 0.86,
+      "facing": "north",
+      "notes": "2 operators, under-bookstore core; low screens only",
+      "approval": "PROPOSED_NOT_FORM",
+      "mesh": false
+    },
+    {
+      "id": "CMD-02",
+      "zoneId": "HQ-03",
+      "name": "Secondary data desk",
+      "centerXZ": [
+        -2.7,
+        12.25
+      ],
+      "footprintM": [
+        2.45,
+        0.78
+      ],
+      "proposedHeightM": 0.82,
+      "facing": "south",
+      "notes": "Data correlation; distinct ergonomic monitor stands",
+      "approval": "PROPOSED_NOT_FORM",
+      "mesh": false
+    },
+    {
+      "id": "CMD-03",
+      "zoneId": "HQ-03",
+      "name": "Tactical map table",
+      "centerXZ": [
+        -2.8,
+        6.65
+      ],
+      "footprintM": [
+        2.15,
+        1
+      ],
+      "proposedHeightM": 0.86,
+      "facing": "north",
+      "notes": "Keep below logo viewing silhouette",
+      "approval": "PROPOSED_NOT_FORM",
+      "mesh": false
+    },
+    {
+      "id": "CMD-04",
+      "zoneId": "HQ-04",
+      "name": "Planning board panel",
+      "centerXZ": [
+        -4.35,
+        4.7
+      ],
+      "footprintM": [
+        0.1,
+        2.4
+      ],
+      "proposedHeightM": 2.2,
+      "facing": "east",
+      "notes": "Wall mounted; no freestanding occlusion",
+      "approval": "PROPOSED_NOT_FORM",
+      "mesh": false
+    },
+    {
+      "id": "WORK-A1",
+      "zoneId": "HQ-05",
+      "name": "Systems desk",
+      "centerXZ": [
+        -9.2,
+        5
+      ],
+      "footprintM": [
+        1.55,
+        0.78
+      ],
+      "proposedHeightM": 0.77,
+      "facing": "east",
+      "notes": "Fictional system observation",
+      "approval": "PROPOSED_NOT_FORM",
+      "mesh": false
+    },
+    {
+      "id": "WORK-A2",
+      "zoneId": "HQ-05",
+      "name": "Analyst desk",
+      "centerXZ": [
+        -9.2,
+        9.1
+      ],
+      "footprintM": [
+        1.55,
+        0.78
+      ],
+      "proposedHeightM": 0.77,
+      "facing": "east",
+      "notes": "Papers/annotation emphasis",
+      "approval": "PROPOSED_NOT_FORM",
+      "mesh": false
+    },
+    {
+      "id": "WORK-A3",
+      "zoneId": "HQ-05",
+      "name": "Radio and comms desk",
+      "centerXZ": [
+        -9.2,
+        13.2
+      ],
+      "footprintM": [
+        1.55,
+        0.78
+      ],
+      "proposedHeightM": 0.77,
+      "facing": "east",
+      "notes": "Audio/comms gear, fictional",
+      "approval": "PROPOSED_NOT_FORM",
+      "mesh": false
+    },
+    {
+      "id": "WORK-B1",
+      "zoneId": "HQ-06",
+      "name": "Visual research desk",
+      "centerXZ": [
+        -6,
+        5
+      ],
+      "footprintM": [
+        1.55,
+        0.78
+      ],
+      "proposedHeightM": 0.77,
+      "facing": "west",
+      "notes": "Color/calibration screens",
+      "approval": "PROPOSED_NOT_FORM",
+      "mesh": false
+    },
+    {
+      "id": "WORK-B2",
+      "zoneId": "HQ-06",
+      "name": "Developer desk",
+      "centerXZ": [
+        -6,
+        9.1
+      ],
+      "footprintM": [
+        1.55,
+        0.78
+      ],
+      "proposedHeightM": 0.77,
+      "facing": "west",
+      "notes": "Code-like fictional project UI",
+      "approval": "PROPOSED_NOT_FORM",
+      "mesh": false
+    },
+    {
+      "id": "WORK-B3",
+      "zoneId": "HQ-06",
+      "name": "Forensics archive desk",
+      "centerXZ": [
+        -6,
+        13.2
+      ],
+      "footprintM": [
+        1.55,
+        0.78
+      ],
+      "proposedHeightM": 0.77,
+      "facing": "west",
+      "notes": "Labelled offline dummy artifacts",
+      "approval": "PROPOSED_NOT_FORM",
+      "mesh": false
+    },
+    {
+      "id": "REP-01",
+      "zoneId": "HQ-07",
+      "name": "Electronics workbench",
+      "centerXZ": [
+        -8.1,
+        16.3
+      ],
+      "footprintM": [
+        3.4,
+        0.85
+      ],
+      "proposedHeightM": 0.88,
+      "facing": "south",
+      "notes": "Anti-static mat and mounted pegboard; no aisle clutter",
+      "approval": "PROPOSED_NOT_FORM",
+      "mesh": false
+    },
+    {
+      "id": "REP-02",
+      "zoneId": "HQ-07",
+      "name": "Bench tool chest",
+      "centerXZ": [
+        -5.25,
+        16.65
+      ],
+      "footprintM": [
+        0.8,
+        0.55
+      ],
+      "proposedHeightM": 1,
+      "facing": "west",
+      "notes": "Within maintenance zone only",
+      "approval": "PROPOSED_NOT_FORM",
+      "mesh": false
+    },
+    {
+      "id": "SRV-01",
+      "zoneId": "HQ-08",
+      "name": "Server rack A",
+      "centerXZ": [
+        8.85,
+        7.5
+      ],
+      "footprintM": [
+        1.05,
+        0.82
+      ],
+      "proposedHeightM": 2.28,
+      "facing": "west",
+      "notes": "Rear service aisle ~1m; front service aisle larger",
+      "approval": "PROPOSED_NOT_FORM",
+      "mesh": false
+    },
+    {
+      "id": "SRV-02",
+      "zoneId": "HQ-08",
+      "name": "Server rack B",
+      "centerXZ": [
+        8.85,
+        8.75
+      ],
+      "footprintM": [
+        1.05,
+        0.82
+      ],
+      "proposedHeightM": 2.28,
+      "facing": "west",
+      "notes": "Moderate port/state variation",
+      "approval": "PROPOSED_NOT_FORM",
+      "mesh": false
+    },
+    {
+      "id": "SRV-03",
+      "zoneId": "HQ-08",
+      "name": "Server rack C",
+      "centerXZ": [
+        8.85,
+        10
+      ],
+      "footprintM": [
+        1.05,
+        0.82
+      ],
+      "proposedHeightM": 2.28,
+      "facing": "west",
+      "notes": "Different drive/baffle placement",
+      "approval": "PROPOSED_NOT_FORM",
+      "mesh": false
+    },
+    {
+      "id": "SRV-04",
+      "zoneId": "HQ-08",
+      "name": "Server rack D",
+      "centerXZ": [
+        8.85,
+        11.25
+      ],
+      "footprintM": [
+        1.05,
+        0.82
+      ],
+      "proposedHeightM": 2.28,
+      "facing": "west",
+      "notes": "Interspersed blanking panels",
+      "approval": "PROPOSED_NOT_FORM",
+      "mesh": false
+    },
+    {
+      "id": "SRV-05",
+      "zoneId": "HQ-08",
+      "name": "Server rack E",
+      "centerXZ": [
+        8.85,
+        12.5
+      ],
+      "footprintM": [
+        1.05,
+        0.82
+      ],
+      "proposedHeightM": 2.28,
+      "facing": "west",
+      "notes": "Distinct compute and switch roles",
+      "approval": "PROPOSED_NOT_FORM",
+      "mesh": false
+    },
+    {
+      "id": "SRV-06",
+      "zoneId": "HQ-08",
+      "name": "Server rack F",
+      "centerXZ": [
+        8.85,
+        13.75
+      ],
+      "footprintM": [
+        1.05,
+        0.82
+      ],
+      "proposedHeightM": 2.28,
+      "facing": "west",
+      "notes": "Located near proposed glass door: check front clearance",
+      "approval": "PROPOSED_NOT_FORM",
+      "mesh": false
+    },
+    {
+      "id": "UPS-01",
+      "zoneId": "HQ-09",
+      "name": "Power conditioning cabinet",
+      "centerXZ": [
+        9.15,
+        16.05
+      ],
+      "footprintM": [
+        1.3,
+        0.8
+      ],
+      "proposedHeightM": 1.8,
+      "facing": "west",
+      "notes": "Not intersecting HQ entrance/door main vista",
+      "approval": "PROPOSED_NOT_FORM",
+      "mesh": false
+    },
+    {
+      "id": "MEP-01",
+      "zoneId": "HQ-09",
+      "name": "Service breaker/control cabinet",
+      "centerXZ": [
+        6.6,
+        16.1
+      ],
+      "footprintM": [
+        0.55,
+        0.8
+      ],
+      "proposedHeightM": 1.65,
+      "facing": "south",
+      "notes": "Planned clearance to doors; no live electrical behavior",
+      "approval": "PROPOSED_NOT_FORM",
+      "mesh": false
+    },
+    {
+      "id": "LOU-01",
+      "zoneId": "HQ-10",
+      "name": "Upholstered sofa",
+      "centerXZ": [
+        7.65,
+        4.2
+      ],
+      "footprintM": [
+        2.45,
+        0.86
+      ],
+      "proposedHeightM": 0.85,
+      "facing": "south",
+      "notes": "Faces central table; soft worn fabric",
+      "approval": "PROPOSED_NOT_FORM",
+      "mesh": false
+    },
+    {
+      "id": "LOU-02",
+      "zoneId": "HQ-10",
+      "name": "Lounge armchair",
+      "centerXZ": [
+        5.25,
+        3.2
+      ],
+      "footprintM": [
+        0.88,
+        0.84
+      ],
+      "proposedHeightM": 0.9,
+      "facing": "east",
+      "notes": "Faces conversation focus",
+      "approval": "PROPOSED_NOT_FORM",
+      "mesh": false
+    },
+    {
+      "id": "LOU-03",
+      "zoneId": "HQ-10",
+      "name": "Coffee table",
+      "centerXZ": [
+        7.4,
+        2.8
+      ],
+      "footprintM": [
+        1.25,
+        0.75
+      ],
+      "proposedHeightM": 0.44,
+      "facing": "north",
+      "notes": "Operational group, not random crate",
+      "approval": "PROPOSED_NOT_FORM",
+      "mesh": false
+    },
+    {
+      "id": "LOU-04",
+      "zoneId": "HQ-10",
+      "name": "Low media/scrap shelf",
+      "centerXZ": [
+        10.03,
+        4.3
+      ],
+      "footprintM": [
+        0.55,
+        1.1
+      ],
+      "proposedHeightM": 1.2,
+      "facing": "west",
+      "notes": "Along outer wall; do not become decorative door",
+      "approval": "PROPOSED_NOT_FORM",
+      "mesh": false
+    },
+    {
+      "id": "PAN-01",
+      "zoneId": "HQ-11",
+      "name": "Pantry sink/counter",
+      "centerXZ": [
+        9.2,
+        0.6
+      ],
+      "footprintM": [
+        2.2,
+        0.62
+      ],
+      "proposedHeightM": 0.9,
+      "facing": "north",
+      "notes": "Water, kettle, storage, no unsafe exposed cords",
+      "approval": "PROPOSED_NOT_FORM",
+      "mesh": false
+    },
+    {
+      "id": "STO-01",
+      "zoneId": "HQ-12",
+      "name": "Consumables wall shelving",
+      "centerXZ": [
+        -9.8,
+        1
+      ],
+      "footprintM": [
+        0.72,
+        2
+      ],
+      "proposedHeightM": 1.8,
+      "facing": "east",
+      "notes": "Grouped stock with legible inventory labels",
+      "approval": "PROPOSED_NOT_FORM",
+      "mesh": false
+    },
+    {
+      "id": "STO-02",
+      "zoneId": "HQ-12",
+      "name": "Mobile storage cabinet",
+      "centerXZ": [
+        -7.3,
+        1
+      ],
+      "footprintM": [
+        1.15,
+        0.58
+      ],
+      "proposedHeightM": 1.5,
+      "facing": "north",
+      "notes": "Inside storage footprint, not crossing walkway",
+      "approval": "PROPOSED_NOT_FORM",
+      "mesh": false
+    },
+    {
+      "id": "LORE-01",
+      "zoneId": "HQ-13",
+      "name": "Original planning/pinboard",
+      "centerXZ": [
+        -4.2,
+        1.55
+      ],
+      "footprintM": [
+        0.11,
+        2.2
+      ],
+      "proposedHeightM": 1.95,
+      "facing": "east",
+      "notes": "Pure fictional content; wall fixture only",
+      "approval": "PROPOSED_NOT_FORM",
+      "mesh": false
+    },
+    {
+      "id": "LOGO-01",
+      "zoneId": "HQ-14",
+      "name": "Unmodified original DedDrop panel",
+      "centerXZ": [
+        0,
+        -0.84
+      ],
+      "footprintM": [
+        5.6,
+        0.12
+      ],
+      "proposedHeightM": 3.13,
+      "facing": "south",
+      "notes": "Wall mounted y must be calculated from source aspect; no logo edit",
+      "approval": "PROPOSED_NOT_FORM",
+      "mesh": false
+    }
+  ],
+  "protectedBands": [
+    {
+      "id": "SPINE",
+      "kind": "main-circulation",
+      "x": [
+        0.55,
+        3.65
+      ],
+      "z": [
+        1,
+        15.8
+      ],
+      "minClearM": 3.1,
+      "rule": "No floor props, cable bundles or elevated signage; sight cone extends wider than this corridor."
+    },
+    {
+      "id": "ARRIVAL",
+      "kind": "landing",
+      "x": [
+        1,
+        3.9
+      ],
+      "z": [
+        15.75,
+        17.9
+      ],
+      "minClearM": 2.4,
+      "rule": "Keep OP-HQ-01 arrival and safe turnaround open."
+    },
+    {
+      "id": "SERVER-FRONT",
+      "kind": "service-aisle",
+      "x": [
+        6.48,
+        8.27
+      ],
+      "z": [
+        7,
+        13.9
+      ],
+      "minClearM": 1.79,
+      "rule": "Keep clear from server racks; verify glass door swing and accessibility."
+    },
+    {
+      "id": "SERVER-REAR",
+      "kind": "service-aisle",
+      "x": [
+        9.42,
+        10.65
+      ],
+      "z": [
+        7,
+        13.9
+      ],
+      "minClearM": 1.23,
+      "rule": "Proposed maintenance aisle; verify cabinet access and ventilation."
+    },
+    {
+      "id": "LOGO-VIEW",
+      "kind": "hero-sightcone-plan-proxy",
+      "x": [
+        -2.85,
+        2.85
+      ],
+      "z": [
+        -0.75,
+        3.1
+      ],
+      "rule": "No tall prop in direct view of original full-frame image."
+    }
+  ],
+  "storyPath": [
+    {
+      "name": "arrival",
+      "x": 2.45,
+      "z": 17.6
+    },
+    {
+      "name": "central corridor",
+      "x": 2.3,
+      "z": 12
+    },
+    {
+      "name": "command approach",
+      "x": 0.85,
+      "z": 9
+    },
+    {
+      "name": "identity wall viewing pocket",
+      "x": 1.3,
+      "z": 2.6
+    },
+    {
+      "name": "reverse route",
+      "x": 2.45,
+      "z": 17.6
+    }
+  ],
+  "noMesh": true,
+  "noBlender": true,
+  "noGameplayChange": true,
+  "noPaidGeneration": true,
+  "reviewRequired": [
+    "Product Owner acceptance of new HQ zoning and internal server partition",
+    "Detailed floor and reflected-ceiling layout review",
+    "Server doorway/maintenance and camera clearance",
+    "Logo screen-space legibility at real follow-camera",
+    "Review of specific prop and material families",
+    "Formal M2 Function review for revised HQ before Form/M4"
+  ]
+}
