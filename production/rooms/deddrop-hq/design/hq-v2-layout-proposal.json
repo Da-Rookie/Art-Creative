@@ -2,7 +2,7 @@
   "schema": "deddrop.hq.spatial-v2.design-proposal",
   "version": "2.0-owner-approved-design",
   "date": "2026-10-20",
-  "status": "OWNER_APPROVED_M2_HQ_V2_DESIGN_NO_MESH_NO_RUNTIME_CHANGE",
+  "status": "OWNER_APPROVED_HQ_V2_ZONES_PRESERVED_STAIR_V3_ARRIVAL_REVISION_PENDING_RUNTIME",
   "authority": [
     "docs/PRD.md FR-009..FR-015",
     "docs/WORLD_DESIGN.md §7",
@@ -38,7 +38,7 @@
     "logoImage": "public/assets/brand/deddrop/deddrop-logo-original.jpeg",
     "logoSha256": "b93279dc28105205aa8f6242b55b1f004f20056cae0a2a7f639a6ba11747542f",
     "existingArrivalOpening": "OP-HQ-01",
-    "existingArrivalOpeningX": 2.45,
+    "existingArrivalOpeningX": -2.45,
     "existingArrivalZ": 18,
     "existingArrivalClearWidthM": 2.4,
     "existingArrivalClearHeightM": 2.5
@@ -66,16 +66,16 @@
       "name": "Arrival and first reveal",
       "bounds": {
         "x": [
-          0.8,
-          4.3
+          -4.3,
+          -0.8
         ],
         "z": [
           14.8,
           17.8
         ]
       },
-      "purpose": "Player enters from the actual OP-HQ-01 lower landing facing -Z.",
-      "notes": "Sparse utility threshold, expansion into a high ceiling, no decor standing in arrival path.",
+      "purpose": "Arrival from new connected stair-V3 lower landing at X=-2.45, heading -Z; physical crossover toward protected central spine",
+      "notes": "Keep entry pocket clear of workstations; open cross-aisle links to unchanged HQ V2 operations and server-right orientation.",
       "priority": "P0"
     },
     {
@@ -321,16 +321,16 @@
       "name": "Reverse-route buffer",
       "bounds": {
         "x": [
-          1.15,
-          4.1
+          -4.1,
+          -1.15
         ],
         "z": [
           15.45,
           18
         ]
       },
-      "purpose": "Return to existing HQ door at X2.45 Z18 and physical stairs.",
-      "notes": "OP-HQ-01 stays 2.4m×2.5m. Stop/turn space protected; no one-way fiction.",
+      "purpose": "Return from HQ at x=-2.45 to the newly connected stair V3, then bookstore's right-side secret shelf",
+      "notes": "Continuous physical reverse route: entry, crossover, 30 stair risers, right-side secret shelf.",
       "priority": "P0"
     }
   ],
@@ -877,15 +877,15 @@
       "id": "ARRIVAL",
       "kind": "landing",
       "x": [
-        1,
-        3.9
+        -3.9,
+        -1
       ],
       "z": [
         15.75,
         17.9
       ],
       "minClearM": 2.4,
-      "rule": "Keep OP-HQ-01 arrival and safe turnaround open."
+      "rule": "New relocated HQ rear opening under Bookstore V3 secret-right stair; player/camera turnaround clear."
     },
     {
       "id": "SERVER-FRONT",
@@ -927,13 +927,32 @@
         3.1
       ],
       "rule": "No tall prop in direct view of original full-frame image."
+    },
+    {
+      "id": "ARRIVAL-CROSSOVER-V3",
+      "kind": "landing",
+      "x": [
+        -3.9,
+        3.65
+      ],
+      "z": [
+        15.85,
+        17.75
+      ],
+      "minClearM": 1.9,
+      "rule": "Continuous accessible-feeling path from -2.45 HQ arrival to existing central spine without relocating any of 29 HQ V2 anchors; verify real avatar/camera swept collision."
     }
   ],
   "storyPath": [
     {
       "name": "arrival",
-      "x": 2.45,
-      "z": 17.6
+      "x": -2.45,
+      "z": 17.55
+    },
+    {
+      "name": "arrival crossover",
+      "x": 0,
+      "z": 16.7
     },
     {
       "name": "central corridor",
@@ -951,9 +970,14 @@
       "z": 2.6
     },
     {
+      "name": "reverse crossing",
+      "x": 0,
+      "z": 16.7
+    },
+    {
       "name": "reverse route",
-      "x": 2.45,
-      "z": 17.6
+      "x": -2.45,
+      "z": 17.55
     }
   ],
   "noMesh": true,
@@ -965,7 +989,8 @@
     "Server doorway/maintenance and camera clearance",
     "Logo screen-space legibility at real follow-camera",
     "Blockout-test actual 1.30m door swing, hinge side, rack front/rear service clearance and operable door/collider",
-    "Obtain owner's browser blockout acceptance before any full-detail production"
+    "Obtain owner's browser blockout acceptance before any full-detail production",
+    "Verify crossover path to main corridor from relocated X=-2.45 HQ rear entry, avoiding HQ-07 repair bench and HQ-09 UPS with full player/camera sweep."
   ],
   "ownerApproval": {
     "date": "2026-10-20",
@@ -979,5 +1004,12 @@
       "no paid generations/licensed asset purchases",
       "no deployment or main merge"
     ]
+  },
+  "layoutIntegrationRevision": {
+    "date": "2026-10-20",
+    "decision": "DEC-023",
+    "changes": "HQ V2 16-zones and all 29 fixture anchors remain. New lower stair landing / wall opening X=-2.45 connects to central circulation via rear unobstructed crossover; server stays X>0 (screen-right from -Z arrival)",
+    "formGate": "PENDING",
+    "runtimeGate": "PENDING"
   }
 }
