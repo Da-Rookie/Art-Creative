@@ -25,7 +25,7 @@ describe("secret shelf command and fixed-tick authority", () => {
     expect(m.accepted).toBe(1);
     for (let i = 0; i < 160; i++) tickMechanism(m, 1 / 60);
     expect(m.state).toBe("opening");
-    confirmClearance(m, 4.55);
+    confirmClearance(m, shelfX(0));
     expect(m.state).toBe("opening");
     confirmClearance(m, shelfX(m.progress));
     expect(m.state).toBe("open");
