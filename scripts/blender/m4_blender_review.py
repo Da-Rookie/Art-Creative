@@ -1,4 +1,9 @@
-"""DedDrop M4 Blender 4.5.9 LTS geometry and authored scene REVIEW, not final release.
+"""LEGACY M2 room packet / M4 Blender composer library — historical snapshot.
+
+Direct authoring from room-layout.json is RETIRED by DEC-023 (old stair / wrong
+handedness). Use scripts/blender/m2_two_rooms_blockout.py for the active
+Bookstore V3 + Stair V3 + HQ V2 geometry; it reuses build_blender() below
+with the true current runtime export.
 
 From repository root in the existing headless Work session:
 blender -b -t 4 --python scripts/blender/m4_blender_review.py -- --repo-root . --render
@@ -234,8 +239,14 @@ def main():
     root = args.repo_root.resolve()
     dest = (args.out_dir if args.out_dir.is_absolute() else root/args.out_dir).resolve()
     assert root == dest or root in dest.parents, "Output must remain within repository"
+    # Never silently author obsolete X>0 secret stairs from old packet data.
+    if not args.preflight_only:
+        raise RuntimeError(
+            "Legacy Blender CLI is retired by DEC-023. Use "
+            "scripts/blender/m2_two_rooms_blockout.py for current V3 source.")
     boxes,openings,digest = read_design(root)
     receipt = preflight(boxes,openings,digest)
+    receipt["legacyStatus"]="HISTORICAL_M2_SNAPSHOT_NOT_ACTIVE_V3"
     if not args.preflight_only:
         receipt = build_blender(root,dest,boxes,openings,receipt,args.render)
     dest.mkdir(parents=True,exist_ok=True)
