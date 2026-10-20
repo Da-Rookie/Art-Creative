@@ -121,6 +121,22 @@ def preflight(root,book,hq,dressing,micro,current):
     assert left["position"][0]+left["size"][0]/2<=-5.35
     assert right["position"][0]-right["size"][0]/2>=-3.75
     assert head["position"][1]-head["size"][1]/2>2.35, "Door header reduces 2.35m clear opening"
+    # Upper portions of both shaft sides must start behind the Bookstore
+    # rear wall; lower wall spans must remain in place for accepted Patch A.
+    for lower_id,upper_id in (
+        ("stair.v3.shaft.side.-5.55","stair.v3.shaft.side.upper.left"),
+        ("stair.v3.shaft.side.-1.45","stair.v3.shaft.side.upper.right"),
+    ):
+        low=lookup[lower_id]
+        up=lookup[upper_id]
+        assert low["collision"] and up["collision"], "Structural sidewall collider missing"
+        assert math.isclose(low["position"][0],up["position"][0],abs_tol=.00001)
+        assert math.isclose(low["size"][0],up["size"][0],abs_tol=.00001)
+        assert math.isclose(low["position"][1]+low["size"][1]/2,0,abs_tol=.00001)
+        assert math.isclose(up["position"][1]-up["size"][1]/2,0,abs_tol=.00001)
+        assert math.isclose(low["position"][2]-low["size"][2]/2,17.85,abs_tol=.00001), "Patch A lower side exposure removed"
+        assert math.isclose(up["position"][2]-up["size"][2]/2,shop_rear_z,abs_tol=.00001), "Upper sidewall clips bookstore"
+        assert math.isclose(up["position"][2]+up["size"][2]/2,low["position"][2]+low["size"][2]/2,abs_tol=.00001)
     detail=[x for x in v3 if x["id"].startswith("stair.v3.")]
     treads=[x for x in detail if ".tread." in x["id"]]
     assert len(treads)==28 and len(detail)>=180
