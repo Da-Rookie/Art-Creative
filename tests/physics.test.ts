@@ -121,7 +121,7 @@ describe("actual Rapier geometry and shared movement controller", () => {
     const sim = setup(false);
     try {
       sim.go(0, 14.8);
-      sim.go(4.55, 15.7);
+      sim.go(-4.55, 15.7);
       for (let i = 0; i < 180; i++) sim.tick(0, 1, true);
       expect(sim.body.translation().z).toBeLessThan(16.9);
       sim.door.setNextKinematicTranslation({
@@ -130,7 +130,7 @@ describe("actual Rapier geometry and shared movement controller", () => {
         z: shelf.closed[2],
       });
       sim.world.step();
-      const p = sim.go(4.55, 19.2);
+      const p = sim.go(-4.55, 19.2);
       expect(p.z).toBeGreaterThan(19);
     } catch (e) {
       console.error("Physics failure", e);
