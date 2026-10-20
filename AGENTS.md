@@ -6,6 +6,14 @@
 
 > You are joining an ongoing project. **Read the repository before editing.** The user has approved implementation handoff and explicitly authorized publication of these two instructions, but acceptance of these files **does not ratify pending design numbers, authorize paid generation, or authorize a production release**.
 
+## Latest M2 → M4 handoff override (2026-10-20; DEC-024)
+
+**Current stage:** The owner has completed and accepted the latest mobile browser walkthrough of the actual connected Bookstore V3 → Stair V3 → HQ V2 blockout (including follow-up patches for stair anti-fall walls, secret doorway, opaque book archive, full stair-height walls and facade corner glitches). The owner explicitly requests **ChatGPT Work + headless Blender asset authoring** next. Read `production/M4_WORK_BLENDER_PRODUCTION_HANDOFF.md` immediately after this AGENTS.md. The M2 walkthrough **acceptance is an owner observation, not independently measured CI/FPS or final Form/Runtime Gate**.
+
+**Supersession:** Older paragraphs in this file about unapproved M2 coordinates / creating the first greybox refer to the repo's INITIAL stage; DEC-020 to DEC-024 supersede them. Current connected runtime `src/world/layout.ts` and room V3/V2 manifests, not obsolete M2 packets, govern real Blender geometry. In Work, verify actual Blender executable, then run `scripts/blender/m2_two_rooms_blockout.py` via its V3 exporter; the old direct `scripts/blender/m4_blender_review.py` authoring CLI is intentionally retired. Do not redo PRD/blockout planning.
+
+**M4 authority:** Owner authorizes **local, reversible, Blender-based high-fidelity model/asset creation**, with HQ much more detailed than Bookstore, but no purchased/provider-generated assets, third-party uploads, logo modification, main merge, Vercel deployment or final Form/Runtime approval. Preserve existing tested physical journey and mobile controls; report actual Blender-generated .blend, GLB and view evidence before requesting later signoff.
+
 ## Mission
 
 Build a **playable, production-quality, desktop-first browser-native third-person 3D exploration experience**, not just a static 3D landing page or polished render. The product is **Art Creative**; the hidden underground headquarters is **DedDrop**.
