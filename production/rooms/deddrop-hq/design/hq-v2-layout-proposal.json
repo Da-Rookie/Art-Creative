@@ -1,8 +1,8 @@
 {
   "schema": "deddrop.hq.spatial-v2.design-proposal",
-  "version": "2.0-draft",
+  "version": "2.0-owner-approved-design",
   "date": "2026-10-20",
-  "status": "PROPOSED_OWNER_REVIEW_NO_MESH_NO_RUNTIME_CHANGE",
+  "status": "OWNER_APPROVED_M2_HQ_V2_DESIGN_NO_MESH_NO_RUNTIME_CHANGE",
   "authority": [
     "docs/PRD.md FR-009..FR-015",
     "docs/WORLD_DESIGN.md §7",
@@ -54,10 +54,11 @@
       ],
       "nominalClearWidthM": 1.3,
       "openingType": "internal door / glass frame",
-      "status": "PROPOSED_NEW_INTERIOR_OPENING_NOT_M2_C_APPROVED"
+      "status": "OWNER_APPROVED_M2_HQ_DESIGN_PENDING_BLOCKOUT_SWING_ACCESS_COLLISION_TESTS"
     },
     "newFullHeightExternalOpening": false,
-    "existingHQRoomLayoutUpdated": false
+    "existingHQRoomLayoutUpdated": false,
+    "newInternalServerPartitionApprovedForBlockout": true
   },
   "zones": [
     {
@@ -960,11 +961,23 @@
   "noGameplayChange": true,
   "noPaidGeneration": true,
   "reviewRequired": [
-    "Product Owner acceptance of new HQ zoning and internal server partition",
     "Detailed floor and reflected-ceiling layout review",
     "Server doorway/maintenance and camera clearance",
     "Logo screen-space legibility at real follow-camera",
-    "Review of specific prop and material families",
-    "Formal M2 Function review for revised HQ before Form/M4"
-  ]
+    "Blockout-test actual 1.30m door swing, hinge side, rack front/rear service clearance and operable door/collider",
+    "Obtain owner's browser blockout acceptance before any full-detail production"
+  ],
+  "ownerApproval": {
+    "date": "2026-10-20",
+    "verbatim": "Approve detailing M2 HQ V2, termasuk partisi kaca dan pintu ruang server 1,3 meter.",
+    "decisionId": "DEC-020",
+    "scope": "16 zones, 29 anchors, 188 design-detail groups, server room glazed internal partition and 1.30m clear-width door",
+    "authorizes": "Blender spatial blockout and real-browser blockout review; not full-detail model production",
+    "exclusions": [
+      "no Form or Runtime validation implied",
+      "no full-detail meshes approved",
+      "no paid generations/licensed asset purchases",
+      "no deployment or main merge"
+    ]
+  }
 }
