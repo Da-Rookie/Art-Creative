@@ -70,3 +70,12 @@ the owner must explicitly ratify proposed room numbers, 1.60 m secret-opening
 exception, physical stair/shelf behavior, and the candidate prop/reference
 family before M4 authored geometry can be called production-final. GitHub
 Actions startup failures mean no new CI tests are claimed passed.
+
+
+## Explicit Product Owner M2 A–D approval supersedes earlier pending notes (2026-10-20)
+
+User message **“Setujui M2 A-D”** ratified the dimensional bookstore/HQ baseline, U-return stair and traversal geometry, all five openings and V1 shelf sliding interaction, and the procedural prop sheets **for Function blockout/authoring only**. Source record: `production/evidence/m2-owner-approval.json` and `docs/DECISION_REGISTER.md`.
+
+All three room `milestone-reviews.json` now record `function.status="approved"` by the Product Owner; `final-report.json` records `gates.function=true`, while Form/Runtime stay false. `openings.json` approvals and `props.json` reference approvals are scoped to M2; they do not approve final art, third-party model licenses or Meshy spend. The stock upstream Function validator's old `function-validator.txt` failures remain historical non-PASS; the procedural zero-credit workflow is intentionally not falsified to satisfy its provider assumptions.
+
+`scripts/m2-function-audit.mjs` and preflight evidence now require owner-approved M2 fields, but no new CI run has been proven successful. M4 Blender candidate authoring can advance against this baseline; final Form/Runtime approval and public release remain blocked.
