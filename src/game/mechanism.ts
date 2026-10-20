@@ -49,11 +49,15 @@ export function tickMechanism(m: Mechanism, dt: number) {
     m.progress = Math.min(1, m.progress + dt / shelf.duration);
 }
 export function confirmClearance(m: Mechanism, colliderX: number) {
-  const apertureLeft = 4.55 - 0.8;
+  // DEC-023: the secret shelf is now on the entrant's RIGHT (world -X).
+  // It opens toward +X. Test the *near* edge of the kinematic collider,
+  // rather than carrying forward the old left-moving -X clearance rule.
+  const openingRightEdge = shelf.closed[0] + 1.6 / 2;
+  const clearingEdge = colliderX - shelf.size[0] / 2;
   if (
     m.state === "opening" &&
     m.progress >= 1 &&
-    colliderX + shelf.size[0] / 2 < apertureLeft - 0.05
+    clearingEdge > openingRightEdge + 0.05
   )
     m.state = "open";
 }
