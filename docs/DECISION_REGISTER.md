@@ -20,7 +20,7 @@
 | DEC-007 | HQ level `Y=-5.20m`; clear height `4.40m`; underside `-0.80m` | **USER APPROVED — M2-A FUNCTION BASELINE** | Authoring scale approved, not structural construction approval |
 | DEC-008 | 30 risers / 2×15, U-return, lower entry near Z≈18 | **USER APPROVED — M2-B FUNCTION BASELINE** | 1.80m nominal lanes; runtime/architectural safety still requires checks |
 | DEC-009 | Hidden book trigger + one `E` press | **USER APPROVED — M2-C V1** | Existing tested interaction contract, physical collider authority unchanged |
-| DEC-010 | Side-sliding shelf -2.15m X, held open through V1 | **USER APPROVED — M2-C V1** | Collider and unrestricted reverse journey mandatory |
+| DEC-010 | Side-sliding shelf -2.15m X, held open through V1 | **SUPERSEDED DIRECTION ONLY BY DEC-023** | Stay-open and collider/reversible-route behavior remain mandatory. New V3 shelf slides +2.15m X because the secret opening has moved to world -X. |
 | DEC-011 | P0 original logo visible; P1 optional HQ lore overlay | **DOCUMENTARY CORRECTION** | Removes scope creep; consistent with PRD's core brand display |
 | DEC-012 | Domain state drives both collider and visual via progress `p` | **REQUIRED TECHNICAL CONSISTENCY** | Corrects contradictory sequence diagram, pending runtime verification |
 | DEC-013 | Priority: locked → Scope → PRD → Blueprint → domain → gate evidence → code | **DOCUMENTARY HARMONIZATION** | Subject to formal scope/PRD ratification |
@@ -34,6 +34,7 @@
 
 | DEC-021 | **Bookstore V3 M2 detailing approved**, preserving 20 original furniture anchors, the open entrance-visible reading corner, and all 50 design-only dressing groups | **OWNER APPROVED — M2 BOOKSTORE V3 DESIGN LOCK (2026-10-20)** | Verbatim: “Approve M2 Detailing Bookstore V3.” Scope: `production/rooms/bookshop/design/BOOKSTORE_V3_INTERIOR_DRESSING_BIBLE_V1.md`, `bookstore-v3-dressing-manifest.json`, V3 spatial layout. Authorizes progressing to **Blender spatial/furniture blockout for browser owner review**, NOT full-detail modeling, final book-cover artwork, licensing/spend, gameplay alterations, Form or Runtime approval. Preserve 12×18 m shell, 2.5 m main spine, secret-shelf full -2.15 m slide/sweep and physical reversible stairs. |
 
+| DEC-023 | **Replace legacy passage stair and reorient connected blockout**, as a single Bookstore V3 → Stair V3 → HQ V2 playable geometry contract | **OWNER DIRECTIVE — V3 BLOCKOUT REVISION (2026-10-20), RUNTIME ACCEPTANCE PENDING** | User: “buat si tangga nya juga lebih detail ... semua yang lama kita ganti yang baru. Dan posisikan semuanya nyambung, dan pastikan semua perubahan ruang bener2 keluar di 3d Blackout.” Mirrored **Bookstore fixture X** so +Z entering player sees cashier and open reading on LEFT, hidden passage on RIGHT. New **secret OP-SEC-01 X=-4.55**, sliding shelf **+2.15m X**, mirrored physical stair U-return: upper center X=-4.55 / lower X=-2.45, and relocated **HQ arrival OP-HQ-01 X=-2.45**, physically crossing into unchanged central spine. HQ V2 servers stay +X (player RIGHT entering toward -Z), with 16 zones/29 fixture anchors and logo intact. Stair V3 adds 200 engineered blockout elements from one shared JSON manifest, with detailed visual-only fittings. Supersedes DEC-010's former **-2.15 X shelf travel** and the former +X doorway/landing coordinates; preserves mechanism behavior/5 apertures/30 risers/5.2m drop/1.8m lanes. Not a Form/Runtime PASS or permission for final meshes. |
 | DEC-022 | **Retire/supersede the old HQ layout** and use **HQ V2 only** as the production/blockout design, alongside Bookstore V3 | **OWNER DIRECTIVE — SUPERSEDES LEGACY HQ SPATIAL REFERENCES (2026-10-20)** | Owner: “terkait desain layout yang lama, HQ yang lama nggak apa-apa, buang aja udah, kita fokus aja ke yang baru.” Ignore historical HQ layout, old rack/furniture coordinates and prototypes when authoring; keep Git history for audit. Preserve approved HQ V2 16 zones/29 anchors/188 microdetail targets, original logo and bookstore ↔ stairs ↔ HQ physical continuity. No premature mirrored geometry or Form/Runtime approval. |
 
 ## Explicit Product Owner M2 approval — 20 October 2026
@@ -73,6 +74,19 @@ The Product Owner explicitly confirmed: **“Approve M2 Detailing Bookstore V3.�
 **Player-facing orientation under review:** The user reports that the cashier, hidden right-rear bookstore door and HQ server bank appear on the opposite sides from the agreed floorplans. Assess the true character/camera travel heading and test visible left/right from (1) the street-facing bookstore entrance toward +Z, and (2) the basement arrival toward -Z. These viewing directions differ, so never globally mirror X or switch camera controls without geometry-backed checks. Bookstore V3 should visually place the cashier to the **player's left** and secret rear passage to the **player's right** on entry; HQ V2 should visually place the glazed server room to the **player's right when entering HQ facing -Z**. Ensure upper/lower landings, sliding shelf, opening Booleans, Rapier colliders and zone path all align if correction proves necessary.
 
 **Gate:** orientation/route is **NOT verified in a live browser**, and owner blockout approval is **PENDING**. No full-detail modeling or main merge is implied by DEC-022.
+
+## DEC-023 — Connected stairs and mirrored Bookstore · 20 October 2026
+
+**Design amendment from owner:** discard the legacy physical stairs and disconnected legacy HQ room layout. The single authoritative route for the next blockout is **Bookstore V3 → Stair V3 → HQ V2**, with top and bottom openings on the player's right-hand discovery route, but *without mirroring the approved HQ V2 command, lounge, server racks or mural*. Positive world-X appears visually LEFT to a player entering the bookstore while facing +Z; it appears visually RIGHT entering the HQ facing -Z. Therefore a global X mirror of both rooms is forbidden.
+
+**Canonical source dependencies:**
+- `production/rooms/bookshop/design/bookstore-v3-layout-proposal.json` (20 mirrored X fixture transforms; same roles/details)
+- `production/rooms/passage/design/stair-v3-connected-blockout.json` (200 explicitly sized blockout structural/visual components)
+- `production/rooms/deddrop-hq/design/hq-v2-layout-proposal.json` (29 HQ fixture anchors untouched, rear arrival only moved to X=-2.45; new crossover keeps spine reachable)
+- `src/world/layout.ts`, `src/game/mechanism.ts` and `src/world/SecretShelf.tsx` (one render/collider authority and correct +2.15m shelf movement)
+- `scripts/export-connected-blockout.mts` and `scripts/blender/m2_two_rooms_blockout.py` (current source geometry, not historical room packets)
+
+**Hard gates:** the new coordinates are a newly authored blockout *candidate*, not a physical navigation PASS. Re-run actual Rapier tests, check both physical directions, E-interaction, shelf visual/collider synchronization, avatar/camera clearance and stair rail interactions, and Blender view/export before owner signoff. Prior approved M2 function evidence documents the historical 30-riser geometry only; do not claim it certifies relocated stairs. No Form/Runtime gate has been passed.
 
 ## Required next approvals before expensive production
 
