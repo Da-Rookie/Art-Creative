@@ -35,11 +35,14 @@
         "prompt": "Actual geometric envelope of connecting landing; not final art.",
         "generator": "scripts/evidence-build.py",
         "source": "images/turn-landing.png",
-        "approved": false,
-        "approvedBy": ""
+        "approved": true,
+        "approvedBy": "Product Owner — Setujui M2 A-D (2026-10-20) (M2-D blockout only)",
+        "approvedAt": "2026-10-20",
+        "approvalScope": "M2-D procedural blockout reference only; no final mesh, texturing or rights approval"
       },
       "sourceType": "procedural_validation_proxy",
-      "attempts": []
+      "attempts": [],
+      "visualFinalApproved": false
     }
   ]
 }
