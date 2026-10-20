@@ -143,7 +143,7 @@
 <text x="790.0" y="440.0" font-size="12">HQ-12 — Supply and secure storage west-forward</text>
 <text x="790.0" y="469.0" font-size="12">HQ-13 — History and planning boards west-forward</text>
 <text x="790.0" y="498.0" font-size="12">HQ-14 — Original DedDrop identity wall</text>
-<text x="790.0" y="678.0" class="note">New server enclosure/door: owner approval PENDING</text>
+<text x="790.0" y="678.0" class="note">Server glass enclosure/1.3m door: OWNER APPROVED M2</text>
 <text x="790.0" y="698.0" class="note">Existing five M2-C apertures remain unchanged.</text>
 <text x="790.0" y="718.0" class="note">Live camera and physics clearance still unverified.</text>
 <text x="53.0" y="705.0" class="note">Dotted rectangle = bookstore directly overhead. Floor plan is conceptual, NOT Blender Form evidence.</text>
