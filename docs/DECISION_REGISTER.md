@@ -3,7 +3,7 @@
 | Metadata | Value |
 |---|---|
 | File | `docs/DECISION_REGISTER.md` |
-| Status | **Living ledger — owner-approved M2 A–D on 2026-10-20; Form/Runtime still pending** |
+| Status | **Living ledger — owner-approved M2 A–D and HQ V2 detailing on 2026-10-20; Form/Runtime still pending** |
 | Date | 20 October 2026 |
 | Scope | Records locked product intent, revised proposals, outstanding production approvals |
 
@@ -30,6 +30,7 @@
 | DEC-017 | Upload/push docs to private GitHub repo | **NOT DONE** | Separate user-directed publication step required |
 | DEC-018 | Approve paid AI-generated mesh per submission | **NOT DONE / BUDGET UNAPPROVED** | Requires reviewed reference image + current pricing + explicit spend confirmation |
 | DEC-019 | Bookstore V3 overall furniture placement, zone arrangement and entrance-visible open reading corner | **OWNER ACCEPTED — SPATIAL COMPOSITION IN PRINCIPLE (2026-10-20)** | Owner says the bookstore placement already feels like a real shop; preserve 20 fixture locations during microdetail design. This is **not** approval of 50 new dressing families, individual asset art, mesh, or Form/Runtime gate. See `production/rooms/bookshop/design/BOOKSTORE_V3_INTERIOR_DRESSING_BIBLE_V1.md`. |
+| DEC-020 | **DedDrop HQ V2 detailing approved**, including the **internal glazed server enclosure and a 1.30 m clear-width server access door** on the west partition | **OWNER APPROVED — M2 HQ DESIGN LOCK (2026-10-20)** | Verbatim: “Approve detailing M2 HQ V2, termasuk partisi kaca dan pintu ruang server 1,3 meter.” Design authority covers all 16 functional zones, the planned 29 major anchors and 188 microdetail groups; maintain the V2 room arrangement. See `production/rooms/deddrop-hq/design/HQ_V2_ZONE_INTERIOR_PRODUCTION_SPEC_V1.md`. Approves progression to **Blender blockout and browser testing**, NOT Form evidence, actual door swing/accessibility/clearance, purchased assets, full-detail modeling, automatic merge, or deployment. |
 
 ## Explicit Product Owner M2 approval — 20 October 2026
 
@@ -43,6 +44,14 @@ User's verbatim approval: **“Setujui M2 A-D.”** This ratifies the four choic
 | **M2-D** | Existing procedural prop/contact-sheet references as blockout and authoring targets | Does not approve final art, licensed GLBs, characters or paid generation |
 
 The room package `milestone-reviews.json` and `final-report.json` record Function owner approval; the upstream Build 3D Game Rooms validator's historical Meshy-only provider/pricing failures are **not** converted into a validator PASS. The procedural no-spend route remains active, with Form and Runtime gated independently.
+
+## Explicit HQ V2 detailing approval — 20 October 2026
+
+The Product Owner explicitly confirmed: **“Approve detailing M2 HQ V2, termasuk partisi kaca dan pintu ruang server 1,3 meter.”**
+
+**Design-authority effect:** HQ V2 zoning/positions, 16 per-zone production intentions, all 29 fixture anchors and 188 listed microdetail design targets are **M2-owner-approved**. The server room may be **planned** with a physical glass partition and **1.30 m clear-width internal door** in the blockout. The exact west-side placement proposed in layout JSON is the current authoring target, but swing/hinge geometry, rack maintenance access and player/camera collision still require real verification; correct those if the blockout reveals a conflict, with owner review for meaningful layout changes.
+
+**Still NOT passed:** Blender Form validation, proof of aperture correctness, browser Runtime Gate, budget/third-party assets, texture license, final-detail production, or public deployment. Continue with Blender blockout and player-test review before final detailing; preserve original logo SHA and the reversible staircase.
 
 ## Required next approvals before expensive production
 
