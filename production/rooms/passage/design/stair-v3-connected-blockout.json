@@ -1,7 +1,7 @@
 {
   "schema": "deddrop.passage.stair-v3-connected-blockout",
-  "version": "3.1-patch-a-hq-exit-enclosure",
-  "status": "PATCH_A_HQ_EXIT_GAP_ENCLOSED_SOURCE_CANDIDATE_BROWSER_RETEST_PENDING",
+  "version": "3.2-patch-b-bookstore-secret-portal-clearance",
+  "status": "PATCH_A_AND_B_3D_SOURCE_CANDIDATE_BROWSER_RETEST_PENDING",
   "date": "2026-10-20",
   "decision": "DEC-023",
   "units": "meters",
@@ -3236,12 +3236,12 @@
       "position": [
         -3.5,
         3.3,
-        21.83
+        21.98
       ],
       "size": [
         4.3,
         0.2,
-        7.96
+        7.66
       ],
       "surface": "concrete",
       "role": "ceiling",
@@ -3484,6 +3484,57 @@
       "surface": "brass",
       "role": "prop",
       "collision": false
+    },
+    {
+      "id": "stair.v3.portal.bookstore.left-reveal",
+      "zone": "passage",
+      "position": [
+        -5.385,
+        1.185,
+        18.205
+      ],
+      "size": [
+        0.05,
+        2.32,
+        0.06
+      ],
+      "surface": "wood",
+      "role": "prop",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.portal.bookstore.right-reveal",
+      "zone": "passage",
+      "position": [
+        -3.715,
+        1.185,
+        18.205
+      ],
+      "size": [
+        0.05,
+        2.32,
+        0.06
+      ],
+      "surface": "wood",
+      "role": "prop",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.portal.bookstore.head-reveal",
+      "zone": "passage",
+      "position": [
+        -4.55,
+        2.415,
+        18.205
+      ],
+      "size": [
+        1.78,
+        0.075,
+        0.06
+      ],
+      "surface": "wood",
+      "role": "prop",
+      "collision": false
     }
   ],
   "patchA": {
@@ -3522,5 +3573,71 @@
     },
     "collisionAndRenderSingleSource": true,
     "proofStatus": "STATIC_PROOF_PENDING_PLAYER_RAPIER_AND_BROWSER_RETEST"
+  },
+  "patchB": {
+    "date": "2026-10-20",
+    "ownerEvidence": "Second mobile screenshot after secret shelf opened: protruding/glitching 3D component near bookshop-to-stair rear doorway",
+    "probableSource": "stair.v3.shaft.ceiling originally spans world Z[17.85,25.81] and Y[3.2,3.4], penetrating the bookshop rear wall's thickness Z[17.85,18.15]",
+    "noOverlapStrategy": "Start shaft roof at Z=18.15 (back face of 0.30m rear bookstore wall); do not let architectural roof enter bookshop viewing volume.",
+    "oldShaftCeiling": {
+      "position": [
+        -3.5,
+        3.3,
+        21.83
+      ],
+      "size": [
+        4.3,
+        0.2,
+        7.96
+      ]
+    },
+    "revisedShaftCeiling": {
+      "position": [
+        -3.5,
+        3.3,
+        21.98
+      ],
+      "size": [
+        4.3,
+        0.2,
+        7.66
+      ]
+    },
+    "portalOpening": {
+      "center": [
+        -4.55,
+        1.175,
+        18
+      ],
+      "widthM": 1.6,
+      "heightM": 2.35,
+      "worldZWallThickness": [
+        17.85,
+        18.15
+      ]
+    },
+    "visualFinish": {
+      "components": [
+        "stair.v3.portal.bookstore.left-reveal",
+        "stair.v3.portal.bookstore.right-reveal",
+        "stair.v3.portal.bookstore.head-reveal"
+      ],
+      "zone": "inside stair at Z=18.205, fully beyond shop rear wall",
+      "collision": false,
+      "headerBottomY": 2.3775,
+      "jambNearestDoorX": [
+        -5.36,
+        -3.74
+      ]
+    },
+    "unchanged": [
+      "Patch A lower-HQ infill wall and tightened outer shaft",
+      "secret shelf X=-4.55 and +2.15m sliding path",
+      "1.60×2.35m opening and character/collider clearance",
+      "all 20 Bookstore V3 anchors",
+      "all 29 HQ V2 anchors and server glazing",
+      "other structural stairs and HQ access"
+    ],
+    "proof": "Static no-penetration source audit pending real camera/browser review; no Form/Runtime approval"
   }
 }
