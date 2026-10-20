@@ -34,6 +34,8 @@
 
 | DEC-021 | **Bookstore V3 M2 detailing approved**, preserving 20 original furniture anchors, the open entrance-visible reading corner, and all 50 design-only dressing groups | **OWNER APPROVED — M2 BOOKSTORE V3 DESIGN LOCK (2026-10-20)** | Verbatim: “Approve M2 Detailing Bookstore V3.” Scope: `production/rooms/bookshop/design/BOOKSTORE_V3_INTERIOR_DRESSING_BIBLE_V1.md`, `bookstore-v3-dressing-manifest.json`, V3 spatial layout. Authorizes progressing to **Blender spatial/furniture blockout for browser owner review**, NOT full-detail modeling, final book-cover artwork, licensing/spend, gameplay alterations, Form or Runtime approval. Preserve 12×18 m shell, 2.5 m main spine, secret-shelf full -2.15 m slide/sweep and physical reversible stairs. |
 
+| DEC-022 | **Retire/supersede the old HQ layout** and use **HQ V2 only** as the production/blockout design, alongside Bookstore V3 | **OWNER DIRECTIVE — SUPERSEDES LEGACY HQ SPATIAL REFERENCES (2026-10-20)** | Owner: “terkait desain layout yang lama, HQ yang lama nggak apa-apa, buang aja udah, kita fokus aja ke yang baru.” Ignore historical HQ layout, old rack/furniture coordinates and prototypes when authoring; keep Git history for audit. Preserve approved HQ V2 16 zones/29 anchors/188 microdetail targets, original logo and bookstore ↔ stairs ↔ HQ physical continuity. No premature mirrored geometry or Form/Runtime approval. |
+
 ## Explicit Product Owner M2 approval — 20 October 2026
 
 User's verbatim approval: **“Setujui M2 A-D.”** This ratifies the four choices presented in `production/M2_FUNCTION_GATE_REVIEW.md`, not any other pending project decision.
@@ -62,6 +64,15 @@ The Product Owner explicitly confirmed: **“Approve M2 Detailing Bookstore V3.�
 **Design-authority effect:** Bookstore V3 keeps its **12 × 18 m** shell, previously accepted furniture distribution and **20 anchored fixtures**, six genre-differentiated perimeter book bays, entrance-visible open reading corner, dedicated rear-left cashier, rear archives and concealed bookcase. All **50 dressing design groups** in the companion manifest are approved **as M2 design intent** (inventory/merchandising, operations, materials, patina, variation and small-object storytelling). Draft book library targets (24–36 reusable forms; 80–120 original/licensed jacket/title treatments) are design targets, **not existing models or approval to purchase intellectual property**.
 
 **Authorized next:** physically accurate **Blender blockout**, simplified furniture envelopes, then **browser tests and explicit owner blockout approval** before high-fidelity meshes. Never infer that this sign-off approves fabricated commercial covers, room Form, live browser performance, full-detail production, main merge or deployment. Preserve entrance reading sightline, 2.50 m circulation, secret shelf collider/sweep, original brand asset and under-bookstore reversible route.
+
+
+## Legacy HQ retirement and orientation acceptance — DEC-022
+
+**Active authority:** HQ V2 `production/rooms/deddrop-hq/design/hq-v2-layout-proposal.json` and its 16-zone production spec; Bookstore V3's approved layout and dressing bible. The old HQ arrangement must not be used to generate new geometry, fixtures, colliders, Blender scene exports, or browser reviews. Historical source files and Git commits may be retained for traceability; *retired* does not mean deleting user-approved newer assets or altering the original logo.
+
+**Player-facing orientation under review:** The user reports that the cashier, hidden right-rear bookstore door and HQ server bank appear on the opposite sides from the agreed floorplans. Assess the true character/camera travel heading and test visible left/right from (1) the street-facing bookstore entrance toward +Z, and (2) the basement arrival toward -Z. These viewing directions differ, so never globally mirror X or switch camera controls without geometry-backed checks. Bookstore V3 should visually place the cashier to the **player's left** and secret rear passage to the **player's right** on entry; HQ V2 should visually place the glazed server room to the **player's right when entering HQ facing -Z**. Ensure upper/lower landings, sliding shelf, opening Booleans, Rapier colliders and zone path all align if correction proves necessary.
+
+**Gate:** orientation/route is **NOT verified in a live browser**, and owner blockout approval is **PENDING**. No full-detail modeling or main merge is implied by DEC-022.
 
 ## Required next approvals before expensive production
 
