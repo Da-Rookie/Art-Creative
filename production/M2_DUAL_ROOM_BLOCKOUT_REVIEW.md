@@ -4,6 +4,26 @@
 **Current branch:** `feat/engine-foundation` (no merge or Vercel action)  
 **Stage:** **V3 CODE AUTHORED + STATIC PLAN AUDITED**. Browser execution, real Rapier passage QA, native Blender .blend/.glb generation and owner approval **PENDING**.
 
+## Stair roof and facade corner source hotfix — owner mobile retest pending (2026-10-20)
+
+**Owner screenshots:** At the service stair, the central U-return partition stopped below the dark overhead roof; on European street, both left and right corners of the Heritage Green bookstore facade show noisy/stippled edges. Store entrance and both side ends must remain visually clean, WITHOUT changing five apertures or gameplay.
+
+**Stair architecture (canonical stair V3 JSON):**
+- `stair.v3.shaft.divider` now spans **Y=-5.20 to +3.20 m** rather than stopping at +1.40m.
+- `stair.v3.top.landing.guard` is upgraded from a 1.10m railing to a concrete **full-height partition Y=0..3.20 m**, Z=18.19..19.80; it joins the lower U-return divider at Z=19.80 and the roof underside at Y=3.20. This is a visible, collidable physical wall, not a hidden safety barrier.
+- The previous **Patch A lower-HQ full-height infill** stays in place; Patch B's 4cm stair-wall setback from the rear bookstore remains; 30 risers, reversible HQ journey and the 1.60m secret opening remain unchanged.
+- Stair block count **remains 208** (replaced dimensions/material on existing objects, not layering duplicate wall boxes).
+
+**Storefront corner overlap fix (canonical `src/world/layout.ts`):**
+- Structural `shop.front` and `shop.rear` previously spanned **X[-6.3,+6.3]** while the side walls already occupied **X[-6.3,-6]** and **X[+6,+6.3]**. This duplicated `0.30m` of solids in each corner, with exactly coincident forward faces. On mobile this is a credible cause of the observed two-sided z-fighting/shimmer.
+- Structural front/rear boxes now terminate **X[-6,+6]**, adjoining sidewall inside faces exactly instead of overlapping. Sidewall colliders do not change.
+- Two **noncolliding** thin Heritage-Green corner endcaps (at X=±6.15; Z=-0.173; thickness .035m) dress the exposed sidewall front faces. Their back face is **5.5mm in front** of structural sidewalls, so they are not coplanar. The browser renderer also disables shadow casting/receiving on these tiny trims to avoid new shadow-map acne.
+- The original three public front openings, internal rear secret opening, glass panes, fixtures and original DedDrop logo are unchanged.
+
+**Added review evidence:** `tests/stair-roof-and-storefront-corners.test.ts` asserts full-height roof/junction continuity and zero box-volume overlaps between front/rear and side-wall solids, while checking endcap offset and 5 unchanged apertures. Blender source preflight repeats the structural checks. `production/evidence/stair-roof-and-facade-corners-static-audit.json` records static bounds. This is **source validation only**; npm, browser, Rapier and Blender checks have not been executed in this chat.
+
+**Owner mobile retest:** On the upper stair landing, tilt/rotate camera toward the U-turn: no visible partial-height central wall or gap under the roof; route can still descend AND reverse to bookstore/HQ, and lower Patch A remains safe. Outside the bookstore, approach both outer fascia corners from near/oblique views: no flickering/stippled thin vertical strip on either edge; shop front windows/door remain usable. Please send a close-up if only one facade end is still noisy; its cause may instead be neighboring facade shadowing.
+
 ## Archive opaque blockout follow-up — owner mobile verification needed (2026-10-20)
 
 **Owner confirms Patch B (secret opening graphics) now safe**, but still sees the old **milky/translucent full-volume cuboid** near the rear archive fixture. Earlier `ARCH-01` wooden cabinet implementation contained an invalid TSX JSX conditional closing token (`)\n{b.collision` instead of `)}\n{b.collision`), which could prevent a fresh browser build from using the new authored mesh. The correction has now been pushed; the live browser state cannot be inferred from a repository commit alone.
