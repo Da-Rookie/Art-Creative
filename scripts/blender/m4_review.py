@@ -8,6 +8,8 @@ from pathlib import Path
 from mathutils import Vector
 ROOT=Path(__file__).resolve().parents[2];sys.path.insert(0,str(Path(__file__).parent))
 from m4_asset_library import XYZ
+from m4_review_receipts import read_entries,atomic_json
+RECIPE_HASH=hashlib.sha256(Path(__file__).read_bytes()).hexdigest()
 p=argparse.ArgumentParser();p.add_argument('--render',action='store_true');p.add_argument('--export',action='store_true');p.add_argument('--cameras',default='');p.add_argument('--assets',default='hq,bookstore,stairs,facade,shelf');p.add_argument('--samples',type=int,default=8);p.add_argument('--width',type=int,default=800)
 a=p.parse_args(sys.argv[sys.argv.index('--')+1:] if '--' in sys.argv else [])
 NATIVE_OUT=ROOT/'production/generated/m4-production';OUT=NATIVE_OUT/'review';OUT.mkdir(exist_ok=True);SOURCE=json.loads((ROOT/'production/generated/m2-pair/connected-world-source-v3.json').read_text())
@@ -76,7 +78,7 @@ def lod_settings(objects,tier):
   for owner,attribute,value in reversed(restore):setattr(owner,attribute,value)
   deps.update()
 if a.export:
- exports=json.loads((OUT/'glb-receipt.json').read_text()) if (OUT/'glb-receipt.json').exists() else []
+ exports=read_entries(OUT/'glb-receipt.json')
  exports=[r for r in exports if r['nativeSha256']==report['nativeSha256']]
  (OUT/'glb').mkdir(exist_ok=True)
  for key,prefix in [('hq','M4.HQ-'),('bookstore','M4.bookstore'),('stairs','M4.stairs'),('facade','M4.facade'),('shelf','M4.shelf')]:
@@ -133,8 +135,8 @@ if a.export:
     lows.append(co.min(axis=0));highs.append(co.max(axis=0))
    low=np.array(lows).min(axis=0).astype(float).tolist();high=np.array(highs).max(axis=0).astype(float).tolist()
    exports=[r for r in exports if (r['asset'],r['tier'])!=(key,tier)]
-   exports.append({'asset':key,'tier':tier,'file':str(path.relative_to(ROOT)),'bytes':path.stat().st_size,'sha256':hashlib.sha256(path.read_bytes()).hexdigest(),'triangles':triangles,'batchedMaterialMeshes':len(merged),'omittedMicroObjects':skipped,'worldBoundsBlender':[low,high],'nativeSha256':report['nativeSha256'],'geometryCompression':'KHR_draco_mesh_compression / level 6 / position 16 bits','purpose':'FORM_REVIEW_ONLY_NOT_RUNTIME_REPLACEMENT','LOD':'High: full evaluated source. Medium: single-segment bevels and reduced curves. Low: omit bevels, text under 35mm and meshes under 20mm; reduced curves. Medium/Low glass uses alpha instead of transmission. Shared texture resolution; artistic acceptance and M5 device profiling pending.'})
-   (OUT/'glb-receipt.json').write_text(json.dumps(exports,indent=2)+'\n')
+   exports.append({'asset':key,'tier':tier,'file':str(path.relative_to(ROOT)),'bytes':path.stat().st_size,'sha256':hashlib.sha256(path.read_bytes()).hexdigest(),'triangles':triangles,'batchedMaterialMeshes':len(merged),'omittedMicroObjects':skipped,'worldBoundsBlender':[low,high],'nativeSha256':report['nativeSha256'],'geometryCompression':'KHR_draco_mesh_compression / level 6 / position 16 bits','exportRecipeSha256':RECIPE_HASH,'purpose':'FORM_REVIEW_ONLY_NOT_RUNTIME_REPLACEMENT','LOD':'High: full evaluated source. Medium: single-segment bevels and reduced curves. Low: omit bevels, text under 35mm and meshes under 20mm; reduced curves. Medium/Low glass uses alpha instead of transmission. Shared texture resolution; artistic acceptance and M5 device profiling pending.'})
+   atomic_json(OUT/'glb-receipt.json',exports)
    disposal=[o.data for o in merged]
    for o in list(temp.objects):bpy.data.objects.remove(o,do_unlink=True)
    for me in disposal:
@@ -148,12 +150,13 @@ if a.render:
  scene.render.resolution_x=a.width;scene.render.resolution_y=round(a.width*.69);scene.render.resolution_percentage=100
  names=a.cameras.split(',') if a.cameras else [o.name for o in scene.objects if o.type=='CAMERA' and (o.name.startswith(('HQ-','BOOK-')) or o.name in ['command-close','rack-close','storefront','stair-lower','bookstore-reading','bookstore-cashier'])]
  receiptPath=OUT/'render-receipt-all.json'
- receipts=json.loads(receiptPath.read_text()) if receiptPath.exists() else []
- receipts=[r for r in receipts if r['nativeSha256']==report['nativeSha256']]
+ receipts=read_entries(receiptPath)
+ receipts=list({r['camera']:r for r in receipts if r.get('nativeSha256')==report['nativeSha256'] and r.get('renderRecipeSha256')==RECIPE_HASH and r.get('width')==a.width and r.get('samples')==a.samples}.values())
  for name in names:
   prior=next((r for r in receipts if r['camera']==name and (ROOT/r['file']).is_file() and hashlib.sha256((ROOT/r['file']).read_bytes()).hexdigest()==r['sha256']),None)
   if prior:continue
   scene.camera=bpy.data.objects[name];path=OUT/'renders'/(name+'.png');scene.render.filepath=str(path);start=time.monotonic();bpy.ops.render.render(write_still=True)
-  receipts.append({'camera':name,'file':str(path.relative_to(ROOT)),'sha256':hashlib.sha256(path.read_bytes()).hexdigest(),'seconds':round(time.monotonic()-start,2),'samples':a.samples,'width':a.width,'nativeSha256':report['nativeSha256']});print('RENDER_DONE',name,flush=True)
-  receiptPath.write_text(json.dumps(receipts,indent=2)+'\n')
- (OUT/('render-receipt-'+(names[0] if a.cameras else 'all')+'.json')).write_text(json.dumps(receipts,indent=2)+'\n')
+  receipts=[r for r in receipts if r['camera']!=name]
+  receipts.append({'renderRecipeSha256':RECIPE_HASH,'camera':name,'file':str(path.relative_to(ROOT)),'sha256':hashlib.sha256(path.read_bytes()).hexdigest(),'seconds':round(time.monotonic()-start,2),'samples':a.samples,'width':a.width,'nativeSha256':report['nativeSha256']});print('RENDER_DONE',name,flush=True)
+  atomic_json(receiptPath,receipts)
+ atomic_json(OUT/('render-receipt-'+(names[0] if a.cameras else 'all')+'.json'),receipts)

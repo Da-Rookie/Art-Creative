@@ -42,3 +42,17 @@ The execution environment became unavailable. Shell, Blender, browser and local 
 Resume from the committed native scene, not historical room-layout generators. Follow the reproduction commands: run source verification and native clearance, export the 15 layers, complete all 36 camera views, run Blender roundtrip and isolated WebGL checks, then seal a package whose hashes match one native revision. Run one heavy Blender worker per output folder and preserve incremental receipts.
 
 Remaining Form work includes individual support/contact and swept shelf/camera checks, close-up topology/UV/material finish, ceiling attachment and baked-lighting review. The Operative still needs distinct owner visual-reference approval. Resolve technical findings and obtain explicit owner Form approval before replacing runtime assets or entering M5. No paid provider, merge to main, Vercel inspection or deployment was performed.
+
+
+## Engineering continuation — 21 October 2026
+
+Added a Linux review supervisor, atomic receipt handling and stricter render-cache
+invalidation. The supervisor serializes heavy jobs, renders four-camera batches,
+validates reusable export bytes and cleans up owned worker groups. Render reuse
+now includes the render-script hash, requested width and sample count; rerenders
+replace stale camera entries.
+
+These source changes and four recovery regressions are **not executed or tested
+in the unavailable environment**. No new Blender asset or render output is claimed
+for this continuation. The native scene and gameplay/layout remain unchanged.
+The source and artifact-production blocker above still applies.

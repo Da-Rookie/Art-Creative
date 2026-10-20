@@ -74,3 +74,40 @@ The Operative remains the existing engineering proxy. M4.5 requires distinct
 owner visual-reference approval; no new character appearance is silently locked.
 Form Gate and M5 Runtime Gate remain pending. No runtime asset replacement,
 merge to main, deployment or Vercel inspection is performed in this batch.
+
+
+## Supervised continuation from the committed native checkpoint
+
+```sh
+python scripts/m4-run-review.py --blender /absolute/path/to/blender --browser /absolute/path/to/chromium
+python scripts/m4-run-review.py --blender /absolute/path/to/blender --through render
+```
+
+The Linux supervisor runs source/version checks, clearance, export, render,
+roundtrip, engineering, WebGL and packaging serially. It does not rebuild the
+native scene, install tools, call providers, replace runtime assets or approve gates.
+It verifies authoring-recipe hashes and the authorized feature branch first.
+
+A completed 15-file export can be reused only when native/script/file hashes and
+tier coverage match. Rendering runs in four-camera batches, with HQ views first,
+to release Blender memory between batches. Individual renders are reused only
+when their native hash, render-script hash, width, samples and image hash match.
+A rerender replaces the old camera entry instead of appending duplicate coverage.
+Truncated JSON receipts trigger fresh work; receipt writes use atomic replacement.
+
+An advisory output-folder lock prevents simultaneous supervisor instances.
+Manual Blender jobs do not acquire this lock; do not run them concurrently.
+Owned command groups are stopped after completion, timeouts or handled signals,
+including descendants left by an exited wrapper. Linux parent-death signaling
+also interrupts the supervisor if its outer wrapper disappears. Forceful host
+shutdown may still prevent cleanup; receipts are the recovery boundary.
+
+Logs are Git-ignored under generated/m4-production/review/logs. The atomic
+pipeline-state.json records command status and keeps Form pending. Command
+success is not artistic acceptance or a final M4 completion certificate.
+
+**Not executed yet:** the supervisor, render-cache correction and four new
+receipt/process-lifecycle regressions were added through the GitHub connector
+while the execution environment was unavailable. Earlier validation results do
+not certify these changes. Run the Python suite and supervised review when
+execution returns.
