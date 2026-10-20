@@ -29,7 +29,7 @@ const result={
  openings:schedule,
  boxes:[
    ...worldBoxes,
-   {id:"stair.v3.hidden-shelf-closed.REVIEW_ONLY",zone:"bookshop",position:shelf.closed,size:shelf.size,surface:"wood",role:"prop",collision:false},
+   {id:"bookstore.review-only.hidden-shelf-closed",zone:"bookshop",position:shelf.closed,size:shelf.size,surface:"wood",role:"prop",collision:false},
  ],
  gates:{design:"OWNER_DIRECTED_CONNECTED_LAYOUT_REVISION",form:"PENDING",runtime:"PENDING"},
  note:"All collidable browser boxes and one additional visual-only closed shelf pose for Blender. Do not add duplicate shelf to browser or treat GLB as a validated collider source."
