@@ -1,4 +1,6 @@
-/** Validation candidate v0.1. All dimensions remain PROPOSED pending Function approval. */
+import bookshopV3 from "../../production/rooms/bookshop/design/bookstore-v3-layout-proposal.json";
+import hqV2 from "../../production/rooms/deddrop-hq/design/hq-v2-layout-proposal.json";
+/** Owner-approved M2-A-D shell plus Bookstore V3/HQ V2 fixture blockout candidates; Form and Runtime pending. */
 export type V3 = [number, number, number];
 export type Zone = "street" | "bookshop" | "passage" | "hq";
 export type Surface =
@@ -30,7 +32,7 @@ export interface Opening {
   depth: number;
   destination: string;
 }
-export const geometryStatus = "PROPOSED_VALIDATION_ONLY";
+export const geometryStatus = "M2_OWNER_APPROVED_BLOCKOUT_CANDIDATE_FORM_RUNTIME_PENDING";
 export const logo = {
   url: "/assets/brand/deddrop/deddrop-logo-original.jpeg",
   sha256: "b93279dc28105205aa8f6242b55b1f004f20056cae0a2a7f639a6ba11747542f",
@@ -351,48 +353,99 @@ slab(
   "concrete",
   "ceiling",
 );
-// Readable furniture envelopes, kept away from the story route and shelf sweep.
-for (const x of [-5.45, 5.45])
-  for (const z of [3.8, 7.4, 11])
-    box(
-      `shop.bookcase.${x}.${z}`,
-      "bookshop",
-      [x, 1.4, z],
-      [0.7, 2.8, 2.6],
-      "wood",
-      "prop",
-    );
-for (const z of [6.5, 11.5])
+/**
+ * OWNER-APPROVED M2 FURNITURE ENVELOPES — BLOCKOUT ONLY, NOT FINAL ART.
+ * Source coordinates are already Y-up and use meter footprints (X width, Z depth).
+ * Every visible fixture with collision uses the SAME CuboidCollider in World.tsx.
+ * Structural shell, five original openings, playable stairs and sliding shelf
+ * remain the existing M2-A/B/C contract; nothing teleports between areas.
+ */
+for (const fixture of bookshopV3.fixtures) {
+  const [x, z] = fixture.center;
+  const [width, depth] = fixture.footprint;
+  const height = fixture.height;
+  const surface: Surface =
+    fixture.category === "entry" ? "stone" :
+    fixture.category === "reading" ? "green" :
+    fixture.category === "window-display" ? "brass" :
+    fixture.category === "archive" ? "glass" : "wood";
   box(
-    `shop.table.${z}`,
+    `bookstore.v3.${fixture.id}`,
     "bookshop",
-    [-2.7, 0.4, z],
-    [2.2, 0.8, 1.3],
-    "wood",
+    [x, height / 2, z],
+    [width, height, depth],
+    surface,
     "prop",
+    fixture.collision,
   );
-box(
-  "shop.cashier",
-  "bookshop",
-  [-3.8, 0.5, 15.4],
-  [2.8, 1, 1.2],
-  "wood",
-  "prop",
-);
-for (const x of [-7.8, -5.6])
-  for (const z of [5, 9, 13])
-    box(
-      `hq.desk.${x}.${z}`,
-      "hq",
-      [x, -4.78, z],
-      [1.6, 0.84, 0.8],
-      "steel",
-      "prop",
-    );
-for (const z of [5, 8, 11, 14])
-  box(`hq.server.${z}`, "hq", [8.8, -3.95, z], [1.3, 2.5, 1], "steel", "prop");
-// Widen the central return lane after browser orbit/reverse testing exposed a corner snag.
-box("hq.command", "hq", [-2.6, -4.75, 9], [2.8, 0.9, 2], "steel", "prop");
+}
+
+// 29 HQ fixture anchors include LOGO-01, already represented by IdentityWall().
+// Do not create a second opaque box over the original full-frame logo.
+for (const fixture of hqV2.fixtures) {
+  if (fixture.id === "LOGO-01") continue;
+  const [x, z] = fixture.centerXZ;
+  const [width, depth] = fixture.footprintM;
+  const height = fixture.proposedHeightM;
+  const surface: Surface =
+    fixture.id.startsWith("LOU-") ? "wood" :
+    fixture.id.startsWith("SRV-") ? "steel" :
+    fixture.id.startsWith("PAN-") ? "brass" :
+    fixture.id.startsWith("STO-") ? "concrete" :
+    "steel";
+  const wallPanel = fixture.id === "CMD-04" || fixture.id === "LORE-01";
+  box(
+    `hq.v2.${fixture.id}`,
+    "hq",
+    [x, -5.2 + height / 2, z],
+    [width, height, depth],
+    surface,
+    "prop",
+    !wallPanel,
+  );
+}
+
+/**
+ * APPROVED M2 SERVER-ROOM GLASS: 1.30m CLEAR west-side doorway.
+ * Static open gap during BLOCKOUT so players can actually walk into the racks.
+ * Hinge/swing, maintenance clearance and door behavior remain Form/Runtime work.
+ *
+ * West face x=6.25, z in [6.5,14.6]; opening z=[13.15,14.45].
+ * Panel top -0.80, floor -5.20; 2.40m high walk-through leaf envelope.
+ * Glass walls use Rapier colliders; the gap has NO collider.
+ */
+const glassX = 6.25;
+const glassThickness = 0.08;
+const glassDoorLowZ = 13.15;
+const glassDoorHighZ = 14.45;
+const roomMinZ = 6.5;
+const roomMaxZ = 14.6;
+const glassHeight = 4.4;
+const glassMidY = -3;
+for (const [name, low, high] of [
+  ["west.before-door", roomMinZ, glassDoorLowZ],
+  ["west.after-door", glassDoorHighZ, roomMaxZ],
+] as const) {
+  box(`hq.v2.server.glass.${name}`, "hq",
+      [glassX, glassMidY, (low + high) / 2],
+      [glassThickness, glassHeight, high - low],
+      "glass", "wall");
+}
+box("hq.v2.server.glass.door-header", "hq",
+    [glassX, -1.8, (glassDoorLowZ + glassDoorHighZ) / 2],
+    [glassThickness, 2, 1.3], "glass", "wall");
+for (const [name, z] of [["south", roomMinZ], ["north", roomMaxZ]] as const) {
+  box(`hq.v2.server.glass.${name}`, "hq",
+      [(6.25 + 10.75) / 2, glassMidY, z],
+      [10.75 - 6.25, glassHeight, glassThickness],
+      "glass", "wall");
+}
+// Visual-only open door leaf preview, folded away outside the 1.30m aperture.
+// Deliberately never blocks physical ingress in the blockout.
+box("hq.v2.server.door-open-leaf.visual-only", "hq",
+    [6.36, -4, 12.48], [0.045, 2.4, 1.27],
+    "steel", "prop", false);
+
 export const worldBoxes: readonly Box[] = boxes;
 export const route: V3[] = [
   [0, 0, -6],
