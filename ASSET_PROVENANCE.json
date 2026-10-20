@@ -7,7 +7,10 @@
       "source": "public/assets/brand/deddrop/deddrop-logo-original.jpeg",
       "origin": "User supplied, unchanged existing repository asset",
       "sha256": "b93279dc28105205aa8f6242b55b1f004f20056cae0a2a7f639a6ba11747542f",
-      "dimensions": [1536, 858],
+      "dimensions": [
+        1536,
+        858
+      ],
       "processing": "None; full UV frame, sRGB, unlit, tone mapping disabled",
       "publicCommercialRights": "PENDING_OWNER_CONFIRMATION"
     },
@@ -31,6 +34,20 @@
       "source": "src/world/World.tsx",
       "origin": "Original procedural envelopes and CanvasTexture text using system fonts",
       "status": "PROTOTYPE",
+      "externalAssets": []
+    },
+    {
+      "id": "world-art-direction-pass",
+      "source": "src/world/art-pass-plan.ts + src/world/ArtDirectionPass.tsx",
+      "origin": "Original procedural, geometry-aligned, instanced visual-only dressing",
+      "status": "REVERSIBLE_VISUAL_CANDIDATE_NOT_FINAL_M4_ASSET",
+      "authoring": "Six reusable InstancedMesh material families; built-in boxes, no imported texture or 3D provider",
+      "collision": "None; all existing Rapier worldBoxes and shelf authority unchanged",
+      "qualityTiers": [
+        "low",
+        "medium",
+        "high"
+      ],
       "externalAssets": []
     }
   ],
