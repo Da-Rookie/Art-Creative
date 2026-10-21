@@ -1,0 +1,469 @@
+{
+  "nativeSha256": "9bbe4a4570e6fd6c4e2578a45086b66e9880337ddf55d1098b5fbe9216ecfd95",
+  "lights": [
+    {
+      "id": "neutral-review-sun",
+      "type": "SUN",
+      "positionMetersYup": [
+        0.0,
+        0.0,
+        -0.0
+      ],
+      "blenderPower": 1.100000023841858,
+      "colorLinear": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "runtimeConversion": "NOT_ADMITTED_OR_BAKED"
+    },
+    {
+      "id": "HQ-D-004",
+      "type": "AREA",
+      "positionMetersYup": [
+        -2.450000047683716,
+        -1.0,
+        16.799999237060547
+      ],
+      "blenderPower": 95.0,
+      "colorLinear": [
+        0.800000011920929,
+        0.8999999761581421,
+        1.0
+      ],
+      "runtimeConversion": "NOT_ADMITTED_OR_BAKED"
+    },
+    {
+      "id": "HQ-D-029",
+      "type": "AREA",
+      "positionMetersYup": [
+        -2.799999952316284,
+        -1.100000023841858,
+        6.650000095367432
+      ],
+      "blenderPower": 234.0,
+      "colorLinear": [
+        1.0,
+        0.8799999952316284,
+        0.7200000286102295
+      ],
+      "runtimeConversion": "NOT_ADMITTED_OR_BAKED"
+    },
+    {
+      "id": "HQ-D-1822.14",
+      "type": "AREA",
+      "positionMetersYup": [
+        2.0999999046325684,
+        -1.149999976158142,
+        4.0
+      ],
+      "blenderPower": 110.0,
+      "colorLinear": [
+        1.0,
+        0.8999999761581421,
+        0.800000011920929
+      ],
+      "runtimeConversion": "NOT_ADMITTED_OR_BAKED"
+    },
+    {
+      "id": "HQ-D-1822.19",
+      "type": "AREA",
+      "positionMetersYup": [
+        2.0999999046325684,
+        -1.149999976158142,
+        9.0
+      ],
+      "blenderPower": 110.0,
+      "colorLinear": [
+        1.0,
+        0.8999999761581421,
+        0.800000011920929
+      ],
+      "runtimeConversion": "NOT_ADMITTED_OR_BAKED"
+    },
+    {
+      "id": "HQ-D-1822.114",
+      "type": "AREA",
+      "positionMetersYup": [
+        2.0999999046325684,
+        -1.149999976158142,
+        14.0
+      ],
+      "blenderPower": 110.0,
+      "colorLinear": [
+        1.0,
+        0.8999999761581421,
+        0.800000011920929
+      ],
+      "runtimeConversion": "NOT_ADMITTED_OR_BAKED"
+    },
+    {
+      "id": "HQ-D-182-84",
+      "type": "AREA",
+      "positionMetersYup": [
+        -8.0,
+        -1.149999976158142,
+        4.0
+      ],
+      "blenderPower": 110.0,
+      "colorLinear": [
+        1.0,
+        0.8999999761581421,
+        0.800000011920929
+      ],
+      "runtimeConversion": "NOT_ADMITTED_OR_BAKED"
+    },
+    {
+      "id": "HQ-D-182-89",
+      "type": "AREA",
+      "positionMetersYup": [
+        -8.0,
+        -1.149999976158142,
+        9.0
+      ],
+      "blenderPower": 110.0,
+      "colorLinear": [
+        1.0,
+        0.8999999761581421,
+        0.800000011920929
+      ],
+      "runtimeConversion": "NOT_ADMITTED_OR_BAKED"
+    },
+    {
+      "id": "HQ-D-182-814",
+      "type": "AREA",
+      "positionMetersYup": [
+        -8.0,
+        -1.149999976158142,
+        14.0
+      ],
+      "blenderPower": 110.0,
+      "colorLinear": [
+        1.0,
+        0.8999999761581421,
+        0.800000011920929
+      ],
+      "runtimeConversion": "NOT_ADMITTED_OR_BAKED"
+    },
+    {
+      "id": "HQ-D-182-64",
+      "type": "AREA",
+      "positionMetersYup": [
+        -6.0,
+        -1.149999976158142,
+        4.0
+      ],
+      "blenderPower": 110.0,
+      "colorLinear": [
+        1.0,
+        0.8999999761581421,
+        0.800000011920929
+      ],
+      "runtimeConversion": "NOT_ADMITTED_OR_BAKED"
+    },
+    {
+      "id": "HQ-D-182-69",
+      "type": "AREA",
+      "positionMetersYup": [
+        -6.0,
+        -1.149999976158142,
+        9.0
+      ],
+      "blenderPower": 110.0,
+      "colorLinear": [
+        1.0,
+        0.8999999761581421,
+        0.800000011920929
+      ],
+      "runtimeConversion": "NOT_ADMITTED_OR_BAKED"
+    },
+    {
+      "id": "HQ-D-182-614",
+      "type": "AREA",
+      "positionMetersYup": [
+        -6.0,
+        -1.149999976158142,
+        14.0
+      ],
+      "blenderPower": 110.0,
+      "colorLinear": [
+        1.0,
+        0.8999999761581421,
+        0.800000011920929
+      ],
+      "runtimeConversion": "NOT_ADMITTED_OR_BAKED"
+    },
+    {
+      "id": "HQ-D-183-2.74",
+      "type": "AREA",
+      "positionMetersYup": [
+        -2.700000047683716,
+        -1.149999976158142,
+        4.0
+      ],
+      "blenderPower": 198.0,
+      "colorLinear": [
+        1.0,
+        0.8999999761581421,
+        0.800000011920929
+      ],
+      "runtimeConversion": "NOT_ADMITTED_OR_BAKED"
+    },
+    {
+      "id": "HQ-D-183-2.79",
+      "type": "AREA",
+      "positionMetersYup": [
+        -2.700000047683716,
+        -1.149999976158142,
+        9.0
+      ],
+      "blenderPower": 198.0,
+      "colorLinear": [
+        1.0,
+        0.8999999761581421,
+        0.800000011920929
+      ],
+      "runtimeConversion": "NOT_ADMITTED_OR_BAKED"
+    },
+    {
+      "id": "HQ-D-183-2.714",
+      "type": "AREA",
+      "positionMetersYup": [
+        -2.700000047683716,
+        -1.149999976158142,
+        14.0
+      ],
+      "blenderPower": 198.0,
+      "colorLinear": [
+        1.0,
+        0.8999999761581421,
+        0.800000011920929
+      ],
+      "runtimeConversion": "NOT_ADMITTED_OR_BAKED"
+    },
+    {
+      "id": "BD-0473.6",
+      "type": "AREA",
+      "positionMetersYup": [
+        0.0,
+        3.3499999046325684,
+        3.5999999046325684
+      ],
+      "blenderPower": 170.0,
+      "colorLinear": [
+        1.0,
+        0.7599999904632568,
+        0.47999998927116394
+      ],
+      "runtimeConversion": "NOT_ADMITTED_OR_BAKED"
+    },
+    {
+      "id": "BD-0479",
+      "type": "AREA",
+      "positionMetersYup": [
+        0.0,
+        3.3499999046325684,
+        9.0
+      ],
+      "blenderPower": 170.0,
+      "colorLinear": [
+        1.0,
+        0.7599999904632568,
+        0.47999998927116394
+      ],
+      "runtimeConversion": "NOT_ADMITTED_OR_BAKED"
+    },
+    {
+      "id": "BD-04714.8",
+      "type": "AREA",
+      "positionMetersYup": [
+        0.0,
+        3.3499999046325684,
+        14.800000190734863
+      ],
+      "blenderPower": 170.0,
+      "colorLinear": [
+        1.0,
+        0.7599999904632568,
+        0.47999998927116394
+      ],
+      "runtimeConversion": "NOT_ADMITTED_OR_BAKED"
+    },
+    {
+      "id": "stair.practical20",
+      "type": "AREA",
+      "positionMetersYup": [
+        -5.359000205993652,
+        1.0,
+        20.0
+      ],
+      "blenderPower": 45.0,
+      "colorLinear": [
+        0.800000011920929,
+        0.8799999952316284,
+        1.0
+      ],
+      "runtimeConversion": "NOT_ADMITTED_OR_BAKED"
+    },
+    {
+      "id": "stair.practical24",
+      "type": "AREA",
+      "positionMetersYup": [
+        -5.359000205993652,
+        -1.0,
+        24.0
+      ],
+      "blenderPower": 45.0,
+      "colorLinear": [
+        0.800000011920929,
+        0.8799999952316284,
+        1.0
+      ],
+      "runtimeConversion": "NOT_ADMITTED_OR_BAKED"
+    },
+    {
+      "id": "stair.practical21",
+      "type": "AREA",
+      "positionMetersYup": [
+        -1.6410000324249268,
+        -3.299999952316284,
+        21.0
+      ],
+      "blenderPower": 45.0,
+      "colorLinear": [
+        0.800000011920929,
+        0.8799999952316284,
+        1.0
+      ],
+      "runtimeConversion": "NOT_ADMITTED_OR_BAKED"
+    },
+    {
+      "id": "shop.front.daylight",
+      "type": "AREA",
+      "positionMetersYup": [
+        0.0,
+        2.5999999046325684,
+        -0.6000000238418579
+      ],
+      "blenderPower": 550.0,
+      "colorLinear": [
+        0.800000011920929,
+        0.8999999761581421,
+        1.0
+      ],
+      "runtimeConversion": "NOT_ADMITTED_OR_BAKED"
+    },
+    {
+      "id": "hq.fill-8",
+      "type": "AREA",
+      "positionMetersYup": [
+        -8.0,
+        -1.600000023841858,
+        7.0
+      ],
+      "blenderPower": 216.0,
+      "colorLinear": [
+        0.6800000071525574,
+        0.8100000023841858,
+        1.0
+      ],
+      "runtimeConversion": "NOT_ADMITTED_OR_BAKED"
+    },
+    {
+      "id": "hq.fill-5",
+      "type": "AREA",
+      "positionMetersYup": [
+        -5.0,
+        -1.600000023841858,
+        7.0
+      ],
+      "blenderPower": 216.0,
+      "colorLinear": [
+        0.6800000071525574,
+        0.8100000023841858,
+        1.0
+      ],
+      "runtimeConversion": "NOT_ADMITTED_OR_BAKED"
+    },
+    {
+      "id": "hq.fill7.5",
+      "type": "AREA",
+      "positionMetersYup": [
+        7.5,
+        -1.600000023841858,
+        7.0
+      ],
+      "blenderPower": 216.0,
+      "colorLinear": [
+        0.6800000071525574,
+        0.8100000023841858,
+        1.0
+      ],
+      "runtimeConversion": "NOT_ADMITTED_OR_BAKED"
+    },
+    {
+      "id": "hq.lounge",
+      "type": "AREA",
+      "positionMetersYup": [
+        7.5,
+        -1.600000023841858,
+        3.299999952316284
+      ],
+      "blenderPower": 130.0,
+      "colorLinear": [
+        1.0,
+        0.7200000286102295,
+        0.44999998807907104
+      ],
+      "runtimeConversion": "NOT_ADMITTED_OR_BAKED"
+    },
+    {
+      "id": "server.worklight7.5",
+      "type": "AREA",
+      "positionMetersYup": [
+        7.300000190734863,
+        -1.2400000095367432,
+        7.5
+      ],
+      "blenderPower": 110.0,
+      "colorLinear": [
+        0.800000011920929,
+        0.8999999761581421,
+        1.0
+      ],
+      "runtimeConversion": "NOT_ADMITTED_OR_BAKED"
+    },
+    {
+      "id": "server.worklight10.5",
+      "type": "AREA",
+      "positionMetersYup": [
+        7.300000190734863,
+        -1.2400000095367432,
+        10.5
+      ],
+      "blenderPower": 110.0,
+      "colorLinear": [
+        0.800000011920929,
+        0.8999999761581421,
+        1.0
+      ],
+      "runtimeConversion": "NOT_ADMITTED_OR_BAKED"
+    },
+    {
+      "id": "server.worklight13.5",
+      "type": "AREA",
+      "positionMetersYup": [
+        7.300000190734863,
+        -1.2400000095367432,
+        13.5
+      ],
+      "blenderPower": 110.0,
+      "colorLinear": [
+        0.800000011920929,
+        0.8999999761581421,
+        1.0
+      ],
+      "runtimeConversion": "NOT_ADMITTED_OR_BAKED"
+    }
+  ]
+}

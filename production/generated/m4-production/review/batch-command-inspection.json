@@ -1,0 +1,46 @@
+{
+  "schema": "deddrop.m4.batch-inspection.v1",
+  "nativeSha256": "9bbe4a4570e6fd6c4e2578a45086b66e9880337ddf55d1098b5fbe9216ecfd95",
+  "camerasInspected": [
+    "HQ-corner-1",
+    "command-close",
+    "rack-close"
+  ],
+  "renderSettings": {
+    "width": 800,
+    "samples": 8,
+    "renderer": "Cycles CPU"
+  },
+  "observations": {
+    "command-close": "Shared monitor mounting and seated mouse/mat assemblies visible; rear mount/contact still needs independent close-up check. Uniform screen graphics and wood grain remain finish candidates.",
+    "HQ-corner-1": "Survey raised to 2.30m without moving furniture; more room is visible above storage. Third-person detail cameras unchanged.",
+    "rack-close": "Sparse grille bars and repetitive modules require next rack authoring batch; not accepted as final."
+  },
+  "nativeChecks": {
+    "protectedTransformsUnchanged": 283,
+    "evaluatedAABBObjects": 17025,
+    "aabbScope": "Protected circulation and room extents only",
+    "sourceParityBoxes": 280,
+    "stairParts": 208,
+    "booleanClearRays": "125/125",
+    "logo": "packed original bytes, full frame UV and aspect PASS"
+  },
+  "engineering": {
+    "pythonTests": 14,
+    "vitestTests": 39,
+    "nativeTextTransformCases": 6,
+    "typecheck": "PASS",
+    "lint": "PASS",
+    "build": "PASS"
+  },
+  "browserCapability": {
+    "version": "153.0.8010.0",
+    "webgl2": true,
+    "gpu": "ANGLE Vulkan SwiftShader; software GPU",
+    "assetImport": "NOT_RUN_YET",
+    "deviceFPS": "NOT_MEASURED"
+  },
+  "formGate": "PENDING",
+  "runtimeAssetsReplaced": false,
+  "historicalRenders": "../historical/4894bca-first-inspection; baseline hash 3a91dab1c2f1989090e2e01de374667c29f736a551f40747c7e2013d2df814ab"
+}

@@ -1,4 +1,40 @@
-# M4 execution checkpoint — 20 October 2026
+# M4 execution checkpoint — 21 October 2026
+
+## Current native continuation — command batch
+
+The execution environment is available again. The complete 260-file snapshot,
+including binary files, was recovered through the GitHub connector and verified
+against every Git blob hash, the original tree and commit `4894bca`.
+
+Blender 4.5.14 LTS is installed and actually opens the existing native scene.
+The first continuation replaces the CMD-01 monitor stands with a clamped shared
+mast, articulated arms and VESA plates, adds seated rear plugs/cables, two mice,
+operator mats and an under-desk power rail. All 283 protected source-object
+transforms remain identical. The original scene is retained at
+`generated/m4-production/checkpoints/4894bca-original.blend`.
+
+Current native SHA-256:
+`9bbe4a4570e6fd6c4e2578a45086b66e9880337ddf55d1098b5fbe9216ecfd95`.
+Three fresh 800px / 8-sample CPU renders have been produced and visually inspected:
+HQ-corner-1, command-close and rack-close. The new clearance run checks 17,025
+detail objects with no protected-band or shell-bound findings. Source parity,
+all five Boolean openings and packed full-frame logo checks pass. These are
+scoped technical checks, not exhaustive support or artistic acceptance.
+
+Typecheck, lint, 39 Vitest tests, production build, all 14 Python regressions
+(including the four recovery/process tests), and six native immediate-text
+transform cases pass. Chromium 153.0.8010.0 launches and creates WebGL2 using
+ANGLE/SwiftShader. The default Playwright download failed with invalid/truncated
+archives; the working browser came from the separate Sparticuz Chromium tool
+package, without changing the project's dependency lockfile.
+
+The rack close-up exposes sparse door bars and repetitive devices, so the next
+asset batch must improve rack construction and role differentiation. Full
+36-camera coverage, 15 regenerated GLBs/roundtrips/WebGL imports, exact contact
+and swept-clearance checks, finish review and package sealing remain unfinished.
+Form Gate remains **PENDING**. No runtime assets were replaced; M5 has not begun.
+
+## Historical checkpoint and interrupted execution — 20 October 2026
 
 M4 remains in environment asset production. **Form Gate is pending; M5 has not started.**
 
