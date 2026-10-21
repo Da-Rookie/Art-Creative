@@ -1,0 +1,46 @@
+{
+  "schema": "deddrop.m4.pruning-recovery.v1",
+  "date": "2026-10-22",
+  "branch": "feat/engine-foundation",
+  "status": "RAW_NATIVE_RECOVERED_RESOURCE_AND_RECEIPT_RESTORATION_REQUIRED",
+  "lastCompleteSourceCommit": "cfaaa448ca91e735924a70d2e3a952ac522f8727",
+  "recoveredNative": {
+    "file": "production/generated/m4-production/recovery/a12af55-native.blend",
+    "sha256": "a12af55fe8873e4391c31d3ec7c15397d806a5ac89f0f0db4602a89196da70a8",
+    "gitBlobSha": "015ec7d03c05e719261c869092833fb01a66085b",
+    "bytes": 10856095
+  },
+  "note": "Automated workspace maintenance removed the uncommitted checkout and tool installs. The actual latest native blob was uploaded successfully before that loss. This raw checkpoint is preserved before any further recovery. Nine external original V2 PBR resources and the matching authoring receipt must be recovered/reverified before use; copying this recovery .blend to another directory requires rebasing its relative texture paths. The canonical cfaaa44 native and receipt remain the last complete persisted package.",
+  "observedBeforePruning": {
+    "blender": "4.5.14 LTS",
+    "protectedTransformsUnchanged": 283,
+    "sourceEnvelopeChecks": 280,
+    "stairParts": 208,
+    "booleanOpenings": 5,
+    "clearApertureRays": 125,
+    "scopedBVHInterfaces": 51,
+    "floorAnchors": 26,
+    "rackRailBoundChecks": 6,
+    "evaluatedClearanceObjects": 17392,
+    "renderPackage": "INCOMPLETE; historical 171b686d support images inspected before further lighting/power correction",
+    "exports": "Only HQ High/Medium receipts persisted locally; files/receipts not committed before pruning"
+  },
+  "assetChangesInRecoveredNative": [
+    "Supported lounge cushions and throw; pantry toe plinth",
+    "East-facing supply shelving and seated stock",
+    "Twelve repaired rack-local rails with cap brackets",
+    "Nine original 1024px periodic PBR maps linked as exact relative resources",
+    "West-facing UPS and south-facing control cabinet with service lights",
+    "Attached pantry and storage practical lights"
+  ],
+  "remainingKnownFindings": [
+    "Duplicate generic dressing placements inferred from source require actual native inspection/correction",
+    "Full 36 current-native rendered and inspected cameras",
+    "15 regenerated current-native GLB tiers and reimport/WebGL checks",
+    "Matching authoring source/receipt/provenance/hash package",
+    "Separate Operative reference owner approval"
+  ],
+  "formGate": "PENDING",
+  "runtimeGate": "NOT_ATTEMPTED",
+  "runtimeAssetsReplaced": false
+}
