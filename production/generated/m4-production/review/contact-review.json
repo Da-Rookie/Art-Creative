@@ -1,0 +1,508 @@
+{
+  "schema": "deddrop.m4.scoped-contact-review.v1",
+  "nativeSha256": "5211d626db68d812e28d5a2e8beae25280c8c23b764e4d72c526cb3d1f90e348",
+  "method": "Evaluated world-space BVH closest surfaces / triangle overlaps; 5mm interface tolerance",
+  "interfaces": [
+    {
+      "id": "command-clamp-top",
+      "objects": [
+        "CMD-01.mount.clampTop",
+        "CMD-01.top"
+      ],
+      "surfaceDistanceM": 0.0,
+      "toleranceM": 0.005,
+      "status": "PASS"
+    },
+    {
+      "id": "command-pressure-pad",
+      "objects": [
+        "CMD-01.mount.pressurePad",
+        "CMD-01.top"
+      ],
+      "surfaceDistanceM": 0.0,
+      "toleranceM": 0.005,
+      "status": "PASS"
+    },
+    {
+      "id": "command-mast-foot",
+      "objects": [
+        "CMD-01.mount.column",
+        "CMD-01.mount.clampTop"
+      ],
+      "surfaceDistanceM": 0.0,
+      "toleranceM": 0.005,
+      "status": "PASS"
+    },
+    {
+      "id": "command-vesa-0",
+      "objects": [
+        "CMD-01.arm.0.vesaPlate",
+        "HQ-D-009.0.bezel"
+      ],
+      "surfaceDistanceM": 0.0010004043579101562,
+      "toleranceM": 0.005,
+      "status": "PASS"
+    },
+    {
+      "id": "command-arm-plate-0",
+      "objects": [
+        "CMD-01.arm.0.pivot",
+        "CMD-01.arm.0.vesaPlate"
+      ],
+      "surfaceDistanceM": 0.0,
+      "toleranceM": 0.005,
+      "status": "PASS"
+    },
+    {
+      "id": "command-vesa-1",
+      "objects": [
+        "CMD-01.arm.1.vesaPlate",
+        "HQ-D-009.1.bezel"
+      ],
+      "surfaceDistanceM": 0.0010004043579101562,
+      "toleranceM": 0.005,
+      "status": "PASS"
+    },
+    {
+      "id": "command-arm-plate-1",
+      "objects": [
+        "CMD-01.arm.1.pivot",
+        "CMD-01.arm.1.vesaPlate"
+      ],
+      "surfaceDistanceM": 0.0,
+      "toleranceM": 0.005,
+      "status": "PASS"
+    },
+    {
+      "id": "command-vesa-2",
+      "objects": [
+        "CMD-01.arm.2.vesaPlate",
+        "HQ-D-009.2.bezel"
+      ],
+      "surfaceDistanceM": 0.0010004043579101562,
+      "toleranceM": 0.005,
+      "status": "PASS"
+    },
+    {
+      "id": "command-arm-plate-2",
+      "objects": [
+        "CMD-01.arm.2.pivot",
+        "CMD-01.arm.2.vesaPlate"
+      ],
+      "surfaceDistanceM": 0.0,
+      "toleranceM": 0.005,
+      "status": "PASS"
+    },
+    {
+      "id": "SRV-01-mesh-to-frame",
+      "objects": [
+        "SRV-01.door.weldedWireMesh",
+        "SRV-01.door.verticalFrame"
+      ],
+      "surfaceDistanceM": 0.0,
+      "toleranceM": 0.005,
+      "status": "PASS"
+    },
+    {
+      "id": "SRV-01-cap-to-floor",
+      "objects": [
+        "SRV-01.cap",
+        "hq.floor"
+      ],
+      "surfaceDistanceM": 6.743495646333031e-07,
+      "toleranceM": 0.005,
+      "status": "PASS"
+    },
+    {
+      "id": "SRV-01-hinge-to-frame",
+      "objects": [
+        "SRV-01.door.hingeBarrel",
+        "SRV-01.door.verticalFrame"
+      ],
+      "surfaceDistanceM": 0.0,
+      "toleranceM": 0.005,
+      "status": "PASS"
+    },
+    {
+      "id": "SRV-02-mesh-to-frame",
+      "objects": [
+        "SRV-02.door.weldedWireMesh",
+        "SRV-02.door.verticalFrame"
+      ],
+      "surfaceDistanceM": 0.0,
+      "toleranceM": 0.005,
+      "status": "PASS"
+    },
+    {
+      "id": "SRV-02-cap-to-floor",
+      "objects": [
+        "SRV-02.cap",
+        "hq.floor"
+      ],
+      "surfaceDistanceM": 4.76837158203125e-07,
+      "toleranceM": 0.005,
+      "status": "PASS"
+    },
+    {
+      "id": "SRV-02-hinge-to-frame",
+      "objects": [
+        "SRV-02.door.hingeBarrel",
+        "SRV-02.door.verticalFrame"
+      ],
+      "surfaceDistanceM": 0.0,
+      "toleranceM": 0.005,
+      "status": "PASS"
+    },
+    {
+      "id": "SRV-03-mesh-to-frame",
+      "objects": [
+        "SRV-03.door.weldedWireMesh",
+        "SRV-03.door.verticalFrame"
+      ],
+      "surfaceDistanceM": 0.0,
+      "toleranceM": 0.005,
+      "status": "PASS"
+    },
+    {
+      "id": "SRV-03-cap-to-floor",
+      "objects": [
+        "SRV-03.cap",
+        "hq.floor"
+      ],
+      "surfaceDistanceM": 4.76837158203125e-07,
+      "toleranceM": 0.005,
+      "status": "PASS"
+    },
+    {
+      "id": "SRV-03-hinge-to-frame",
+      "objects": [
+        "SRV-03.door.hingeBarrel",
+        "SRV-03.door.verticalFrame"
+      ],
+      "surfaceDistanceM": 0.0,
+      "toleranceM": 0.005,
+      "status": "PASS"
+    },
+    {
+      "id": "SRV-04-mesh-to-frame",
+      "objects": [
+        "SRV-04.door.weldedWireMesh",
+        "SRV-04.door.verticalFrame"
+      ],
+      "surfaceDistanceM": 0.0,
+      "toleranceM": 0.005,
+      "status": "PASS"
+    },
+    {
+      "id": "SRV-04-cap-to-floor",
+      "objects": [
+        "SRV-04.cap",
+        "hq.floor"
+      ],
+      "surfaceDistanceM": 4.76837158203125e-07,
+      "toleranceM": 0.005,
+      "status": "PASS"
+    },
+    {
+      "id": "SRV-04-hinge-to-frame",
+      "objects": [
+        "SRV-04.door.hingeBarrel",
+        "SRV-04.door.verticalFrame"
+      ],
+      "surfaceDistanceM": 0.0,
+      "toleranceM": 0.005,
+      "status": "PASS"
+    },
+    {
+      "id": "SRV-05-mesh-to-frame",
+      "objects": [
+        "SRV-05.door.weldedWireMesh",
+        "SRV-05.door.verticalFrame"
+      ],
+      "surfaceDistanceM": 0.0,
+      "toleranceM": 0.005,
+      "status": "PASS"
+    },
+    {
+      "id": "SRV-05-cap-to-floor",
+      "objects": [
+        "SRV-05.cap",
+        "hq.floor"
+      ],
+      "surfaceDistanceM": 4.76837158203125e-07,
+      "toleranceM": 0.005,
+      "status": "PASS"
+    },
+    {
+      "id": "SRV-05-hinge-to-frame",
+      "objects": [
+        "SRV-05.door.hingeBarrel",
+        "SRV-05.door.verticalFrame"
+      ],
+      "surfaceDistanceM": 0.0,
+      "toleranceM": 0.005,
+      "status": "PASS"
+    },
+    {
+      "id": "SRV-06-mesh-to-frame",
+      "objects": [
+        "SRV-06.door.weldedWireMesh",
+        "SRV-06.door.verticalFrame"
+      ],
+      "surfaceDistanceM": 0.0,
+      "toleranceM": 0.005,
+      "status": "PASS"
+    },
+    {
+      "id": "SRV-06-cap-to-floor",
+      "objects": [
+        "SRV-06.cap",
+        "hq.floor"
+      ],
+      "surfaceDistanceM": 4.76837158203125e-07,
+      "toleranceM": 0.005,
+      "status": "PASS"
+    },
+    {
+      "id": "SRV-06-hinge-to-frame",
+      "objects": [
+        "SRV-06.door.hingeBarrel",
+        "SRV-06.door.verticalFrame"
+      ],
+      "surfaceDistanceM": 0.0,
+      "toleranceM": 0.005,
+      "status": "PASS"
+    },
+    {
+      "id": "lounge-throw-to-seat",
+      "objects": [
+        "HQ-D-130.softgoods",
+        "LOU-01.cushion"
+      ],
+      "surfaceDistanceM": 0.22840550541877747,
+      "toleranceM": 0.005,
+      "status": "FAIL"
+    },
+    {
+      "id": "lounge-lumbar-to-seat",
+      "objects": [
+        "HQ-D-131.softgoods",
+        "LOU-01.cushion"
+      ],
+      "surfaceDistanceM": 0.22840550541877747,
+      "toleranceM": 0.005,
+      "status": "FAIL"
+    }
+  ],
+  "floorAnchors": [
+    {
+      "anchor": "CMD-01",
+      "lowestWorldY": -5.199999809265137,
+      "floorY": -5.2,
+      "gapM": 1.9073486345888568e-07,
+      "status": "PASS"
+    },
+    {
+      "anchor": "CMD-02",
+      "lowestWorldY": -5.199999809265137,
+      "floorY": -5.2,
+      "gapM": 1.9073486345888568e-07,
+      "status": "PASS"
+    },
+    {
+      "anchor": "CMD-03",
+      "lowestWorldY": -5.199999809265137,
+      "floorY": -5.2,
+      "gapM": 1.9073486345888568e-07,
+      "status": "PASS"
+    },
+    {
+      "anchor": "WORK-A1",
+      "lowestWorldY": -5.199999809265137,
+      "floorY": -5.2,
+      "gapM": 1.9073486345888568e-07,
+      "status": "PASS"
+    },
+    {
+      "anchor": "WORK-A2",
+      "lowestWorldY": -5.199999809265137,
+      "floorY": -5.2,
+      "gapM": 1.9073486345888568e-07,
+      "status": "PASS"
+    },
+    {
+      "anchor": "WORK-A3",
+      "lowestWorldY": -5.199999809265137,
+      "floorY": -5.2,
+      "gapM": 1.9073486345888568e-07,
+      "status": "PASS"
+    },
+    {
+      "anchor": "WORK-B1",
+      "lowestWorldY": -5.199999809265137,
+      "floorY": -5.2,
+      "gapM": 1.9073486345888568e-07,
+      "status": "PASS"
+    },
+    {
+      "anchor": "WORK-B2",
+      "lowestWorldY": -5.199999809265137,
+      "floorY": -5.2,
+      "gapM": 1.9073486345888568e-07,
+      "status": "PASS"
+    },
+    {
+      "anchor": "WORK-B3",
+      "lowestWorldY": -5.199999809265137,
+      "floorY": -5.2,
+      "gapM": 1.9073486345888568e-07,
+      "status": "PASS"
+    },
+    {
+      "anchor": "REP-01",
+      "lowestWorldY": -5.199999809265137,
+      "floorY": -5.2,
+      "gapM": 1.9073486345888568e-07,
+      "status": "PASS"
+    },
+    {
+      "anchor": "REP-02",
+      "lowestWorldY": -5.199999809265137,
+      "floorY": -5.2,
+      "gapM": 1.9073486345888568e-07,
+      "status": "PASS"
+    },
+    {
+      "anchor": "SRV-01",
+      "lowestWorldY": -5.199999809265137,
+      "floorY": -5.2,
+      "gapM": 1.9073486345888568e-07,
+      "status": "PASS"
+    },
+    {
+      "anchor": "SRV-02",
+      "lowestWorldY": -5.199999809265137,
+      "floorY": -5.2,
+      "gapM": 1.9073486345888568e-07,
+      "status": "PASS"
+    },
+    {
+      "anchor": "SRV-03",
+      "lowestWorldY": -5.199999809265137,
+      "floorY": -5.2,
+      "gapM": 1.9073486345888568e-07,
+      "status": "PASS"
+    },
+    {
+      "anchor": "SRV-04",
+      "lowestWorldY": -5.199999809265137,
+      "floorY": -5.2,
+      "gapM": 1.9073486345888568e-07,
+      "status": "PASS"
+    },
+    {
+      "anchor": "SRV-05",
+      "lowestWorldY": -5.199999809265137,
+      "floorY": -5.2,
+      "gapM": 1.9073486345888568e-07,
+      "status": "PASS"
+    },
+    {
+      "anchor": "SRV-06",
+      "lowestWorldY": -5.199999809265137,
+      "floorY": -5.2,
+      "gapM": 1.9073486345888568e-07,
+      "status": "PASS"
+    },
+    {
+      "anchor": "UPS-01",
+      "lowestWorldY": -5.199999809265137,
+      "floorY": -5.2,
+      "gapM": 1.9073486345888568e-07,
+      "status": "PASS"
+    },
+    {
+      "anchor": "MEP-01",
+      "lowestWorldY": -5.199999809265137,
+      "floorY": -5.2,
+      "gapM": 1.9073486345888568e-07,
+      "status": "PASS"
+    },
+    {
+      "anchor": "LOU-01",
+      "lowestWorldY": -5.199999809265137,
+      "floorY": -5.2,
+      "gapM": 1.9073486345888568e-07,
+      "status": "PASS"
+    },
+    {
+      "anchor": "LOU-02",
+      "lowestWorldY": -5.199999809265137,
+      "floorY": -5.2,
+      "gapM": 1.9073486345888568e-07,
+      "status": "PASS"
+    },
+    {
+      "anchor": "LOU-03",
+      "lowestWorldY": -5.199999809265137,
+      "floorY": -5.2,
+      "gapM": 1.9073486345888568e-07,
+      "status": "PASS"
+    },
+    {
+      "anchor": "LOU-04",
+      "lowestWorldY": -5.199999809265137,
+      "floorY": -5.2,
+      "gapM": 1.9073486345888568e-07,
+      "status": "PASS"
+    },
+    {
+      "anchor": "PAN-01",
+      "lowestWorldY": -5.175000190734863,
+      "floorY": -5.2,
+      "gapM": 0.024999809265136896,
+      "status": "FAIL"
+    },
+    {
+      "anchor": "STO-01",
+      "lowestWorldY": -5.199999809265137,
+      "floorY": -5.2,
+      "gapM": 1.9073486345888568e-07,
+      "status": "PASS"
+    },
+    {
+      "anchor": "STO-02",
+      "lowestWorldY": -5.199999809265137,
+      "floorY": -5.2,
+      "gapM": 1.9073486345888568e-07,
+      "status": "PASS"
+    }
+  ],
+  "shelfSweep": {
+    "travelM": 2.15,
+    "continuousConservativeBoundsBlender": [
+      [
+        -5.5,
+        -17.830000000000002,
+        0.03
+      ],
+      [
+        -1.4499999999999997,
+        -17.13,
+        2.39
+      ]
+    ],
+    "excludedFloorContactHeightM": 0.03,
+    "movingObjects": 921,
+    "staticCandidates": [],
+    "status": "PASS_CONSERVATIVE_CONTINUOUS_ENVELOPE"
+  },
+  "notProven": [
+    "Every microprop support graph",
+    "Native-to-game moving hierarchy admission",
+    "Gameplay camera collision",
+    "Device performance",
+    "Human Form approval"
+  ],
+  "status": "FINDINGS_REQUIRE_CORRECTION"
+}

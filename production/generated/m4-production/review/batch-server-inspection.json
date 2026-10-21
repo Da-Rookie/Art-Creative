@@ -1,0 +1,26 @@
+{
+  "schema": "deddrop.m4.batch-inspection.v1",
+  "nativeSha256": "5211d626db68d812e28d5a2e8beae25280c8c23b764e4d72c526cb3d1f90e348",
+  "camerasInspected": [
+    "rack-close",
+    "HQ-08-detail",
+    "HQ-09-detail",
+    "HQ-15-detail"
+  ],
+  "observations": {
+    "rack-close": "Welded wire door, latch, carrier bays and role-specific modules now visible.",
+    "HQ-08-detail": "Six rack row, front service lane and glass enclosure visible.",
+    "HQ-09-detail": "FAIL_REVIEW_CAMERA: rear of cabinets obscures service panels; reframe without moving furniture.",
+    "HQ-15-detail": "Ceiling beams, suspended ladder and practical fixtures visible; exhaustive hanger review pending."
+  },
+  "aabbCheckedObjects": 17320,
+  "aabbFindings": 0,
+  "protectedTransformsUnchanged": 283,
+  "remainingContactFindings": [
+    "Two original lounge softgoods float 0.2284m above sofa seat",
+    "Original pantry cabinet has 0.025m floor gap"
+  ],
+  "shelfSweep": "PASS continuous conservative +2.15m envelope; no static candidates above 0.03m floor contact exclusion",
+  "formGate": "PENDING",
+  "runtimeAssetsReplaced": false
+}

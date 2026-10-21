@@ -1,6 +1,21 @@
 # M4 execution checkpoint — 21 October 2026
 
-## Current native continuation — command batch
+
+## Server continuation after ab97b2c
+
+Six role-specific 42U fitouts replace generic repeated rack modules; welded-wire
+doors, seated ports/leads, 19-inch faceplates and overhead feeds are native meshes
+and curves. The revised 17,320-object bounds audit has zero findings. Four new
+800px/8-sample CPU views were produced and inspected. The power-zone camera is
+not acceptable yet because it views cabinet backs. Scoped contact checks find
+two floating original lounge softgoods (0.2284m) and a pantry floor gap (0.025m).
+The conservative continuous +2.15m shelf envelope has no static candidates above
+the documented 0.03m floor-contact exclusion. These findings remain blocking;
+this is a recovery checkpoint, not a ready-for-Form package.
+
+Native SHA-256: `5211d626db68d812e28d5a2e8beae25280c8c23b764e4d72c526cb3d1f90e348`.
+
+## Previous native continuation — command batch
 
 The execution environment is available again. The complete 260-file snapshot,
 including binary files, was recovered through the GitHub connector and verified

@@ -1,7 +1,7 @@
 {
-  "nativeSha256": "9bbe4a4570e6fd6c4e2578a45086b66e9880337ddf55d1098b5fbe9216ecfd95",
+  "nativeSha256": "5211d626db68d812e28d5a2e8beae25280c8c23b764e4d72c526cb3d1f90e348",
   "status": "PASS_EVALUATED_VERTEX_AABB_ONLY",
-  "checkedDetailObjects": 17025,
+  "checkedDetailObjects": 17320,
   "toleranceM": 0.001,
   "verticalBand": "floor+0.05 to floor+2.5; floor/overhead finishes excluded",
   "violations": [],
