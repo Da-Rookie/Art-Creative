@@ -28,6 +28,7 @@ for e in resources:
  p=ROOT/e['file'];assert hashlib.sha256(p.read_bytes()).hexdigest()==e['sha256']
  bpy.data.images[p.name].filepath=str(p);bpy.data.images[p.name].reload()
 L.MATERIALS={m.name.removeprefix('M4.'):m for m in bpy.data.materials if m.name.startswith('M4.')}
+for i in range(8):L.MATERIALS['book'+str(i)]=bpy.data.materials['M4.binding.'+str(i)]
 hq=json.loads((ROOT/'production/rooms/deddrop-hq/design/hq-v2-layout-proposal.json').read_text())
 fixtures={f['id']:f for f in hq['fixtures']}
 groups={g['id']:g for g in json.loads((ROOT/'production/rooms/deddrop-hq/design/hq-v2-microdetail-manifest.json').read_text())['groups']}
