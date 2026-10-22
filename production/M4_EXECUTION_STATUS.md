@@ -1,3 +1,43 @@
+# M4 execution checkpoint — 22 October 2026
+
+## Current state: native production blocked by repeated automated pruning
+
+Terminal and GitHub connector access work. Automated workspace maintenance has
+repeatedly removed the checkout and Blender executable after successful recovery,
+including immediately after the latest actual native inspection. The current
+local checkout and executable are absent. No terminal/network-unavailable claim
+is made, and no new asset correction is inferred after this loss.
+
+The latest actual editable native is preserved at
+[recovery/a12af55-native.blend](generated/m4-production/recovery/a12af55-native.blend):
+SHA-256 `a12af55fe8873e4391c31d3ec7c15397d806a5ac89f0f0db4602a89196da70a8`.
+All nine exact original 1024px V2 PBR maps and deterministic recovery source were
+committed through `3260c50`. The canonical cfaaa44 scene/receipt remain intact
+as the previous complete checkpoint. The recovery file needs its image paths
+rebased, as the inspector does in memory.
+
+The last real Blender 4.5.14 run compared 283 protected source meshes and
+transforms: identical to cfaaa44. Packed original logo bytes and all nine
+external-resource hashes passed. It inspected 4,289 HQ objects and found 34 exact
+duplicate geometry groups needing semantic correction. The executed inspector
+is [m4_inspect_recovered.py](../scripts/blender/m4_inspect_recovered.py).
+The detailed local JSON was lost before commit; the preserved
+[observation journal](evidence/M4_REPEATED_PRUNING_2026_10_22.json) explicitly
+distinguishes observed output from a raw machine receipt.
+
+Next production batch: resolve repeated papers/reminders, calibration/tablet
+dressing, door leaf rails/seals, shared network clips and pantry jars. Preserve
+the approved doorway, all 283 protected source objects, 208 stair elements,
+five structural openings, logo and +2.15m shelf route. Rebuild a matching current
+authoring receipt; the prior cfaaa44 receipt does not validate the recovery native.
+
+**Form: PENDING / NOT READY.** The current-native 36 inspected renders, 15 GLB
+tiers, roundtrips, WebGL validation and integrity package are incomplete.
+Production can resume when the execution workspace survives a native batch.
+No M5, runtime asset replacement, main merge or deployment occurred.
+
+## Historical execution journal
+
 # M4 execution checkpoint — 21 October 2026
 
 
