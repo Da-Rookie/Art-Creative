@@ -1,0 +1,62 @@
+{
+  "schema": "deddrop.m4.candidate-validation.v1",
+  "candidate": {
+    "file": "production/generated/m4-production/deddrop-M4-high-fidelity-review.blend",
+    "sha256": "90ba76757b3aed91ba8f068fa47350276787c10765f4cc43265f0bfd219dced2",
+    "blender": "4.5.14 LTS",
+    "freshOpenExitCode": 0
+  },
+  "rawCheckpoint": {
+    "file": "production/generated/m4-production/recovery/a12af55-native.blend",
+    "sha256": "a12af55fe8873e4391c31d3ec7c15397d806a5ac89f0f0db4602a89196da70a8",
+    "note": "The authoritative raw SHA is verified separately; raw was not modified."
+  },
+  "sourceAuthority": {
+    "status": "STATIC_M4_V3_SOURCE_AUTHORITY_PASS_NOT_FORM_OR_RUNTIME_PASS",
+    "activeGeometry": "src/world/layout.ts",
+    "stairElements": 208,
+    "stairFlights": 2,
+    "risersPerFlight": 15,
+    "structuralOpenings": 5,
+    "secretShelfTravelM": 2.15,
+    "hqZones": 16,
+    "hqAnchors": 29
+  },
+  "integrity": {
+    "protectedObjects": 283,
+    "protectedMeshAndTransforms": "IDENTICAL_TO_RAW_NATIVE",
+    "duplicateCandidatesBefore": 34,
+    "duplicateCandidatesAfter": 0,
+    "hqObjectsBefore": 4289,
+    "hqObjectsAfter": 4292,
+    "pbrMaps": 9,
+    "externalPaths": "RELATIVE_AND_RESOLVABLE",
+    "logo": "PASS_PACKED_ORIGINAL"
+  },
+  "contactClearance": {
+    "status": "PASS_STATIC_AND_SCOPED_NATIVE_CHECKS_ONLY",
+    "sourceParity": "PASS_280_BOXES",
+    "booleanOpenings": "5_OF_5_PASS",
+    "detailAabbObjects": 17395,
+    "measuredInterfaces": "29_OF_29_PASS",
+    "floorAnchors": "26_OF_26_PASS",
+    "shelfSweep": "PASS_CONSERVATIVE_CONTINUOUS_ENVELOPE"
+  },
+  "visualQA": {
+    "freshRenders": 10,
+    "status": "PASS_WITH_REVIEW_NOTES",
+    "renderEvidenceBoundToCandidate": true,
+    "notes": [
+      "Rack repetition remains an artistic refinement candidate.",
+      "Upper stair landing is visually dark and needs owner review.",
+      "Shelf animation and live player traversal are not proven by static renders."
+    ]
+  },
+  "gates": {
+    "formGate": "PENDING_REVIEW_NOT_PASS",
+    "runtimeGate": "PENDING",
+    "merge": "NOT_DONE",
+    "deploy": "NOT_DONE",
+    "runtimeAssetReplacement": "NOT_DONE"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "schema": "deddrop.m4.recovery-receipt.v1",
+  "date": "2026-11-17",
+  "checkout": {
+    "repository": "Da-Rookie/Art-Creative",
+    "path": "work/Art-Creative-git-recovery-20261117",
+    "branch": "feat/engine-foundation",
+    "head": "27f3d07b30e885e6ccea0e8d26453155265c2cea",
+    "commitCount": 190,
+    "shallow": false,
+    "gitFsck": "PASS"
+  },
+  "sourceAuthority": {
+    "status": "STATIC_M4_V3_SOURCE_AUTHORITY_PASS_NOT_FORM_OR_RUNTIME_PASS",
+    "activeGeometry": "src/world/layout.ts",
+    "historicalLayoutGenerator": "NOT_USED",
+    "stairBlocks": 208,
+    "uniqueStructuralOpenings": 5,
+    "secretShelfSlideWorldX": 2.15,
+    "originalLogoSha256": "b93279dc28105205aa8f6242b55b1f004f20056cae0a2a7f639a6ba11747542f"
+  },
+  "nativeRecovery": {
+    "checkpoint": "production/generated/m4-production/recovery/a12af55-native.blend",
+    "sha256": "a12af55fe8873e4391c31d3ec7c15397d806a5ac89f0f0db4602a89196da70a8",
+    "checkoutMatchesRecoverySnapshot": true,
+    "modified": false,
+    "blender": "4.5.14 LTS",
+    "headlessTest": "PASS",
+    "headlessExitCode": 0,
+    "inspectionExitCode": 0,
+    "protectedObjectsCompared": 283,
+    "protectedMeshAndTransforms": "IDENTICAL_TO_CFAAA44",
+    "externalTextureMaps": 9,
+    "externalTexturePaths": "RELATIVE_AND_RESOLVABLE",
+    "logoBytes": "PASS_PACKED_ORIGINAL"
+  },
+  "duplicateCorrection": {
+    "input": "a12af55-native.blend",
+    "output": "production/generated/m4-production/deddrop-M4-high-fidelity-review.blend",
+    "outputSha256": "90ba76757b3aed91ba8f068fa47350276787c10765f4cc43265f0bfd219dced2",
+    "groupsBefore": 34,
+    "groupsAfter": 0,
+    "checkedHQObjects": 4292,
+    "protectedObjectsPreserved": 283,
+    "method": "Semantic supported-detail correction; no blunt global deletion",
+    "status": "CORRECTED_CANDIDATE_REQUIRES_FRESH_CONTACT_CLEARANCE_AND_VISUAL_REVIEW"
+  },
+  "gates": {
+    "formGate": "PENDING",
+    "runtimeGate": "PENDING",
+    "merge": "NOT_DONE",
+    "deploy": "NOT_DONE",
+    "runtimeAssetReplacement": "NOT_DONE"
+  }
+}

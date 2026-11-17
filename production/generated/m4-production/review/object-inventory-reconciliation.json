@@ -1,0 +1,673 @@
+{
+  "schema": "deddrop.m4.object-inventory-reconciliation.v1",
+  "rawNativeSha256": "a12af55fe8873e4391c31d3ec7c15397d806a5ac89f0f0db4602a89196da70a8",
+  "candidateNativeSha256": "90ba76757b3aed91ba8f068fa47350276787c10765f4cc43265f0bfd219dced2",
+  "beforeVisibleHQObjects": 4289,
+  "afterVisibleHQObjects": 4292,
+  "netDelta": 3,
+  "addedObjects": [
+    {
+      "name": "HQ-D-021.eraser",
+      "type": "MESH",
+      "collection": "M4.HQ-03",
+      "detailGroup": "HQ-D-021",
+      "anchorId": "CMD-02",
+      "collisionSource": null
+    },
+    {
+      "name": "HQ-D-021.marker",
+      "type": "MESH",
+      "collection": "M4.HQ-03",
+      "detailGroup": "HQ-D-021",
+      "anchorId": "CMD-02",
+      "collisionSource": null
+    },
+    {
+      "name": "HQ-D-021.marker.001",
+      "type": "MESH",
+      "collection": "M4.HQ-03",
+      "detailGroup": "HQ-D-021",
+      "anchorId": "CMD-02",
+      "collisionSource": null
+    },
+    {
+      "name": "HQ-D-021.marker.002",
+      "type": "MESH",
+      "collection": "M4.HQ-03",
+      "detailGroup": "HQ-D-021",
+      "anchorId": "CMD-02",
+      "collisionSource": null
+    },
+    {
+      "name": "HQ-D-021.markerCap",
+      "type": "MESH",
+      "collection": "M4.HQ-03",
+      "detailGroup": "HQ-D-021",
+      "anchorId": "CMD-02",
+      "collisionSource": null
+    },
+    {
+      "name": "HQ-D-021.markerCap.001",
+      "type": "MESH",
+      "collection": "M4.HQ-03",
+      "detailGroup": "HQ-D-021",
+      "anchorId": "CMD-02",
+      "collisionSource": null
+    },
+    {
+      "name": "HQ-D-021.markerCap.002",
+      "type": "MESH",
+      "collection": "M4.HQ-03",
+      "detailGroup": "HQ-D-021",
+      "anchorId": "CMD-02",
+      "collisionSource": null
+    },
+    {
+      "name": "HQ-D-021.penTray",
+      "type": "MESH",
+      "collection": "M4.HQ-03",
+      "detailGroup": "HQ-D-021",
+      "anchorId": "CMD-02",
+      "collisionSource": null
+    },
+    {
+      "name": "HQ-D-040.foot",
+      "type": "MESH",
+      "collection": "M4.HQ-05",
+      "detailGroup": "HQ-D-040",
+      "anchorId": "WORK-A1",
+      "collisionSource": null
+    },
+    {
+      "name": "HQ-D-040.markerClip",
+      "type": "MESH",
+      "collection": "M4.HQ-05",
+      "detailGroup": "HQ-D-040",
+      "anchorId": "WORK-A1",
+      "collisionSource": null
+    },
+    {
+      "name": "HQ-D-040.reminder",
+      "type": "MESH",
+      "collection": "M4.HQ-05",
+      "detailGroup": "HQ-D-040",
+      "anchorId": "WORK-A1",
+      "collisionSource": null
+    },
+    {
+      "name": "HQ-D-040.reminderText",
+      "type": "FONT",
+      "collection": "M4.HQ-05",
+      "detailGroup": "HQ-D-040",
+      "anchorId": "WORK-A1",
+      "collisionSource": null
+    },
+    {
+      "name": "HQ-D-055.calibrationCard",
+      "type": "MESH",
+      "collection": "M4.HQ-06",
+      "detailGroup": "HQ-D-055",
+      "anchorId": "WORK-B1",
+      "collisionSource": null
+    },
+    {
+      "name": "HQ-D-055.swatch",
+      "type": "MESH",
+      "collection": "M4.HQ-06",
+      "detailGroup": "HQ-D-055",
+      "anchorId": "WORK-B1",
+      "collisionSource": null
+    },
+    {
+      "name": "HQ-D-055.swatch.001",
+      "type": "MESH",
+      "collection": "M4.HQ-06",
+      "detailGroup": "HQ-D-055",
+      "anchorId": "WORK-B1",
+      "collisionSource": null
+    },
+    {
+      "name": "HQ-D-055.swatch.002",
+      "type": "MESH",
+      "collection": "M4.HQ-06",
+      "detailGroup": "HQ-D-055",
+      "anchorId": "WORK-B1",
+      "collisionSource": null
+    },
+    {
+      "name": "HQ-D-055.swatch.003",
+      "type": "MESH",
+      "collection": "M4.HQ-06",
+      "detailGroup": "HQ-D-055",
+      "anchorId": "WORK-B1",
+      "collisionSource": null
+    },
+    {
+      "name": "HQ-D-055.swatch.004",
+      "type": "MESH",
+      "collection": "M4.HQ-06",
+      "detailGroup": "HQ-D-055",
+      "anchorId": "WORK-B1",
+      "collisionSource": null
+    },
+    {
+      "name": "HQ-D-055.swatch.005",
+      "type": "MESH",
+      "collection": "M4.HQ-06",
+      "detailGroup": "HQ-D-055",
+      "anchorId": "WORK-B1",
+      "collisionSource": null
+    },
+    {
+      "name": "HQ-D-055.swatch.006",
+      "type": "MESH",
+      "collection": "M4.HQ-06",
+      "detailGroup": "HQ-D-055",
+      "anchorId": "WORK-B1",
+      "collisionSource": null
+    },
+    {
+      "name": "HQ-D-055.swatch.007",
+      "type": "MESH",
+      "collection": "M4.HQ-06",
+      "detailGroup": "HQ-D-055",
+      "anchorId": "WORK-B1",
+      "collisionSource": null
+    },
+    {
+      "name": "HQ-D-055.swatch.008",
+      "type": "MESH",
+      "collection": "M4.HQ-06",
+      "detailGroup": "HQ-D-055",
+      "anchorId": "WORK-B1",
+      "collisionSource": null
+    },
+    {
+      "name": "HQ-D-055.swatch.009",
+      "type": "MESH",
+      "collection": "M4.HQ-06",
+      "detailGroup": "HQ-D-055",
+      "anchorId": "WORK-B1",
+      "collisionSource": null
+    },
+    {
+      "name": "HQ-D-055.swatch.010",
+      "type": "MESH",
+      "collection": "M4.HQ-06",
+      "detailGroup": "HQ-D-055",
+      "anchorId": "WORK-B1",
+      "collisionSource": null
+    },
+    {
+      "name": "HQ-D-055.swatch.011",
+      "type": "MESH",
+      "collection": "M4.HQ-06",
+      "detailGroup": "HQ-D-055",
+      "anchorId": "WORK-B1",
+      "collisionSource": null
+    },
+    {
+      "name": "HQ-D-112.acousticHeadSeal",
+      "type": "MESH",
+      "collection": "M4.HQ-08",
+      "detailGroup": "HQ-D-112",
+      "anchorId": "ZONE:HQ-08",
+      "collisionSource": null
+    },
+    {
+      "name": "HQ-D-112.acousticSeal",
+      "type": "MESH",
+      "collection": "M4.HQ-08",
+      "detailGroup": "HQ-D-112",
+      "anchorId": "ZONE:HQ-08",
+      "collisionSource": null
+    },
+    {
+      "name": "HQ-D-112.acousticSeal.001",
+      "type": "MESH",
+      "collection": "M4.HQ-08",
+      "detailGroup": "HQ-D-112",
+      "anchorId": "ZONE:HQ-08",
+      "collisionSource": null
+    },
+    {
+      "name": "HQ-D-149.coffeePacket",
+      "type": "MESH",
+      "collection": "M4.HQ-11",
+      "detailGroup": "HQ-D-149",
+      "anchorId": "PAN-01",
+      "collisionSource": null
+    },
+    {
+      "name": "HQ-D-149.coffeePacket.001",
+      "type": "MESH",
+      "collection": "M4.HQ-11",
+      "detailGroup": "HQ-D-149",
+      "anchorId": "PAN-01",
+      "collisionSource": null
+    },
+    {
+      "name": "HQ-D-149.coffeePacket.002",
+      "type": "MESH",
+      "collection": "M4.HQ-11",
+      "detailGroup": "HQ-D-149",
+      "anchorId": "PAN-01",
+      "collisionSource": null
+    },
+    {
+      "name": "HQ-D-149.coffeePacket.003",
+      "type": "MESH",
+      "collection": "M4.HQ-11",
+      "detailGroup": "HQ-D-149",
+      "anchorId": "PAN-01",
+      "collisionSource": null
+    },
+    {
+      "name": "HQ-D-149.coffeePacket.004",
+      "type": "MESH",
+      "collection": "M4.HQ-11",
+      "detailGroup": "HQ-D-149",
+      "anchorId": "PAN-01",
+      "collisionSource": null
+    },
+    {
+      "name": "HQ-D-149.coffeePacket.005",
+      "type": "MESH",
+      "collection": "M4.HQ-11",
+      "detailGroup": "HQ-D-149",
+      "anchorId": "PAN-01",
+      "collisionSource": null
+    },
+    {
+      "name": "HQ-D-149.drawerBack",
+      "type": "MESH",
+      "collection": "M4.HQ-11",
+      "detailGroup": "HQ-D-149",
+      "anchorId": "PAN-01",
+      "collisionSource": null
+    },
+    {
+      "name": "HQ-D-149.drawerBase",
+      "type": "MESH",
+      "collection": "M4.HQ-11",
+      "detailGroup": "HQ-D-149",
+      "anchorId": "PAN-01",
+      "collisionSource": null
+    },
+    {
+      "name": "HQ-D-149.drawerFront",
+      "type": "MESH",
+      "collection": "M4.HQ-11",
+      "detailGroup": "HQ-D-149",
+      "anchorId": "PAN-01",
+      "collisionSource": null
+    },
+    {
+      "name": "HQ-D-149.drawerLabel",
+      "type": "FONT",
+      "collection": "M4.HQ-11",
+      "detailGroup": "HQ-D-149",
+      "anchorId": "PAN-01",
+      "collisionSource": null
+    },
+    {
+      "name": "HQ-D-149.drawerSide",
+      "type": "MESH",
+      "collection": "M4.HQ-11",
+      "detailGroup": "HQ-D-149",
+      "anchorId": "PAN-01",
+      "collisionSource": null
+    },
+    {
+      "name": "HQ-D-149.drawerSide.001",
+      "type": "MESH",
+      "collection": "M4.HQ-11",
+      "detailGroup": "HQ-D-149",
+      "anchorId": "PAN-01",
+      "collisionSource": null
+    },
+    {
+      "name": "HQ-D-149.lowerDoor",
+      "type": "MESH",
+      "collection": "M4.HQ-11",
+      "detailGroup": "HQ-D-149",
+      "anchorId": "PAN-01",
+      "collisionSource": null
+    },
+    {
+      "name": "HQ-D-149.pull",
+      "type": "MESH",
+      "collection": "M4.HQ-11",
+      "detailGroup": "HQ-D-149",
+      "anchorId": "PAN-01",
+      "collisionSource": null
+    }
+  ],
+  "removedObjects": [
+    {
+      "name": "HQ-D-021.date",
+      "type": "FONT",
+      "collection": "M4.HQ-03",
+      "detailGroup": "HQ-D-021",
+      "anchorId": "CMD-02",
+      "collisionSource": null
+    },
+    {
+      "name": "HQ-D-021.notes.binding",
+      "type": "MESH",
+      "collection": "M4.HQ-03",
+      "detailGroup": "HQ-D-021",
+      "anchorId": "CMD-02",
+      "collisionSource": null
+    },
+    {
+      "name": "HQ-D-021.notes.pages",
+      "type": "MESH",
+      "collection": "M4.HQ-03",
+      "detailGroup": "HQ-D-021",
+      "anchorId": "CMD-02",
+      "collisionSource": null
+    },
+    {
+      "name": "HQ-D-021.notes.pen",
+      "type": "MESH",
+      "collection": "M4.HQ-03",
+      "detailGroup": "HQ-D-021",
+      "anchorId": "CMD-02",
+      "collisionSource": null
+    },
+    {
+      "name": "HQ-D-021.notes.tab",
+      "type": "MESH",
+      "collection": "M4.HQ-03",
+      "detailGroup": "HQ-D-021",
+      "anchorId": "CMD-02",
+      "collisionSource": null
+    },
+    {
+      "name": "HQ-D-021.notes.tab.001",
+      "type": "MESH",
+      "collection": "M4.HQ-03",
+      "detailGroup": "HQ-D-021",
+      "anchorId": "CMD-02",
+      "collisionSource": null
+    },
+    {
+      "name": "HQ-D-021.notes.tab.002",
+      "type": "MESH",
+      "collection": "M4.HQ-03",
+      "detailGroup": "HQ-D-021",
+      "anchorId": "CMD-02",
+      "collisionSource": null
+    },
+    {
+      "name": "HQ-D-021.page0",
+      "type": "MESH",
+      "collection": "M4.HQ-03",
+      "detailGroup": "HQ-D-021",
+      "anchorId": "CMD-02",
+      "collisionSource": null
+    },
+    {
+      "name": "HQ-D-021.page1",
+      "type": "MESH",
+      "collection": "M4.HQ-03",
+      "detailGroup": "HQ-D-021",
+      "anchorId": "CMD-02",
+      "collisionSource": null
+    },
+    {
+      "name": "HQ-D-021.page2",
+      "type": "MESH",
+      "collection": "M4.HQ-03",
+      "detailGroup": "HQ-D-021",
+      "anchorId": "CMD-02",
+      "collisionSource": null
+    },
+    {
+      "name": "HQ-D-040.date",
+      "type": "FONT",
+      "collection": "M4.HQ-05",
+      "detailGroup": "HQ-D-040",
+      "anchorId": "WORK-A1",
+      "collisionSource": null
+    },
+    {
+      "name": "HQ-D-040.notes.binding",
+      "type": "MESH",
+      "collection": "M4.HQ-05",
+      "detailGroup": "HQ-D-040",
+      "anchorId": "WORK-A1",
+      "collisionSource": null
+    },
+    {
+      "name": "HQ-D-040.notes.pages",
+      "type": "MESH",
+      "collection": "M4.HQ-05",
+      "detailGroup": "HQ-D-040",
+      "anchorId": "WORK-A1",
+      "collisionSource": null
+    },
+    {
+      "name": "HQ-D-040.notes.pen",
+      "type": "MESH",
+      "collection": "M4.HQ-05",
+      "detailGroup": "HQ-D-040",
+      "anchorId": "WORK-A1",
+      "collisionSource": null
+    },
+    {
+      "name": "HQ-D-040.notes.tab",
+      "type": "MESH",
+      "collection": "M4.HQ-05",
+      "detailGroup": "HQ-D-040",
+      "anchorId": "WORK-A1",
+      "collisionSource": null
+    },
+    {
+      "name": "HQ-D-040.notes.tab.001",
+      "type": "MESH",
+      "collection": "M4.HQ-05",
+      "detailGroup": "HQ-D-040",
+      "anchorId": "WORK-A1",
+      "collisionSource": null
+    },
+    {
+      "name": "HQ-D-040.notes.tab.002",
+      "type": "MESH",
+      "collection": "M4.HQ-05",
+      "detailGroup": "HQ-D-040",
+      "anchorId": "WORK-A1",
+      "collisionSource": null
+    },
+    {
+      "name": "HQ-D-040.page0",
+      "type": "MESH",
+      "collection": "M4.HQ-05",
+      "detailGroup": "HQ-D-040",
+      "anchorId": "WORK-A1",
+      "collisionSource": null
+    },
+    {
+      "name": "HQ-D-040.page1",
+      "type": "MESH",
+      "collection": "M4.HQ-05",
+      "detailGroup": "HQ-D-040",
+      "anchorId": "WORK-A1",
+      "collisionSource": null
+    },
+    {
+      "name": "HQ-D-040.page2",
+      "type": "MESH",
+      "collection": "M4.HQ-05",
+      "detailGroup": "HQ-D-040",
+      "anchorId": "WORK-A1",
+      "collisionSource": null
+    },
+    {
+      "name": "HQ-D-055.stylus",
+      "type": "MESH",
+      "collection": "M4.HQ-06",
+      "detailGroup": "HQ-D-055",
+      "anchorId": "WORK-B1",
+      "collisionSource": null
+    },
+    {
+      "name": "HQ-D-055.surface",
+      "type": "MESH",
+      "collection": "M4.HQ-06",
+      "detailGroup": "HQ-D-055",
+      "anchorId": "WORK-B1",
+      "collisionSource": null
+    },
+    {
+      "name": "HQ-D-055.tablet",
+      "type": "MESH",
+      "collection": "M4.HQ-06",
+      "detailGroup": "HQ-D-055",
+      "anchorId": "WORK-B1",
+      "collisionSource": null
+    },
+    {
+      "name": "HQ-D-112.leafEdge",
+      "type": "MESH",
+      "collection": "M4.HQ-08",
+      "detailGroup": "HQ-D-112",
+      "anchorId": "ZONE:HQ-08",
+      "collisionSource": null
+    },
+    {
+      "name": "HQ-D-112.leafEdge.001",
+      "type": "MESH",
+      "collection": "M4.HQ-08",
+      "detailGroup": "HQ-D-112",
+      "anchorId": "ZONE:HQ-08",
+      "collisionSource": null
+    },
+    {
+      "name": "HQ-D-112.leafRail",
+      "type": "MESH",
+      "collection": "M4.HQ-08",
+      "detailGroup": "HQ-D-112",
+      "anchorId": "ZONE:HQ-08",
+      "collisionSource": null
+    },
+    {
+      "name": "HQ-D-112.leafRail.001",
+      "type": "MESH",
+      "collection": "M4.HQ-08",
+      "detailGroup": "HQ-D-112",
+      "anchorId": "ZONE:HQ-08",
+      "collisionSource": null
+    },
+    {
+      "name": "HQ-D-149.jar",
+      "type": "MESH",
+      "collection": "M4.HQ-11",
+      "detailGroup": "HQ-D-149",
+      "anchorId": "PAN-01",
+      "collisionSource": null
+    },
+    {
+      "name": "HQ-D-149.jar.001",
+      "type": "MESH",
+      "collection": "M4.HQ-11",
+      "detailGroup": "HQ-D-149",
+      "anchorId": "PAN-01",
+      "collisionSource": null
+    },
+    {
+      "name": "HQ-D-149.jar.002",
+      "type": "MESH",
+      "collection": "M4.HQ-11",
+      "detailGroup": "HQ-D-149",
+      "anchorId": "PAN-01",
+      "collisionSource": null
+    },
+    {
+      "name": "PAN-01.front.002",
+      "type": "MESH",
+      "collection": "M4.HQ-11",
+      "detailGroup": "ASSEMBLY:PAN-01",
+      "anchorId": "PAN-01",
+      "collisionSource": null
+    },
+    {
+      "name": "SRV-01.network.organizerClip.001",
+      "type": "MESH",
+      "collection": "M4.HQ-08",
+      "detailGroup": "HQ-D-088",
+      "anchorId": "SRV-01",
+      "collisionSource": null
+    },
+    {
+      "name": "SRV-01.network.organizerClip.002",
+      "type": "MESH",
+      "collection": "M4.HQ-08",
+      "detailGroup": "HQ-D-088",
+      "anchorId": "SRV-01",
+      "collisionSource": null
+    },
+    {
+      "name": "SRV-01.network.organizerClip.004",
+      "type": "MESH",
+      "collection": "M4.HQ-08",
+      "detailGroup": "HQ-D-088",
+      "anchorId": "SRV-01",
+      "collisionSource": null
+    },
+    {
+      "name": "SRV-01.network.organizerClip.005",
+      "type": "MESH",
+      "collection": "M4.HQ-08",
+      "detailGroup": "HQ-D-088",
+      "anchorId": "SRV-01",
+      "collisionSource": null
+    },
+    {
+      "name": "SRV-04.network.organizerClip.001",
+      "type": "MESH",
+      "collection": "M4.HQ-08",
+      "detailGroup": "HQ-D-100",
+      "anchorId": "SRV-04",
+      "collisionSource": null
+    },
+    {
+      "name": "SRV-04.network.organizerClip.002",
+      "type": "MESH",
+      "collection": "M4.HQ-08",
+      "detailGroup": "HQ-D-100",
+      "anchorId": "SRV-04",
+      "collisionSource": null
+    },
+    {
+      "name": "SRV-06.network.organizerClip.001",
+      "type": "MESH",
+      "collection": "M4.HQ-08",
+      "detailGroup": "HQ-D-108",
+      "anchorId": "SRV-06",
+      "collisionSource": null
+    },
+    {
+      "name": "SRV-06.network.organizerClip.002",
+      "type": "MESH",
+      "collection": "M4.HQ-08",
+      "detailGroup": "HQ-D-108",
+      "anchorId": "SRV-06",
+      "collisionSource": null
+    }
+  ],
+  "protectedObjects": 283,
+  "protectedMeshAndTransforms": "IDENTICAL_TO_RAW_NATIVE",
+  "semanticCause": {
+    "HQ-D-021": "Removed duplicate paper cluster; added supported pen tray, three markers, cap details and eraser.",
+    "HQ-D-040": "Removed duplicate paper reminder cluster; added mounted reminder board, text and clip.",
+    "HQ-D-055": "Removed duplicate tablet-like cluster; added physical calibration card and swatch set.",
+    "HQ-D-112": "Replaced duplicated leaf edge/rail details with acoustic seals on the existing approved leaf assembly.",
+    "SRV-01/SRV-04/SRV-06": "Removed duplicate network organizer clip clones; retained shared physical clip arrangement.",
+    "HQ-D-149": "Replaced duplicate coffee-jar dressing with an editable Boolean supply drawer and packets."
+  },
+  "structuralObjectsDeleted": "NOT_OBSERVED_IN_PROTECTED_SET",
+  "logoChanged": false,
+  "formGate": "PENDING"
+}

@@ -1,0 +1,195 @@
+{
+  "schema": "deddrop.m4.candidate-validation-sha256.v1",
+  "repository": "Da-Rookie/Art-Creative",
+  "branch": "feat/engine-foundation",
+  "head": "27f3d07b30e885e6ccea0e8d26453155265c2cea",
+  "candidateSha256": "90ba76757b3aed91ba8f068fa47350276787c10765f4cc43265f0bfd219dced2",
+  "rawCheckpointSha256": "a12af55fe8873e4391c31d3ec7c15397d806a5ac89f0f0db4602a89196da70a8",
+  "evidenceSet": "single candidate revision; all listed render receipts bind to candidateSha256",
+  "renderCount": 10,
+  "pbrMapCount": 9,
+  "files": [
+    {
+      "file": "production/generated/m4-production/deddrop-M4-high-fidelity-review.blend",
+      "sha256": "90ba76757b3aed91ba8f068fa47350276787c10765f4cc43265f0bfd219dced2",
+      "bytes": 10859705
+    },
+    {
+      "file": "production/generated/m4-production/recovery/a12af55-native.blend",
+      "sha256": "a12af55fe8873e4391c31d3ec7c15397d806a5ac89f0f0db4602a89196da70a8",
+      "bytes": 10856095
+    },
+    {
+      "file": "production/generated/m4-production/review/recovery-receipt-20261117.json",
+      "sha256": "8b0251951ab52eef1865f2f581429e04b514695c370fdb320ed118b75eb663d5",
+      "bytes": 2032
+    },
+    {
+      "file": "production/generated/m4-production/review/recovered-native-inspection.json",
+      "sha256": "bebf477dceb9348f0cde4867a36afe96e146ae87f4579ebfecd13728a462738c",
+      "bytes": 11809
+    },
+    {
+      "file": "production/generated/m4-production/review/refined-candidate-verification.json",
+      "sha256": "b0add94cf148a081b415a5f205a6a19dfa89af94c7b6dd111bbcf466655b8f5c",
+      "bytes": 684
+    },
+    {
+      "file": "production/generated/m4-production/review/duplicate-refinement.json",
+      "sha256": "b3f68e096a24362b9e043967e34b6baacbe905c591a2651f006b418654494892",
+      "bytes": 1506
+    },
+    {
+      "file": "production/generated/m4-production/review/object-inventory-reconciliation.json",
+      "sha256": "41d82f70970686e38c99d0ffed3aa8c815c0229b2f817ecc8c6c3e73a57ee407",
+      "bytes": 17907
+    },
+    {
+      "file": "production/generated/m4-production/review/detail-clearance.json",
+      "sha256": "577aa1310392056e85ab54d46b9010ec3a9dd1295d0f8f69bca368a157de396c",
+      "bytes": 527
+    },
+    {
+      "file": "production/generated/m4-production/review/contact-review.json",
+      "sha256": "c9e5359294d117516b33050e99c2eb1707f0fa677243001105ef51ba12f73052",
+      "bytes": 12195
+    },
+    {
+      "file": "production/generated/m4-production/review/contact-clearance-20261117.json",
+      "sha256": "98a258b200aa9cb53f16ca884a4a9814e9337a8d2a8a8948f2e5db2ad2fc64aa",
+      "bytes": 1695
+    },
+    {
+      "file": "production/generated/m4-production/review/native-audit.json",
+      "sha256": "57b4e9673626f57628b8571fc870a9539db92a406402df2a7da117ed35f40a7a",
+      "bytes": 2178
+    },
+    {
+      "file": "production/generated/m4-production/review/visual-qa-20261117.json",
+      "sha256": "2100807b0c2d7a0d6182561ae74872d6145f2ffaa35147d147deb5b90724387b",
+      "bytes": 3281
+    },
+    {
+      "file": "production/generated/m4-production/review/candidate-validation-20261117.json",
+      "sha256": "5a22ee2739fac3a3cb5b4d7367b4058f9e9160e38e2fd762b6a9195a9765bfca",
+      "bytes": 2132
+    },
+    {
+      "file": "production/generated/m4-production/review/render-receipt-all.json",
+      "sha256": "8512c950e42159f065e3061623ba339f54d110b0089879390a55a7d4a1369927",
+      "bytes": 4649
+    },
+    {
+      "file": "production/generated/m4-production/review/logs/fresh-candidate-render-20261117.log",
+      "sha256": "3499b7565f60d118a24d48f1825f2284ec518ba2f956c543bcd6aa821d24235b",
+      "bytes": 23801221
+    },
+    {
+      "file": "production/authoring/m4/surface-tiles-v2.json",
+      "sha256": "6be6d99810db84f04f40f426bf25c4072293a2ad9a62fc8a3db95c71d476fe6a",
+      "bytes": 1986
+    },
+    {
+      "file": "public/assets/brand/deddrop/deddrop-logo-original.jpeg",
+      "sha256": "b93279dc28105205aa8f6242b55b1f004f20056cae0a2a7f639a6ba11747542f",
+      "bytes": 307880
+    },
+    {
+      "file": "production/authoring/m4/textures/oak-v2-base.png",
+      "sha256": "6dfb7db06eb0baff7ec562eb999a2a6679d2c288db9f9c125efe7b40d5b192c4",
+      "bytes": 93979
+    },
+    {
+      "file": "production/authoring/m4/textures/oak-v2-rough.png",
+      "sha256": "acb923234152f7f690d4cd86935cfb5674ffc87b82a19fc505f38e1af67946e0",
+      "bytes": 59934
+    },
+    {
+      "file": "production/authoring/m4/textures/oak-v2-normal.png",
+      "sha256": "32d9391805b37d8307fec1b8a5de3e658a8493b976e333603b69f9e0d27a7e53",
+      "bytes": 181382
+    },
+    {
+      "file": "production/authoring/m4/textures/concrete-v2-base.png",
+      "sha256": "5132ad8bfcd7e7f50cae10ac3cff977230d4298342383b0621ce3122d019b027",
+      "bytes": 308503
+    },
+    {
+      "file": "production/authoring/m4/textures/concrete-v2-rough.png",
+      "sha256": "b12839ff71f08e3d3c3779070ec9e8b36d793a25de5f04043199a9f04a637a72",
+      "bytes": 278967
+    },
+    {
+      "file": "production/authoring/m4/textures/concrete-v2-normal.png",
+      "sha256": "ec73a726d529407522d4a1b722e659eced67ecd25acb385860420d30d6802ca9",
+      "bytes": 1522873
+    },
+    {
+      "file": "production/authoring/m4/textures/plaster-v2-base.png",
+      "sha256": "16a58f2017125896bf177f1e596a5054518f00b116aa218eeb7a1774fcc6eaf6",
+      "bytes": 292615
+    },
+    {
+      "file": "production/authoring/m4/textures/plaster-v2-rough.png",
+      "sha256": "9c497bbf7c78fd717ca8c607b45c743116426b491b898c0e0c7ae7d7a4793c21",
+      "bytes": 275141
+    },
+    {
+      "file": "production/authoring/m4/textures/plaster-v2-normal.png",
+      "sha256": "9c975c163439c59b850e444fcd8cd9f2d99223ab6ec395824fa3fbca6f781d2c",
+      "bytes": 1514602
+    },
+    {
+      "file": "production/generated/m4-production/review/renders/hq-arrival.png",
+      "sha256": "354e4a3397613bb3fd270b2e9d046841d587d5b8551b487f12b8254e6a10102c",
+      "bytes": 578165
+    },
+    {
+      "file": "production/generated/m4-production/review/renders/HQ-14-detail.png",
+      "sha256": "7e8bd91184b9005f0c53d73ccc43a44b80da3fc35864763cbcdd526198808378",
+      "bytes": 579439
+    },
+    {
+      "file": "production/generated/m4-production/review/renders/rack-close.png",
+      "sha256": "9b49b2e0ddf0f2f4d709f5e5764bdb509f61b188c17743f5a2783c4053e9a9a9",
+      "bytes": 621841
+    },
+    {
+      "file": "production/generated/m4-production/review/renders/command-close.png",
+      "sha256": "50a29df936e28bded38c62e23222ee331d95abcccf602e2a12d5a7871a3ba70b",
+      "bytes": 674242
+    },
+    {
+      "file": "production/generated/m4-production/review/renders/V3-bookstore-right-secret-passage.png",
+      "sha256": "fcc2e58e5c49c7dec74b59e86e386f59fbd83e7094a043b606c233b2db558270",
+      "bytes": 532492
+    },
+    {
+      "file": "production/generated/m4-production/review/renders/stair-lower.png",
+      "sha256": "6415d62cd3da4b13bfbdbeb1299e8dc1d15ed3016a9bf1d0cfa137392ecc56ed",
+      "bytes": 486400
+    },
+    {
+      "file": "production/generated/m4-production/review/renders/bookstore-reading.png",
+      "sha256": "27c2c309a914b5eb4f6adc97947cda954595f64425eee81ad76c88807a1175fb",
+      "bytes": 617211
+    },
+    {
+      "file": "production/generated/m4-production/review/renders/V3-stair-upper-landing.png",
+      "sha256": "201113254845534b2364803888b44c487bcb1d35e3bab768403e2eb81df0dd78",
+      "bytes": 516513
+    },
+    {
+      "file": "production/generated/m4-production/review/renders/bookstore-cashier.png",
+      "sha256": "08f306f072627b7b6ccb011285e200ede481854c54c95e4189a639c757401f4e",
+      "bytes": 541901
+    },
+    {
+      "file": "production/generated/m4-production/review/renders/HQ-08-detail.png",
+      "sha256": "7216834a7163d3db8835caab16eba822842985f3a841e454875a81bf5b56f01a",
+      "bytes": 596707
+    }
+  ],
+  "formGate": "PENDING",
+  "runtimeGate": "PENDING"
+}

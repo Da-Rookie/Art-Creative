@@ -1,0 +1,35 @@
+{
+  "schema": "deddrop.m4.visual-qa.v1",
+  "candidate": "production/generated/m4-production/deddrop-M4-high-fidelity-review.blend",
+  "renderRecipe": {
+    "renderer": "Cycles CPU",
+    "samples": 8,
+    "width": 800,
+    "freshProcess": true
+  },
+  "views": [
+    {"camera": "hq-arrival", "file": "production/generated/m4-production/review/renders/hq-arrival.png", "status": "PASS", "notes": "HQ arrival composition, logo wall, workstations and glazed server enclosure readable."},
+    {"camera": "HQ-14-detail", "file": "production/generated/m4-production/review/renders/HQ-14-detail.png", "status": "PASS", "notes": "Original logo is full-frame and visually intact; command-core wall junctions read cleanly."},
+    {"camera": "rack-close", "file": "production/generated/m4-production/review/renders/rack-close.png", "status": "PASS_WITH_REVIEW_NOTE", "notes": "Rack doors, mesh, modules and indicators read; repeated rack treatment remains an artistic refinement candidate."},
+    {"camera": "command-close", "file": "production/generated/m4-production/review/renders/command-close.png", "status": "PASS", "notes": "Operational desks, monitors, keyboards, mice, mats and cable dressing are visible without obvious floating geometry."},
+    {"camera": "V3-bookstore-right-secret-passage", "file": "production/generated/m4-production/review/renders/V3-bookstore-right-secret-passage.png", "status": "PASS_WITH_DYNAMIC_REVIEW", "notes": "Shelf and secret approach are visible; open/closed motion and swept clearance are not proven by a static frame."},
+    {"camera": "stair-lower", "file": "production/generated/m4-production/review/renders/stair-lower.png", "status": "PASS_WITH_LIGHTING_NOTE", "notes": "Stair flight, nosings, rails and wall lights read; upper landing remains dark and needs owner visual review."},
+    {"camera": "bookstore-reading", "file": "production/generated/m4-production/review/renders/bookstore-reading.png", "status": "PASS", "notes": "Reading area, bookcases and islands show coherent scale and contact with the floor."},
+    {"camera": "V3-stair-upper-landing", "file": "production/generated/m4-production/review/renders/V3-stair-upper-landing.png", "status": "PASS_WITH_LIGHTING_NOTE", "notes": "Upper stair transition and full-height enclosure are visible; dark values limit finish judgment."},
+    {"camera": "bookstore-cashier", "file": "production/generated/m4-production/review/renders/bookstore-cashier.png", "status": "PASS", "notes": "Cashier, monitor, stock shelving and architectural junctions read without apparent intersections."},
+    {"camera": "HQ-08-detail", "file": "production/generated/m4-production/review/renders/HQ-08-detail.png", "status": "PASS_WITH_REVIEW_NOTE", "notes": "Server aisle, glass enclosure, overhead routing and rack lineup read; repeated rack labels/details remain a refinement candidate."}
+  ],
+  "diagnosticCoverage": [
+    "Stair lower and upper landing views",
+    "Secret-shelf approach view",
+    "HQ arrival and server aisle views"
+  ],
+  "staticFindings": [],
+  "notProven": [
+    "Shelf animation and player traversal in live Rapier runtime",
+    "Gameplay camera envelope",
+    "Human owner Form approval",
+    "Device/WebGL performance"
+  ],
+  "formGateRecommendation": "PENDING_REVIEW_NOT_PASS"
+}

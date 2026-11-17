@@ -1,0 +1,132 @@
+{
+  "schema": "deddrop.m4.dynamic-shelf-validation.v1",
+  "candidateSha256": "4158c2d5c5a76b7bd0b25fb30a96ddfe84da8590cfd67687b61b121b79d14b14",
+  "source": "src/game/mechanism.ts + src/world/SecretShelf.tsx",
+  "contract": {
+    "closedX": -4.55,
+    "travelM": 2.15,
+    "durationS": 2.6,
+    "interpolation": "smoothstep(p)=p*p*(3-2*p)",
+    "openingWidthM": 1.6,
+    "clearanceRule": "clearingEdge > openingRightEdge + 0.05 at progress >= 1"
+  },
+  "shelfObjectsSampled": 921,
+  "samples": [
+    {
+      "progress": 0.0,
+      "smoothstep": 0.0,
+      "expectedColliderX": -4.55,
+      "movingBoundsBlender": [
+        [
+          -5.5,
+          -3.5999999046325684
+        ],
+        [
+          -17.829999923706055,
+          -17.1299991607666
+        ],
+        [
+          -0.005000000819563866,
+          2.4000000953674316
+        ]
+      ],
+      "staticBroadphaseCandidates": [],
+      "runtimeStateExpectation": "opening",
+      "finalConfirmClearance": null
+    },
+    {
+      "progress": 0.25,
+      "smoothstep": 0.15625,
+      "expectedColliderX": -4.2140625,
+      "movingBoundsBlender": [
+        [
+          -5.1640625,
+          -3.2640624046325684
+        ],
+        [
+          -17.829999923706055,
+          -17.1299991607666
+        ],
+        [
+          -0.005000000819563866,
+          2.4000000953674316
+        ]
+      ],
+      "staticBroadphaseCandidates": [],
+      "runtimeStateExpectation": "opening",
+      "finalConfirmClearance": null
+    },
+    {
+      "progress": 0.5,
+      "smoothstep": 0.5,
+      "expectedColliderX": -3.4749999999999996,
+      "movingBoundsBlender": [
+        [
+          -4.425000190734863,
+          -2.5249998569488525
+        ],
+        [
+          -17.829999923706055,
+          -17.1299991607666
+        ],
+        [
+          -0.005000000819563866,
+          2.4000000953674316
+        ]
+      ],
+      "staticBroadphaseCandidates": [],
+      "runtimeStateExpectation": "opening",
+      "finalConfirmClearance": null
+    },
+    {
+      "progress": 0.75,
+      "smoothstep": 0.84375,
+      "expectedColliderX": -2.7359375,
+      "movingBoundsBlender": [
+        [
+          -3.6859374046325684,
+          -1.7859374284744263
+        ],
+        [
+          -17.829999923706055,
+          -17.1299991607666
+        ],
+        [
+          -0.005000000819563866,
+          2.4000000953674316
+        ]
+      ],
+      "staticBroadphaseCandidates": [],
+      "runtimeStateExpectation": "opening",
+      "finalConfirmClearance": null
+    },
+    {
+      "progress": 1.0,
+      "smoothstep": 1.0,
+      "expectedColliderX": -2.4,
+      "movingBoundsBlender": [
+        [
+          -3.3499999046325684,
+          -1.4499998092651367
+        ],
+        [
+          -17.829999923706055,
+          -17.1299991607666
+        ],
+        [
+          -0.005000000819563866,
+          2.4000000953674316
+        ]
+      ],
+      "staticBroadphaseCandidates": [],
+      "runtimeStateExpectation": "open",
+      "finalConfirmClearance": true
+    }
+  ],
+  "playerTraversal": {
+    "status": "NOT_CHECKED_LIVE_RAPIER",
+    "note": "Blender native dynamic sweep passed; browser KCC/player traversal still requires isolated runtime execution."
+  },
+  "status": "PASS_NATIVE_DYNAMIC_SWEEP_ONLY",
+  "formGate": "PENDING"
+}

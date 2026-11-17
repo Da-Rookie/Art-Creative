@@ -1,0 +1,167 @@
+[
+  {
+    "file": "production\\generated\\m4-production\\review\\glb\\hq-high-DETAIL-REVIEW.glb",
+    "sha256": "82d24c47e3242201bbc5f4c17c63c0ad4f977e920ad5d390417148a57aa811bf",
+    "tier": "high",
+    "reimportedTriangles": 627418,
+    "boundsErrorM": 2.980232238769531e-07,
+    "meshCount": 32,
+    "materialCount": 32,
+    "imageCount": 12,
+    "status": "PASS_STATIC_ROUNDTRIP_NOT_RUNTIME_OR_ART_ACCEPTANCE"
+  },
+  {
+    "file": "production\\generated\\m4-production\\review\\glb\\hq-medium-DETAIL-REVIEW.glb",
+    "sha256": "08d9e58b0973d138096b90c4963fd7ed039b30854b6fb111da8bd6a4b54d0286",
+    "tier": "medium",
+    "reimportedTriangles": 264578,
+    "boundsErrorM": 2.980232238769531e-07,
+    "meshCount": 32,
+    "materialCount": 32,
+    "imageCount": 12,
+    "status": "PASS_STATIC_ROUNDTRIP_NOT_RUNTIME_OR_ART_ACCEPTANCE"
+  },
+  {
+    "file": "production\\generated\\m4-production\\review\\glb\\hq-low-DETAIL-REVIEW.glb",
+    "sha256": "54e9bb932a2753926681c96ff724e8648f8d18f02d031cf669b33ecf290e7f47",
+    "tier": "low",
+    "reimportedTriangles": 124750,
+    "boundsErrorM": 2.980232238769531e-07,
+    "meshCount": 32,
+    "materialCount": 32,
+    "imageCount": 12,
+    "status": "PASS_STATIC_ROUNDTRIP_NOT_RUNTIME_OR_ART_ACCEPTANCE"
+  },
+  {
+    "file": "production\\generated\\m4-production\\review\\glb\\bookstore-high-DETAIL-REVIEW.glb",
+    "sha256": "a631a9b70f10e67f353e04c035f8c9042ab738ceea754142ac935d299e763194",
+    "tier": "high",
+    "reimportedTriangles": 1226158,
+    "boundsErrorM": 0.00012874603271484375,
+    "meshCount": 23,
+    "materialCount": 23,
+    "imageCount": 7,
+    "status": "PASS_STATIC_ROUNDTRIP_NOT_RUNTIME_OR_ART_ACCEPTANCE"
+  },
+  {
+    "file": "production\\generated\\m4-production\\review\\glb\\bookstore-medium-DETAIL-REVIEW.glb",
+    "sha256": "6e52bd97b04d19eba87807fdd3f8e4ab6ff541e82b9045abc69f29bfe9369124",
+    "tier": "medium",
+    "reimportedTriangles": 349486,
+    "boundsErrorM": 0.00012874603271484375,
+    "meshCount": 23,
+    "materialCount": 23,
+    "imageCount": 7,
+    "status": "PASS_STATIC_ROUNDTRIP_NOT_RUNTIME_OR_ART_ACCEPTANCE"
+  },
+  {
+    "file": "production\\generated\\m4-production\\review\\glb\\bookstore-low-DETAIL-REVIEW.glb",
+    "sha256": "b8088cfd9033aabf64b02ab490ed1f3f0b96cd143259ceea93f818492cf0d9f1",
+    "tier": "low",
+    "reimportedTriangles": 134066,
+    "boundsErrorM": 0.00012874603271484375,
+    "meshCount": 23,
+    "materialCount": 23,
+    "imageCount": 7,
+    "status": "PASS_STATIC_ROUNDTRIP_NOT_RUNTIME_OR_ART_ACCEPTANCE"
+  },
+  {
+    "file": "production\\generated\\m4-production\\review\\glb\\stairs-high-DETAIL-REVIEW.glb",
+    "sha256": "75c36d19e10bbd58490917cce81cc206635f5c18b5a434e6a770e8b6d4a5a584",
+    "tier": "high",
+    "reimportedTriangles": 9236,
+    "boundsErrorM": 3.2067298889160156e-05,
+    "meshCount": 4,
+    "materialCount": 4,
+    "imageCount": 0,
+    "status": "PASS_STATIC_ROUNDTRIP_NOT_RUNTIME_OR_ART_ACCEPTANCE"
+  },
+  {
+    "file": "production\\generated\\m4-production\\review\\glb\\stairs-medium-DETAIL-REVIEW.glb",
+    "sha256": "49b06bf17ec74f0cf49780941ef43932b2a0cb339149175d8724d412a8501df7",
+    "tier": "medium",
+    "reimportedTriangles": 7652,
+    "boundsErrorM": 3.2067298889160156e-05,
+    "meshCount": 4,
+    "materialCount": 4,
+    "imageCount": 0,
+    "status": "PASS_STATIC_ROUNDTRIP_NOT_RUNTIME_OR_ART_ACCEPTANCE"
+  },
+  {
+    "file": "production\\generated\\m4-production\\review\\glb\\stairs-low-DETAIL-REVIEW.glb",
+    "sha256": "61804520f6a56300e2bbba95534176fefe244c78dad20f7842ec7a4aa4b4fdf5",
+    "tier": "low",
+    "reimportedTriangles": 132,
+    "boundsErrorM": 3.2067298889160156e-05,
+    "meshCount": 2,
+    "materialCount": 2,
+    "imageCount": 0,
+    "status": "PASS_STATIC_ROUNDTRIP_NOT_RUNTIME_OR_ART_ACCEPTANCE"
+  },
+  {
+    "file": "production\\generated\\m4-production\\review\\glb\\facade-high-DETAIL-REVIEW.glb",
+    "sha256": "2704baa7d6913295a47c551401ae269df8987f11ec18a569e200a77dc4ce9f7e",
+    "tier": "high",
+    "reimportedTriangles": 8080,
+    "boundsErrorM": 4.821270704269409e-05,
+    "meshCount": 2,
+    "materialCount": 2,
+    "imageCount": 0,
+    "status": "PASS_STATIC_ROUNDTRIP_NOT_RUNTIME_OR_ART_ACCEPTANCE"
+  },
+  {
+    "file": "production\\generated\\m4-production\\review\\glb\\facade-medium-DETAIL-REVIEW.glb",
+    "sha256": "2df601a91b80f6880b043d5b4f81eb039539c02db50dfe8a4bd892f6a13c356d",
+    "tier": "medium",
+    "reimportedTriangles": 2784,
+    "boundsErrorM": 4.821270704269409e-05,
+    "meshCount": 2,
+    "materialCount": 2,
+    "imageCount": 0,
+    "status": "PASS_STATIC_ROUNDTRIP_NOT_RUNTIME_OR_ART_ACCEPTANCE"
+  },
+  {
+    "file": "production\\generated\\m4-production\\review\\glb\\facade-low-DETAIL-REVIEW.glb",
+    "sha256": "25289d20e5c78649850103fd76201e54de75a36ca833e086c584f1b7e12371b5",
+    "tier": "low",
+    "reimportedTriangles": 1520,
+    "boundsErrorM": 4.821270704269409e-05,
+    "meshCount": 2,
+    "materialCount": 2,
+    "imageCount": 0,
+    "status": "PASS_STATIC_ROUNDTRIP_NOT_RUNTIME_OR_ART_ACCEPTANCE"
+  },
+  {
+    "file": "production\\generated\\m4-production\\review\\glb\\shelf-high-DETAIL-REVIEW.glb",
+    "sha256": "055d487166cbde0df5629160115c520827ef0525c540dd0b42483d46abeae152",
+    "tier": "high",
+    "reimportedTriangles": 80662,
+    "boundsErrorM": 1.52587890625e-05,
+    "meshCount": 14,
+    "materialCount": 14,
+    "imageCount": 4,
+    "status": "PASS_STATIC_ROUNDTRIP_NOT_RUNTIME_OR_ART_ACCEPTANCE"
+  },
+  {
+    "file": "production\\generated\\m4-production\\review\\glb\\shelf-medium-DETAIL-REVIEW.glb",
+    "sha256": "6b0e8c07d6771fd0c2351c4db96cee6f0ce5ceed43d813fd110b8c5385cda4e5",
+    "tier": "medium",
+    "reimportedTriangles": 21334,
+    "boundsErrorM": 1.52587890625e-05,
+    "meshCount": 14,
+    "materialCount": 14,
+    "imageCount": 4,
+    "status": "PASS_STATIC_ROUNDTRIP_NOT_RUNTIME_OR_ART_ACCEPTANCE"
+  },
+  {
+    "file": "production\\generated\\m4-production\\review\\glb\\shelf-low-DETAIL-REVIEW.glb",
+    "sha256": "e744d00335597ac1a33f62107e37c0e9c5460311d1f422253f4721db8b92d57e",
+    "tier": "low",
+    "reimportedTriangles": 8150,
+    "boundsErrorM": 1.52587890625e-05,
+    "meshCount": 14,
+    "materialCount": 14,
+    "imageCount": 4,
+    "status": "PASS_STATIC_ROUNDTRIP_NOT_RUNTIME_OR_ART_ACCEPTANCE"
+  }
+]

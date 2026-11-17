@@ -1,0 +1,16 @@
+{
+  "schema": "deddrop.m4.refined-candidate-verification.v1",
+  "rawNativeSha256": "a12af55fe8873e4391c31d3ec7c15397d806a5ac89f0f0db4602a89196da70a8",
+  "candidateNativeSha256": "4158c2d5c5a76b7bd0b25fb30a96ddfe84da8590cfd67687b61b121b79d14b14",
+  "blender": "4.5.14 LTS",
+  "protectedObjectsCompared": 283,
+  "protectedMeshAndTransforms": "IDENTICAL_TO_RAW_NATIVE",
+  "externalResourcesVerified": 9,
+  "externalPathsRelativeAndResolvable": true,
+  "logoBytes": "PASS_PACKED_ORIGINAL",
+  "checkedHQObjects": 4304,
+  "exactDuplicateCandidatesBefore": 34,
+  "exactDuplicateCandidatesAfter": 0,
+  "semanticRefinement": "PASS_SCRIPT_ASSERTIONS",
+  "formGate": "PENDING"
+}

@@ -1,0 +1,953 @@
+{
+  "schema": "deddrop.m4.refined-candidate-manifest.v1",
+  "candidate": {
+    "file": "production/generated/m4-production/deddrop-M4-high-fidelity-review-refined-20261117.blend",
+    "sha256": "4158c2d5c5a76b7bd0b25fb30a96ddfe84da8590cfd67687b61b121b79d14b14",
+    "status": "PASS_IMMUTABLE_REFINED_WORKING_CANDIDATE"
+  },
+  "baseline": {
+    "file": "production/generated/m4-production/deddrop-M4-high-fidelity-review.blend",
+    "sha256": "90ba76757b3aed91ba8f068fa47350276787c10765f4cc43265f0bfd219dced2",
+    "actualSha256": "90ba76757b3aed91ba8f068fa47350276787c10765f4cc43265f0bfd219dced2",
+    "status": "PASS_UNCHANGED"
+  },
+  "rawCheckpoint": {
+    "file": "production/generated/m4-production/recovery/a12af55-native.blend",
+    "sha256": "a12af55fe8873e4391c31d3ec7c15397d806a5ac89f0f0db4602a89196da70a8",
+    "actualSha256": "a12af55fe8873e4391c31d3ec7c15397d806a5ac89f0f0db4602a89196da70a8",
+    "status": "PASS_UNCHANGED"
+  },
+  "git": {
+    "branch": "feat/engine-foundation",
+    "head": "27f3d07b30e885e6ccea0e8d26453155265c2cea",
+    "commitCount": 190,
+    "isShallow": false
+  },
+  "nativeRegression": {
+    "protectedObjects": 283,
+    "stairSourceBoxes": 208,
+    "structuralOpenings": 5,
+    "hqObjectCount": 4304,
+    "duplicateCandidatesAfter": 0,
+    "shelfTravelM": 2.15,
+    "logo": "PASS_PACKED_ORIGINAL",
+    "status": "PASS_SCOPED_NATIVE_AUDITS"
+  },
+  "textures": {
+    "verified": [
+      {
+        "id": "oak-v2-base",
+        "file": "production/authoring/m4/textures/oak-v2-base.png",
+        "exists": true,
+        "bytes": 93979,
+        "expectedSha256": "6dfb7db06eb0baff7ec562eb999a2a6679d2c288db9f9c125efe7b40d5b192c4",
+        "actualSha256": "6dfb7db06eb0baff7ec562eb999a2a6679d2c288db9f9c125efe7b40d5b192c4",
+        "status": "PASS"
+      },
+      {
+        "id": "oak-v2-rough",
+        "file": "production/authoring/m4/textures/oak-v2-rough.png",
+        "exists": true,
+        "bytes": 59934,
+        "expectedSha256": "acb923234152f7f690d4cd86935cfb5674ffc87b82a19fc505f38e1af67946e0",
+        "actualSha256": "acb923234152f7f690d4cd86935cfb5674ffc87b82a19fc505f38e1af67946e0",
+        "status": "PASS"
+      },
+      {
+        "id": "oak-v2-normal",
+        "file": "production/authoring/m4/textures/oak-v2-normal.png",
+        "exists": true,
+        "bytes": 181382,
+        "expectedSha256": "32d9391805b37d8307fec1b8a5de3e658a8493b976e333603b69f9e0d27a7e53",
+        "actualSha256": "32d9391805b37d8307fec1b8a5de3e658a8493b976e333603b69f9e0d27a7e53",
+        "status": "PASS"
+      },
+      {
+        "id": "concrete-v2-base",
+        "file": "production/authoring/m4/textures/concrete-v2-base.png",
+        "exists": true,
+        "bytes": 308503,
+        "expectedSha256": "5132ad8bfcd7e7f50cae10ac3cff977230d4298342383b0621ce3122d019b027",
+        "actualSha256": "5132ad8bfcd7e7f50cae10ac3cff977230d4298342383b0621ce3122d019b027",
+        "status": "PASS"
+      },
+      {
+        "id": "concrete-v2-rough",
+        "file": "production/authoring/m4/textures/concrete-v2-rough.png",
+        "exists": true,
+        "bytes": 278967,
+        "expectedSha256": "b12839ff71f08e3d3c3779070ec9e8b36d793a25de5f04043199a9f04a637a72",
+        "actualSha256": "b12839ff71f08e3d3c3779070ec9e8b36d793a25de5f04043199a9f04a637a72",
+        "status": "PASS"
+      },
+      {
+        "id": "concrete-v2-normal",
+        "file": "production/authoring/m4/textures/concrete-v2-normal.png",
+        "exists": true,
+        "bytes": 1522873,
+        "expectedSha256": "ec73a726d529407522d4a1b722e659eced67ecd25acb385860420d30d6802ca9",
+        "actualSha256": "ec73a726d529407522d4a1b722e659eced67ecd25acb385860420d30d6802ca9",
+        "status": "PASS"
+      },
+      {
+        "id": "plaster-v2-base",
+        "file": "production/authoring/m4/textures/plaster-v2-base.png",
+        "exists": true,
+        "bytes": 292615,
+        "expectedSha256": "16a58f2017125896bf177f1e596a5054518f00b116aa218eeb7a1774fcc6eaf6",
+        "actualSha256": "16a58f2017125896bf177f1e596a5054518f00b116aa218eeb7a1774fcc6eaf6",
+        "status": "PASS"
+      },
+      {
+        "id": "plaster-v2-rough",
+        "file": "production/authoring/m4/textures/plaster-v2-rough.png",
+        "exists": true,
+        "bytes": 275141,
+        "expectedSha256": "9c497bbf7c78fd717ca8c607b45c743116426b491b898c0e0c7ae7d7a4793c21",
+        "actualSha256": "9c497bbf7c78fd717ca8c607b45c743116426b491b898c0e0c7ae7d7a4793c21",
+        "status": "PASS"
+      },
+      {
+        "id": "plaster-v2-normal",
+        "file": "production/authoring/m4/textures/plaster-v2-normal.png",
+        "exists": true,
+        "bytes": 1514602,
+        "expectedSha256": "9c975c163439c59b850e444fcd8cd9f2d99223ab6ec395824fa3fbca6f781d2c",
+        "actualSha256": "9c975c163439c59b850e444fcd8cd9f2d99223ab6ec395824fa3fbca6f781d2c",
+        "status": "PASS"
+      }
+    ],
+    "count": 9,
+    "status": "PASS",
+    "missingUnpackedImages": []
+  },
+  "glb": {
+    "count": 15,
+    "checks": [
+      {
+        "file": "production/generated/m4-production/review/glb/hq-high-DETAIL-REVIEW.glb",
+        "exists": true,
+        "sha256": "82d24c47e3242201bbc5f4c17c63c0ad4f977e920ad5d390417148a57aa811bf",
+        "status": "PASS",
+        "asset": "hq",
+        "tier": "high",
+        "triangles": 627418
+      },
+      {
+        "file": "production/generated/m4-production/review/glb/hq-medium-DETAIL-REVIEW.glb",
+        "exists": true,
+        "sha256": "08d9e58b0973d138096b90c4963fd7ed039b30854b6fb111da8bd6a4b54d0286",
+        "status": "PASS",
+        "asset": "hq",
+        "tier": "medium",
+        "triangles": 264578
+      },
+      {
+        "file": "production/generated/m4-production/review/glb/hq-low-DETAIL-REVIEW.glb",
+        "exists": true,
+        "sha256": "54e9bb932a2753926681c96ff724e8648f8d18f02d031cf669b33ecf290e7f47",
+        "status": "PASS",
+        "asset": "hq",
+        "tier": "low",
+        "triangles": 124750
+      },
+      {
+        "file": "production/generated/m4-production/review/glb/bookstore-high-DETAIL-REVIEW.glb",
+        "exists": true,
+        "sha256": "a631a9b70f10e67f353e04c035f8c9042ab738ceea754142ac935d299e763194",
+        "status": "PASS",
+        "asset": "bookstore",
+        "tier": "high",
+        "triangles": 1226158
+      },
+      {
+        "file": "production/generated/m4-production/review/glb/bookstore-medium-DETAIL-REVIEW.glb",
+        "exists": true,
+        "sha256": "6e52bd97b04d19eba87807fdd3f8e4ab6ff541e82b9045abc69f29bfe9369124",
+        "status": "PASS",
+        "asset": "bookstore",
+        "tier": "medium",
+        "triangles": 349486
+      },
+      {
+        "file": "production/generated/m4-production/review/glb/bookstore-low-DETAIL-REVIEW.glb",
+        "exists": true,
+        "sha256": "b8088cfd9033aabf64b02ab490ed1f3f0b96cd143259ceea93f818492cf0d9f1",
+        "status": "PASS",
+        "asset": "bookstore",
+        "tier": "low",
+        "triangles": 134066
+      },
+      {
+        "file": "production/generated/m4-production/review/glb/stairs-high-DETAIL-REVIEW.glb",
+        "exists": true,
+        "sha256": "75c36d19e10bbd58490917cce81cc206635f5c18b5a434e6a770e8b6d4a5a584",
+        "status": "PASS",
+        "asset": "stairs",
+        "tier": "high",
+        "triangles": 9236
+      },
+      {
+        "file": "production/generated/m4-production/review/glb/stairs-medium-DETAIL-REVIEW.glb",
+        "exists": true,
+        "sha256": "49b06bf17ec74f0cf49780941ef43932b2a0cb339149175d8724d412a8501df7",
+        "status": "PASS",
+        "asset": "stairs",
+        "tier": "medium",
+        "triangles": 7652
+      },
+      {
+        "file": "production/generated/m4-production/review/glb/stairs-low-DETAIL-REVIEW.glb",
+        "exists": true,
+        "sha256": "61804520f6a56300e2bbba95534176fefe244c78dad20f7842ec7a4aa4b4fdf5",
+        "status": "PASS",
+        "asset": "stairs",
+        "tier": "low",
+        "triangles": 132
+      },
+      {
+        "file": "production/generated/m4-production/review/glb/facade-high-DETAIL-REVIEW.glb",
+        "exists": true,
+        "sha256": "2704baa7d6913295a47c551401ae269df8987f11ec18a569e200a77dc4ce9f7e",
+        "status": "PASS",
+        "asset": "facade",
+        "tier": "high",
+        "triangles": 8080
+      },
+      {
+        "file": "production/generated/m4-production/review/glb/facade-medium-DETAIL-REVIEW.glb",
+        "exists": true,
+        "sha256": "2df601a91b80f6880b043d5b4f81eb039539c02db50dfe8a4bd892f6a13c356d",
+        "status": "PASS",
+        "asset": "facade",
+        "tier": "medium",
+        "triangles": 2784
+      },
+      {
+        "file": "production/generated/m4-production/review/glb/facade-low-DETAIL-REVIEW.glb",
+        "exists": true,
+        "sha256": "25289d20e5c78649850103fd76201e54de75a36ca833e086c584f1b7e12371b5",
+        "status": "PASS",
+        "asset": "facade",
+        "tier": "low",
+        "triangles": 1520
+      },
+      {
+        "file": "production/generated/m4-production/review/glb/shelf-high-DETAIL-REVIEW.glb",
+        "exists": true,
+        "sha256": "055d487166cbde0df5629160115c520827ef0525c540dd0b42483d46abeae152",
+        "status": "PASS",
+        "asset": "shelf",
+        "tier": "high",
+        "triangles": 80662
+      },
+      {
+        "file": "production/generated/m4-production/review/glb/shelf-medium-DETAIL-REVIEW.glb",
+        "exists": true,
+        "sha256": "6b0e8c07d6771fd0c2351c4db96cee6f0ce5ceed43d813fd110b8c5385cda4e5",
+        "status": "PASS",
+        "asset": "shelf",
+        "tier": "medium",
+        "triangles": 21334
+      },
+      {
+        "file": "production/generated/m4-production/review/glb/shelf-low-DETAIL-REVIEW.glb",
+        "exists": true,
+        "sha256": "e744d00335597ac1a33f62107e37c0e9c5460311d1f422253f4721db8b92d57e",
+        "status": "PASS",
+        "asset": "shelf",
+        "tier": "low",
+        "triangles": 8150
+      }
+    ],
+    "roundtrip": {
+      "report": "production/generated/m4-production/review/glb-roundtrip.json",
+      "entryCount": 15,
+      "status": "PASS"
+    }
+  },
+  "renders": {
+    "count": 36,
+    "checks": [
+      {
+        "file": "production/generated/m4-production/review/renders/HQ-01-detail.png",
+        "exists": true,
+        "sha256": "eb1cd6fb84f41d33fe80107d31f3abe600e9f810d867c4431a2d1ad438ecef6d",
+        "status": "PASS",
+        "camera": "HQ-01-detail",
+        "samples": 4,
+        "width": 400
+      },
+      {
+        "file": "production/generated/m4-production/review/renders/HQ-02-detail.png",
+        "exists": true,
+        "sha256": "69e6fab5aa72d11d0412ee507a1b18363b7b7ea8c4a2c6e4878460cf36c8dfd5",
+        "status": "PASS",
+        "camera": "HQ-02-detail",
+        "samples": 4,
+        "width": 400
+      },
+      {
+        "file": "production/generated/m4-production/review/renders/HQ-03-detail.png",
+        "exists": true,
+        "sha256": "9a79384bf54d804a37e38c48373f76c5d6e2183cb8717b30efe7d72ce10062b6",
+        "status": "PASS",
+        "camera": "HQ-03-detail",
+        "samples": 4,
+        "width": 400
+      },
+      {
+        "file": "production/generated/m4-production/review/renders/HQ-04-detail.png",
+        "exists": true,
+        "sha256": "75f6b91e0fd972680fe49b5f135b3d3571884613e40b43fcbc959d8f87e55845",
+        "status": "PASS",
+        "camera": "HQ-04-detail",
+        "samples": 4,
+        "width": 400
+      },
+      {
+        "file": "production/generated/m4-production/review/renders/HQ-05-detail.png",
+        "exists": true,
+        "sha256": "ffa4ec87a9ff8ddeb82d4b89fc2577004e7c8ea0d60e76c94438981651c8789b",
+        "status": "PASS",
+        "camera": "HQ-05-detail",
+        "samples": 4,
+        "width": 400
+      },
+      {
+        "file": "production/generated/m4-production/review/renders/HQ-06-detail.png",
+        "exists": true,
+        "sha256": "bcd7c9103273b87c2d57c6c6bfb5c645867948187557ae462a6a3524c1354202",
+        "status": "PASS",
+        "camera": "HQ-06-detail",
+        "samples": 4,
+        "width": 400
+      },
+      {
+        "file": "production/generated/m4-production/review/renders/HQ-07-detail.png",
+        "exists": true,
+        "sha256": "1e9e98bbf6d4e89df9fe8ba7cdacff1f84be93592064dd7c5ece74b3e4df576e",
+        "status": "PASS",
+        "camera": "HQ-07-detail",
+        "samples": 4,
+        "width": 400
+      },
+      {
+        "file": "production/generated/m4-production/review/renders/HQ-08-detail.png",
+        "exists": true,
+        "sha256": "a6e4564b5a5f8e1711caaf2579fe6fb1aed6b2652132e3335189c4833cd0d19a",
+        "status": "PASS",
+        "camera": "HQ-08-detail",
+        "samples": 4,
+        "width": 400
+      },
+      {
+        "file": "production/generated/m4-production/review/renders/HQ-09-detail.png",
+        "exists": true,
+        "sha256": "4860b445bbe11ccaf8f719b6b0275d4df20a552342253166d173a7a7eed9a132",
+        "status": "PASS",
+        "camera": "HQ-09-detail",
+        "samples": 4,
+        "width": 400
+      },
+      {
+        "file": "production/generated/m4-production/review/renders/HQ-10-detail.png",
+        "exists": true,
+        "sha256": "4f42f35b4d6051a2f3d6325e4b2c14118cc9082daa1ec15424d9e45d4e2899bb",
+        "status": "PASS",
+        "camera": "HQ-10-detail",
+        "samples": 4,
+        "width": 400
+      },
+      {
+        "file": "production/generated/m4-production/review/renders/HQ-11-detail.png",
+        "exists": true,
+        "sha256": "73743f0e31dfe2ba2ed6bf83718659754b230535ac72fc1a01547a73379bcdad",
+        "status": "PASS",
+        "camera": "HQ-11-detail",
+        "samples": 4,
+        "width": 400
+      },
+      {
+        "file": "production/generated/m4-production/review/renders/HQ-12-detail.png",
+        "exists": true,
+        "sha256": "f90fde5e6a35f013ecdc10a6dd1d9765351792cb3293465e759b818e2b874742",
+        "status": "PASS",
+        "camera": "HQ-12-detail",
+        "samples": 4,
+        "width": 400
+      },
+      {
+        "file": "production/generated/m4-production/review/renders/HQ-13-detail.png",
+        "exists": true,
+        "sha256": "af5557b467016d286753a7eb2a626112f75354a31667614108df034f7dca65a0",
+        "status": "PASS",
+        "camera": "HQ-13-detail",
+        "samples": 4,
+        "width": 400
+      },
+      {
+        "file": "production/generated/m4-production/review/renders/HQ-14-detail.png",
+        "exists": true,
+        "sha256": "5bdbd28124f441819166d0c9f88b546843227af9718be05c3dda346187d81233",
+        "status": "PASS",
+        "camera": "HQ-14-detail",
+        "samples": 4,
+        "width": 400
+      },
+      {
+        "file": "production/generated/m4-production/review/renders/HQ-15-detail.png",
+        "exists": true,
+        "sha256": "c471302b30e1d1c072dcb15f33e9586a561e130d6eb6132824b3cb6538e30ff3",
+        "status": "PASS",
+        "camera": "HQ-15-detail",
+        "samples": 4,
+        "width": 400
+      },
+      {
+        "file": "production/generated/m4-production/review/renders/HQ-16-detail.png",
+        "exists": true,
+        "sha256": "22d5192bf66137ac96a55c71f90f296db3d5427bfc0e0dfa2ac026db4b52e587",
+        "status": "PASS",
+        "camera": "HQ-16-detail",
+        "samples": 4,
+        "width": 400
+      },
+      {
+        "file": "production/generated/m4-production/review/renders/HQ-corner-1.png",
+        "exists": true,
+        "sha256": "d977b0887a10608ffb88cbc8c93e2bc7dc95127280d4c6803ba0559b6fdc793f",
+        "status": "PASS",
+        "camera": "HQ-corner-1",
+        "samples": 4,
+        "width": 400
+      },
+      {
+        "file": "production/generated/m4-production/review/renders/HQ-corner-2.png",
+        "exists": true,
+        "sha256": "746224c53a4174bc120d2a9fea4affee2dd2fbc06d5e82ac5f5c02f806e71800",
+        "status": "PASS",
+        "camera": "HQ-corner-2",
+        "samples": 4,
+        "width": 400
+      },
+      {
+        "file": "production/generated/m4-production/review/renders/HQ-corner-3.png",
+        "exists": true,
+        "sha256": "69321975918efd323aac703577c19a80ce2b6d762de4695fd12d62941a94a55d",
+        "status": "PASS",
+        "camera": "HQ-corner-3",
+        "samples": 4,
+        "width": 400
+      },
+      {
+        "file": "production/generated/m4-production/review/renders/HQ-corner-4.png",
+        "exists": true,
+        "sha256": "652e8bbb8fc3c596c94555431f68bd1f4bcb187fced754b7c74d00174619d572",
+        "status": "PASS",
+        "camera": "HQ-corner-4",
+        "samples": 4,
+        "width": 400
+      },
+      {
+        "file": "production/generated/m4-production/review/renders/BOOK-corner-1.png",
+        "exists": true,
+        "sha256": "f4a4c09f8a98aaba574c0e480c0b6e19dfe717bc97b334f9028a197e7eb78938",
+        "status": "PASS",
+        "camera": "BOOK-corner-1",
+        "samples": 4,
+        "width": 400
+      },
+      {
+        "file": "production/generated/m4-production/review/renders/BOOK-corner-2.png",
+        "exists": true,
+        "sha256": "1e78c242b621984ab26c170f79f63fa8edfcfb0ea7ccd4297fd19daedc17127f",
+        "status": "PASS",
+        "camera": "BOOK-corner-2",
+        "samples": 4,
+        "width": 400
+      },
+      {
+        "file": "production/generated/m4-production/review/renders/BOOK-corner-3.png",
+        "exists": true,
+        "sha256": "5905bdd2e2a3ea40a6465b9ca66430198d04b47a60a66ccbd8c23d17fbc9fa3b",
+        "status": "PASS",
+        "camera": "BOOK-corner-3",
+        "samples": 4,
+        "width": 400
+      },
+      {
+        "file": "production/generated/m4-production/review/renders/BOOK-corner-4.png",
+        "exists": true,
+        "sha256": "c7e99fd8135e297895827511813ee82914eed06353187f1bf74437f0a9d36dc4",
+        "status": "PASS",
+        "camera": "BOOK-corner-4",
+        "samples": 4,
+        "width": 400
+      },
+      {
+        "file": "production/generated/m4-production/review/renders/HQ-ceiling-oblique-1.png",
+        "exists": true,
+        "sha256": "a2da42570448cd7d33720e65bf037634e5cf2d9a434d30e258d4b3578f999839",
+        "status": "PASS",
+        "camera": "HQ-ceiling-oblique-1",
+        "samples": 4,
+        "width": 400
+      },
+      {
+        "file": "production/generated/m4-production/review/renders/HQ-ceiling-oblique-2.png",
+        "exists": true,
+        "sha256": "26c41203744ab4d8f19af64e533702953d6d0f1669c1d5aa8aa0946648019fe9",
+        "status": "PASS",
+        "camera": "HQ-ceiling-oblique-2",
+        "samples": 4,
+        "width": 400
+      },
+      {
+        "file": "production/generated/m4-production/review/renders/HQ-ceiling-up.png",
+        "exists": true,
+        "sha256": "dd9d69c3e29fbfd36f5fe57b0ae8c5adebf1c9d872fc87a9d984116a3ec62d8e",
+        "status": "PASS",
+        "camera": "HQ-ceiling-up",
+        "samples": 4,
+        "width": 400
+      },
+      {
+        "file": "production/generated/m4-production/review/renders/BOOK-ceiling-oblique-1.png",
+        "exists": true,
+        "sha256": "df94c400da3cf85661303230d9ad3673095375bf84e8c592201c784feb0bf70e",
+        "status": "PASS",
+        "camera": "BOOK-ceiling-oblique-1",
+        "samples": 4,
+        "width": 400
+      },
+      {
+        "file": "production/generated/m4-production/review/renders/BOOK-ceiling-oblique-2.png",
+        "exists": true,
+        "sha256": "b3f6e3fdc3fb8fac6189466987e3cf7c63922ee1f49107ec1bcaf949023c3dee",
+        "status": "PASS",
+        "camera": "BOOK-ceiling-oblique-2",
+        "samples": 4,
+        "width": 400
+      },
+      {
+        "file": "production/generated/m4-production/review/renders/BOOK-ceiling-up.png",
+        "exists": true,
+        "sha256": "16abe0ccb435e79b6e91a2fdf8ffc30f5bddae99e2b4f91e8160e4fa7f4d9418",
+        "status": "PASS",
+        "camera": "BOOK-ceiling-up",
+        "samples": 4,
+        "width": 400
+      },
+      {
+        "file": "production/generated/m4-production/review/renders/hq-arrival.png",
+        "exists": true,
+        "sha256": "139060df068b05639a2b6ad29fa28f22ed49b84cab3c4c19a78c10ef82d4c71c",
+        "status": "PASS",
+        "camera": "hq-arrival",
+        "samples": 4,
+        "width": 400
+      },
+      {
+        "file": "production/generated/m4-production/review/renders/rack-close.png",
+        "exists": true,
+        "sha256": "dfac121fee6a3684d0f3a1f7e08679695c072a9e7bc72177c5e7fb41a1428743",
+        "status": "PASS",
+        "camera": "rack-close",
+        "samples": 4,
+        "width": 400
+      },
+      {
+        "file": "production/generated/m4-production/review/renders/bookstore-cashier.png",
+        "exists": true,
+        "sha256": "5d44e62fc253ed115ff3a654cb6079d54df5a947710a80b357348f55706bd32e",
+        "status": "PASS",
+        "camera": "bookstore-cashier",
+        "samples": 4,
+        "width": 400
+      },
+      {
+        "file": "production/generated/m4-production/review/renders/bookstore-reading.png",
+        "exists": true,
+        "sha256": "986138a5d8d7a8b0c816b1e2d1dfa4bd87a657f0e5d26e5ec86456a26c3e80ab",
+        "status": "PASS",
+        "camera": "bookstore-reading",
+        "samples": 4,
+        "width": 400
+      },
+      {
+        "file": "production/generated/m4-production/review/renders/stair-lower.png",
+        "exists": true,
+        "sha256": "f652a7803548bae6c850cc75b11b2267cede268d2a0a57b8c60e30817ac7b474",
+        "status": "PASS",
+        "camera": "stair-lower",
+        "samples": 4,
+        "width": 400
+      },
+      {
+        "file": "production/generated/m4-production/review/renders/V3-stair-upper-landing.png",
+        "exists": true,
+        "sha256": "9157352fa5a6eabbbf75767e343112bafca93ba9d02f051d06a96296c5987ced",
+        "status": "PASS",
+        "camera": "V3-stair-upper-landing",
+        "samples": 4,
+        "width": 400
+      }
+    ],
+    "status": "PASS_36_NATIVE_RENDER_RECEIPTS"
+  },
+  "dynamicShelf": {
+    "schema": "deddrop.m4.dynamic-shelf-validation.v1",
+    "candidateSha256": "4158c2d5c5a76b7bd0b25fb30a96ddfe84da8590cfd67687b61b121b79d14b14",
+    "source": "src/game/mechanism.ts + src/world/SecretShelf.tsx",
+    "contract": {
+      "closedX": -4.55,
+      "travelM": 2.15,
+      "durationS": 2.6,
+      "interpolation": "smoothstep(p)=p*p*(3-2*p)",
+      "openingWidthM": 1.6,
+      "clearanceRule": "clearingEdge > openingRightEdge + 0.05 at progress >= 1"
+    },
+    "shelfObjectsSampled": 921,
+    "samples": [
+      {
+        "progress": 0.0,
+        "smoothstep": 0.0,
+        "expectedColliderX": -4.55,
+        "movingBoundsBlender": [
+          [
+            -5.5,
+            -3.5999999046325684
+          ],
+          [
+            -17.829999923706055,
+            -17.1299991607666
+          ],
+          [
+            -0.005000000819563866,
+            2.4000000953674316
+          ]
+        ],
+        "staticBroadphaseCandidates": [],
+        "runtimeStateExpectation": "opening",
+        "finalConfirmClearance": null
+      },
+      {
+        "progress": 0.25,
+        "smoothstep": 0.15625,
+        "expectedColliderX": -4.2140625,
+        "movingBoundsBlender": [
+          [
+            -5.1640625,
+            -3.2640624046325684
+          ],
+          [
+            -17.829999923706055,
+            -17.1299991607666
+          ],
+          [
+            -0.005000000819563866,
+            2.4000000953674316
+          ]
+        ],
+        "staticBroadphaseCandidates": [],
+        "runtimeStateExpectation": "opening",
+        "finalConfirmClearance": null
+      },
+      {
+        "progress": 0.5,
+        "smoothstep": 0.5,
+        "expectedColliderX": -3.4749999999999996,
+        "movingBoundsBlender": [
+          [
+            -4.425000190734863,
+            -2.5249998569488525
+          ],
+          [
+            -17.829999923706055,
+            -17.1299991607666
+          ],
+          [
+            -0.005000000819563866,
+            2.4000000953674316
+          ]
+        ],
+        "staticBroadphaseCandidates": [],
+        "runtimeStateExpectation": "opening",
+        "finalConfirmClearance": null
+      },
+      {
+        "progress": 0.75,
+        "smoothstep": 0.84375,
+        "expectedColliderX": -2.7359375,
+        "movingBoundsBlender": [
+          [
+            -3.6859374046325684,
+            -1.7859374284744263
+          ],
+          [
+            -17.829999923706055,
+            -17.1299991607666
+          ],
+          [
+            -0.005000000819563866,
+            2.4000000953674316
+          ]
+        ],
+        "staticBroadphaseCandidates": [],
+        "runtimeStateExpectation": "opening",
+        "finalConfirmClearance": null
+      },
+      {
+        "progress": 1.0,
+        "smoothstep": 1.0,
+        "expectedColliderX": -2.4,
+        "movingBoundsBlender": [
+          [
+            -3.3499999046325684,
+            -1.4499998092651367
+          ],
+          [
+            -17.829999923706055,
+            -17.1299991607666
+          ],
+          [
+            -0.005000000819563866,
+            2.4000000953674316
+          ]
+        ],
+        "staticBroadphaseCandidates": [],
+        "runtimeStateExpectation": "open",
+        "finalConfirmClearance": true
+      }
+    ],
+    "playerTraversal": {
+      "status": "NOT_CHECKED_LIVE_RAPIER",
+      "note": "Blender native dynamic sweep passed; browser KCC/player traversal still requires isolated runtime execution."
+    },
+    "status": "PASS_NATIVE_DYNAMIC_SWEEP_ONLY",
+    "formGate": "PENDING"
+  },
+  "visualRefinement": {
+    "schema": "deddrop.m4.visual-refinement.v1",
+    "baseline": "production\\generated\\m4-production\\deddrop-M4-high-fidelity-review.blend",
+    "baselineSha256": "90ba76757b3aed91ba8f068fa47350276787c10765f4cc43265f0bfd219dced2",
+    "rawCheckpointSha256": "a12af55fe8873e4391c31d3ec7c15397d806a5ac89f0f0db4602a89196da70a8",
+    "workingCandidate": "production\\generated\\m4-production\\deddrop-M4-high-fidelity-review-refined-20261117.blend",
+    "workingCandidateSha256": "4158c2d5c5a76b7bd0b25fb30a96ddfe84da8590cfd67687b61b121b79d14b14",
+    "protectedObjects": 283,
+    "protectedMeshAndTransforms": "IDENTICAL_TO_BASELINE",
+    "rackRefinement": {
+      "rackCount": 6,
+      "roles": [
+        "compute",
+        "storage",
+        "network",
+        "backup",
+        "edge",
+        "archive"
+      ],
+      "addedObjects": [
+        "SRV-01.roleBadge",
+        "SRV-01.roleIndicator",
+        "SRV-02.roleBadge",
+        "SRV-02.roleIndicator",
+        "SRV-03.roleBadge",
+        "SRV-03.roleIndicator",
+        "SRV-04.roleBadge",
+        "SRV-04.roleIndicator",
+        "SRV-05.roleBadge",
+        "SRV-05.roleIndicator",
+        "SRV-06.roleBadge",
+        "SRV-06.roleIndicator"
+      ],
+      "method": "Small front-mounted role badge and indicator per existing SRV-01..06 rack; no rack count, anchor or aisle transform changed"
+    },
+    "stairLightingRefinement": {
+      "before": {
+        "stair.practical20": {
+          "energy": 45.0,
+          "size": 0.6000000238418579,
+          "color": [
+            0.800000011920929,
+            0.8799999952316284,
+            1.0
+          ]
+        },
+        "stair.practical21": {
+          "energy": 45.0,
+          "size": 0.6000000238418579,
+          "color": [
+            0.800000011920929,
+            0.8799999952316284,
+            1.0
+          ]
+        },
+        "stair.practical24": {
+          "energy": 45.0,
+          "size": 0.6000000238418579,
+          "color": [
+            0.800000011920929,
+            0.8799999952316284,
+            1.0
+          ]
+        }
+      },
+      "after": {
+        "stair.practical20": {
+          "beforeEnergy": 45.0,
+          "afterEnergy": 78.0,
+          "beforeSize": 0.6000000238418579,
+          "afterSize": 0.42
+        },
+        "stair.practical21": {
+          "beforeEnergy": 45.0,
+          "afterEnergy": 72.0,
+          "beforeSize": 0.6000000238418579,
+          "afterSize": 0.38
+        },
+        "stair.practical24": {
+          "beforeEnergy": 45.0,
+          "afterEnergy": 78.0,
+          "beforeSize": 0.6000000238418579,
+          "afterSize": 0.42
+        }
+      },
+      "method": "Local practical lights only; no global exposure or world brightness change"
+    },
+    "renders": [
+      {
+        "camera": "V3-stair-upper-landing",
+        "file": "production\\generated\\m4-production\\review\\renders\\refinement-20261117\\stair-upper-before.png",
+        "sha256": "2153722ffc3f495304495f39032190aaba47a5df3adbdb5b7136b7efb491638e"
+      },
+      {
+        "camera": "V3-stair-upper-landing",
+        "file": "production\\generated\\m4-production\\review\\renders\\refinement-20261117\\stair-upper-after.png",
+        "sha256": "66ba4bead629f63a03f2dd7f360b0362f48b97b6be73484b2a5a07258cd47fef"
+      },
+      {
+        "camera": "rack-close",
+        "file": "production\\generated\\m4-production\\review\\renders\\refinement-20261117\\rack-close-after.png",
+        "sha256": "cf390ea072726fa3f8ebe645e93a00e4eade3372c4f1e1efd7e9776bab55e2f8"
+      }
+    ],
+    "formGate": "PENDING_REVIEW_NOT_PASS"
+  },
+  "staticFormAudit": {
+    "schema": "deddrop.m4.refined-static-form-audit.v1",
+    "candidateSha256": "4158c2d5c5a76b7bd0b25fb30a96ddfe84da8590cfd67687b61b121b79d14b14",
+    "blender": "4.5.14 LTS",
+    "topology": {
+      "meshDatablocks": 18878,
+      "meshesWithPolygons": 18878,
+      "zeroPolygonMeshes": [],
+      "nonfiniteVertices": 0,
+      "status": "PASS"
+    },
+    "materials": {
+      "meshObjectsWithoutMaterialSlots": 0,
+      "status": "PASS_WITH_EXPLICIT_UNASSIGNED_COUNT"
+    },
+    "uv": {
+      "meshObjectsWithActiveUVMatchingLoops": 18878,
+      "status": "PASS_STATIC_PRESENCE_AUDIT",
+      "claimScope": "Presence/cardinality only; artistic unwrap and lightmap quality not claimed"
+    },
+    "externalTexturePaths": {
+      "verified": [
+        {
+          "id": "oak-v2-base",
+          "file": "production/authoring/m4/textures/oak-v2-base.png",
+          "exists": true,
+          "bytes": 93979,
+          "expectedSha256": "6dfb7db06eb0baff7ec562eb999a2a6679d2c288db9f9c125efe7b40d5b192c4",
+          "actualSha256": "6dfb7db06eb0baff7ec562eb999a2a6679d2c288db9f9c125efe7b40d5b192c4",
+          "status": "PASS"
+        },
+        {
+          "id": "oak-v2-rough",
+          "file": "production/authoring/m4/textures/oak-v2-rough.png",
+          "exists": true,
+          "bytes": 59934,
+          "expectedSha256": "acb923234152f7f690d4cd86935cfb5674ffc87b82a19fc505f38e1af67946e0",
+          "actualSha256": "acb923234152f7f690d4cd86935cfb5674ffc87b82a19fc505f38e1af67946e0",
+          "status": "PASS"
+        },
+        {
+          "id": "oak-v2-normal",
+          "file": "production/authoring/m4/textures/oak-v2-normal.png",
+          "exists": true,
+          "bytes": 181382,
+          "expectedSha256": "32d9391805b37d8307fec1b8a5de3e658a8493b976e333603b69f9e0d27a7e53",
+          "actualSha256": "32d9391805b37d8307fec1b8a5de3e658a8493b976e333603b69f9e0d27a7e53",
+          "status": "PASS"
+        },
+        {
+          "id": "concrete-v2-base",
+          "file": "production/authoring/m4/textures/concrete-v2-base.png",
+          "exists": true,
+          "bytes": 308503,
+          "expectedSha256": "5132ad8bfcd7e7f50cae10ac3cff977230d4298342383b0621ce3122d019b027",
+          "actualSha256": "5132ad8bfcd7e7f50cae10ac3cff977230d4298342383b0621ce3122d019b027",
+          "status": "PASS"
+        },
+        {
+          "id": "concrete-v2-rough",
+          "file": "production/authoring/m4/textures/concrete-v2-rough.png",
+          "exists": true,
+          "bytes": 278967,
+          "expectedSha256": "b12839ff71f08e3d3c3779070ec9e8b36d793a25de5f04043199a9f04a637a72",
+          "actualSha256": "b12839ff71f08e3d3c3779070ec9e8b36d793a25de5f04043199a9f04a637a72",
+          "status": "PASS"
+        },
+        {
+          "id": "concrete-v2-normal",
+          "file": "production/authoring/m4/textures/concrete-v2-normal.png",
+          "exists": true,
+          "bytes": 1522873,
+          "expectedSha256": "ec73a726d529407522d4a1b722e659eced67ecd25acb385860420d30d6802ca9",
+          "actualSha256": "ec73a726d529407522d4a1b722e659eced67ecd25acb385860420d30d6802ca9",
+          "status": "PASS"
+        },
+        {
+          "id": "plaster-v2-base",
+          "file": "production/authoring/m4/textures/plaster-v2-base.png",
+          "exists": true,
+          "bytes": 292615,
+          "expectedSha256": "16a58f2017125896bf177f1e596a5054518f00b116aa218eeb7a1774fcc6eaf6",
+          "actualSha256": "16a58f2017125896bf177f1e596a5054518f00b116aa218eeb7a1774fcc6eaf6",
+          "status": "PASS"
+        },
+        {
+          "id": "plaster-v2-rough",
+          "file": "production/authoring/m4/textures/plaster-v2-rough.png",
+          "exists": true,
+          "bytes": 275141,
+          "expectedSha256": "9c497bbf7c78fd717ca8c607b45c743116426b491b898c0e0c7ae7d7a4793c21",
+          "actualSha256": "9c497bbf7c78fd717ca8c607b45c743116426b491b898c0e0c7ae7d7a4793c21",
+          "status": "PASS"
+        },
+        {
+          "id": "plaster-v2-normal",
+          "file": "production/authoring/m4/textures/plaster-v2-normal.png",
+          "exists": true,
+          "bytes": 1514602,
+          "expectedSha256": "9c975c163439c59b850e444fcd8cd9f2d99223ab6ec395824fa3fbca6f781d2c",
+          "actualSha256": "9c975c163439c59b850e444fcd8cd9f2d99223ab6ec395824fa3fbca6f781d2c",
+          "status": "PASS"
+        }
+      ],
+      "count": 9,
+      "status": "PASS",
+      "missingUnpackedImages": []
+    },
+    "formGate": "PENDING_REVIEW_NOT_PASS",
+    "runtimeGate": "NOT_ATTEMPTED"
+  },
+  "gates": {
+    "formGate": "PENDING_REVIEW_NOT_PASS",
+    "runtimeGate": "NOT_ATTEMPTED_LIVE_RAPIER_WEBGL",
+    "mergeDeployRuntimeReplacement": "NOT_DONE"
+  }
+}

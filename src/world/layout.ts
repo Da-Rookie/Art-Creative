@@ -1,6 +1,6 @@
-import bookshopV3 from "../../production/rooms/bookshop/design/bookstore-v3-layout-proposal.json";
-import hqV2 from "../../production/rooms/deddrop-hq/design/hq-v2-layout-proposal.json";
-import stairV3 from "../../production/rooms/passage/design/stair-v3-connected-blockout.json";
+import bookshopV3 from "../../production/rooms/bookshop/design/bookstore-v3-layout-proposal.json" with { type: "json" };
+import hqV2 from "../../production/rooms/deddrop-hq/design/hq-v2-layout-proposal.json" with { type: "json" };
+import stairV3 from "../../production/rooms/passage/design/stair-v3-connected-blockout.json" with { type: "json" };
 /** Owner-approved M2-A-D shell plus Bookstore V3/HQ V2 fixture blockout candidates; Form and Runtime pending. */
 export type V3 = [number, number, number];
 export type Zone = "street" | "bookshop" | "passage" | "hq";
