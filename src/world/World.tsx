@@ -4,7 +4,6 @@ import { SRGBColorSpace } from "three";
 import { logo, worldBoxes } from "./layout";
 import { RuntimeGlbAssets } from "./RuntimeGlbAssets";
 import { SecretShelf } from "./SecretShelf";
-import { ArtDirectionPass } from "./ArtDirectionPass";
 import { useSession } from "../game/runtime";
 import { qualityPresets } from "../game/config";
 
@@ -75,7 +74,6 @@ export function World() {
         )}
       </RigidBody>
 
-      <ArtDirectionPass quality={quality} />
       <SecretShelf />
       <IdentityWall />
 
