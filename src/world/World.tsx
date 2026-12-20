@@ -53,21 +53,26 @@ export function World() {
       {/* Visual world geometry comes from the reviewed GLB tier set. */}
       <RuntimeGlbAssets quality={quality} />
 
-      {/* Keep the connected V3/V2 collision contract independent from visuals. */}
-      <RigidBody type="fixed" colliders={false}>
-        {worldBoxes.map((box) => (
-          <group key={box.id} position={box.position} name={box.id}>
-            {box.collision && (
-              <CuboidCollider
-                args={[
-                  box.size[0] / 2,
-                  box.size[1] / 2,
-                  box.size[2] / 2,
-                ]}
-              />
-            )}
-          </group>
-        ))}
+      {/*
+        Keep each Rapier collider as a direct child of the fixed body.
+        This avoids relying on intermediate Three.js group transforms for
+        collision placement; the layout manifest remains the single source
+        for collider centres and dimensions.
+      */}
+      <RigidBody type="fixed" colliders={false} name="deddrop-world-colliders">
+        {worldBoxes.map((box) =>
+          box.collision ? (
+            <CuboidCollider
+              key={box.id}
+              position={box.position}
+              args={[
+                box.size[0] / 2,
+                box.size[1] / 2,
+                box.size[2] / 2,
+              ]}
+            />
+          ) : null,
+        )}
       </RigidBody>
 
       <ArtDirectionPass quality={quality} />
