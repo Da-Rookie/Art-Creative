@@ -1,5 +1,33 @@
 # M5 Runtime GLB Adoption — Review Checkpoint
 
+## Runtime review follow-up — 21 Dec 2026
+
+This follow-up keeps the existing M5 review candidate reversible and does not mark Form or Runtime complete.
+
+### Source updates pushed after the initial review
+
+- `src/world/World.tsx`: the temporary `ArtDirectionPass` is no longer mounted over the reviewed GLB scene. The GLB tier set remains the visual source; the connected layout remains the collision source.
+- `src/world/World.tsx`: reduced the broad cyan/magenta HQ light wash to localized warm-neutral and desaturated-cyan practical accents; reduced the ceiling-strip emissive intensity. The original DedDrop JPEG and its rendering path were not changed.
+- `tests/runtime-scene-wiring.test.ts`: added source-wiring regression checks for GLB presence, no temporary overlay mount, direct Rapier collider placement, moving shelf visual/collider pairing, and localized HQ lighting.
+
+### Verification boundary for this follow-up
+
+- **Source inspected:** latest feature-branch `World.tsx`, `RuntimeGlbAssets.tsx`, `SecretShelf.tsx`, `layout.ts`, GLB manifest and relevant gameplay tests.
+- **Existing preview evidence:** Vercel deployment for commit `437efdb` was observed as **READY** before this follow-up. That build does not include the later commits listed below.
+- **NOT RUN in this execution:** `npm run typecheck`, `npm run lint`, `npm test`, production build, browser/WebGL visual review, and device profiling. The new regression tests are committed but have not been executed here.
+- **PENDING:** verify the latest commit in a fresh preview/browser session; owner review of Bookstore/facade alignment, floor contact, stairs, moving shelf, HQ arrival and logo; final Form/Runtime gates.
+
+### Follow-up commits
+
+- `437efdb` — remove temporary art-direction overlay.
+- `d3cbe84` — localize HQ practical lighting.
+- `6e54e15` — add runtime scene-wiring regression test.
+- `2d31158` — correct runtime asset-path assertions in the regression test.
+
+No binary GLB or logo asset was modified. No `main` merge or production release was performed.
+
+---
+
 **Branch:** `feat/engine-foundation`  
 **Scope:** activate the existing M4 GLB tiers as the visual source for the connected runtime, for Product Owner visual review.  
 **Owner direction:** all GLB cross-checks and asset reviews are treated as approved for this runtime review pass. This does not claim independent browser/WebGL verification.
