@@ -115,29 +115,34 @@ export function World() {
 
       <pointLight
         position={[-4, -1.4, 8]}
-        color="#72e0e5"
-        intensity={95}
-        distance={17}
+        color="#caa979"
+        intensity={22}
+        distance={6.5}
+        decay={2}
       />
       <pointLight
         position={[7, -1.4, 10]}
-        color="#d693c3"
-        intensity={75}
-        distance={15}
+        color="#91b5ba"
+        intensity={18}
+        distance={5.5}
+        decay={2}
       />
       <pointLight
         position={[0, -1.5, 1.5]}
-        color="#b9cdd2"
-        intensity={45}
-        distance={10}
+        color="#d0c8b7"
+        intensity={18}
+        distance={6}
+        decay={2}
       />
       {[-8, -4, 0, 4, 8].map((x) => (
         <mesh key={x} position={[x, -1.04, 8.5]}>
           <boxGeometry args={[0.12, 0.1, 16]} />
           <meshStandardMaterial
-            color="#72898b"
-            emissive="#6db2ba"
-            emissiveIntensity={0.8}
+            color="#66736e"
+            emissive="#587c77"
+            emissiveIntensity={0.25}
+            roughness={0.7}
+            metalness={0.25}
           />
         </mesh>
       ))}
