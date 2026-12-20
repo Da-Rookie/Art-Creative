@@ -19,7 +19,7 @@ describe("runtime scene visual/physics wiring", () => {
       "hq",
     ]) {
       expect(runtimeAssetsSource).toContain(
-        `/${asset}-high.glb`,
+        `/assets/deddrop/runtime/${asset}-high.glb`,
       );
     }
   });
