@@ -8,7 +8,7 @@ import {
   type RapierRigidBody,
 } from "@react-three/rapier";
 import { useFrame } from "@react-three/fiber";
-import { Group } from "three";
+import type { Group } from "three";
 import { RuntimeShelfGlb } from "./RuntimeGlbAssets";
 import { runtime, useSession } from "../game/runtime";
 import {
