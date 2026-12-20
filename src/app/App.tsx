@@ -164,13 +164,13 @@ function Menu() {
           </button>
         )}
         <p className="prototype-note">
-          Engineering prototype · provisional spaces & skinned proxy
+          GLB asset review build · owner visual review in progress
           <br />
           {touchControls
             ? "Touch controls · Landscape recommended"
             : "Desktop keyboard + mouse"}
           <br />
-          Final art and production approval pending
+          Runtime QA and final production approval pending
         </p>
       </section>
     </div>
@@ -261,7 +261,7 @@ export default function App() {
               <kbd>WASD</kbd> Move <kbd>SHIFT</kbd> Run <kbd>DRAG</kbd> Look{" "}
               <kbd>E</kbd> Interact
             </span>
-            <span>PROVISIONAL GEOMETRY · NOT FINAL ART</span>
+            <span>GLB ASSET REVIEW · RUNTIME QA PENDING</span>
           </footer>
         </>
       )}
