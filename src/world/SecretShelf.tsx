@@ -9,6 +9,7 @@ import {
 } from "@react-three/rapier";
 import { useFrame } from "@react-three/fiber";
 import { Group } from "three";
+import { RuntimeShelfGlb } from "./RuntimeGlbAssets";
 import { runtime, useSession } from "../game/runtime";
 import {
   confirmClearance,
@@ -23,6 +24,7 @@ import { controllerConfig } from "../game/config";
 export function SecretShelf() {
   const body = useRef<RapierRigidBody>(null),
     visual = useRef<Group>(null);
+  const quality = useSession((s) => s.quality);
   const { world, rapier } = useRapier();
   useBeforePhysicsStep(() => {
     if (!body.current) return;
@@ -108,30 +110,12 @@ export function SecretShelf() {
         args={[shelf.size[0] / 2, shelf.size[1] / 2, shelf.size[2] / 2]}
       />
       <group ref={visual}>
-        <mesh castShadow receiveShadow>
-          <boxGeometry args={shelf.size} />
-          <meshStandardMaterial color="#443025" roughness={0.85} />
-        </mesh>
-        {[0, 1, 2, 3].map((row) => (
-          <group key={row} position={[0, -0.85 + row * 0.55, -0.39]}>
-            <mesh position={[0, -0.18, 0]}>
-              <boxGeometry args={[1.84, 0.055, 0.16]} />
-              <meshStandardMaterial color="#9b7953" />
-            </mesh>
-            {Array.from({ length: 11 }, (_, i) => (
-              <mesh key={i} position={[-0.78 + i * 0.15, 0, 0]}>
-                <boxGeometry args={[0.11, 0.28 + (i % 3) * 0.04, 0.12]} />
-                <meshStandardMaterial
-                  color={["#716448", "#7a463d", "#465d4d", "#5b5350"][i % 4]}
-                />
-              </mesh>
-            ))}
-          </group>
-        ))}
-        <mesh position={[0, 0.15, -0.39]}>
-          <boxGeometry args={[0.1, 0.39, 0.15]} />
-          <meshStandardMaterial color="#c5a975" roughness={0.65} />
-        </mesh>
+        {/* GLB coordinates are world-authored; offset into the moving body frame. */}
+        <group
+          position={[-shelf.closed[0], -shelf.closed[1], -shelf.closed[2]]}
+        >
+          <RuntimeShelfGlb quality={quality} />
+        </group>
       </group>
     </RigidBody>
   );
