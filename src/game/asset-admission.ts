@@ -1,7 +1,8 @@
 /**
- * Gatekeeper for future authored 3D asset packages. This is a pure policy check,
- * NOT a substitute for Blender inspection, hash comparison or human approval.
- * A caller must provide independent review evidence; no real assets are admitted yet.
+ * Gatekeeper for authored 3D asset packages. The current M4 GLB tiers are
+ * exposed for owner visual review through the runtime manifest, but this pure
+ * policy check remains the final evidence gate for production admission.
+ * It is NOT a substitute for Blender inspection, hash comparison or approval.
  */
 export type AssetKind = "environment" | "operative" | "prop";
 export type ReviewState = "PENDING" | "APPROVED" | "REJECTED";
