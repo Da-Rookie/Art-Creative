@@ -118,3 +118,20 @@ The first browser review should pay particular attention to coordinate alignment
 **Gate boundary:** this PASS is only the owner-authorized *preview override*. It is not a formal M4 Form Gate approval or M5 Runtime Gate approval. The existing Form evidence matrix remains authoritative and still records incomplete Bookstore per-group closeups, incomplete individual HQ microdetail review, missing WebGL/live-route verification, and pending human artistic acceptance. These checks have not been converted to PASS. Runtime/device profiling and live browser route verification remain pending.
 
 **Verification in this execution:** source files and manifest wiring were re-read after the commits. Automated typecheck, lint, Vitest, production build, authenticated browser/WebGL inspection, and device profiling were not executed in the available workspace. The next deployment must be checked against the exact feature-branch commit before relying on the preview.
+
+
+## Verification update after preview build — 21 Dec 2026
+
+This section supersedes the earlier “NOT RUN” statement above for the build checks only.
+
+- **PASS — Vercel Preview READY:** deployment `dpl_5jLjUUVpRS323SHHrSQFHsyqdNjf`, commit `c3290bcfded5527a2c50b208d98e1a70d64a18e6`.
+- **PASS — `npm run build`:** Vercel ran brand verification, runtime GLB verification, `tsc --noEmit`, and Vite production build. Vite transformed 591 modules and finished successfully.
+- **PASS — brand integrity:** original DedDrop JPEG SHA-256 matched the locked value.
+- **PASS — runtime asset integrity:** all 15 GLB files matched manifest byte sizes and SHA-256 hashes.
+- **WARNING — bundle size:** physics chunk is 2,236.62 kB minified (842.32 kB gzip); existing Vite 500 kB chunk warning remains.
+- **NOT RUN:** Vitest, ESLint, Playwright/E2E, device profiling, and interactive gameplay review.
+- **GitHub Actions:** run `50828315963` ended in `startup_failure` before any job started; this is not a test result.
+- **Browser access boundary:** the Preview URL returned HTTP 302 to Vercel SSO from the available browser session. The deployment is READY, but authenticated WebGL gameplay was not inspected here.
+
+The preview is ready for owner inspection at:
+`https://deddrop-git-feat-engine-foundation-darookies-projects.vercel.app`
