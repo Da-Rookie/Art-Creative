@@ -66,7 +66,7 @@
       "nativeSha256": "4158c2d5c5a76b7bd0b25fb30a96ddfe84da8590cfd67687b61b121b79d14b14",
       "purpose": "OWNER_APPROVED_FOR_RUNTIME_VISUAL_REVIEW",
       "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
-      "runtimeComposition": "DETAIL_GL B; structural floor, walls, glazing and ceiling rendered from src/world/structural-shell.ts"
+      "runtimeComposition": "DETAIL GLB; structural floor, walls, glazing and ceiling rendered from src/world/structural-shell.ts"
     },
     {
       "id": "bookstore",
@@ -81,7 +81,7 @@
       "nativeSha256": "4158c2d5c5a76b7bd0b25fb30a96ddfe84da8590cfd67687b61b121b79d14b14",
       "purpose": "OWNER_APPROVED_FOR_RUNTIME_VISUAL_REVIEW",
       "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
-      "runtimeComposition": "DETAIL_GL B; structural floor, walls, glazing and ceiling rendered from src/world/structural-shell.ts"
+      "runtimeComposition": "DETAIL GLB; structural floor, walls, glazing and ceiling rendered from src/world/structural-shell.ts"
     },
     {
       "id": "bookstore",
@@ -96,7 +96,7 @@
       "nativeSha256": "4158c2d5c5a76b7bd0b25fb30a96ddfe84da8590cfd67687b61b121b79d14b14",
       "purpose": "OWNER_APPROVED_FOR_RUNTIME_VISUAL_REVIEW",
       "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
-      "runtimeComposition": "DETAIL_GL B; structural floor, walls, glazing and ceiling rendered from src/world/structural-shell.ts"
+      "runtimeComposition": "DETAIL GLB; structural floor, walls, glazing and ceiling rendered from src/world/structural-shell.ts"
     },
     {
       "id": "stairs",
