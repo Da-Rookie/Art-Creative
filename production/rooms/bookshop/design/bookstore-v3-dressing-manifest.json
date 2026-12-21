@@ -2,7 +2,7 @@
   "schema": "deddrop.bookstore.dressing.v1",
   "version": 1,
   "date": "2026-10-20",
-  "status": "OWNER_APPROVED_M2_BOOKSTORE_V3_DRESSING_DESIGN_ONLY_NOT_MODELED",
+  "status": "OWNER_PREVIEW_REVIEWED_M4_CANDIDATE",
   "sourceLayout": "production/rooms/bookshop/design/bookstore-v3-layout-proposal.json",
   "sourceBible": "production/rooms/bookshop/design/BOOKSTORE_V3_INTERIOR_DRESSING_BIBLE_V1.md",
   "authority": "Product Owner approved all 50 dressing families as M2 design intent on 2026-10-20 under DEC-021. No final asset/text/artwork license approval, Blender Form, Runtime, purchase, or merge is implied.",
@@ -50,7 +50,10 @@
       "placementRule": "mat surface and existing joinery; flush",
       "visualPriority": "medium",
       "approval": "OWNER_APPROVED_M2_DESIGN_TARGET",
-      "meshStatus": "NOT_STARTED"
+      "meshStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 1,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/authoring-receipt.json + owner review gallery renders"
     },
     {
       "id": "BD-002",
@@ -64,7 +67,10 @@
       "placementRule": "curated supported stacks and face-outs; no blocked glass sightline",
       "visualPriority": "high",
       "approval": "OWNER_APPROVED_M2_DESIGN_TARGET",
-      "meshStatus": "NOT_STARTED"
+      "meshStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 153,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/authoring-receipt.json + owner review gallery renders"
     },
     {
       "id": "BD-003",
@@ -78,7 +84,10 @@
       "placementRule": "attached to podium/bookstands, no floor clutter",
       "visualPriority": "medium",
       "approval": "OWNER_APPROVED_M2_DESIGN_TARGET",
-      "meshStatus": "NOT_STARTED"
+      "meshStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 4,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/authoring-receipt.json + owner review gallery renders"
     },
     {
       "id": "BD-004",
@@ -92,7 +101,10 @@
       "placementRule": "different silhouette and palette from left window",
       "visualPriority": "high",
       "approval": "OWNER_APPROVED_M2_DESIGN_TARGET",
-      "meshStatus": "NOT_STARTED"
+      "meshStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 153,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/authoring-receipt.json + owner review gallery renders"
     },
     {
       "id": "BD-005",
@@ -106,7 +118,10 @@
       "placementRule": "on podium card holder",
       "visualPriority": "medium",
       "approval": "OWNER_APPROVED_M2_DESIGN_TARGET",
-      "meshStatus": "NOT_STARTED"
+      "meshStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 4,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/authoring-receipt.json + owner review gallery renders"
     },
     {
       "id": "BD-006",
@@ -120,7 +135,10 @@
       "placementRule": "surface-only on chair, no footprint change",
       "visualPriority": "high",
       "approval": "OWNER_APPROVED_M2_DESIGN_TARGET",
-      "meshStatus": "NOT_STARTED"
+      "meshStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 3,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/authoring-receipt.json + owner review gallery renders"
     },
     {
       "id": "BD-007",
@@ -134,7 +152,10 @@
       "placementRule": "surface-only on chair; preserve view from entrance",
       "visualPriority": "high",
       "approval": "OWNER_APPROVED_M2_DESIGN_TARGET",
-      "meshStatus": "NOT_STARTED"
+      "meshStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 3,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/authoring-receipt.json + owner review gallery renders"
     },
     {
       "id": "BD-008",
@@ -148,7 +169,10 @@
       "placementRule": "on table, not clipping lamp or cup",
       "visualPriority": "hero",
       "approval": "OWNER_APPROVED_M2_DESIGN_TARGET",
-      "meshStatus": "NOT_STARTED"
+      "meshStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 27,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/authoring-receipt.json + owner review gallery renders"
     },
     {
       "id": "BD-009",
@@ -162,7 +186,10 @@
       "placementRule": "on table with real support",
       "visualPriority": "high",
       "approval": "OWNER_APPROVED_M2_DESIGN_TARGET",
-      "meshStatus": "NOT_STARTED"
+      "meshStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 6,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/authoring-receipt.json + owner review gallery renders"
     },
     {
       "id": "BD-010",
@@ -176,7 +203,10 @@
       "placementRule": "well away from paper and table edge",
       "visualPriority": "high",
       "approval": "OWNER_APPROVED_M2_DESIGN_TARGET",
-      "meshStatus": "NOT_STARTED"
+      "meshStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 3,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/authoring-receipt.json + owner review gallery renders"
     },
     {
       "id": "BD-011",
@@ -190,7 +220,10 @@
       "placementRule": "coupled with LGT-04 design anchor; exact photometrics pending",
       "visualPriority": "hero",
       "approval": "OWNER_APPROVED_M2_DESIGN_TARGET",
-      "meshStatus": "NOT_STARTED"
+      "meshStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 7,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/authoring-receipt.json + owner review gallery renders"
     },
     {
       "id": "BD-012",
@@ -204,7 +237,10 @@
       "placementRule": "classify runs by region, heavy atlas at low levels",
       "visualPriority": "medium",
       "approval": "OWNER_APPROVED_M2_DESIGN_TARGET",
-      "meshStatus": "NOT_STARTED"
+      "meshStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 1395,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/authoring-receipt.json + owner review gallery renders"
     },
     {
       "id": "BD-013",
@@ -218,7 +254,10 @@
       "placementRule": "on shelving not an aisle fixture",
       "visualPriority": "medium",
       "approval": "OWNER_APPROVED_M2_DESIGN_TARGET",
-      "meshStatus": "NOT_STARTED"
+      "meshStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 1,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/authoring-receipt.json + owner review gallery renders"
     },
     {
       "id": "BD-014",
@@ -232,7 +271,10 @@
       "placementRule": "series grouped with controlled gaps",
       "visualPriority": "medium",
       "approval": "OWNER_APPROVED_M2_DESIGN_TARGET",
-      "meshStatus": "NOT_STARTED"
+      "meshStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 1395,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/authoring-receipt.json + owner review gallery renders"
     },
     {
       "id": "BD-015",
@@ -246,7 +288,10 @@
       "placementRule": "contact shelf support; no floating sign",
       "visualPriority": "medium",
       "approval": "OWNER_APPROVED_M2_DESIGN_TARGET",
-      "meshStatus": "NOT_STARTED"
+      "meshStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 1,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/authoring-receipt.json + owner review gallery renders"
     },
     {
       "id": "BD-016",
@@ -260,7 +305,10 @@
       "placementRule": "author/subject sections with book thickness variety",
       "visualPriority": "medium",
       "approval": "OWNER_APPROVED_M2_DESIGN_TARGET",
-      "meshStatus": "NOT_STARTED"
+      "meshStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 1395,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/authoring-receipt.json + owner review gallery renders"
     },
     {
       "id": "BD-017",
@@ -274,7 +322,10 @@
       "placementRule": "attached near genuinely recommended book",
       "visualPriority": "medium",
       "approval": "OWNER_APPROVED_M2_DESIGN_TARGET",
-      "meshStatus": "NOT_STARTED"
+      "meshStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 1,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/authoring-receipt.json + owner review gallery renders"
     },
     {
       "id": "BD-018",
@@ -288,7 +339,10 @@
       "placementRule": "vary large/small books with labeled subgenres",
       "visualPriority": "medium",
       "approval": "OWNER_APPROVED_M2_DESIGN_TARGET",
-      "meshStatus": "NOT_STARTED"
+      "meshStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 1395,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/authoring-receipt.json + owner review gallery renders"
     },
     {
       "id": "BD-019",
@@ -302,7 +356,10 @@
       "placementRule": "shelf-mounted and legible at close view",
       "visualPriority": "medium",
       "approval": "OWNER_APPROVED_M2_DESIGN_TARGET",
-      "meshStatus": "NOT_STARTED"
+      "meshStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 1,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/authoring-receipt.json + owner review gallery renders"
     },
     {
       "id": "BD-020",
@@ -316,7 +373,10 @@
       "placementRule": "oversize and heavy volumes low",
       "visualPriority": "medium",
       "approval": "OWNER_APPROVED_M2_DESIGN_TARGET",
-      "meshStatus": "NOT_STARTED"
+      "meshStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 1395,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/authoring-receipt.json + owner review gallery renders"
     },
     {
       "id": "BD-021",
@@ -330,7 +390,10 @@
       "placementRule": "inside shelving depth with real support",
       "visualPriority": "high",
       "approval": "OWNER_APPROVED_M2_DESIGN_TARGET",
-      "meshStatus": "NOT_STARTED"
+      "meshStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 1,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/authoring-receipt.json + owner review gallery renders"
     },
     {
       "id": "BD-022",
@@ -344,7 +407,10 @@
       "placementRule": "some consistent series; curated higher-turnover empty gaps",
       "visualPriority": "medium",
       "approval": "OWNER_APPROVED_M2_DESIGN_TARGET",
-      "meshStatus": "NOT_STARTED"
+      "meshStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 1395,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/authoring-receipt.json + owner review gallery renders"
     },
     {
       "id": "BD-023",
@@ -358,7 +424,10 @@
       "placementRule": "no signs taller than shelf unit",
       "visualPriority": "medium",
       "approval": "OWNER_APPROVED_M2_DESIGN_TARGET",
-      "meshStatus": "NOT_STARTED"
+      "meshStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 1,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/authoring-receipt.json + owner review gallery renders"
     },
     {
       "id": "BD-024",
@@ -372,7 +441,10 @@
       "placementRule": "short logical stack groups, easy browse flow",
       "visualPriority": "medium",
       "approval": "OWNER_APPROVED_M2_DESIGN_TARGET",
-      "meshStatus": "NOT_STARTED"
+      "meshStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 1188,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/authoring-receipt.json + owner review gallery renders"
     },
     {
       "id": "BD-025",
@@ -386,7 +458,10 @@
       "placementRule": "mounted within fixture footprint",
       "visualPriority": "medium",
       "approval": "OWNER_APPROVED_M2_DESIGN_TARGET",
-      "meshStatus": "NOT_STARTED"
+      "meshStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 1,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/authoring-receipt.json + owner review gallery renders"
     },
     {
       "id": "BD-026",
@@ -400,7 +475,10 @@
       "placementRule": "visible different rhythm from first island",
       "visualPriority": "medium",
       "approval": "OWNER_APPROVED_M2_DESIGN_TARGET",
-      "meshStatus": "NOT_STARTED"
+      "meshStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 1188,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/authoring-receipt.json + owner review gallery renders"
     },
     {
       "id": "BD-027",
@@ -414,7 +492,10 @@
       "placementRule": "clip-on to rack, no aisle protrusion",
       "visualPriority": "medium",
       "approval": "OWNER_APPROVED_M2_DESIGN_TARGET",
-      "meshStatus": "NOT_STARTED"
+      "meshStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 1,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/authoring-receipt.json + owner review gallery renders"
     },
     {
       "id": "BD-028",
@@ -428,7 +509,10 @@
       "placementRule": "do not place huge heavy books on high narrow shelf",
       "visualPriority": "medium",
       "approval": "OWNER_APPROVED_M2_DESIGN_TARGET",
-      "meshStatus": "NOT_STARTED"
+      "meshStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 1188,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/authoring-receipt.json + owner review gallery renders"
     },
     {
       "id": "BD-029",
@@ -442,7 +526,10 @@
       "placementRule": "shelf-mounted",
       "visualPriority": "medium",
       "approval": "OWNER_APPROVED_M2_DESIGN_TARGET",
-      "meshStatus": "NOT_STARTED"
+      "meshStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 1,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/authoring-receipt.json + owner review gallery renders"
     },
     {
       "id": "BD-030",
@@ -456,7 +543,10 @@
       "placementRule": "supported stacks; keep negative tabletop space",
       "visualPriority": "high",
       "approval": "OWNER_APPROVED_M2_DESIGN_TARGET",
-      "meshStatus": "NOT_STARTED"
+      "meshStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 18,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/authoring-receipt.json + owner review gallery renders"
     },
     {
       "id": "BD-031",
@@ -470,7 +560,10 @@
       "placementRule": "within table footprint, sight line from spine",
       "visualPriority": "hero",
       "approval": "OWNER_APPROVED_M2_DESIGN_TARGET",
-      "meshStatus": "NOT_STARTED"
+      "meshStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 11,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/authoring-receipt.json + owner review gallery renders"
     },
     {
       "id": "BD-032",
@@ -484,7 +577,10 @@
       "placementRule": "anchored cards on table, not flying",
       "visualPriority": "medium",
       "approval": "OWNER_APPROVED_M2_DESIGN_TARGET",
-      "meshStatus": "NOT_STARTED"
+      "meshStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 4,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/authoring-receipt.json + owner review gallery renders"
     },
     {
       "id": "BD-033",
@@ -498,7 +594,10 @@
       "placementRule": "employee work side within counter footprint",
       "visualPriority": "hero",
       "approval": "OWNER_APPROVED_M2_DESIGN_TARGET",
-      "meshStatus": "NOT_STARTED"
+      "meshStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 33,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/authoring-receipt.json + owner review gallery renders"
     },
     {
       "id": "BD-034",
@@ -512,7 +611,10 @@
       "placementRule": "behind transaction edge, staged like daily work",
       "visualPriority": "high",
       "approval": "OWNER_APPROVED_M2_DESIGN_TARGET",
-      "meshStatus": "NOT_STARTED"
+      "meshStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 11,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/authoring-receipt.json + owner review gallery renders"
     },
     {
       "id": "BD-035",
@@ -526,7 +628,10 @@
       "placementRule": "employee accessible grouped by action, scissors safe",
       "visualPriority": "high",
       "approval": "OWNER_APPROVED_M2_DESIGN_TARGET",
-      "meshStatus": "NOT_STARTED"
+      "meshStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 10,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/authoring-receipt.json + owner review gallery renders"
     },
     {
       "id": "BD-036",
@@ -540,7 +645,10 @@
       "placementRule": "bags stored behind/below counter, not floor aisle",
       "visualPriority": "medium",
       "approval": "OWNER_APPROVED_M2_DESIGN_TARGET",
-      "meshStatus": "NOT_STARTED"
+      "meshStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 10,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/authoring-receipt.json + owner review gallery renders"
     },
     {
       "id": "BD-037",
@@ -554,7 +662,10 @@
       "placementRule": "front edge never completely cluttered",
       "visualPriority": "medium",
       "approval": "OWNER_APPROVED_M2_DESIGN_TARGET",
-      "meshStatus": "NOT_STARTED"
+      "meshStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 4,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/authoring-receipt.json + owner review gallery renders"
     },
     {
       "id": "BD-038",
@@ -568,7 +679,10 @@
       "placementRule": "no changes to stool collision footprint",
       "visualPriority": "medium",
       "approval": "OWNER_APPROVED_M2_DESIGN_TARGET",
-      "meshStatus": "NOT_STARTED"
+      "meshStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 8,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/authoring-receipt.json + owner review gallery renders"
     },
     {
       "id": "BD-039",
@@ -582,7 +696,10 @@
       "placementRule": "inside/atop cabinet shelving not aisle",
       "visualPriority": "high",
       "approval": "OWNER_APPROVED_M2_DESIGN_TARGET",
-      "meshStatus": "NOT_STARTED"
+      "meshStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 10,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/authoring-receipt.json + owner review gallery renders"
     },
     {
       "id": "BD-040",
@@ -596,7 +713,10 @@
       "placementRule": "cabinet interior on supported slots",
       "visualPriority": "medium",
       "approval": "OWNER_APPROVED_M2_DESIGN_TARGET",
-      "meshStatus": "NOT_STARTED"
+      "meshStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 10,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/authoring-receipt.json + owner review gallery renders"
     },
     {
       "id": "BD-041",
@@ -610,7 +730,10 @@
       "placementRule": "low density, supported display, accessible cabinet",
       "visualPriority": "hero",
       "approval": "OWNER_APPROVED_M2_DESIGN_TARGET",
-      "meshStatus": "NOT_STARTED"
+      "meshStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 360,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/authoring-receipt.json + owner review gallery renders"
     },
     {
       "id": "BD-042",
@@ -624,7 +747,10 @@
       "placementRule": "built into fixture geometry, don't imply phantom opening",
       "visualPriority": "high",
       "approval": "OWNER_APPROVED_M2_DESIGN_TARGET",
-      "meshStatus": "NOT_STARTED"
+      "meshStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 10,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/authoring-receipt.json + owner review gallery renders"
     },
     {
       "id": "BD-043",
@@ -638,7 +764,10 @@
       "placementRule": "support every displayed rare book",
       "visualPriority": "high",
       "approval": "OWNER_APPROVED_M2_DESIGN_TARGET",
-      "meshStatus": "NOT_STARTED"
+      "meshStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 4,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/authoring-receipt.json + owner review gallery renders"
     },
     {
       "id": "BD-044",
@@ -652,7 +781,10 @@
       "placementRule": "moves with one existing shelf assembly only, no stationary bridge",
       "visualPriority": "medium",
       "approval": "OWNER_APPROVED_M2_DESIGN_TARGET",
-      "meshStatus": "NOT_STARTED"
+      "meshStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 908,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/authoring-receipt.json + owner review gallery renders"
     },
     {
       "id": "BD-045",
@@ -666,7 +798,10 @@
       "placementRule": "fixed to moving assembly; no neon or revealing brand mark",
       "visualPriority": "hero",
       "approval": "OWNER_APPROVED_M2_DESIGN_TARGET",
-      "meshStatus": "NOT_STARTED"
+      "meshStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 9,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/authoring-receipt.json + owner review gallery renders"
     },
     {
       "id": "BD-046",
@@ -680,7 +815,10 @@
       "placementRule": "inside existing mechanical volume only; no swept collision intrusion",
       "visualPriority": "high",
       "approval": "OWNER_APPROVED_M2_DESIGN_TARGET",
-      "meshStatus": "NOT_STARTED"
+      "meshStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 4,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/authoring-receipt.json + owner review gallery renders"
     },
     {
       "id": "BD-047",
@@ -694,7 +832,10 @@
       "placementRule": "LGT-01–03 existing concepts only; no new lamp placements",
       "visualPriority": "high",
       "approval": "OWNER_APPROVED_M2_DESIGN_TARGET",
-      "meshStatus": "NOT_STARTED"
+      "meshStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 15,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/authoring-receipt.json + owner review gallery renders"
     },
     {
       "id": "BD-048",
@@ -708,7 +849,10 @@
       "placementRule": "within glazing surfaces, keep view readable",
       "visualPriority": "medium",
       "approval": "OWNER_APPROVED_M2_DESIGN_TARGET",
-      "meshStatus": "NOT_STARTED"
+      "meshStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 2,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/authoring-receipt.json + owner review gallery renders"
     },
     {
       "id": "BD-049",
@@ -722,7 +866,10 @@
       "placementRule": "decal/macro material only, no added wall/floor fixtures",
       "visualPriority": "medium",
       "approval": "OWNER_APPROVED_M2_DESIGN_TARGET",
-      "meshStatus": "NOT_STARTED"
+      "meshStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 9,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/authoring-receipt.json + owner review gallery renders"
     },
     {
       "id": "BD-050",
@@ -736,7 +883,10 @@
       "placementRule": "surface material only; preserve walking collision",
       "visualPriority": "medium",
       "approval": "OWNER_APPROVED_M2_DESIGN_TARGET",
-      "meshStatus": "NOT_STARTED"
+      "meshStatus": "MATERIAL_REVIEW_CANDIDATE",
+      "authoredObjectCount": 1,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/authoring-receipt.json + owner review gallery renders"
     }
   ],
   "architecturalSystemAnchors": {
@@ -775,5 +925,14 @@
       "gameplay and collider changes",
       "production deployment or merge to main"
     ]
+  },
+  "ownerPreviewReview": {
+    "status": "PASS_FOR_OWNER_REVIEW",
+    "date": "2026-12-21",
+    "groupsReviewed": 50,
+    "authoredStatusSource": "production/generated/m4-production/review/authoring-receipt.json",
+    "formalFormGate": "PENDING_OWNER",
+    "runtimeGate": "PENDING_LIVE_WEBGL_AND_TRAVERSAL",
+    "note": "All 50 groups are matched to the actual native authoring receipt. One group remains a material-review candidate; this preview status does not claim final material or runtime approval."
   }
 }
