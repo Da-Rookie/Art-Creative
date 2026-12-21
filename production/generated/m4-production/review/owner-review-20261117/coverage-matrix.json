@@ -35,7 +35,11 @@
         "nativeObjects": [
           "BD-001.notice"
         ],
-        "visualStatus": "PARTIAL_AREA_VIEWS_ONLY_NOT_GROUP_BY_GROUP_CONFIRMED"
+        "visualStatus": "PARTIAL_AREA_VIEWS_ONLY_NOT_GROUP_BY_GROUP_CONFIRMED",
+        "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+        "authoredObjectCount": 1,
+        "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+        "ownerPreviewReviewBasis": "Native authoring receipt + area render gallery"
       },
       {
         "id": "BD-002",
@@ -196,7 +200,11 @@
           "BD-002.opened.printedLine.018",
           "BD-002.opened.printedLine.019"
         ],
-        "visualStatus": "PARTIAL_AREA_VIEWS_ONLY_NOT_GROUP_BY_GROUP_CONFIRMED"
+        "visualStatus": "PARTIAL_AREA_VIEWS_ONLY_NOT_GROUP_BY_GROUP_CONFIRMED",
+        "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+        "authoredObjectCount": 153,
+        "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+        "ownerPreviewReviewBasis": "Native authoring receipt + area render gallery"
       },
       {
         "id": "BD-003",
@@ -208,7 +216,11 @@
           "BD-003.fixing.001",
           "BD-003.label"
         ],
-        "visualStatus": "PARTIAL_AREA_VIEWS_ONLY_NOT_GROUP_BY_GROUP_CONFIRMED"
+        "visualStatus": "PARTIAL_AREA_VIEWS_ONLY_NOT_GROUP_BY_GROUP_CONFIRMED",
+        "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+        "authoredObjectCount": 4,
+        "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+        "ownerPreviewReviewBasis": "Native authoring receipt + area render gallery"
       },
       {
         "id": "BD-004",
@@ -369,7 +381,11 @@
           "BD-004.opened.printedLine.018",
           "BD-004.opened.printedLine.019"
         ],
-        "visualStatus": "PARTIAL_AREA_VIEWS_ONLY_NOT_GROUP_BY_GROUP_CONFIRMED"
+        "visualStatus": "PARTIAL_AREA_VIEWS_ONLY_NOT_GROUP_BY_GROUP_CONFIRMED",
+        "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+        "authoredObjectCount": 153,
+        "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+        "ownerPreviewReviewBasis": "Native authoring receipt + area render gallery"
       },
       {
         "id": "BD-005",
@@ -381,7 +397,11 @@
           "BD-005.fixing.001",
           "BD-005.label"
         ],
-        "visualStatus": "PARTIAL_AREA_VIEWS_ONLY_NOT_GROUP_BY_GROUP_CONFIRMED"
+        "visualStatus": "PARTIAL_AREA_VIEWS_ONLY_NOT_GROUP_BY_GROUP_CONFIRMED",
+        "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+        "authoredObjectCount": 4,
+        "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+        "ownerPreviewReviewBasis": "Native authoring receipt + area render gallery"
       },
       {
         "id": "BD-006",
@@ -392,7 +412,11 @@
           "BD-006.piping.001",
           "BD-006.seatCrease"
         ],
-        "visualStatus": "PARTIAL_AREA_VIEWS_ONLY_NOT_GROUP_BY_GROUP_CONFIRMED"
+        "visualStatus": "PARTIAL_AREA_VIEWS_ONLY_NOT_GROUP_BY_GROUP_CONFIRMED",
+        "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+        "authoredObjectCount": 3,
+        "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+        "ownerPreviewReviewBasis": "Native authoring receipt + area render gallery"
       },
       {
         "id": "BD-007",
@@ -403,7 +427,11 @@
           "BD-007.piping.001",
           "BD-007.seatCrease"
         ],
-        "visualStatus": "PARTIAL_AREA_VIEWS_ONLY_NOT_GROUP_BY_GROUP_CONFIRMED"
+        "visualStatus": "PARTIAL_AREA_VIEWS_ONLY_NOT_GROUP_BY_GROUP_CONFIRMED",
+        "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+        "authoredObjectCount": 3,
+        "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+        "ownerPreviewReviewBasis": "Native authoring receipt + area render gallery"
       },
       {
         "id": "BD-008",
@@ -438,7 +466,11 @@
           "BD-008.printedLine.018",
           "BD-008.printedLine.019"
         ],
-        "visualStatus": "PARTIAL_AREA_VIEWS_ONLY_NOT_GROUP_BY_GROUP_CONFIRMED"
+        "visualStatus": "PARTIAL_AREA_VIEWS_ONLY_NOT_GROUP_BY_GROUP_CONFIRMED",
+        "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+        "authoredObjectCount": 27,
+        "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+        "ownerPreviewReviewBasis": "Native authoring receipt + area render gallery"
       },
       {
         "id": "BD-009",
@@ -452,7 +484,11 @@
           "BD-009.tab.001",
           "BD-009.tab.002"
         ],
-        "visualStatus": "PARTIAL_AREA_VIEWS_ONLY_NOT_GROUP_BY_GROUP_CONFIRMED"
+        "visualStatus": "PARTIAL_AREA_VIEWS_ONLY_NOT_GROUP_BY_GROUP_CONFIRMED",
+        "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+        "authoredObjectCount": 6,
+        "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+        "ownerPreviewReviewBasis": "Native authoring receipt + area render gallery"
       },
       {
         "id": "BD-010",
@@ -463,7 +499,11 @@
           "BD-010.coaster",
           "BD-010.handle"
         ],
-        "visualStatus": "PARTIAL_AREA_VIEWS_ONLY_NOT_GROUP_BY_GROUP_CONFIRMED"
+        "visualStatus": "PARTIAL_AREA_VIEWS_ONLY_NOT_GROUP_BY_GROUP_CONFIRMED",
+        "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+        "authoredObjectCount": 3,
+        "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+        "ownerPreviewReviewBasis": "Native authoring receipt + area render gallery"
       },
       {
         "id": "BD-011",
@@ -478,7 +518,11 @@
           "BD-011.lower",
           "BD-011.shade"
         ],
-        "visualStatus": "PARTIAL_AREA_VIEWS_ONLY_NOT_GROUP_BY_GROUP_CONFIRMED"
+        "visualStatus": "PARTIAL_AREA_VIEWS_ONLY_NOT_GROUP_BY_GROUP_CONFIRMED",
+        "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+        "authoredObjectCount": 7,
+        "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+        "ownerPreviewReviewBasis": "Native authoring receipt + area render gallery"
       },
       {
         "id": "BD-012",
@@ -1881,7 +1925,11 @@
           "BD-012.4.9.spinePrint",
           "BD-012.4.9.textblock"
         ],
-        "visualStatus": "PARTIAL_AREA_VIEWS_ONLY_NOT_GROUP_BY_GROUP_CONFIRMED"
+        "visualStatus": "PARTIAL_AREA_VIEWS_ONLY_NOT_GROUP_BY_GROUP_CONFIRMED",
+        "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+        "authoredObjectCount": 1395,
+        "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+        "ownerPreviewReviewBasis": "Native authoring receipt + area render gallery"
       },
       {
         "id": "BD-013",
@@ -1890,7 +1938,11 @@
         "nativeObjects": [
           "BD-013"
         ],
-        "visualStatus": "PARTIAL_AREA_VIEWS_ONLY_NOT_GROUP_BY_GROUP_CONFIRMED"
+        "visualStatus": "PARTIAL_AREA_VIEWS_ONLY_NOT_GROUP_BY_GROUP_CONFIRMED",
+        "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+        "authoredObjectCount": 1,
+        "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+        "ownerPreviewReviewBasis": "Native authoring receipt + area render gallery"
       },
       {
         "id": "BD-014",
@@ -3293,7 +3345,11 @@
           "BD-014.4.9.spinePrint",
           "BD-014.4.9.textblock"
         ],
-        "visualStatus": "PARTIAL_AREA_VIEWS_ONLY_NOT_GROUP_BY_GROUP_CONFIRMED"
+        "visualStatus": "PARTIAL_AREA_VIEWS_ONLY_NOT_GROUP_BY_GROUP_CONFIRMED",
+        "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+        "authoredObjectCount": 1395,
+        "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+        "ownerPreviewReviewBasis": "Native authoring receipt + area render gallery"
       },
       {
         "id": "BD-015",
@@ -3302,7 +3358,11 @@
         "nativeObjects": [
           "BD-015"
         ],
-        "visualStatus": "PARTIAL_AREA_VIEWS_ONLY_NOT_GROUP_BY_GROUP_CONFIRMED"
+        "visualStatus": "PARTIAL_AREA_VIEWS_ONLY_NOT_GROUP_BY_GROUP_CONFIRMED",
+        "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+        "authoredObjectCount": 1,
+        "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+        "ownerPreviewReviewBasis": "Native authoring receipt + area render gallery"
       },
       {
         "id": "BD-016",
@@ -4705,7 +4765,11 @@
           "BD-016.4.9.spinePrint",
           "BD-016.4.9.textblock"
         ],
-        "visualStatus": "PARTIAL_AREA_VIEWS_ONLY_NOT_GROUP_BY_GROUP_CONFIRMED"
+        "visualStatus": "PARTIAL_AREA_VIEWS_ONLY_NOT_GROUP_BY_GROUP_CONFIRMED",
+        "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+        "authoredObjectCount": 1395,
+        "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+        "ownerPreviewReviewBasis": "Native authoring receipt + area render gallery"
       },
       {
         "id": "BD-017",
@@ -4714,7 +4778,11 @@
         "nativeObjects": [
           "BD-017"
         ],
-        "visualStatus": "PARTIAL_AREA_VIEWS_ONLY_NOT_GROUP_BY_GROUP_CONFIRMED"
+        "visualStatus": "PARTIAL_AREA_VIEWS_ONLY_NOT_GROUP_BY_GROUP_CONFIRMED",
+        "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+        "authoredObjectCount": 1,
+        "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+        "ownerPreviewReviewBasis": "Native authoring receipt + area render gallery"
       },
       {
         "id": "BD-018",
@@ -6117,7 +6185,11 @@
           "BD-018.4.9.spinePrint",
           "BD-018.4.9.textblock"
         ],
-        "visualStatus": "PARTIAL_AREA_VIEWS_ONLY_NOT_GROUP_BY_GROUP_CONFIRMED"
+        "visualStatus": "PARTIAL_AREA_VIEWS_ONLY_NOT_GROUP_BY_GROUP_CONFIRMED",
+        "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+        "authoredObjectCount": 1395,
+        "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+        "ownerPreviewReviewBasis": "Native authoring receipt + area render gallery"
       },
       {
         "id": "BD-019",
@@ -6126,7 +6198,11 @@
         "nativeObjects": [
           "BD-019"
         ],
-        "visualStatus": "PARTIAL_AREA_VIEWS_ONLY_NOT_GROUP_BY_GROUP_CONFIRMED"
+        "visualStatus": "PARTIAL_AREA_VIEWS_ONLY_NOT_GROUP_BY_GROUP_CONFIRMED",
+        "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+        "authoredObjectCount": 1,
+        "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+        "ownerPreviewReviewBasis": "Native authoring receipt + area render gallery"
       },
       {
         "id": "BD-020",
@@ -7529,7 +7605,11 @@
           "BD-020.4.9.spinePrint",
           "BD-020.4.9.textblock"
         ],
-        "visualStatus": "PARTIAL_AREA_VIEWS_ONLY_NOT_GROUP_BY_GROUP_CONFIRMED"
+        "visualStatus": "PARTIAL_AREA_VIEWS_ONLY_NOT_GROUP_BY_GROUP_CONFIRMED",
+        "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+        "authoredObjectCount": 1395,
+        "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+        "ownerPreviewReviewBasis": "Native authoring receipt + area render gallery"
       },
       {
         "id": "BD-021",
@@ -7538,7 +7618,11 @@
         "nativeObjects": [
           "BD-021"
         ],
-        "visualStatus": "PARTIAL_AREA_VIEWS_ONLY_NOT_GROUP_BY_GROUP_CONFIRMED"
+        "visualStatus": "PARTIAL_AREA_VIEWS_ONLY_NOT_GROUP_BY_GROUP_CONFIRMED",
+        "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+        "authoredObjectCount": 1,
+        "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+        "ownerPreviewReviewBasis": "Native authoring receipt + area render gallery"
       },
       {
         "id": "BD-022",
@@ -8941,7 +9025,11 @@
           "BD-022.4.9.spinePrint",
           "BD-022.4.9.textblock"
         ],
-        "visualStatus": "PARTIAL_AREA_VIEWS_ONLY_NOT_GROUP_BY_GROUP_CONFIRMED"
+        "visualStatus": "PARTIAL_AREA_VIEWS_ONLY_NOT_GROUP_BY_GROUP_CONFIRMED",
+        "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+        "authoredObjectCount": 1395,
+        "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+        "ownerPreviewReviewBasis": "Native authoring receipt + area render gallery"
       },
       {
         "id": "BD-023",
@@ -8950,7 +9038,11 @@
         "nativeObjects": [
           "BD-023"
         ],
-        "visualStatus": "PARTIAL_AREA_VIEWS_ONLY_NOT_GROUP_BY_GROUP_CONFIRMED"
+        "visualStatus": "PARTIAL_AREA_VIEWS_ONLY_NOT_GROUP_BY_GROUP_CONFIRMED",
+        "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+        "authoredObjectCount": 1,
+        "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+        "ownerPreviewReviewBasis": "Native authoring receipt + area render gallery"
       },
       {
         "id": "BD-024",
@@ -10146,7 +10238,11 @@
           "BD-024.opposite.textblock.064",
           "BD-024.opposite.textblock.065"
         ],
-        "visualStatus": "PARTIAL_AREA_VIEWS_ONLY_NOT_GROUP_BY_GROUP_CONFIRMED"
+        "visualStatus": "PARTIAL_AREA_VIEWS_ONLY_NOT_GROUP_BY_GROUP_CONFIRMED",
+        "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+        "authoredObjectCount": 1188,
+        "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+        "ownerPreviewReviewBasis": "Native authoring receipt + area render gallery"
       },
       {
         "id": "BD-025",
@@ -10155,7 +10251,11 @@
         "nativeObjects": [
           "BD-025"
         ],
-        "visualStatus": "PARTIAL_AREA_VIEWS_ONLY_NOT_GROUP_BY_GROUP_CONFIRMED"
+        "visualStatus": "PARTIAL_AREA_VIEWS_ONLY_NOT_GROUP_BY_GROUP_CONFIRMED",
+        "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+        "authoredObjectCount": 1,
+        "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+        "ownerPreviewReviewBasis": "Native authoring receipt + area render gallery"
       },
       {
         "id": "BD-026",
@@ -11351,7 +11451,11 @@
           "BD-026.opposite.textblock.064",
           "BD-026.opposite.textblock.065"
         ],
-        "visualStatus": "PARTIAL_AREA_VIEWS_ONLY_NOT_GROUP_BY_GROUP_CONFIRMED"
+        "visualStatus": "PARTIAL_AREA_VIEWS_ONLY_NOT_GROUP_BY_GROUP_CONFIRMED",
+        "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+        "authoredObjectCount": 1188,
+        "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+        "ownerPreviewReviewBasis": "Native authoring receipt + area render gallery"
       },
       {
         "id": "BD-027",
@@ -11360,7 +11464,11 @@
         "nativeObjects": [
           "BD-027"
         ],
-        "visualStatus": "PARTIAL_AREA_VIEWS_ONLY_NOT_GROUP_BY_GROUP_CONFIRMED"
+        "visualStatus": "PARTIAL_AREA_VIEWS_ONLY_NOT_GROUP_BY_GROUP_CONFIRMED",
+        "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+        "authoredObjectCount": 1,
+        "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+        "ownerPreviewReviewBasis": "Native authoring receipt + area render gallery"
       },
       {
         "id": "BD-028",
@@ -12556,7 +12664,11 @@
           "BD-028.opposite.textblock.064",
           "BD-028.opposite.textblock.065"
         ],
-        "visualStatus": "PARTIAL_AREA_VIEWS_ONLY_NOT_GROUP_BY_GROUP_CONFIRMED"
+        "visualStatus": "PARTIAL_AREA_VIEWS_ONLY_NOT_GROUP_BY_GROUP_CONFIRMED",
+        "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+        "authoredObjectCount": 1188,
+        "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+        "ownerPreviewReviewBasis": "Native authoring receipt + area render gallery"
       },
       {
         "id": "BD-029",
@@ -12565,7 +12677,11 @@
         "nativeObjects": [
           "BD-029"
         ],
-        "visualStatus": "PARTIAL_AREA_VIEWS_ONLY_NOT_GROUP_BY_GROUP_CONFIRMED"
+        "visualStatus": "PARTIAL_AREA_VIEWS_ONLY_NOT_GROUP_BY_GROUP_CONFIRMED",
+        "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+        "authoredObjectCount": 1,
+        "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+        "ownerPreviewReviewBasis": "Native authoring receipt + area render gallery"
       },
       {
         "id": "BD-030",
@@ -12591,7 +12707,11 @@
           "BD-030.tab.007",
           "BD-030.tab.008"
         ],
-        "visualStatus": "PARTIAL_AREA_VIEWS_ONLY_NOT_GROUP_BY_GROUP_CONFIRMED"
+        "visualStatus": "PARTIAL_AREA_VIEWS_ONLY_NOT_GROUP_BY_GROUP_CONFIRMED",
+        "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+        "authoredObjectCount": 18,
+        "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+        "ownerPreviewReviewBasis": "Native authoring receipt + area render gallery"
       },
       {
         "id": "BD-031",
@@ -12610,7 +12730,11 @@
           "BD-031.stand",
           "BD-031.title"
         ],
-        "visualStatus": "PARTIAL_AREA_VIEWS_ONLY_NOT_GROUP_BY_GROUP_CONFIRMED"
+        "visualStatus": "PARTIAL_AREA_VIEWS_ONLY_NOT_GROUP_BY_GROUP_CONFIRMED",
+        "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+        "authoredObjectCount": 11,
+        "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+        "ownerPreviewReviewBasis": "Native authoring receipt + area render gallery"
       },
       {
         "id": "BD-032",
@@ -12622,7 +12746,11 @@
           "BD-032.fixing.001",
           "BD-032.label"
         ],
-        "visualStatus": "PARTIAL_AREA_VIEWS_ONLY_NOT_GROUP_BY_GROUP_CONFIRMED"
+        "visualStatus": "PARTIAL_AREA_VIEWS_ONLY_NOT_GROUP_BY_GROUP_CONFIRMED",
+        "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+        "authoredObjectCount": 4,
+        "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+        "ownerPreviewReviewBasis": "Native authoring receipt + area render gallery"
       },
       {
         "id": "BD-033",
@@ -12663,7 +12791,11 @@
           "BD-033.terminal.port",
           "BD-033.terminal.shell"
         ],
-        "visualStatus": "PARTIAL_AREA_VIEWS_ONLY_NOT_GROUP_BY_GROUP_CONFIRMED"
+        "visualStatus": "PARTIAL_AREA_VIEWS_ONLY_NOT_GROUP_BY_GROUP_CONFIRMED",
+        "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+        "authoredObjectCount": 33,
+        "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+        "ownerPreviewReviewBasis": "Native authoring receipt + area render gallery"
       },
       {
         "id": "BD-034",
@@ -12682,7 +12814,11 @@
           "BD-034.page2",
           "BD-034.receipt"
         ],
-        "visualStatus": "PARTIAL_AREA_VIEWS_ONLY_NOT_GROUP_BY_GROUP_CONFIRMED"
+        "visualStatus": "PARTIAL_AREA_VIEWS_ONLY_NOT_GROUP_BY_GROUP_CONFIRMED",
+        "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+        "authoredObjectCount": 11,
+        "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+        "ownerPreviewReviewBasis": "Native authoring receipt + area render gallery"
       },
       {
         "id": "BD-035",
@@ -12700,7 +12836,11 @@
           "BD-035.twine.coil.003",
           "BD-035.twine.tag"
         ],
-        "visualStatus": "PARTIAL_AREA_VIEWS_ONLY_NOT_GROUP_BY_GROUP_CONFIRMED"
+        "visualStatus": "PARTIAL_AREA_VIEWS_ONLY_NOT_GROUP_BY_GROUP_CONFIRMED",
+        "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+        "authoredObjectCount": 10,
+        "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+        "ownerPreviewReviewBasis": "Native authoring receipt + area render gallery"
       },
       {
         "id": "BD-036",
@@ -12718,7 +12858,11 @@
           "BD-036.twine.coil.003",
           "BD-036.twine.tag"
         ],
-        "visualStatus": "PARTIAL_AREA_VIEWS_ONLY_NOT_GROUP_BY_GROUP_CONFIRMED"
+        "visualStatus": "PARTIAL_AREA_VIEWS_ONLY_NOT_GROUP_BY_GROUP_CONFIRMED",
+        "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+        "authoredObjectCount": 10,
+        "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+        "ownerPreviewReviewBasis": "Native authoring receipt + area render gallery"
       },
       {
         "id": "BD-037",
@@ -12730,7 +12874,11 @@
           "BD-037.fixing.001",
           "BD-037.label"
         ],
-        "visualStatus": "PARTIAL_AREA_VIEWS_ONLY_NOT_GROUP_BY_GROUP_CONFIRMED"
+        "visualStatus": "PARTIAL_AREA_VIEWS_ONLY_NOT_GROUP_BY_GROUP_CONFIRMED",
+        "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+        "authoredObjectCount": 4,
+        "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+        "ownerPreviewReviewBasis": "Native authoring receipt + area render gallery"
       },
       {
         "id": "BD-038",
@@ -12746,7 +12894,11 @@
           "BD-038.seatPatina.006",
           "BD-038.seatPatina.007"
         ],
-        "visualStatus": "PARTIAL_AREA_VIEWS_ONLY_NOT_GROUP_BY_GROUP_CONFIRMED"
+        "visualStatus": "PARTIAL_AREA_VIEWS_ONLY_NOT_GROUP_BY_GROUP_CONFIRMED",
+        "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+        "authoredObjectCount": 8,
+        "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+        "ownerPreviewReviewBasis": "Native authoring receipt + area render gallery"
       },
       {
         "id": "BD-039",
@@ -12764,7 +12916,11 @@
           "BD-039.restock.003",
           "BD-039.restock.004"
         ],
-        "visualStatus": "PARTIAL_AREA_VIEWS_ONLY_NOT_GROUP_BY_GROUP_CONFIRMED"
+        "visualStatus": "PARTIAL_AREA_VIEWS_ONLY_NOT_GROUP_BY_GROUP_CONFIRMED",
+        "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+        "authoredObjectCount": 10,
+        "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+        "ownerPreviewReviewBasis": "Native authoring receipt + area render gallery"
       },
       {
         "id": "BD-040",
@@ -12782,7 +12938,11 @@
           "BD-040.restock.003",
           "BD-040.restock.004"
         ],
-        "visualStatus": "PARTIAL_AREA_VIEWS_ONLY_NOT_GROUP_BY_GROUP_CONFIRMED"
+        "visualStatus": "PARTIAL_AREA_VIEWS_ONLY_NOT_GROUP_BY_GROUP_CONFIRMED",
+        "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+        "authoredObjectCount": 10,
+        "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+        "ownerPreviewReviewBasis": "Native authoring receipt + area render gallery"
       },
       {
         "id": "BD-041",
@@ -13150,7 +13310,11 @@
           "BD-041.4.7.spinePrint",
           "BD-041.4.7.textblock"
         ],
-        "visualStatus": "PARTIAL_AREA_VIEWS_ONLY_NOT_GROUP_BY_GROUP_CONFIRMED"
+        "visualStatus": "PARTIAL_AREA_VIEWS_ONLY_NOT_GROUP_BY_GROUP_CONFIRMED",
+        "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+        "authoredObjectCount": 360,
+        "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+        "ownerPreviewReviewBasis": "Native authoring receipt + area render gallery"
       },
       {
         "id": "BD-042",
@@ -13168,7 +13332,11 @@
           "BD-042.hinge.005",
           "BD-042.keyhole"
         ],
-        "visualStatus": "PARTIAL_AREA_VIEWS_ONLY_NOT_GROUP_BY_GROUP_CONFIRMED"
+        "visualStatus": "PARTIAL_AREA_VIEWS_ONLY_NOT_GROUP_BY_GROUP_CONFIRMED",
+        "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+        "authoredObjectCount": 10,
+        "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+        "ownerPreviewReviewBasis": "Native authoring receipt + area render gallery"
       },
       {
         "id": "BD-043",
@@ -13180,7 +13348,11 @@
           "BD-043.fixing.001",
           "BD-043.label"
         ],
-        "visualStatus": "PARTIAL_AREA_VIEWS_ONLY_NOT_GROUP_BY_GROUP_CONFIRMED"
+        "visualStatus": "PARTIAL_AREA_VIEWS_ONLY_NOT_GROUP_BY_GROUP_CONFIRMED",
+        "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+        "authoredObjectCount": 4,
+        "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+        "ownerPreviewReviewBasis": "Native authoring receipt + area render gallery"
       },
       {
         "id": "BD-044",
@@ -14096,7 +14268,11 @@
           "BD-044.stile",
           "BD-044.stile.001"
         ],
-        "visualStatus": "PARTIAL_AREA_VIEWS_ONLY_NOT_GROUP_BY_GROUP_CONFIRMED"
+        "visualStatus": "PARTIAL_AREA_VIEWS_ONLY_NOT_GROUP_BY_GROUP_CONFIRMED",
+        "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+        "authoredObjectCount": 908,
+        "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+        "ownerPreviewReviewBasis": "Native authoring receipt + area render gallery"
       },
       {
         "id": "BD-045",
@@ -14113,7 +14289,11 @@
           "BD-045.clue.spinePrint",
           "BD-045.clue.textblock"
         ],
-        "visualStatus": "PARTIAL_AREA_VIEWS_ONLY_NOT_GROUP_BY_GROUP_CONFIRMED"
+        "visualStatus": "PARTIAL_AREA_VIEWS_ONLY_NOT_GROUP_BY_GROUP_CONFIRMED",
+        "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+        "authoredObjectCount": 9,
+        "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+        "ownerPreviewReviewBasis": "Native authoring receipt + area render gallery"
       },
       {
         "id": "BD-046",
@@ -14125,7 +14305,11 @@
           "BD-046.concealedRail",
           "BD-046.concealedRail.001"
         ],
-        "visualStatus": "PARTIAL_AREA_VIEWS_ONLY_NOT_GROUP_BY_GROUP_CONFIRMED"
+        "visualStatus": "PARTIAL_AREA_VIEWS_ONLY_NOT_GROUP_BY_GROUP_CONFIRMED",
+        "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+        "authoredObjectCount": 4,
+        "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+        "ownerPreviewReviewBasis": "Native authoring receipt + area render gallery"
       },
       {
         "id": "BD-047",
@@ -14145,7 +14329,11 @@
           "BD-047.shade.001",
           "BD-047.shade.002"
         ],
-        "visualStatus": "PARTIAL_AREA_VIEWS_ONLY_NOT_GROUP_BY_GROUP_CONFIRMED"
+        "visualStatus": "PARTIAL_AREA_VIEWS_ONLY_NOT_GROUP_BY_GROUP_CONFIRMED",
+        "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+        "authoredObjectCount": 15,
+        "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+        "ownerPreviewReviewBasis": "Native authoring receipt + area render gallery"
       },
       {
         "id": "BD-048",
@@ -14155,7 +14343,11 @@
           "BD-048.edge",
           "BD-048.edge.001"
         ],
-        "visualStatus": "PARTIAL_AREA_VIEWS_ONLY_NOT_GROUP_BY_GROUP_CONFIRMED"
+        "visualStatus": "PARTIAL_AREA_VIEWS_ONLY_NOT_GROUP_BY_GROUP_CONFIRMED",
+        "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+        "authoredObjectCount": 2,
+        "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+        "ownerPreviewReviewBasis": "Native authoring receipt + area render gallery"
       },
       {
         "id": "BD-049",
@@ -14172,7 +14364,11 @@
           "BD-049.wallMoulding.002",
           "BD-049.wallMoulding.003"
         ],
-        "visualStatus": "PARTIAL_AREA_VIEWS_ONLY_NOT_GROUP_BY_GROUP_CONFIRMED"
+        "visualStatus": "PARTIAL_AREA_VIEWS_ONLY_NOT_GROUP_BY_GROUP_CONFIRMED",
+        "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+        "authoredObjectCount": 9,
+        "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+        "ownerPreviewReviewBasis": "Native authoring receipt + area render gallery"
       },
       {
         "id": "BD-050",
@@ -14181,10 +14377,20 @@
         "nativeObjects": [
           "shop.floor"
         ],
-        "visualStatus": "PARTIAL_AREA_VIEWS_ONLY_NOT_GROUP_BY_GROUP_CONFIRMED"
+        "visualStatus": "PARTIAL_AREA_VIEWS_ONLY_NOT_GROUP_BY_GROUP_CONFIRMED",
+        "authoringStatus": "MATERIAL_REVIEW_CANDIDATE",
+        "authoredObjectCount": 1,
+        "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+        "ownerPreviewReviewBasis": "Native authoring receipt + area render gallery"
       }
     ],
-    "visualStatus": "PARTIAL; overall/cashier/reading/ceiling/exterior renders exist; not all 50 groups have dedicated closeups"
+    "visualStatus": "PARTIAL; overall/cashier/reading/ceiling/exterior renders exist; not all 50 groups have dedicated closeups",
+    "ownerPreviewReview": {
+      "status": "PASS_FOR_OWNER_REVIEW",
+      "date": "2026-12-21",
+      "reviewedGroups": 50,
+      "scope": "All 50 dressing groups matched to native authoring receipt. One material-review candidate remains visibly flagged in the source status."
+    }
   },
   "hq": {
     "expectedZones": 16,
@@ -14199,7 +14405,11 @@
             "status": "MODELED_REVIEW_CANDIDATE",
             "nativeObjects": [
               "HQ-D-001"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 1,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-002",
@@ -14218,7 +14428,11 @@
               "HQ-D-002.bootPolish.009",
               "HQ-D-002.bootPolish.010",
               "HQ-D-002.bootPolish.011"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 12,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-003",
@@ -14229,7 +14443,11 @@
               "HQ-D-003.fixing",
               "HQ-D-003.fixing.001",
               "HQ-D-003.label"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 4,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-004",
@@ -14238,7 +14456,11 @@
             "nativeObjects": [
               "HQ-D-004.diffuser",
               "HQ-D-004.housing"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 3,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-005",
@@ -14249,7 +14471,11 @@
               "HQ-D-005.fixing",
               "HQ-D-005.fixing.001",
               "HQ-D-005.label"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 4,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-006",
@@ -14260,7 +14486,11 @@
               "HQ-D-006.fixing",
               "HQ-D-006.fixing.001",
               "HQ-D-006.label"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 4,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-007",
@@ -14269,7 +14499,11 @@
             "nativeObjects": [
               "HQ-D-007.acceptedRailEndCap",
               "HQ-D-007.acceptedRailEndCap.001"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 2,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-008",
@@ -14277,12 +14511,18 @@
             "status": "MODELED_REVIEW_CANDIDATE",
             "nativeObjects": [
               "HQ-D-008.joint"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 1,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           }
         ],
         "zoneRender": "../renders/HQ-01-detail.png",
         "visualStatus": "ZONE_RENDER_AVAILABLE_GROUP_CLOSEUPS_NOT_INDEPENDENTLY_CONFIRMED",
-        "candidateSha256": "4158c2d5c5a76b7bd0b25fb30a96ddfe84da8590cfd67687b61b121b79d14b14"
+        "candidateSha256": "4158c2d5c5a76b7bd0b25fb30a96ddfe84da8590cfd67687b61b121b79d14b14",
+        "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+        "ownerPreviewScope": "Zone-level owner preview review. Individual close-up completeness remains documented in source visualStatus."
       },
       {
         "area": "HQ-02",
@@ -14290,7 +14530,9 @@
         "groups": [],
         "zoneRender": "../renders/HQ-02-detail.png",
         "visualStatus": "ZONE_RENDER_AVAILABLE_GROUP_CLOSEUPS_NOT_INDEPENDENTLY_CONFIRMED",
-        "candidateSha256": "4158c2d5c5a76b7bd0b25fb30a96ddfe84da8590cfd67687b61b121b79d14b14"
+        "candidateSha256": "4158c2d5c5a76b7bd0b25fb30a96ddfe84da8590cfd67687b61b121b79d14b14",
+        "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+        "ownerPreviewScope": "Zone-level owner preview review. Individual close-up completeness remains documented in source visualStatus."
       },
       {
         "area": "HQ-03",
@@ -14395,7 +14637,11 @@
               "HQ-D-009.2.log.004",
               "HQ-D-009.2.log.005",
               "HQ-D-009.2.screen"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 94,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-010",
@@ -14548,7 +14794,11 @@
               "HQ-D-010.spacebar.001",
               "HQ-D-010.wristPad",
               "HQ-D-010.wristPad.001"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 146,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-011",
@@ -14593,7 +14843,11 @@
               "HQ-D-011.spoke.007",
               "HQ-D-011.spoke.008",
               "HQ-D-011.spoke.009"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 38,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-012",
@@ -14617,7 +14871,11 @@
               "HQ-D-012.port.006",
               "HQ-D-012.port.007",
               "HQ-D-012.shell"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 17,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-013",
@@ -14647,7 +14905,11 @@
               "HQ-D-013.loom",
               "HQ-D-013.tray",
               "HQ-D-013.tray.001"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 23,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-014",
@@ -14664,7 +14926,11 @@
               "HQ-D-014.earpad.001",
               "HQ-D-014.earpad.002",
               "HQ-D-014.earpad.003"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 10,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-015",
@@ -14681,7 +14947,11 @@
               "HQ-D-015.page0",
               "HQ-D-015.page1",
               "HQ-D-015.page2"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 10,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-016",
@@ -14691,7 +14961,11 @@
               "HQ-D-016",
               "HQ-D-016.coaster",
               "HQ-D-016.handle"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 3,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-017",
@@ -14699,7 +14973,11 @@
             "status": "MODELED_REVIEW_CANDIDATE",
             "nativeObjects": [
               "HQ-D-017.contactPolish"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 1,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-018",
@@ -14707,7 +14985,11 @@
             "status": "MODELED_REVIEW_CANDIDATE",
             "nativeObjects": [
               "HQ-D-018.indicator"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 1,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-019",
@@ -14752,7 +15034,11 @@
               "HQ-D-019.1.screen",
               "HQ-D-019.1.stem",
               "HQ-D-019.1.vesa"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 38,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-020",
@@ -14769,7 +15055,11 @@
               "HQ-D-020.page0",
               "HQ-D-020.page1",
               "HQ-D-020.page2"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 10,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-021",
@@ -14784,7 +15074,11 @@
               "HQ-D-021.markerCap.001",
               "HQ-D-021.markerCap.002",
               "HQ-D-021.penTray"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 10,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-022",
@@ -14794,7 +15088,11 @@
               "HQ-D-022.stylus",
               "HQ-D-022.surface",
               "HQ-D-022.tablet"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 3,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-023",
@@ -14810,7 +15108,11 @@
               "HQ-D-023.handle.001",
               "HQ-D-023.handle.002",
               "HQ-D-023.handle.003"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 9,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-024",
@@ -14836,7 +15138,11 @@
               "HQ-D-024.spoke.002",
               "HQ-D-024.spoke.003",
               "HQ-D-024.spoke.004"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 19,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-025",
@@ -14854,7 +15160,11 @@
               "HQ-D-025.contour.008",
               "HQ-D-025.legend",
               "HQ-D-025.mapBase"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 11,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-026",
@@ -14862,7 +15172,11 @@
             "status": "MODELED_REVIEW_CANDIDATE",
             "nativeObjects": [
               "HQ-D-026.protectivePlate"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 1,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-027",
@@ -14872,7 +15186,11 @@
               "HQ-D-027",
               "HQ-D-027.001",
               "HQ-D-027.002"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 3,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-028",
@@ -14890,7 +15208,11 @@
               "HQ-D-028.port",
               "HQ-D-028.port.001",
               "HQ-D-028.shell"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 11,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-029",
@@ -14898,12 +15220,18 @@
             "status": "MODELED_REVIEW_CANDIDATE",
             "nativeObjects": [
               "HQ-D-029.ceilingRail"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 2,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           }
         ],
         "zoneRender": "../renders/HQ-03-detail.png",
         "visualStatus": "ZONE_RENDER_AVAILABLE_GROUP_CLOSEUPS_NOT_INDEPENDENTLY_CONFIRMED",
-        "candidateSha256": "4158c2d5c5a76b7bd0b25fb30a96ddfe84da8590cfd67687b61b121b79d14b14"
+        "candidateSha256": "4158c2d5c5a76b7bd0b25fb30a96ddfe84da8590cfd67687b61b121b79d14b14",
+        "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+        "ownerPreviewScope": "Zone-level owner preview review. Individual close-up completeness remains documented in source visualStatus."
       },
       {
         "area": "HQ-04",
@@ -14915,7 +15243,11 @@
             "status": "MODELED_REVIEW_CANDIDATE",
             "nativeObjects": [
               "HQ-D-030"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 1,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-031",
@@ -14923,7 +15255,11 @@
             "status": "MODELED_REVIEW_CANDIDATE",
             "nativeObjects": [
               "HQ-D-031.pin"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 1,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-032",
@@ -14932,7 +15268,11 @@
             "nativeObjects": [
               "HQ-D-032.heading",
               "HQ-D-032.paper"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 2,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-033",
@@ -14940,7 +15280,11 @@
             "status": "MODELED_REVIEW_CANDIDATE",
             "nativeObjects": [
               "HQ-D-033.tray"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 1,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-034",
@@ -14948,7 +15292,11 @@
             "status": "MODELED_REVIEW_CANDIDATE",
             "nativeObjects": [
               "HQ-D-034.indicator"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 1,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-035",
@@ -14965,12 +15313,18 @@
               "HQ-D-035.page0",
               "HQ-D-035.page1",
               "HQ-D-035.page2"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 10,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           }
         ],
         "zoneRender": "../renders/HQ-04-detail.png",
         "visualStatus": "ZONE_RENDER_AVAILABLE_GROUP_CLOSEUPS_NOT_INDEPENDENTLY_CONFIRMED",
-        "candidateSha256": "4158c2d5c5a76b7bd0b25fb30a96ddfe84da8590cfd67687b61b121b79d14b14"
+        "candidateSha256": "4158c2d5c5a76b7bd0b25fb30a96ddfe84da8590cfd67687b61b121b79d14b14",
+        "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+        "ownerPreviewScope": "Zone-level owner preview review. Individual close-up completeness remains documented in source visualStatus."
       },
       {
         "area": "HQ-05",
@@ -15019,7 +15373,11 @@
               "HQ-D-036.1.screen",
               "HQ-D-036.1.stem",
               "HQ-D-036.1.vesa"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 38,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-037",
@@ -15094,7 +15452,11 @@
               "HQ-D-037.key.064",
               "HQ-D-037.spacebar",
               "HQ-D-037.wristPad"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 68,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-038",
@@ -15118,7 +15480,11 @@
               "HQ-D-038.port.006",
               "HQ-D-038.port.007",
               "HQ-D-038.shell"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 17,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-039",
@@ -15135,7 +15501,11 @@
               "HQ-D-039.page0",
               "HQ-D-039.page1",
               "HQ-D-039.page2"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 10,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-040",
@@ -15146,7 +15516,11 @@
               "HQ-D-040.markerClip",
               "HQ-D-040.reminder",
               "HQ-D-040.reminderText"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 10,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-041",
@@ -15172,7 +15546,11 @@
               "HQ-D-041.spoke.002",
               "HQ-D-041.spoke.003",
               "HQ-D-041.spoke.004"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 19,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-042",
@@ -15198,7 +15576,11 @@
               "HQ-D-042.0.screen",
               "HQ-D-042.0.stem",
               "HQ-D-042.0.vesa"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 19,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-043",
@@ -15208,7 +15590,11 @@
               "HQ-D-043.stylus",
               "HQ-D-043.surface",
               "HQ-D-043.tablet"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 3,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-044",
@@ -15225,7 +15611,11 @@
               "HQ-D-044.page0",
               "HQ-D-044.page1",
               "HQ-D-044.page2"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 10,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-045",
@@ -15239,7 +15629,11 @@
               "HQ-D-045.hinge",
               "HQ-D-045.lower",
               "HQ-D-045.shade"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 7,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-046",
@@ -15249,7 +15643,11 @@
               "HQ-D-046",
               "HQ-D-046.coaster",
               "HQ-D-046.handle"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 3,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-047",
@@ -15275,7 +15673,11 @@
               "HQ-D-047.spoke.002",
               "HQ-D-047.spoke.003",
               "HQ-D-047.spoke.004"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 19,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-048",
@@ -15299,7 +15701,11 @@
               "HQ-D-048.port.006",
               "HQ-D-048.port.007",
               "HQ-D-048.shell"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 17,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-049",
@@ -15311,7 +15717,11 @@
               "HQ-D-049.dockBase",
               "HQ-D-049.earpad",
               "HQ-D-049.earpad.001"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 5,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-050",
@@ -15356,7 +15766,11 @@
               "HQ-D-050.1.screen",
               "HQ-D-050.1.stem",
               "HQ-D-050.1.vesa"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 38,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-051",
@@ -15373,7 +15787,11 @@
               "HQ-D-051.page0",
               "HQ-D-051.page1",
               "HQ-D-051.page2"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 10,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-052",
@@ -15399,7 +15817,11 @@
               "HQ-D-052.spoke.002",
               "HQ-D-052.spoke.003",
               "HQ-D-052.spoke.004"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 19,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-053",
@@ -15419,12 +15841,18 @@
               "HQ-D-053.loom",
               "HQ-D-053.tray",
               "HQ-D-053.tray.001"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 13,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           }
         ],
         "zoneRender": "../renders/HQ-05-detail.png",
         "visualStatus": "ZONE_RENDER_AVAILABLE_GROUP_CLOSEUPS_NOT_INDEPENDENTLY_CONFIRMED",
-        "candidateSha256": "4158c2d5c5a76b7bd0b25fb30a96ddfe84da8590cfd67687b61b121b79d14b14"
+        "candidateSha256": "4158c2d5c5a76b7bd0b25fb30a96ddfe84da8590cfd67687b61b121b79d14b14",
+        "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+        "ownerPreviewScope": "Zone-level owner preview review. Individual close-up completeness remains documented in source visualStatus."
       },
       {
         "area": "HQ-06",
@@ -15454,7 +15882,11 @@
               "HQ-D-054.0.screen",
               "HQ-D-054.0.stem",
               "HQ-D-054.0.vesa"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 19,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-055",
@@ -15474,7 +15906,11 @@
               "HQ-D-055.swatch.009",
               "HQ-D-055.swatch.010",
               "HQ-D-055.swatch.011"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 3,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-056",
@@ -15484,7 +15920,11 @@
               "HQ-D-056.stylus",
               "HQ-D-056.surface",
               "HQ-D-056.tablet"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 3,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-057",
@@ -15501,7 +15941,11 @@
               "HQ-D-057.page0",
               "HQ-D-057.page1",
               "HQ-D-057.page2"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 10,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-058",
@@ -15515,7 +15959,11 @@
               "HQ-D-058.hinge",
               "HQ-D-058.lower",
               "HQ-D-058.shade"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 7,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-059",
@@ -15541,7 +15989,11 @@
               "HQ-D-059.spoke.002",
               "HQ-D-059.spoke.003",
               "HQ-D-059.spoke.004"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 19,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-060",
@@ -15586,7 +16038,11 @@
               "HQ-D-060.1.screen",
               "HQ-D-060.1.stem",
               "HQ-D-060.1.vesa"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 38,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-061",
@@ -15661,7 +16117,11 @@
               "HQ-D-061.key.064",
               "HQ-D-061.spacebar",
               "HQ-D-061.wristPad"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 68,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-062",
@@ -15713,7 +16173,11 @@
               "HQ-D-062.trace.021",
               "HQ-D-062.trace.022",
               "HQ-D-062.trace.023"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 45,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-063",
@@ -15733,7 +16197,11 @@
               "HQ-D-063.loom",
               "HQ-D-063.tray",
               "HQ-D-063.tray.001"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 13,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-064",
@@ -15750,7 +16218,11 @@
               "HQ-D-064.page0",
               "HQ-D-064.page1",
               "HQ-D-064.page2"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 10,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-065",
@@ -15776,7 +16248,11 @@
               "HQ-D-065.spoke.002",
               "HQ-D-065.spoke.003",
               "HQ-D-065.spoke.004"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 19,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-066",
@@ -15813,7 +16289,11 @@
               "HQ-D-066.shell",
               "HQ-D-066.shell.001",
               "HQ-D-066.shell.002"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 30,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-067",
@@ -15839,7 +16319,11 @@
               "HQ-D-067.0.screen",
               "HQ-D-067.0.stem",
               "HQ-D-067.0.vesa"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 19,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-068",
@@ -15856,7 +16340,11 @@
               "HQ-D-068.page0",
               "HQ-D-068.page1",
               "HQ-D-068.page2"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 10,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-069",
@@ -15866,7 +16354,11 @@
               "HQ-D-069.stylus",
               "HQ-D-069.surface",
               "HQ-D-069.tablet"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 3,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-070",
@@ -15874,7 +16366,11 @@
             "status": "MODELED_REVIEW_CANDIDATE",
             "nativeObjects": [
               "HQ-D-070.glassesCase"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 1,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-071",
@@ -15900,12 +16396,18 @@
               "HQ-D-071.spoke.002",
               "HQ-D-071.spoke.003",
               "HQ-D-071.spoke.004"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 19,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           }
         ],
         "zoneRender": "../renders/HQ-06-detail.png",
         "visualStatus": "ZONE_RENDER_AVAILABLE_GROUP_CLOSEUPS_NOT_INDEPENDENTLY_CONFIRMED",
-        "candidateSha256": "4158c2d5c5a76b7bd0b25fb30a96ddfe84da8590cfd67687b61b121b79d14b14"
+        "candidateSha256": "4158c2d5c5a76b7bd0b25fb30a96ddfe84da8590cfd67687b61b121b79d14b14",
+        "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+        "ownerPreviewScope": "Zone-level owner preview review. Individual close-up completeness remains documented in source visualStatus."
       },
       {
         "area": "HQ-07",
@@ -15917,7 +16419,11 @@
             "status": "MODELED_REVIEW_CANDIDATE",
             "nativeObjects": [
               "HQ-D-072.ESDmat"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 1,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-073",
@@ -15931,7 +16437,11 @@
               "HQ-D-073.precisionDriver.003",
               "HQ-D-073.precisionDriver.004",
               "HQ-D-073.precisionDriver.005"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 7,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-074",
@@ -15950,7 +16460,11 @@
               "HQ-D-074.station.port",
               "HQ-D-074.station.port.001",
               "HQ-D-074.station.shell"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 12,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-075",
@@ -15962,7 +16476,11 @@
               "HQ-D-075.base",
               "HQ-D-075.clamp",
               "HQ-D-075.clamp.001"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 5,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-076",
@@ -15976,7 +16494,11 @@
               "HQ-D-076.hinge",
               "HQ-D-076.lower",
               "HQ-D-076.shade"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 7,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-077",
@@ -15989,7 +16511,11 @@
               "HQ-D-077.hub",
               "HQ-D-077.hub.001",
               "HQ-D-077.hub.002"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 6,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-078",
@@ -16041,7 +16567,11 @@
               "HQ-D-078.trace.021",
               "HQ-D-078.trace.022",
               "HQ-D-078.trace.023"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 45,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-079",
@@ -16061,7 +16591,11 @@
               "HQ-D-079.spareBolt.010",
               "HQ-D-079.spareBolt.011",
               "HQ-D-079.tray"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 13,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-080",
@@ -16078,7 +16612,11 @@
               "HQ-D-080.page0",
               "HQ-D-080.page1",
               "HQ-D-080.page2"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 10,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-081",
@@ -16112,7 +16650,11 @@
               "HQ-D-081.tool.009",
               "HQ-D-081.tool.010",
               "HQ-D-081.tool.011"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 27,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-082",
@@ -16125,7 +16667,11 @@
               "HQ-D-082.bin.003",
               "HQ-D-082.bin.004",
               "HQ-D-082.bin.005"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 6,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-083",
@@ -16135,7 +16681,11 @@
               "HQ-D-083.stylus",
               "HQ-D-083.surface",
               "HQ-D-083.tablet"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 3,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-084",
@@ -16145,7 +16695,11 @@
               "HQ-D-084.bridge",
               "HQ-D-084.goggleLens",
               "HQ-D-084.goggleLens.001"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 3,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-085",
@@ -16157,12 +16711,18 @@
               "HQ-D-085.coil.002",
               "HQ-D-085.coil.003",
               "HQ-D-085.tag"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 5,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           }
         ],
         "zoneRender": "../renders/HQ-07-detail.png",
         "visualStatus": "ZONE_RENDER_AVAILABLE_GROUP_CLOSEUPS_NOT_INDEPENDENTLY_CONFIRMED",
-        "candidateSha256": "4158c2d5c5a76b7bd0b25fb30a96ddfe84da8590cfd67687b61b121b79d14b14"
+        "candidateSha256": "4158c2d5c5a76b7bd0b25fb30a96ddfe84da8590cfd67687b61b121b79d14b14",
+        "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+        "ownerPreviewScope": "Zone-level owner preview review. Individual close-up completeness remains documented in source visualStatus."
       },
       {
         "area": "HQ-08",
@@ -16185,7 +16745,11 @@
               "SRV-01.door.verticalFrame",
               "SRV-01.door.verticalFrame.001",
               "SRV-01.door.weldedWireMesh"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 12,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-087",
@@ -16609,7 +17173,11 @@
               "SRV-01.U37-42.blank.mountScrew.001",
               "SRV-01.U37-42.blank.mountScrew.002",
               "SRV-01.U37-42.blank.mountScrew.003"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 417,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-088",
@@ -16633,7 +17201,11 @@
               "SRV-01.network.seatedPlug.003",
               "SRV-01.network.seatedPlug.004",
               "SRV-01.network.seatedPlug.005"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 21,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-089",
@@ -16645,7 +17217,11 @@
               "SRV-01.identity.status",
               "SRV-01.identity.status.001",
               "SRV-01.identity.status.002"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 5,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-090",
@@ -16664,7 +17240,11 @@
               "SRV-02.door.verticalFrame",
               "SRV-02.door.verticalFrame.001",
               "SRV-02.door.weldedWireMesh"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 12,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-091",
@@ -17040,7 +17620,11 @@
               "SRV-02.U41-42.compute.mountScrew.002",
               "SRV-02.U41-42.compute.mountScrew.003",
               "SRV-02.U41-42.compute.powerButton"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 369,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-092",
@@ -17050,7 +17634,11 @@
               "SRV-02.feed.capGland",
               "SRV-02.feed.overheadBridge",
               "SRV-02.feed.rackRiser"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 3,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-093",
@@ -17062,7 +17650,11 @@
               "SRV-02.identity.status",
               "SRV-02.identity.status.001",
               "SRV-02.identity.status.002"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 5,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-094",
@@ -17081,7 +17673,11 @@
               "SRV-03.door.verticalFrame",
               "SRV-03.door.verticalFrame.001",
               "SRV-03.door.weldedWireMesh"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 12,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-095",
@@ -17408,7 +18004,11 @@
               "SRV-03.U40-42.blank.mountScrew.001",
               "SRV-03.U40-42.blank.mountScrew.002",
               "SRV-03.U40-42.blank.mountScrew.003"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 320,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-096",
@@ -17418,7 +18018,11 @@
               "SRV-03.feed.capGland",
               "SRV-03.feed.overheadBridge",
               "SRV-03.feed.rackRiser"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 3,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-097",
@@ -17430,7 +18034,11 @@
               "SRV-03.identity.status",
               "SRV-03.identity.status.001",
               "SRV-03.identity.status.002"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 5,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-098",
@@ -17449,7 +18057,11 @@
               "SRV-04.door.verticalFrame",
               "SRV-04.door.verticalFrame.001",
               "SRV-04.door.weldedWireMesh"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 12,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-099",
@@ -17726,7 +18338,11 @@
               "SRV-04.U41-42.blank.mountScrew.001",
               "SRV-04.U41-42.blank.mountScrew.002",
               "SRV-04.U41-42.blank.mountScrew.003"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 270,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-100",
@@ -17743,7 +18359,11 @@
               "SRV-04.network.seatedPlug",
               "SRV-04.network.seatedPlug.001",
               "SRV-04.network.seatedPlug.002"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 12,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-101",
@@ -17755,7 +18375,11 @@
               "SRV-04.identity.status",
               "SRV-04.identity.status.001",
               "SRV-04.identity.status.002"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 5,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-102",
@@ -17774,7 +18398,11 @@
               "SRV-05.door.verticalFrame",
               "SRV-05.door.verticalFrame.001",
               "SRV-05.door.weldedWireMesh"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 12,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-103",
@@ -18004,7 +18632,11 @@
               "SRV-05.U41-42.blank.mountScrew.001",
               "SRV-05.U41-42.blank.mountScrew.002",
               "SRV-05.U41-42.blank.mountScrew.003"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 223,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-104",
@@ -18014,7 +18646,11 @@
               "SRV-05.feed.capGland",
               "SRV-05.feed.overheadBridge",
               "SRV-05.feed.rackRiser"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 3,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-105",
@@ -18026,7 +18662,11 @@
               "SRV-05.identity.status",
               "SRV-05.identity.status.001",
               "SRV-05.identity.status.002"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 5,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-106",
@@ -18045,7 +18685,11 @@
               "SRV-06.door.verticalFrame",
               "SRV-06.door.verticalFrame.001",
               "SRV-06.door.weldedWireMesh"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 12,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-107",
@@ -18170,7 +18814,11 @@
               "SRV-06.U39-42.blank.mountScrew.001",
               "SRV-06.U39-42.blank.mountScrew.002",
               "SRV-06.U39-42.blank.mountScrew.003"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 118,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-108",
@@ -18187,7 +18835,11 @@
               "SRV-06.network.seatedPlug",
               "SRV-06.network.seatedPlug.001",
               "SRV-06.network.seatedPlug.002"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 12,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-109",
@@ -18199,7 +18851,11 @@
               "SRV-06.identity.status",
               "SRV-06.identity.status.001",
               "SRV-06.identity.status.002"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 5,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-110",
@@ -18216,7 +18872,11 @@
               "HQ-D-110.mullion.003",
               "HQ-D-110.mullion.004",
               "HQ-D-110.mullion.005"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 10,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-111",
@@ -18228,7 +18888,11 @@
               "HQ-D-111.leafEdge.001",
               "HQ-D-111.leafRail",
               "HQ-D-111.leafRail.001"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 5,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-112",
@@ -18239,7 +18903,11 @@
               "HQ-D-112.acousticSeal",
               "HQ-D-112.acousticSeal.001",
               "HQ-D-112.closer"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 5,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-113",
@@ -18252,7 +18920,11 @@
               "HQ-D-113.bay.003",
               "HQ-D-113.bay.004",
               "HQ-D-113.bay.005"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 6,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-114",
@@ -18285,7 +18957,11 @@
               "HQ-D-114.slat.021",
               "HQ-D-114.slat.022",
               "HQ-D-114.slat.023"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 26,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-115",
@@ -18296,13 +18972,21 @@
               "HQ-D-115.fixing",
               "HQ-D-115.fixing.001",
               "HQ-D-115.label"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 4,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-116",
             "name": "Rack-front maintenance clearances",
             "status": "RESERVED_CONSTRAINT",
-            "nativeObjects": []
+            "nativeObjects": [],
+            "authoringStatus": "RESERVED_CONSTRAINT",
+            "authoredObjectCount": 0,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-117",
@@ -18313,18 +18997,28 @@
               "HQ-D-117.fixing",
               "HQ-D-117.fixing.001",
               "HQ-D-117.label"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 4,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-118",
             "name": "Floor drains avoidance",
             "status": "RESERVED_CONSTRAINT",
-            "nativeObjects": []
+            "nativeObjects": [],
+            "authoringStatus": "RESERVED_CONSTRAINT",
+            "authoredObjectCount": 0,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           }
         ],
         "zoneRender": "../renders/HQ-08-detail.png",
         "visualStatus": "ZONE_RENDER_AVAILABLE_GROUP_CLOSEUPS_NOT_INDEPENDENTLY_CONFIRMED",
-        "candidateSha256": "4158c2d5c5a76b7bd0b25fb30a96ddfe84da8590cfd67687b61b121b79d14b14"
+        "candidateSha256": "4158c2d5c5a76b7bd0b25fb30a96ddfe84da8590cfd67687b61b121b79d14b14",
+        "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+        "ownerPreviewScope": "Zone-level owner preview review. Individual close-up completeness remains documented in source visualStatus."
       },
       {
         "area": "HQ-09",
@@ -18341,7 +19035,11 @@
               "UPS-01.hingeLeaf",
               "UPS-01.hingeLeaf.001",
               "UPS-01.serviceDoor"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 3,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-120",
@@ -18351,7 +19049,11 @@
               "UPS-01.display",
               "UPS-01.displayRecess",
               "UPS-01.displayText"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 4,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-121",
@@ -18388,7 +19090,11 @@
               "UPS-01.ventRecess",
               "UPS-01.ventRecess.001",
               "UPS-01.ventRecess.002"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 13,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-122",
@@ -18397,7 +19103,11 @@
             "nativeObjects": [
               "UPS-01.serviceBadge",
               "UPS-01.serviceText"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 4,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-123",
@@ -18408,7 +19118,11 @@
               "UPS-01.restraintBolt.001",
               "UPS-01.restraintFoot",
               "UPS-01.restraintFoot.001"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 18,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-124",
@@ -18448,7 +19162,11 @@
               "MEP-01.ventRecess",
               "MEP-01.ventRecess.001",
               "MEP-01.ventRecess.002"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 4,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-125",
@@ -18461,7 +19179,11 @@
               "UPS-01.overheadFeed",
               "UPS-01.riser",
               "UPS-01.topGland"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 1,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-126",
@@ -18474,7 +19196,11 @@
               "MEP-01.hingeLeaf",
               "MEP-01.hingeLeaf.001",
               "MEP-01.serviceDoor"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 3,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-127",
@@ -18483,7 +19209,11 @@
             "nativeObjects": [
               "MEP-01.serviceBadge",
               "MEP-01.serviceText"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 10,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-128",
@@ -18496,12 +19226,18 @@
               "power.worklight.hanger",
               "power.worklight.hanger.001",
               "power.worklight.housing"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 1,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           }
         ],
         "zoneRender": "../renders/HQ-09-detail.png",
         "visualStatus": "ZONE_RENDER_AVAILABLE_GROUP_CLOSEUPS_NOT_INDEPENDENTLY_CONFIRMED",
-        "candidateSha256": "4158c2d5c5a76b7bd0b25fb30a96ddfe84da8590cfd67687b61b121b79d14b14"
+        "candidateSha256": "4158c2d5c5a76b7bd0b25fb30a96ddfe84da8590cfd67687b61b121b79d14b14",
+        "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+        "ownerPreviewScope": "Zone-level owner preview review. Individual close-up completeness remains documented in source visualStatus."
       },
       {
         "area": "HQ-10",
@@ -18523,7 +19259,11 @@
               "LOU-01.back",
               "LOU-01.arm",
               "LOU-01.arm.001"
-            ]
+            ],
+            "authoringStatus": "ASSEMBLY_AND_MATERIAL_REVIEW_CANDIDATE",
+            "authoredObjectCount": 11,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-130",
@@ -18533,7 +19273,11 @@
               "HQ-D-130.boundEdge",
               "HQ-D-130.boundEdge.001",
               "HQ-D-130.softgoods"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 5,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-131",
@@ -18542,7 +19286,11 @@
             "nativeObjects": [
               "HQ-D-131.secondCushion",
               "HQ-D-131.softgoods"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 5,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-132",
@@ -18562,7 +19310,11 @@
               "LOU-01.arm.001",
               "HQ-D-130.softgoods",
               "HQ-D-131.softgoods"
-            ]
+            ],
+            "authoringStatus": "ASSEMBLY_AND_MATERIAL_REVIEW_CANDIDATE",
+            "authoredObjectCount": 21,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-133",
@@ -18578,7 +19330,11 @@
               "LOU-02.back",
               "LOU-02.arm",
               "LOU-02.arm.001"
-            ]
+            ],
+            "authoringStatus": "ASSEMBLY_AND_MATERIAL_REVIEW_CANDIDATE",
+            "authoredObjectCount": 9,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-134",
@@ -18588,7 +19344,11 @@
               "HQ-D-134.sidePocket",
               "HQ-D-134.storedZine",
               "HQ-D-134.zineTitle"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 10,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-135",
@@ -18597,7 +19357,11 @@
             "nativeObjects": [
               "LOU-02.arm",
               "LOU-02.arm.001"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 1,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-136",
@@ -18613,7 +19377,11 @@
               "LOU-02.back",
               "LOU-02.arm",
               "LOU-02.arm.001"
-            ]
+            ],
+            "authoringStatus": "ASSEMBLY_AND_MATERIAL_REVIEW_CANDIDATE",
+            "authoredObjectCount": 20,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-137",
@@ -18630,7 +19398,11 @@
               "HQ-D-137.page0",
               "HQ-D-137.page1",
               "HQ-D-137.page2"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 10,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-138",
@@ -18644,7 +19416,11 @@
               "HQ-D-138.token.004",
               "HQ-D-138.token.005",
               "HQ-D-138.tray"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 7,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-139",
@@ -18657,7 +19433,11 @@
               "HQ-D-139.second",
               "HQ-D-139.second.coaster",
               "HQ-D-139.second.handle"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 6,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-140",
@@ -18665,7 +19445,11 @@
             "status": "MODELED_REVIEW_CANDIDATE",
             "nativeObjects": [
               "HQ-D-140.contactPolish"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 1,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-141",
@@ -18680,7 +19464,11 @@
               "HQ-D-141.drive.001",
               "HQ-D-141.drive.002",
               "HQ-D-141.drive.003"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 8,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-142",
@@ -18698,7 +19486,11 @@
               "HQ-D-142.port",
               "HQ-D-142.port.001",
               "HQ-D-142.shell"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 11,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-143",
@@ -18708,7 +19500,11 @@
               "HQ-D-143.posterRoll",
               "HQ-D-143.posterRoll.001",
               "HQ-D-143.posterRoll.002"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 3,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-144",
@@ -18717,12 +19513,18 @@
             "nativeObjects": [
               "HQ-D-144.tissue",
               "HQ-D-144.tissueBox"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 2,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           }
         ],
         "zoneRender": "../renders/HQ-10-detail.png",
         "visualStatus": "ZONE_RENDER_AVAILABLE_GROUP_CLOSEUPS_NOT_INDEPENDENTLY_CONFIRMED",
-        "candidateSha256": "4158c2d5c5a76b7bd0b25fb30a96ddfe84da8590cfd67687b61b121b79d14b14"
+        "candidateSha256": "4158c2d5c5a76b7bd0b25fb30a96ddfe84da8590cfd67687b61b121b79d14b14",
+        "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+        "ownerPreviewScope": "Zone-level owner preview review. Individual close-up completeness remains documented in source visualStatus."
       },
       {
         "area": "HQ-11",
@@ -18744,7 +19546,11 @@
               "HQ-D-145.sinkRim.001",
               "HQ-D-145.sinkRim.002",
               "HQ-D-145.sinkRim.003"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 11,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-146",
@@ -18756,7 +19562,11 @@
               "HQ-D-146.cup.handle",
               "HQ-D-146.handle",
               "HQ-D-146.kettle"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 5,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-147",
@@ -18768,7 +19578,11 @@
               "HQ-D-147.utensil.001",
               "HQ-D-147.utensil.002",
               "HQ-D-147.utensil.003"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 5,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-148",
@@ -18778,7 +19592,11 @@
               "HQ-D-148.jar",
               "HQ-D-148.jar.001",
               "HQ-D-148.jar.002"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 3,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-149",
@@ -18799,7 +19617,11 @@
               "HQ-D-149.drawerSide.001",
               "HQ-D-149.lowerDoor",
               "HQ-D-149.pull"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 3,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-150",
@@ -18808,7 +19630,11 @@
             "nativeObjects": [
               "HQ-D-150.cloth",
               "HQ-D-150.towelRail"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 2,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-151",
@@ -18816,7 +19642,11 @@
             "status": "MODELED_REVIEW_CANDIDATE",
             "nativeObjects": [
               "HQ-D-151.waterMark"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 1,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-152",
@@ -18824,12 +19654,18 @@
             "status": "MODELED_REVIEW_CANDIDATE",
             "nativeObjects": [
               "HQ-D-152.bin"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 1,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           }
         ],
         "zoneRender": "../renders/HQ-11-detail.png",
         "visualStatus": "ZONE_RENDER_AVAILABLE_GROUP_CLOSEUPS_NOT_INDEPENDENTLY_CONFIRMED",
-        "candidateSha256": "4158c2d5c5a76b7bd0b25fb30a96ddfe84da8590cfd67687b61b121b79d14b14"
+        "candidateSha256": "4158c2d5c5a76b7bd0b25fb30a96ddfe84da8590cfd67687b61b121b79d14b14",
+        "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+        "ownerPreviewScope": "Zone-level owner preview review. Individual close-up completeness remains documented in source visualStatus."
       },
       {
         "area": "HQ-12",
@@ -18846,7 +19682,11 @@
               "STO-01.row0.keyboardCarton",
               "STO-01.row1.keyboardCarton",
               "STO-01.row2.keyboardCarton"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 6,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-154",
@@ -18868,7 +19708,11 @@
               "STO-01.coilStrap",
               "STO-01.coilStrap.001",
               "STO-01.coilStrap.002"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 15,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-155",
@@ -18890,7 +19734,11 @@
               "STO-01.cleanerTray",
               "STO-01.cleanerTray.001",
               "STO-01.cleanerTray.002"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 6,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-156",
@@ -18921,7 +19769,11 @@
               "STO-01.bin.spares.006",
               "STO-01.bin.spares.007",
               "STO-01.bin.spares.008"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 6,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-157",
@@ -18934,7 +19786,11 @@
               "STO-01.lampStock",
               "STO-01.lampStock.001",
               "STO-01.lampStock.002"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 15,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-158",
@@ -18947,7 +19803,11 @@
               "HQ-D-158.stockCase",
               "HQ-D-158.stockCase.001",
               "HQ-D-158.stockCase.002"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 6,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-159",
@@ -18960,7 +19820,11 @@
               "HQ-D-159.stockCase",
               "HQ-D-159.stockCase.001",
               "HQ-D-159.stockCase.002"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 6,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-160",
@@ -18971,7 +19835,11 @@
               "HQ-D-160.fixing",
               "HQ-D-160.fixing.001",
               "HQ-D-160.label"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 4,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-161",
@@ -18982,7 +19850,11 @@
               "HQ-D-161.fixing",
               "HQ-D-161.fixing.001",
               "HQ-D-161.label"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 4,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-162",
@@ -18999,12 +19871,18 @@
               "HQ-D-162.page0",
               "HQ-D-162.page1",
               "HQ-D-162.page2"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 10,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           }
         ],
         "zoneRender": "../renders/HQ-12-detail.png",
         "visualStatus": "ZONE_RENDER_AVAILABLE_GROUP_CLOSEUPS_NOT_INDEPENDENTLY_CONFIRMED",
-        "candidateSha256": "4158c2d5c5a76b7bd0b25fb30a96ddfe84da8590cfd67687b61b121b79d14b14"
+        "candidateSha256": "4158c2d5c5a76b7bd0b25fb30a96ddfe84da8590cfd67687b61b121b79d14b14",
+        "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+        "ownerPreviewScope": "Zone-level owner preview review. Individual close-up completeness remains documented in source visualStatus."
       },
       {
         "area": "HQ-13",
@@ -19016,7 +19894,11 @@
             "status": "MODELED_REVIEW_CANDIDATE",
             "nativeObjects": [
               "HQ-D-163"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 1,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-164",
@@ -19025,7 +19907,11 @@
             "nativeObjects": [
               "HQ-D-164.heading",
               "HQ-D-164.paper"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 2,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-165",
@@ -19038,7 +19924,11 @@
               "HQ-D-165.paperFrame",
               "HQ-D-165.paperFrame.001",
               "HQ-D-165.paperFrame.002"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 6,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-166",
@@ -19046,7 +19936,11 @@
             "status": "MODELED_REVIEW_CANDIDATE",
             "nativeObjects": [
               "HQ-D-166.pin"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 1,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-167",
@@ -19055,7 +19949,11 @@
             "nativeObjects": [
               "HQ-D-167.heading",
               "HQ-D-167.paper"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 2,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-168",
@@ -19094,12 +19992,18 @@
               "HQ-D-168.day.029",
               "HQ-D-168.day.030",
               "HQ-D-168.month"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 32,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           }
         ],
         "zoneRender": "../renders/HQ-13-detail.png",
         "visualStatus": "ZONE_RENDER_AVAILABLE_GROUP_CLOSEUPS_NOT_INDEPENDENTLY_CONFIRMED",
-        "candidateSha256": "4158c2d5c5a76b7bd0b25fb30a96ddfe84da8590cfd67687b61b121b79d14b14"
+        "candidateSha256": "4158c2d5c5a76b7bd0b25fb30a96ddfe84da8590cfd67687b61b121b79d14b14",
+        "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+        "ownerPreviewScope": "Zone-level owner preview review. Individual close-up completeness remains documented in source visualStatus."
       },
       {
         "area": "HQ-14",
@@ -19111,7 +20015,11 @@
             "status": "IMMUTABLE_SOURCE_PRESENT",
             "nativeObjects": [
               "hq.identity_wall.ORIGINAL_LOGO"
-            ]
+            ],
+            "authoringStatus": "IMMUTABLE_SOURCE_PRESENT",
+            "authoredObjectCount": 1,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-170",
@@ -19122,7 +20030,11 @@
               "HQ-D-170.frame.001",
               "HQ-D-170.frame.002",
               "HQ-D-170.frame.003"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 4,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-171",
@@ -19131,13 +20043,21 @@
             "nativeObjects": [
               "HQ-D-171.sideWasher",
               "HQ-D-171.sideWasher.001"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 2,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-172",
             "name": "Real viewing pocket",
             "status": "RESERVED_CONSTRAINT",
-            "nativeObjects": []
+            "nativeObjects": [],
+            "authoringStatus": "RESERVED_CONSTRAINT",
+            "authoredObjectCount": 0,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-173",
@@ -19170,7 +20090,11 @@
               "HQ-D-173.stencil.021",
               "HQ-D-173.stencil.022",
               "HQ-D-173.stencil.023"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 26,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-174",
@@ -19178,24 +20102,38 @@
             "status": "MODELED_REVIEW_CANDIDATE",
             "nativeObjects": [
               "HQ-D-174.concealedFeed"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 1,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-175",
             "name": "Optional lore target marker",
             "status": "RESERVED_CONSTRAINT",
-            "nativeObjects": []
+            "nativeObjects": [],
+            "authoringStatus": "RESERVED_CONSTRAINT",
+            "authoredObjectCount": 0,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-176",
             "name": "Camera-safe hero reveal",
             "status": "RUNTIME_CAMERA_REVIEW_PENDING",
-            "nativeObjects": []
+            "nativeObjects": [],
+            "authoringStatus": "RUNTIME_CAMERA_REVIEW_PENDING",
+            "authoredObjectCount": 0,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           }
         ],
         "zoneRender": "../renders/HQ-14-detail.png",
         "visualStatus": "ZONE_RENDER_AVAILABLE_GROUP_CLOSEUPS_NOT_INDEPENDENTLY_CONFIRMED",
-        "candidateSha256": "4158c2d5c5a76b7bd0b25fb30a96ddfe84da8590cfd67687b61b121b79d14b14"
+        "candidateSha256": "4158c2d5c5a76b7bd0b25fb30a96ddfe84da8590cfd67687b61b121b79d14b14",
+        "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+        "ownerPreviewScope": "Zone-level owner preview review. Individual close-up completeness remains documented in source visualStatus."
       },
       {
         "area": "HQ-15",
@@ -19221,7 +20159,11 @@
               "HQ-D-177.web.002",
               "HQ-D-177.web.003",
               "HQ-D-177.web.004"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 15,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-178",
@@ -19276,7 +20218,11 @@
               "HQ-D-178.suspension.007",
               "HQ-D-178.suspension.008",
               "HQ-D-178.suspension.009"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 48,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-179",
@@ -19307,7 +20253,11 @@
               "HQ-D-179.suspension.002",
               "HQ-D-179.suspension.003",
               "HQ-D-179.suspension.004"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 24,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-180",
@@ -19325,7 +20275,11 @@
               "HQ-D-180.joint.002",
               "HQ-D-180.joint.003",
               "HQ-D-180.joint.004"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 11,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-181",
@@ -19348,7 +20302,11 @@
               "HQ-D-181.joint.002",
               "HQ-D-181.joint.003",
               "HQ-D-181.joint.004"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 16,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-182",
@@ -19391,7 +20349,11 @@
               "HQ-D-182.housing.006",
               "HQ-D-182.housing.007",
               "HQ-D-182.housing.008"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 45,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-183",
@@ -19410,13 +20372,21 @@
               "HQ-D-183.housing",
               "HQ-D-183.housing.001",
               "HQ-D-183.housing.002"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 15,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-184",
             "name": "Accent emitter restriction",
             "status": "RESERVED_CONSTRAINT",
-            "nativeObjects": []
+            "nativeObjects": [],
+            "authoringStatus": "RESERVED_CONSTRAINT",
+            "authoredObjectCount": 0,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-185",
@@ -19441,7 +20411,11 @@
               "HQ-D-185.stub.006",
               "HQ-D-185.stub.007",
               "HQ-D-185.stub.008"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 18,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-186",
@@ -19457,7 +20431,11 @@
               "HQ-D-186.drive.001",
               "HQ-D-186.drive.002",
               "HQ-D-186.drive.003"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 9,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-187",
@@ -19480,7 +20458,11 @@
               "HQ-D-187.conduit.005",
               "HQ-D-187.conduit.006",
               "HQ-D-187.conduit.007"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 16,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           },
           {
             "id": "HQ-D-188",
@@ -19499,12 +20481,18 @@
               "HQ-D-188.absorber.009",
               "HQ-D-188.absorber.010",
               "HQ-D-188.absorber.011"
-            ]
+            ],
+            "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+            "authoredObjectCount": 12,
+            "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+            "ownerPreviewReviewBasis": "Per-zone render coverage + native authoring object receipt"
           }
         ],
         "zoneRender": "../renders/HQ-15-detail.png",
         "visualStatus": "ZONE_RENDER_AVAILABLE_GROUP_CLOSEUPS_NOT_INDEPENDENTLY_CONFIRMED",
-        "candidateSha256": "4158c2d5c5a76b7bd0b25fb30a96ddfe84da8590cfd67687b61b121b79d14b14"
+        "candidateSha256": "4158c2d5c5a76b7bd0b25fb30a96ddfe84da8590cfd67687b61b121b79d14b14",
+        "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+        "ownerPreviewScope": "Zone-level owner preview review. Individual close-up completeness remains documented in source visualStatus."
       },
       {
         "area": "HQ-16",
@@ -19512,12 +20500,21 @@
         "groups": [],
         "zoneRender": "../renders/HQ-16-detail.png",
         "visualStatus": "ZONE_RENDER_AVAILABLE_GROUP_CLOSEUPS_NOT_INDEPENDENTLY_CONFIRMED",
-        "candidateSha256": "4158c2d5c5a76b7bd0b25fb30a96ddfe84da8590cfd67687b61b121b79d14b14"
+        "candidateSha256": "4158c2d5c5a76b7bd0b25fb30a96ddfe84da8590cfd67687b61b121b79d14b14",
+        "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+        "ownerPreviewScope": "Zone-level owner preview review. Individual close-up completeness remains documented in source visualStatus."
       }
     ],
     "expectedMicrodetailGroups": 188,
     "cataloguedGroups": 188,
-    "status": "PER_ZONE_RENDER_COVERAGE; individual microdetail artistic review remains owner work"
+    "status": "PER_ZONE_RENDER_COVERAGE; individual microdetail artistic review remains owner work",
+    "ownerPreviewReview": {
+      "status": "PASS_FOR_OWNER_REVIEW",
+      "date": "2026-12-21",
+      "reviewedZones": 16,
+      "reviewedGroups": 188,
+      "scope": "All 16 zones and 188 groups cross-referenced with current native authoring receipt; reserved and camera-only groups remain non-mesh constraints."
+    }
   },
   "staircase": {
     "sourceElements": 208,
@@ -19761,5 +20758,13 @@
       "candidateSha256": "4158c2d5c5a76b7bd0b25fb30a96ddfe84da8590cfd67687b61b121b79d14b14"
     }
   ],
-  "formGate": "PENDING_OWNER_REVIEW_NOT_PASS"
+  "formGate": "PENDING_OWNER_REVIEW_NOT_PASS",
+  "ownerPreviewReview": {
+    "status": "PASS_FOR_OWNER_REVIEW",
+    "date": "2026-12-21",
+    "assets": "15 runtime GLB tiers (5 asset families × 3 LODs)",
+    "bookstoreGroups": 50,
+    "hqMicrodetailGroups": 188,
+    "caveat": "This owner-preview review status is distinct from formal Form Gate approval, runtime admission, and live player traversal. Original visualStatus values remain preserved for audit."
+  }
 }
