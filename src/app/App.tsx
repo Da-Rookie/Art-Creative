@@ -44,7 +44,7 @@ function Diagnostics() {
   );
 }
 function Menu() {
-  const { mode, quality, reducedMotion, error, touchControls } = useSession();
+  const { mode, quality, reducedMotion, error, touchControls, fullDetailReview } = useSession();
   const primary = useRef<HTMLButtonElement>(null);
   useEffect(() => {
     if (mode === "ready" || mode === "paused" || mode === "error")
@@ -127,6 +127,16 @@ function Menu() {
               </select>
             </label>
             <label className="setting">
+              <span>Full-detail asset review</span>
+              <input
+                type="checkbox"
+                checked={fullDetailReview}
+                onChange={(e) =>
+                  useSession.setState({ fullDetailReview: e.target.checked })
+                }
+              />
+            </label>
+            <label className="setting">
               <span>Reduced motion</span>
               <input
                 type="checkbox"
@@ -164,7 +174,9 @@ function Menu() {
           </button>
         )}
         <p className="prototype-note">
-          GLB asset review build · owner visual review in progress
+          GLB asset review build · full-detail preview override {fullDetailReview ? "ON" : "OFF"}
+          <br />
+          This preview override loads High-detail assets; it does not certify Form or Runtime.
           <br />
           {touchControls
             ? "Touch controls · Landscape recommended"
