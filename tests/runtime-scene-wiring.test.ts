@@ -65,12 +65,12 @@ describe("runtime scene visual/physics wiring", () => {
     ) as {
       assets: Array<{ uri: string; bytes: number; sha256: string; id: string; tier: string }>;
     };
-    const runtimeUrls = new Set(
+    const runtimeUrls = new Set<string>(
       Object.values(runtimeAssetManifest).flatMap((tiers) => Object.values(tiers)),
     );
     expect(manifest.assets).toHaveLength(15);
     for (const asset of manifest.assets) {
-      expect(runtimeUrls.has(asset.uri as never)).toBe(true);
+      expect(runtimeUrls.has(asset.uri)).toBe(true);
       const bytes = readFileSync(new URL(`../public${asset.uri}`, import.meta.url));
       expect(bytes.byteLength).toBe(asset.bytes);
       expect(createHash("sha256").update(bytes).digest("hex")).toBe(asset.sha256);
