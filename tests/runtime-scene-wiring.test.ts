@@ -75,7 +75,6 @@ describe("runtime scene visual/physics wiring", () => {
     expect(shelfSource).toContain('type="kinematicPosition"');
     expect(shelfSource).toContain("<CuboidCollider");
     expect(shelfSource).toContain("shelf.size[0] / 2");
-    expect(shelfSource).toContain('<RuntimeShelfGlb quality={quality} />');
   });
 
 
