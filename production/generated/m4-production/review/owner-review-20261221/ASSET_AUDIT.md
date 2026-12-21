@@ -163,3 +163,8 @@ The preview review override is a reversible owner-inspection status. It does not
 - Formal Form evidence matrix: `production/generated/m4-production/review/owner-review-20261117/form-gate-evidence-matrix.json`
 
 **This report records the current feature-branch audit and preview implementation. It is not a production certificate.**
+
+
+## Latest Vercel build verification
+
+The structural shell implementation was built in Vercel Preview deployment `dpl_36W4m1CJ7oXRwM5pWzDkPCCLcCZR` (READY), commit `50e213930b4212444f7a7f4430d69306e73c384a`. TypeScript and Vite succeeded; Vite transformed 605 modules and bundled 12 shell PBR maps. All 15 runtime GLB size/hash checks and the original-logo hash passed. The physics chunk remains 2,236.62 kB minified / 842.32 kB gzip. GitHub Actions run `50833662365` ended at `startup_failure` before job creation, so it has no test result. The authenticated live WebGL scene remains unverified because the available browser session is redirected to Vercel SSO.
