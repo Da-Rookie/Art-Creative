@@ -1,0 +1,458 @@
+{
+  "schema": "deddrop.asset-audit.v1",
+  "auditDate": "2026-12-21",
+  "branch": "feat/engine-foundation",
+  "nativeCandidate": {
+    "path": "production/generated/m4-production/deddrop-M4-high-fidelity-review-refined-20261117.blend",
+    "sha256": "4158c2d5c5a76b7bd0b25fb30a96ddfe84da8590cfd67687b61b121b79d14b14",
+    "blender": "4.5.14 LTS"
+  },
+  "runtimeAssets": [
+    {
+      "id": "hq",
+      "tier": "high",
+      "uri": "/assets/deddrop/runtime/hq-high.glb",
+      "source": "production/generated/m4-production/review/glb/hq-high-DETAIL-REVIEW.glb",
+      "bytes": 9191160,
+      "sha256": "82d24c47e3242201bbc5f4c17c63c0ad4f977e920ad5d390417148a57aa811bf",
+      "triangles": 627418,
+      "batchedMaterialMeshes": 32,
+      "geometryCompression": "KHR_draco_mesh_compression / level 6 / position 16 bits",
+      "nativeSha256": "4158c2d5c5a76b7bd0b25fb30a96ddfe84da8590cfd67687b61b121b79d14b14",
+      "purpose": "OWNER_APPROVED_FOR_RUNTIME_VISUAL_REVIEW",
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "runtimeComposition": "HQ concrete shell and interior detail GLB",
+      "meshCount": 32,
+      "omittedMicroObjects": 0
+    },
+    {
+      "id": "hq",
+      "tier": "medium",
+      "uri": "/assets/deddrop/runtime/hq-medium.glb",
+      "source": "production/generated/m4-production/review/glb/hq-medium-DETAIL-REVIEW.glb",
+      "bytes": 7302720,
+      "sha256": "08d9e58b0973d138096b90c4963fd7ed039b30854b6fb111da8bd6a4b54d0286",
+      "triangles": 264578,
+      "batchedMaterialMeshes": 32,
+      "geometryCompression": "KHR_draco_mesh_compression / level 6 / position 16 bits",
+      "nativeSha256": "4158c2d5c5a76b7bd0b25fb30a96ddfe84da8590cfd67687b61b121b79d14b14",
+      "purpose": "OWNER_APPROVED_FOR_RUNTIME_VISUAL_REVIEW",
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "runtimeComposition": "HQ concrete shell and interior detail GLB",
+      "meshCount": 32,
+      "omittedMicroObjects": 0
+    },
+    {
+      "id": "hq",
+      "tier": "low",
+      "uri": "/assets/deddrop/runtime/hq-low.glb",
+      "source": "production/generated/m4-production/review/glb/hq-low-DETAIL-REVIEW.glb",
+      "bytes": 6462260,
+      "sha256": "54e9bb932a2753926681c96ff724e8648f8d18f02d031cf669b33ecf290e7f47",
+      "triangles": 124750,
+      "batchedMaterialMeshes": 32,
+      "geometryCompression": "KHR_draco_mesh_compression / level 6 / position 16 bits",
+      "nativeSha256": "4158c2d5c5a76b7bd0b25fb30a96ddfe84da8590cfd67687b61b121b79d14b14",
+      "purpose": "OWNER_APPROVED_FOR_RUNTIME_VISUAL_REVIEW",
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "runtimeComposition": "HQ concrete shell and interior detail GLB",
+      "meshCount": 32,
+      "omittedMicroObjects": 1073
+    },
+    {
+      "id": "bookstore",
+      "tier": "high",
+      "uri": "/assets/deddrop/runtime/bookstore-high.glb",
+      "source": "production/generated/m4-production/review/glb/bookstore-high-DETAIL-REVIEW.glb",
+      "bytes": 7564988,
+      "sha256": "a631a9b70f10e67f353e04c035f8c9042ab738ceea754142ac935d299e763194",
+      "triangles": 1226158,
+      "batchedMaterialMeshes": 23,
+      "geometryCompression": "KHR_draco_mesh_compression / level 6 / position 16 bits",
+      "nativeSha256": "4158c2d5c5a76b7bd0b25fb30a96ddfe84da8590cfd67687b61b121b79d14b14",
+      "purpose": "OWNER_APPROVED_FOR_RUNTIME_VISUAL_REVIEW",
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "runtimeComposition": "DETAIL GLB; structural floor, walls, glazing and ceiling rendered from src/world/structural-shell.ts",
+      "meshCount": 23,
+      "omittedMicroObjects": 0
+    },
+    {
+      "id": "bookstore",
+      "tier": "medium",
+      "uri": "/assets/deddrop/runtime/bookstore-medium.glb",
+      "source": "production/generated/m4-production/review/glb/bookstore-medium-DETAIL-REVIEW.glb",
+      "bytes": 3000932,
+      "sha256": "6e52bd97b04d19eba87807fdd3f8e4ab6ff541e82b9045abc69f29bfe9369124",
+      "triangles": 349486,
+      "batchedMaterialMeshes": 23,
+      "geometryCompression": "KHR_draco_mesh_compression / level 6 / position 16 bits",
+      "nativeSha256": "4158c2d5c5a76b7bd0b25fb30a96ddfe84da8590cfd67687b61b121b79d14b14",
+      "purpose": "OWNER_APPROVED_FOR_RUNTIME_VISUAL_REVIEW",
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "runtimeComposition": "DETAIL GLB; structural floor, walls, glazing and ceiling rendered from src/world/structural-shell.ts",
+      "meshCount": 23,
+      "omittedMicroObjects": 0
+    },
+    {
+      "id": "bookstore",
+      "tier": "low",
+      "uri": "/assets/deddrop/runtime/bookstore-low.glb",
+      "source": "production/generated/m4-production/review/glb/bookstore-low-DETAIL-REVIEW.glb",
+      "bytes": 1472012,
+      "sha256": "b8088cfd9033aabf64b02ab490ed1f3f0b96cd143259ceea93f818492cf0d9f1",
+      "triangles": 134066,
+      "batchedMaterialMeshes": 23,
+      "geometryCompression": "KHR_draco_mesh_compression / level 6 / position 16 bits",
+      "nativeSha256": "4158c2d5c5a76b7bd0b25fb30a96ddfe84da8590cfd67687b61b121b79d14b14",
+      "purpose": "OWNER_APPROVED_FOR_RUNTIME_VISUAL_REVIEW",
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "runtimeComposition": "DETAIL GLB; structural floor, walls, glazing and ceiling rendered from src/world/structural-shell.ts",
+      "meshCount": 23,
+      "omittedMicroObjects": 124
+    },
+    {
+      "id": "stairs",
+      "tier": "high",
+      "uri": "/assets/deddrop/runtime/stairs-high.glb",
+      "source": "production/generated/m4-production/review/glb/stairs-high-DETAIL-REVIEW.glb",
+      "bytes": 58916,
+      "sha256": "75c36d19e10bbd58490917cce81cc206635f5c18b5a434e6a770e8b6d4a5a584",
+      "triangles": 9236,
+      "batchedMaterialMeshes": 4,
+      "geometryCompression": "KHR_draco_mesh_compression / level 6 / position 16 bits",
+      "nativeSha256": "4158c2d5c5a76b7bd0b25fb30a96ddfe84da8590cfd67687b61b121b79d14b14",
+      "purpose": "OWNER_APPROVED_FOR_RUNTIME_VISUAL_REVIEW",
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "runtimeComposition": "STAIR DETAIL GLB; shaft walls, landings and ceiling rendered from connected Stair V3 layout",
+      "meshCount": 4,
+      "omittedMicroObjects": 0
+    },
+    {
+      "id": "stairs",
+      "tier": "medium",
+      "uri": "/assets/deddrop/runtime/stairs-medium.glb",
+      "source": "production/generated/m4-production/review/glb/stairs-medium-DETAIL-REVIEW.glb",
+      "bytes": 47184,
+      "sha256": "49b06bf17ec74f0cf49780941ef43932b2a0cb339149175d8724d412a8501df7",
+      "triangles": 7652,
+      "batchedMaterialMeshes": 4,
+      "geometryCompression": "KHR_draco_mesh_compression / level 6 / position 16 bits",
+      "nativeSha256": "4158c2d5c5a76b7bd0b25fb30a96ddfe84da8590cfd67687b61b121b79d14b14",
+      "purpose": "OWNER_APPROVED_FOR_RUNTIME_VISUAL_REVIEW",
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "runtimeComposition": "STAIR DETAIL GLB; shaft walls, landings and ceiling rendered from connected Stair V3 layout",
+      "meshCount": 4,
+      "omittedMicroObjects": 0
+    },
+    {
+      "id": "stairs",
+      "tier": "low",
+      "uri": "/assets/deddrop/runtime/stairs-low.glb",
+      "source": "production/generated/m4-production/review/glb/stairs-low-DETAIL-REVIEW.glb",
+      "bytes": 4012,
+      "sha256": "61804520f6a56300e2bbba95534176fefe244c78dad20f7842ec7a4aa4b4fdf5",
+      "triangles": 132,
+      "batchedMaterialMeshes": 2,
+      "geometryCompression": "KHR_draco_mesh_compression / level 6 / position 16 bits",
+      "nativeSha256": "4158c2d5c5a76b7bd0b25fb30a96ddfe84da8590cfd67687b61b121b79d14b14",
+      "purpose": "OWNER_APPROVED_FOR_RUNTIME_VISUAL_REVIEW",
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "runtimeComposition": "STAIR DETAIL GLB; shaft walls, landings and ceiling rendered from connected Stair V3 layout",
+      "meshCount": 2,
+      "omittedMicroObjects": 448
+    },
+    {
+      "id": "facade",
+      "tier": "high",
+      "uri": "/assets/deddrop/runtime/facade-high.glb",
+      "source": "production/generated/m4-production/review/glb/facade-high-DETAIL-REVIEW.glb",
+      "bytes": 47244,
+      "sha256": "2704baa7d6913295a47c551401ae269df8987f11ec18a569e200a77dc4ce9f7e",
+      "triangles": 8080,
+      "batchedMaterialMeshes": 2,
+      "geometryCompression": "KHR_draco_mesh_compression / level 6 / position 16 bits",
+      "nativeSha256": "4158c2d5c5a76b7bd0b25fb30a96ddfe84da8590cfd67687b61b121b79d14b14",
+      "purpose": "OWNER_APPROVED_FOR_RUNTIME_VISUAL_REVIEW",
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "runtimeComposition": "EXTERIOR FACADE DETAIL GLB",
+      "meshCount": 2,
+      "omittedMicroObjects": 0
+    },
+    {
+      "id": "facade",
+      "tier": "medium",
+      "uri": "/assets/deddrop/runtime/facade-medium.glb",
+      "source": "production/generated/m4-production/review/glb/facade-medium-DETAIL-REVIEW.glb",
+      "bytes": 19528,
+      "sha256": "2df601a91b80f6880b043d5b4f81eb039539c02db50dfe8a4bd892f6a13c356d",
+      "triangles": 2784,
+      "batchedMaterialMeshes": 2,
+      "geometryCompression": "KHR_draco_mesh_compression / level 6 / position 16 bits",
+      "nativeSha256": "4158c2d5c5a76b7bd0b25fb30a96ddfe84da8590cfd67687b61b121b79d14b14",
+      "purpose": "OWNER_APPROVED_FOR_RUNTIME_VISUAL_REVIEW",
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "runtimeComposition": "EXTERIOR FACADE DETAIL GLB",
+      "meshCount": 2,
+      "omittedMicroObjects": 0
+    },
+    {
+      "id": "facade",
+      "tier": "low",
+      "uri": "/assets/deddrop/runtime/facade-low.glb",
+      "source": "production/generated/m4-production/review/glb/facade-low-DETAIL-REVIEW.glb",
+      "bytes": 12340,
+      "sha256": "25289d20e5c78649850103fd76201e54de75a36ca833e086c584f1b7e12371b5",
+      "triangles": 1520,
+      "batchedMaterialMeshes": 2,
+      "geometryCompression": "KHR_draco_mesh_compression / level 6 / position 16 bits",
+      "nativeSha256": "4158c2d5c5a76b7bd0b25fb30a96ddfe84da8590cfd67687b61b121b79d14b14",
+      "purpose": "OWNER_APPROVED_FOR_RUNTIME_VISUAL_REVIEW",
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "runtimeComposition": "EXTERIOR FACADE DETAIL GLB",
+      "meshCount": 2,
+      "omittedMicroObjects": 0
+    },
+    {
+      "id": "shelf",
+      "tier": "high",
+      "uri": "/assets/deddrop/runtime/shelf-high.glb",
+      "source": "production/generated/m4-production/review/glb/shelf-high-DETAIL-REVIEW.glb",
+      "bytes": 1297256,
+      "sha256": "055d487166cbde0df5629160115c520827ef0525c540dd0b42483d46abeae152",
+      "triangles": 80662,
+      "batchedMaterialMeshes": 14,
+      "geometryCompression": "KHR_draco_mesh_compression / level 6 / position 16 bits",
+      "nativeSha256": "4158c2d5c5a76b7bd0b25fb30a96ddfe84da8590cfd67687b61b121b79d14b14",
+      "purpose": "OWNER_APPROVED_FOR_RUNTIME_VISUAL_REVIEW",
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "runtimeComposition": "MOVING SECRET-SHELF DETAIL GLB; motion/collider remain controlled by SecretShelf",
+      "meshCount": 14,
+      "omittedMicroObjects": 0
+    },
+    {
+      "id": "shelf",
+      "tier": "medium",
+      "uri": "/assets/deddrop/runtime/shelf-medium.glb",
+      "source": "production/generated/m4-production/review/glb/shelf-medium-DETAIL-REVIEW.glb",
+      "bytes": 900860,
+      "sha256": "6b0e8c07d6771fd0c2351c4db96cee6f0ce5ceed43d813fd110b8c5385cda4e5",
+      "triangles": 21334,
+      "batchedMaterialMeshes": 14,
+      "geometryCompression": "KHR_draco_mesh_compression / level 6 / position 16 bits",
+      "nativeSha256": "4158c2d5c5a76b7bd0b25fb30a96ddfe84da8590cfd67687b61b121b79d14b14",
+      "purpose": "OWNER_APPROVED_FOR_RUNTIME_VISUAL_REVIEW",
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "runtimeComposition": "MOVING SECRET-SHELF DETAIL GLB; motion/collider remain controlled by SecretShelf",
+      "meshCount": 14,
+      "omittedMicroObjects": 0
+    },
+    {
+      "id": "shelf",
+      "tier": "low",
+      "uri": "/assets/deddrop/runtime/shelf-low.glb",
+      "source": "production/generated/m4-production/review/glb/shelf-low-DETAIL-REVIEW.glb",
+      "bytes": 808684,
+      "sha256": "e744d00335597ac1a33f62107e37c0e9c5460311d1f422253f4721db8b92d57e",
+      "triangles": 8150,
+      "batchedMaterialMeshes": 14,
+      "geometryCompression": "KHR_draco_mesh_compression / level 6 / position 16 bits",
+      "nativeSha256": "4158c2d5c5a76b7bd0b25fb30a96ddfe84da8590cfd67687b61b121b79d14b14",
+      "purpose": "OWNER_APPROVED_FOR_RUNTIME_VISUAL_REVIEW",
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "runtimeComposition": "MOVING SECRET-SHELF DETAIL GLB; motion/collider remain controlled by SecretShelf",
+      "meshCount": 14,
+      "omittedMicroObjects": 0
+    }
+  ],
+  "authoringTextures": [
+    {
+      "path": "production/authoring/m4/textures/concrete-base.png",
+      "bytes": 124437,
+      "gitBlob": "d7494195b86c2c05da95d0249f6634efff33a037"
+    },
+    {
+      "path": "production/authoring/m4/textures/concrete-normal.png",
+      "bytes": 301083,
+      "gitBlob": "c816610f6ee1674f627e6bb09ce3802a96ed6440"
+    },
+    {
+      "path": "production/authoring/m4/textures/concrete-rough.png",
+      "bytes": 96053,
+      "gitBlob": "75585c902ea922de6237273732cafc925614f97f"
+    },
+    {
+      "path": "production/authoring/m4/textures/concrete-v2-base.png",
+      "bytes": 308503,
+      "gitBlob": "95bb5779978edf3854f908f000b74f56d1a719b5"
+    },
+    {
+      "path": "production/authoring/m4/textures/concrete-v2-normal.png",
+      "bytes": 1522873,
+      "gitBlob": "c3b23fc28c1226118e301324ddc20b084306ac48"
+    },
+    {
+      "path": "production/authoring/m4/textures/concrete-v2-rough.png",
+      "bytes": 278967,
+      "gitBlob": "15a00654475f59480f858f99333bbe2441089667"
+    },
+    {
+      "path": "production/authoring/m4/textures/fabric-base.png",
+      "bytes": 7238,
+      "gitBlob": "72b5332d9a62680bdd2efbc5a48981d8501a2e5e"
+    },
+    {
+      "path": "production/authoring/m4/textures/fabric-normal.png",
+      "bytes": 2300,
+      "gitBlob": "bd2f2ab49178057611adb6a906b597ba168a9de2"
+    },
+    {
+      "path": "production/authoring/m4/textures/fabric-rough.png",
+      "bytes": 1092,
+      "gitBlob": "27154adc26d3f63dd161a78b16bfb451bf9c0f3a"
+    },
+    {
+      "path": "production/authoring/m4/textures/fictional-book-atlas.png",
+      "bytes": 322094,
+      "gitBlob": "d5db42727e5dbb00344d53d077da5ec879ab4560"
+    },
+    {
+      "path": "production/authoring/m4/textures/oak-base.png",
+      "bytes": 134237,
+      "gitBlob": "7d636c39efa3ede2c1f6f2fa8a33ee68aee9e803"
+    },
+    {
+      "path": "production/authoring/m4/textures/oak-normal.png",
+      "bytes": 312465,
+      "gitBlob": "37689443e8fd6fcdd8a954bf17b174735a8ad3b2"
+    },
+    {
+      "path": "production/authoring/m4/textures/oak-rough.png",
+      "bytes": 96349,
+      "gitBlob": "7ec563b5b4d12952b6b7a6c16b0b732a86009479"
+    },
+    {
+      "path": "production/authoring/m4/textures/oak-v2-base.png",
+      "bytes": 93979,
+      "gitBlob": "8c26613451688266c7d36751062167a2915fa293"
+    },
+    {
+      "path": "production/authoring/m4/textures/oak-v2-normal.png",
+      "bytes": 181382,
+      "gitBlob": "b299a05fee803c2bdf653561819702c72c38bedc"
+    },
+    {
+      "path": "production/authoring/m4/textures/oak-v2-rough.png",
+      "bytes": 59934,
+      "gitBlob": "8a01f0a079d8cd168fa1cd6ae8ca77d15ede45a7"
+    },
+    {
+      "path": "production/authoring/m4/textures/parquet-base.png",
+      "bytes": 134412,
+      "gitBlob": "46405411cb34b0ecb360466b3c31b517030342c8"
+    },
+    {
+      "path": "production/authoring/m4/textures/parquet-normal.png",
+      "bytes": 319232,
+      "gitBlob": "d550ff1f953c736fc61a0ffdc3ff894e20bc7784"
+    },
+    {
+      "path": "production/authoring/m4/textures/parquet-rough.png",
+      "bytes": 96504,
+      "gitBlob": "4d0279249112937c3dda01ebb6cdb8af105d4e05"
+    },
+    {
+      "path": "production/authoring/m4/textures/plaster-base.png",
+      "bytes": 130087,
+      "gitBlob": "bc31f46ee82de49078ef1efcb3d146368e3ed828"
+    },
+    {
+      "path": "production/authoring/m4/textures/plaster-normal.png",
+      "bytes": 300506,
+      "gitBlob": "84dbd9f043a2be70f4272080fa377c544db0028d"
+    },
+    {
+      "path": "production/authoring/m4/textures/plaster-rough.png",
+      "bytes": 95616,
+      "gitBlob": "32f6a05d3f42b01e67d9027f623fc9e834f3725e"
+    },
+    {
+      "path": "production/authoring/m4/textures/plaster-v2-base.png",
+      "bytes": 292615,
+      "gitBlob": "52f4620e8e3afcf1ad52b5626503086fddd7a9f5"
+    },
+    {
+      "path": "production/authoring/m4/textures/plaster-v2-normal.png",
+      "bytes": 1514602,
+      "gitBlob": "4e4ec7a00d6b68dd80bca12e39ee4587a0ab0028"
+    },
+    {
+      "path": "production/authoring/m4/textures/plaster-v2-rough.png",
+      "bytes": 275141,
+      "gitBlob": "d8019fe0c524292861213eeed7f6fbc4523652ef"
+    }
+  ],
+  "originalLogo": {
+    "path": "public/assets/brand/deddrop/deddrop-logo-original.jpeg",
+    "sha256": "b93279dc28105205aa8f6242b55b1f004f20056cae0a2a7f639a6ba11747542f",
+    "status": "IMMUTABLE_SOURCE_VERIFIED"
+  },
+  "bookstoreGroups": {
+    "count": 50,
+    "authoringStatusCounts": {
+      "MODELED_REVIEW_CANDIDATE": 49,
+      "MATERIAL_REVIEW_CANDIDATE": 1
+    }
+  },
+  "hqMicrodetailGroups": {
+    "count": 188,
+    "authoringStatusCounts": {
+      "MODELED_REVIEW_CANDIDATE": 177,
+      "RESERVED_CONSTRAINT": 5,
+      "ASSEMBLY_AND_MATERIAL_REVIEW_CANDIDATE": 4,
+      "IMMUTABLE_SOURCE_PRESENT": 1,
+      "RUNTIME_CAMERA_REVIEW_PENDING": 1
+    },
+    "previewZoneCount": 16
+  },
+  "nativeAuthoringGroupCount": 238,
+  "nativeAuthoringStatusCounts": {
+    "MODELED_REVIEW_CANDIDATE": 226,
+    "RESERVED_CONSTRAINT": 5,
+    "ASSEMBLY_AND_MATERIAL_REVIEW_CANDIDATE": 4,
+    "IMMUTABLE_SOURCE_PRESENT": 1,
+    "RUNTIME_CAMERA_REVIEW_PENDING": 1,
+    "MATERIAL_REVIEW_CANDIDATE": 1
+  },
+  "renderPngCount": 43,
+  "runtimeStructuralShell": {
+    "implementation": "src/world/StructuralShell.tsx",
+    "sourceOfGeometry": "src/world/structural-shell.ts → src/world/layout.ts / Stair V3 source blocks",
+    "zones": [
+      "street",
+      "bookshop",
+      "passage"
+    ],
+    "renderedRoles": [
+      "floor",
+      "wall",
+      "ceiling"
+    ],
+    "textures": [
+      "concrete-v2",
+      "oak-v2",
+      "parquet",
+      "plaster-v2"
+    ],
+    "hqExcludedBecause": "HQ High GLB already carries its concrete shell; avoid double-rendering."
+  },
+  "formalGates": {
+    "formGate": "PENDING_OWNER",
+    "runtimeGate": "PENDING_LIVE_WEBGL_AND_TRAVERSAL"
+  },
+  "ownerPreviewReview": {
+    "status": "PASS_FOR_OWNER_REVIEW",
+    "runtimeGlbCount": 15,
+    "bookstoreGroupCount": 50,
+    "hqGroupCount": 188
+  }
+}
