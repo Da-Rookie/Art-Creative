@@ -19,7 +19,9 @@
       "batchedMaterialMeshes": 32,
       "geometryCompression": "KHR_draco_mesh_compression / level 6 / position 16 bits",
       "nativeSha256": "4158c2d5c5a76b7bd0b25fb30a96ddfe84da8590cfd67687b61b121b79d14b14",
-      "purpose": "OWNER_APPROVED_FOR_RUNTIME_VISUAL_REVIEW"
+      "purpose": "OWNER_APPROVED_FOR_RUNTIME_VISUAL_REVIEW",
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "runtimeComposition": "HQ concrete shell and interior detail GLB"
     },
     {
       "id": "hq",
@@ -32,7 +34,9 @@
       "batchedMaterialMeshes": 32,
       "geometryCompression": "KHR_draco_mesh_compression / level 6 / position 16 bits",
       "nativeSha256": "4158c2d5c5a76b7bd0b25fb30a96ddfe84da8590cfd67687b61b121b79d14b14",
-      "purpose": "OWNER_APPROVED_FOR_RUNTIME_VISUAL_REVIEW"
+      "purpose": "OWNER_APPROVED_FOR_RUNTIME_VISUAL_REVIEW",
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "runtimeComposition": "HQ concrete shell and interior detail GLB"
     },
     {
       "id": "hq",
@@ -45,7 +49,9 @@
       "batchedMaterialMeshes": 32,
       "geometryCompression": "KHR_draco_mesh_compression / level 6 / position 16 bits",
       "nativeSha256": "4158c2d5c5a76b7bd0b25fb30a96ddfe84da8590cfd67687b61b121b79d14b14",
-      "purpose": "OWNER_APPROVED_FOR_RUNTIME_VISUAL_REVIEW"
+      "purpose": "OWNER_APPROVED_FOR_RUNTIME_VISUAL_REVIEW",
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "runtimeComposition": "HQ concrete shell and interior detail GLB"
     },
     {
       "id": "bookstore",
@@ -58,7 +64,9 @@
       "batchedMaterialMeshes": 23,
       "geometryCompression": "KHR_draco_mesh_compression / level 6 / position 16 bits",
       "nativeSha256": "4158c2d5c5a76b7bd0b25fb30a96ddfe84da8590cfd67687b61b121b79d14b14",
-      "purpose": "OWNER_APPROVED_FOR_RUNTIME_VISUAL_REVIEW"
+      "purpose": "OWNER_APPROVED_FOR_RUNTIME_VISUAL_REVIEW",
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "runtimeComposition": "DETAIL_GL B; structural floor, walls, glazing and ceiling rendered from src/world/structural-shell.ts"
     },
     {
       "id": "bookstore",
@@ -71,7 +79,9 @@
       "batchedMaterialMeshes": 23,
       "geometryCompression": "KHR_draco_mesh_compression / level 6 / position 16 bits",
       "nativeSha256": "4158c2d5c5a76b7bd0b25fb30a96ddfe84da8590cfd67687b61b121b79d14b14",
-      "purpose": "OWNER_APPROVED_FOR_RUNTIME_VISUAL_REVIEW"
+      "purpose": "OWNER_APPROVED_FOR_RUNTIME_VISUAL_REVIEW",
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "runtimeComposition": "DETAIL_GL B; structural floor, walls, glazing and ceiling rendered from src/world/structural-shell.ts"
     },
     {
       "id": "bookstore",
@@ -84,7 +94,9 @@
       "batchedMaterialMeshes": 23,
       "geometryCompression": "KHR_draco_mesh_compression / level 6 / position 16 bits",
       "nativeSha256": "4158c2d5c5a76b7bd0b25fb30a96ddfe84da8590cfd67687b61b121b79d14b14",
-      "purpose": "OWNER_APPROVED_FOR_RUNTIME_VISUAL_REVIEW"
+      "purpose": "OWNER_APPROVED_FOR_RUNTIME_VISUAL_REVIEW",
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "runtimeComposition": "DETAIL_GL B; structural floor, walls, glazing and ceiling rendered from src/world/structural-shell.ts"
     },
     {
       "id": "stairs",
@@ -97,7 +109,9 @@
       "batchedMaterialMeshes": 4,
       "geometryCompression": "KHR_draco_mesh_compression / level 6 / position 16 bits",
       "nativeSha256": "4158c2d5c5a76b7bd0b25fb30a96ddfe84da8590cfd67687b61b121b79d14b14",
-      "purpose": "OWNER_APPROVED_FOR_RUNTIME_VISUAL_REVIEW"
+      "purpose": "OWNER_APPROVED_FOR_RUNTIME_VISUAL_REVIEW",
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "runtimeComposition": "STAIR DETAIL GLB; shaft walls, landings and ceiling rendered from connected Stair V3 layout"
     },
     {
       "id": "stairs",
@@ -110,7 +124,9 @@
       "batchedMaterialMeshes": 4,
       "geometryCompression": "KHR_draco_mesh_compression / level 6 / position 16 bits",
       "nativeSha256": "4158c2d5c5a76b7bd0b25fb30a96ddfe84da8590cfd67687b61b121b79d14b14",
-      "purpose": "OWNER_APPROVED_FOR_RUNTIME_VISUAL_REVIEW"
+      "purpose": "OWNER_APPROVED_FOR_RUNTIME_VISUAL_REVIEW",
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "runtimeComposition": "STAIR DETAIL GLB; shaft walls, landings and ceiling rendered from connected Stair V3 layout"
     },
     {
       "id": "stairs",
@@ -123,7 +139,9 @@
       "batchedMaterialMeshes": 2,
       "geometryCompression": "KHR_draco_mesh_compression / level 6 / position 16 bits",
       "nativeSha256": "4158c2d5c5a76b7bd0b25fb30a96ddfe84da8590cfd67687b61b121b79d14b14",
-      "purpose": "OWNER_APPROVED_FOR_RUNTIME_VISUAL_REVIEW"
+      "purpose": "OWNER_APPROVED_FOR_RUNTIME_VISUAL_REVIEW",
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "runtimeComposition": "STAIR DETAIL GLB; shaft walls, landings and ceiling rendered from connected Stair V3 layout"
     },
     {
       "id": "facade",
@@ -136,7 +154,9 @@
       "batchedMaterialMeshes": 2,
       "geometryCompression": "KHR_draco_mesh_compression / level 6 / position 16 bits",
       "nativeSha256": "4158c2d5c5a76b7bd0b25fb30a96ddfe84da8590cfd67687b61b121b79d14b14",
-      "purpose": "OWNER_APPROVED_FOR_RUNTIME_VISUAL_REVIEW"
+      "purpose": "OWNER_APPROVED_FOR_RUNTIME_VISUAL_REVIEW",
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "runtimeComposition": "EXTERIOR FACADE DETAIL GLB"
     },
     {
       "id": "facade",
@@ -149,7 +169,9 @@
       "batchedMaterialMeshes": 2,
       "geometryCompression": "KHR_draco_mesh_compression / level 6 / position 16 bits",
       "nativeSha256": "4158c2d5c5a76b7bd0b25fb30a96ddfe84da8590cfd67687b61b121b79d14b14",
-      "purpose": "OWNER_APPROVED_FOR_RUNTIME_VISUAL_REVIEW"
+      "purpose": "OWNER_APPROVED_FOR_RUNTIME_VISUAL_REVIEW",
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "runtimeComposition": "EXTERIOR FACADE DETAIL GLB"
     },
     {
       "id": "facade",
@@ -162,7 +184,9 @@
       "batchedMaterialMeshes": 2,
       "geometryCompression": "KHR_draco_mesh_compression / level 6 / position 16 bits",
       "nativeSha256": "4158c2d5c5a76b7bd0b25fb30a96ddfe84da8590cfd67687b61b121b79d14b14",
-      "purpose": "OWNER_APPROVED_FOR_RUNTIME_VISUAL_REVIEW"
+      "purpose": "OWNER_APPROVED_FOR_RUNTIME_VISUAL_REVIEW",
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "runtimeComposition": "EXTERIOR FACADE DETAIL GLB"
     },
     {
       "id": "shelf",
@@ -175,7 +199,9 @@
       "batchedMaterialMeshes": 14,
       "geometryCompression": "KHR_draco_mesh_compression / level 6 / position 16 bits",
       "nativeSha256": "4158c2d5c5a76b7bd0b25fb30a96ddfe84da8590cfd67687b61b121b79d14b14",
-      "purpose": "OWNER_APPROVED_FOR_RUNTIME_VISUAL_REVIEW"
+      "purpose": "OWNER_APPROVED_FOR_RUNTIME_VISUAL_REVIEW",
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "runtimeComposition": "MOVING SECRET-SHELF DETAIL GLB; motion/collider remain controlled by SecretShelf"
     },
     {
       "id": "shelf",
@@ -188,7 +214,9 @@
       "batchedMaterialMeshes": 14,
       "geometryCompression": "KHR_draco_mesh_compression / level 6 / position 16 bits",
       "nativeSha256": "4158c2d5c5a76b7bd0b25fb30a96ddfe84da8590cfd67687b61b121b79d14b14",
-      "purpose": "OWNER_APPROVED_FOR_RUNTIME_VISUAL_REVIEW"
+      "purpose": "OWNER_APPROVED_FOR_RUNTIME_VISUAL_REVIEW",
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "runtimeComposition": "MOVING SECRET-SHELF DETAIL GLB; motion/collider remain controlled by SecretShelf"
     },
     {
       "id": "shelf",
@@ -201,7 +229,19 @@
       "batchedMaterialMeshes": 14,
       "geometryCompression": "KHR_draco_mesh_compression / level 6 / position 16 bits",
       "nativeSha256": "4158c2d5c5a76b7bd0b25fb30a96ddfe84da8590cfd67687b61b121b79d14b14",
-      "purpose": "OWNER_APPROVED_FOR_RUNTIME_VISUAL_REVIEW"
+      "purpose": "OWNER_APPROVED_FOR_RUNTIME_VISUAL_REVIEW",
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "runtimeComposition": "MOVING SECRET-SHELF DETAIL GLB; motion/collider remain controlled by SecretShelf"
     }
-  ]
+  ],
+  "ownerPreviewReview": {
+    "status": "PASS_FOR_OWNER_REVIEW",
+    "date": "2026-12-21",
+    "reviewedRuntimeGLBs": 15,
+    "assetFamilies": 5,
+    "lodTiers": 3,
+    "formalFormGate": "PENDING_OWNER",
+    "runtimeGate": "PENDING_LIVE_WEBGL_AND_TRAVERSAL",
+    "note": "All 15 GLB files passed byte-size and SHA-256 integrity verification. Asset role distinguishes detail models from the visible structural shell now supplied by runtime layout geometry."
+  }
 }
