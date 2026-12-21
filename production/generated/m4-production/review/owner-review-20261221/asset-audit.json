@@ -475,5 +475,1037 @@
       "interpretation": "No job started; no test result."
     },
     "liveBrowserReview": "NOT_VERIFIED_VERCEL_SSO"
+  },
+  "completeRepositoryAssetInventory": {
+    "generatedAt": "2026-12-21",
+    "glbFiles": [
+      {
+        "path": "production/generated/m2-pair/deddrop-M2-V3-CONNECTED-BLOCKOUT-REVIEW.glb",
+        "bytes": 749304,
+        "gitBlobSha": "3bc336dcdf8fc1e098229b9d3488ecb1ff1b68b0"
+      },
+      {
+        "path": "production/generated/m4-production/review/glb/bookstore-high-DETAIL-REVIEW.glb",
+        "bytes": 7564988,
+        "gitBlobSha": "253f9a4a704580be3b315b754721dc1b917a67d2",
+        "family": "bookstore",
+        "tier": "high",
+        "sha256": "a631a9b70f10e67f353e04c035f8c9042ab738ceea754142ac935d299e763194",
+        "triangles": 1226158,
+        "role": "form-review-source"
+      },
+      {
+        "path": "production/generated/m4-production/review/glb/bookstore-low-DETAIL-REVIEW.glb",
+        "bytes": 1472012,
+        "gitBlobSha": "48f7ec0ea104aa65921382f59ff3819f7113c497",
+        "family": "bookstore",
+        "tier": "low",
+        "sha256": "b8088cfd9033aabf64b02ab490ed1f3f0b96cd143259ceea93f818492cf0d9f1",
+        "triangles": 134066,
+        "role": "form-review-source"
+      },
+      {
+        "path": "production/generated/m4-production/review/glb/bookstore-medium-DETAIL-REVIEW.glb",
+        "bytes": 3000932,
+        "gitBlobSha": "12d7e644246f75ed43f87c01dd94353c98c69947",
+        "family": "bookstore",
+        "tier": "medium",
+        "sha256": "6e52bd97b04d19eba87807fdd3f8e4ab6ff541e82b9045abc69f29bfe9369124",
+        "triangles": 349486,
+        "role": "form-review-source"
+      },
+      {
+        "path": "production/generated/m4-production/review/glb/facade-high-DETAIL-REVIEW.glb",
+        "bytes": 47244,
+        "gitBlobSha": "82b48cdeacd62a26d2ab742e7827017eece9728e",
+        "family": "facade",
+        "tier": "high",
+        "sha256": "2704baa7d6913295a47c551401ae269df8987f11ec18a569e200a77dc4ce9f7e",
+        "triangles": 8080,
+        "role": "form-review-source"
+      },
+      {
+        "path": "production/generated/m4-production/review/glb/facade-low-DETAIL-REVIEW.glb",
+        "bytes": 12340,
+        "gitBlobSha": "cc5c7531c93732e983a3b8ff8f4e1d66926c43df",
+        "family": "facade",
+        "tier": "low",
+        "sha256": "25289d20e5c78649850103fd76201e54de75a36ca833e086c584f1b7e12371b5",
+        "triangles": 1520,
+        "role": "form-review-source"
+      },
+      {
+        "path": "production/generated/m4-production/review/glb/facade-medium-DETAIL-REVIEW.glb",
+        "bytes": 19528,
+        "gitBlobSha": "ce58f1570020c7c97a4f0e3b111479bdec33bd6a",
+        "family": "facade",
+        "tier": "medium",
+        "sha256": "2df601a91b80f6880b043d5b4f81eb039539c02db50dfe8a4bd892f6a13c356d",
+        "triangles": 2784,
+        "role": "form-review-source"
+      },
+      {
+        "path": "production/generated/m4-production/review/glb/hq-high-DETAIL-REVIEW.glb",
+        "bytes": 9191160,
+        "gitBlobSha": "819cd409e0707aad957786660a207f48964ab6bb",
+        "family": "hq",
+        "tier": "high",
+        "sha256": "82d24c47e3242201bbc5f4c17c63c0ad4f977e920ad5d390417148a57aa811bf",
+        "triangles": 627418,
+        "role": "form-review-source"
+      },
+      {
+        "path": "production/generated/m4-production/review/glb/hq-low-DETAIL-REVIEW.glb",
+        "bytes": 6462260,
+        "gitBlobSha": "734e261fbaa455771ed54a30f4bff4e3c5980d9c",
+        "family": "hq",
+        "tier": "low",
+        "sha256": "54e9bb932a2753926681c96ff724e8648f8d18f02d031cf669b33ecf290e7f47",
+        "triangles": 124750,
+        "role": "form-review-source"
+      },
+      {
+        "path": "production/generated/m4-production/review/glb/hq-medium-DETAIL-REVIEW.glb",
+        "bytes": 7302720,
+        "gitBlobSha": "b35c76c5534a9450e82c2b3f53dba7544f4ccc55",
+        "family": "hq",
+        "tier": "medium",
+        "sha256": "08d9e58b0973d138096b90c4963fd7ed039b30854b6fb111da8bd6a4b54d0286",
+        "triangles": 264578,
+        "role": "form-review-source"
+      },
+      {
+        "path": "production/generated/m4-production/review/glb/shelf-high-DETAIL-REVIEW.glb",
+        "bytes": 1297256,
+        "gitBlobSha": "0e5f1e91b3da172dd7d7cd677d5ea36ac9579d09",
+        "family": "shelf",
+        "tier": "high",
+        "sha256": "055d487166cbde0df5629160115c520827ef0525c540dd0b42483d46abeae152",
+        "triangles": 80662,
+        "role": "form-review-source"
+      },
+      {
+        "path": "production/generated/m4-production/review/glb/shelf-low-DETAIL-REVIEW.glb",
+        "bytes": 808684,
+        "gitBlobSha": "a61bfaddd15a9d53b0732069e3d728a959c5507b",
+        "family": "shelf",
+        "tier": "low",
+        "sha256": "e744d00335597ac1a33f62107e37c0e9c5460311d1f422253f4721db8b92d57e",
+        "triangles": 8150,
+        "role": "form-review-source"
+      },
+      {
+        "path": "production/generated/m4-production/review/glb/shelf-medium-DETAIL-REVIEW.glb",
+        "bytes": 900860,
+        "gitBlobSha": "05e386634f745ec5f11b3804442bb3f1d7d3968b",
+        "family": "shelf",
+        "tier": "medium",
+        "sha256": "6b0e8c07d6771fd0c2351c4db96cee6f0ce5ceed43d813fd110b8c5385cda4e5",
+        "triangles": 21334,
+        "role": "form-review-source"
+      },
+      {
+        "path": "production/generated/m4-production/review/glb/stairs-high-DETAIL-REVIEW.glb",
+        "bytes": 58916,
+        "gitBlobSha": "9ffd28d0cbf52ae132d748e4d0d39d3cb7ede30c",
+        "family": "stairs",
+        "tier": "high",
+        "sha256": "75c36d19e10bbd58490917cce81cc206635f5c18b5a434e6a770e8b6d4a5a584",
+        "triangles": 9236,
+        "role": "form-review-source"
+      },
+      {
+        "path": "production/generated/m4-production/review/glb/stairs-low-DETAIL-REVIEW.glb",
+        "bytes": 4012,
+        "gitBlobSha": "5d08c3ed7fd070b2a07aff76a533758b0e9ed24b",
+        "family": "stairs",
+        "tier": "low",
+        "sha256": "61804520f6a56300e2bbba95534176fefe244c78dad20f7842ec7a4aa4b4fdf5",
+        "triangles": 132,
+        "role": "form-review-source"
+      },
+      {
+        "path": "production/generated/m4-production/review/glb/stairs-medium-DETAIL-REVIEW.glb",
+        "bytes": 47184,
+        "gitBlobSha": "7d6962a40a06e0a7bdcf799482d2b1f62adaf02d",
+        "family": "stairs",
+        "tier": "medium",
+        "sha256": "49b06bf17ec74f0cf49780941ef43932b2a0cb339149175d8724d412a8501df7",
+        "triangles": 7652,
+        "role": "form-review-source"
+      },
+      {
+        "path": "public/assets/deddrop/runtime/bookstore-high.glb",
+        "bytes": 7564988,
+        "gitBlobSha": "253f9a4a704580be3b315b754721dc1b917a67d2",
+        "family": "bookstore",
+        "tier": "high",
+        "sha256": "a631a9b70f10e67f353e04c035f8c9042ab738ceea754142ac935d299e763194",
+        "triangles": 1226158,
+        "role": "runtime"
+      },
+      {
+        "path": "public/assets/deddrop/runtime/bookstore-low.glb",
+        "bytes": 1472012,
+        "gitBlobSha": "48f7ec0ea104aa65921382f59ff3819f7113c497",
+        "family": "bookstore",
+        "tier": "low",
+        "sha256": "b8088cfd9033aabf64b02ab490ed1f3f0b96cd143259ceea93f818492cf0d9f1",
+        "triangles": 134066,
+        "role": "runtime"
+      },
+      {
+        "path": "public/assets/deddrop/runtime/bookstore-medium.glb",
+        "bytes": 3000932,
+        "gitBlobSha": "12d7e644246f75ed43f87c01dd94353c98c69947",
+        "family": "bookstore",
+        "tier": "medium",
+        "sha256": "6e52bd97b04d19eba87807fdd3f8e4ab6ff541e82b9045abc69f29bfe9369124",
+        "triangles": 349486,
+        "role": "runtime"
+      },
+      {
+        "path": "public/assets/deddrop/runtime/facade-high.glb",
+        "bytes": 47244,
+        "gitBlobSha": "82b48cdeacd62a26d2ab742e7827017eece9728e",
+        "family": "facade",
+        "tier": "high",
+        "sha256": "2704baa7d6913295a47c551401ae269df8987f11ec18a569e200a77dc4ce9f7e",
+        "triangles": 8080,
+        "role": "runtime"
+      },
+      {
+        "path": "public/assets/deddrop/runtime/facade-low.glb",
+        "bytes": 12340,
+        "gitBlobSha": "cc5c7531c93732e983a3b8ff8f4e1d66926c43df",
+        "family": "facade",
+        "tier": "low",
+        "sha256": "25289d20e5c78649850103fd76201e54de75a36ca833e086c584f1b7e12371b5",
+        "triangles": 1520,
+        "role": "runtime"
+      },
+      {
+        "path": "public/assets/deddrop/runtime/facade-medium.glb",
+        "bytes": 19528,
+        "gitBlobSha": "ce58f1570020c7c97a4f0e3b111479bdec33bd6a",
+        "family": "facade",
+        "tier": "medium",
+        "sha256": "2df601a91b80f6880b043d5b4f81eb039539c02db50dfe8a4bd892f6a13c356d",
+        "triangles": 2784,
+        "role": "runtime"
+      },
+      {
+        "path": "public/assets/deddrop/runtime/hq-high.glb",
+        "bytes": 9191160,
+        "gitBlobSha": "819cd409e0707aad957786660a207f48964ab6bb",
+        "family": "hq",
+        "tier": "high",
+        "sha256": "82d24c47e3242201bbc5f4c17c63c0ad4f977e920ad5d390417148a57aa811bf",
+        "triangles": 627418,
+        "role": "runtime"
+      },
+      {
+        "path": "public/assets/deddrop/runtime/hq-low.glb",
+        "bytes": 6462260,
+        "gitBlobSha": "734e261fbaa455771ed54a30f4bff4e3c5980d9c",
+        "family": "hq",
+        "tier": "low",
+        "sha256": "54e9bb932a2753926681c96ff724e8648f8d18f02d031cf669b33ecf290e7f47",
+        "triangles": 124750,
+        "role": "runtime"
+      },
+      {
+        "path": "public/assets/deddrop/runtime/hq-medium.glb",
+        "bytes": 7302720,
+        "gitBlobSha": "b35c76c5534a9450e82c2b3f53dba7544f4ccc55",
+        "family": "hq",
+        "tier": "medium",
+        "sha256": "08d9e58b0973d138096b90c4963fd7ed039b30854b6fb111da8bd6a4b54d0286",
+        "triangles": 264578,
+        "role": "runtime"
+      },
+      {
+        "path": "public/assets/deddrop/runtime/shelf-high.glb",
+        "bytes": 1297256,
+        "gitBlobSha": "0e5f1e91b3da172dd7d7cd677d5ea36ac9579d09",
+        "family": "shelf",
+        "tier": "high",
+        "sha256": "055d487166cbde0df5629160115c520827ef0525c540dd0b42483d46abeae152",
+        "triangles": 80662,
+        "role": "runtime"
+      },
+      {
+        "path": "public/assets/deddrop/runtime/shelf-low.glb",
+        "bytes": 808684,
+        "gitBlobSha": "a61bfaddd15a9d53b0732069e3d728a959c5507b",
+        "family": "shelf",
+        "tier": "low",
+        "sha256": "e744d00335597ac1a33f62107e37c0e9c5460311d1f422253f4721db8b92d57e",
+        "triangles": 8150,
+        "role": "runtime"
+      },
+      {
+        "path": "public/assets/deddrop/runtime/shelf-medium.glb",
+        "bytes": 900860,
+        "gitBlobSha": "05e386634f745ec5f11b3804442bb3f1d7d3968b",
+        "family": "shelf",
+        "tier": "medium",
+        "sha256": "6b0e8c07d6771fd0c2351c4db96cee6f0ce5ceed43d813fd110b8c5385cda4e5",
+        "triangles": 21334,
+        "role": "runtime"
+      },
+      {
+        "path": "public/assets/deddrop/runtime/stairs-high.glb",
+        "bytes": 58916,
+        "gitBlobSha": "9ffd28d0cbf52ae132d748e4d0d39d3cb7ede30c",
+        "family": "stairs",
+        "tier": "high",
+        "sha256": "75c36d19e10bbd58490917cce81cc206635f5c18b5a434e6a770e8b6d4a5a584",
+        "triangles": 9236,
+        "role": "runtime"
+      },
+      {
+        "path": "public/assets/deddrop/runtime/stairs-low.glb",
+        "bytes": 4012,
+        "gitBlobSha": "5d08c3ed7fd070b2a07aff76a533758b0e9ed24b",
+        "family": "stairs",
+        "tier": "low",
+        "sha256": "61804520f6a56300e2bbba95534176fefe244c78dad20f7842ec7a4aa4b4fdf5",
+        "triangles": 132,
+        "role": "runtime"
+      },
+      {
+        "path": "public/assets/deddrop/runtime/stairs-medium.glb",
+        "bytes": 47184,
+        "gitBlobSha": "7d6962a40a06e0a7bdcf799482d2b1f62adaf02d",
+        "family": "stairs",
+        "tier": "medium",
+        "sha256": "49b06bf17ec74f0cf49780941ef43932b2a0cb339149175d8724d412a8501df7",
+        "triangles": 7652,
+        "role": "runtime"
+      }
+    ],
+    "blenderScenes": [
+      {
+        "path": "production/generated/m2-pair/deddrop-M2-V3-CONNECTED-BLOCKOUT.blend",
+        "bytes": 2305197,
+        "gitBlobSha": "7c9b66859edebd8a647e837a4029f4d4e80b2af0",
+        "role": "connected-M2-blockout-source"
+      },
+      {
+        "path": "production/generated/m4-production/checkpoints/4894bca-original.blend",
+        "bytes": 12371656,
+        "gitBlobSha": "5190905b326848deb1af2b724cea8963a28553df",
+        "role": "historical-checkpoint"
+      },
+      {
+        "path": "production/generated/m4-production/checkpoints/ab97b2c-command.blend",
+        "bytes": 12041345,
+        "gitBlobSha": "964112ac72ef99fcced4a019fa1b802e7f4ee337",
+        "role": "historical-checkpoint"
+      },
+      {
+        "path": "production/generated/m4-production/deddrop-M4-high-fidelity-review-refined-20261117.blend",
+        "bytes": 10878462,
+        "gitBlobSha": "4fcbc41a1ac8a096fe814a6827d5d31bca1b7f5e",
+        "role": "active-refined-review-candidate"
+      },
+      {
+        "path": "production/generated/m4-production/deddrop-M4-high-fidelity-review.blend",
+        "bytes": 12509912,
+        "gitBlobSha": "9c2be581c18d02b55abd549f8d440e2a1e18469c",
+        "role": "M4-review-candidate"
+      },
+      {
+        "path": "production/generated/m4-production/recovery/a12af55-native.blend",
+        "bytes": 10856095,
+        "gitBlobSha": "015ec7d03c05e719261c869092833fb01a66085b",
+        "role": "immutable-recovery-checkpoint"
+      }
+    ],
+    "pbrTextureAndAtlasFiles": [
+      {
+        "path": "production/authoring/m4/textures/concrete-base.png",
+        "bytes": 124437,
+        "gitBlobSha": "d7494195b86c2c05da95d0249f6634efff33a037"
+      },
+      {
+        "path": "production/authoring/m4/textures/concrete-normal.png",
+        "bytes": 301083,
+        "gitBlobSha": "c816610f6ee1674f627e6bb09ce3802a96ed6440"
+      },
+      {
+        "path": "production/authoring/m4/textures/concrete-rough.png",
+        "bytes": 96053,
+        "gitBlobSha": "75585c902ea922de6237273732cafc925614f97f"
+      },
+      {
+        "path": "production/authoring/m4/textures/concrete-v2-base.png",
+        "bytes": 308503,
+        "gitBlobSha": "95bb5779978edf3854f908f000b74f56d1a719b5"
+      },
+      {
+        "path": "production/authoring/m4/textures/concrete-v2-normal.png",
+        "bytes": 1522873,
+        "gitBlobSha": "c3b23fc28c1226118e301324ddc20b084306ac48"
+      },
+      {
+        "path": "production/authoring/m4/textures/concrete-v2-rough.png",
+        "bytes": 278967,
+        "gitBlobSha": "15a00654475f59480f858f99333bbe2441089667"
+      },
+      {
+        "path": "production/authoring/m4/textures/fabric-base.png",
+        "bytes": 7238,
+        "gitBlobSha": "72b5332d9a62680bdd2efbc5a48981d8501a2e5e"
+      },
+      {
+        "path": "production/authoring/m4/textures/fabric-normal.png",
+        "bytes": 2300,
+        "gitBlobSha": "bd2f2ab49178057611adb6a906b597ba168a9de2"
+      },
+      {
+        "path": "production/authoring/m4/textures/fabric-rough.png",
+        "bytes": 1092,
+        "gitBlobSha": "27154adc26d3f63dd161a78b16bfb451bf9c0f3a"
+      },
+      {
+        "path": "production/authoring/m4/textures/fictional-book-atlas.png",
+        "bytes": 322094,
+        "gitBlobSha": "d5db42727e5dbb00344d53d077da5ec879ab4560"
+      },
+      {
+        "path": "production/authoring/m4/textures/oak-base.png",
+        "bytes": 134237,
+        "gitBlobSha": "7d636c39efa3ede2c1f6f2fa8a33ee68aee9e803"
+      },
+      {
+        "path": "production/authoring/m4/textures/oak-normal.png",
+        "bytes": 312465,
+        "gitBlobSha": "37689443e8fd6fcdd8a954bf17b174735a8ad3b2"
+      },
+      {
+        "path": "production/authoring/m4/textures/oak-rough.png",
+        "bytes": 96349,
+        "gitBlobSha": "7ec563b5b4d12952b6b7a6c16b0b732a86009479"
+      },
+      {
+        "path": "production/authoring/m4/textures/oak-v2-base.png",
+        "bytes": 93979,
+        "gitBlobSha": "8c26613451688266c7d36751062167a2915fa293"
+      },
+      {
+        "path": "production/authoring/m4/textures/oak-v2-normal.png",
+        "bytes": 181382,
+        "gitBlobSha": "b299a05fee803c2bdf653561819702c72c38bedc"
+      },
+      {
+        "path": "production/authoring/m4/textures/oak-v2-rough.png",
+        "bytes": 59934,
+        "gitBlobSha": "8a01f0a079d8cd168fa1cd6ae8ca77d15ede45a7"
+      },
+      {
+        "path": "production/authoring/m4/textures/parquet-base.png",
+        "bytes": 134412,
+        "gitBlobSha": "46405411cb34b0ecb360466b3c31b517030342c8"
+      },
+      {
+        "path": "production/authoring/m4/textures/parquet-normal.png",
+        "bytes": 319232,
+        "gitBlobSha": "d550ff1f953c736fc61a0ffdc3ff894e20bc7784"
+      },
+      {
+        "path": "production/authoring/m4/textures/parquet-rough.png",
+        "bytes": 96504,
+        "gitBlobSha": "4d0279249112937c3dda01ebb6cdb8af105d4e05"
+      },
+      {
+        "path": "production/authoring/m4/textures/plaster-base.png",
+        "bytes": 130087,
+        "gitBlobSha": "bc31f46ee82de49078ef1efcb3d146368e3ed828"
+      },
+      {
+        "path": "production/authoring/m4/textures/plaster-normal.png",
+        "bytes": 300506,
+        "gitBlobSha": "84dbd9f043a2be70f4272080fa377c544db0028d"
+      },
+      {
+        "path": "production/authoring/m4/textures/plaster-rough.png",
+        "bytes": 95616,
+        "gitBlobSha": "32f6a05d3f42b01e67d9027f623fc9e834f3725e"
+      },
+      {
+        "path": "production/authoring/m4/textures/plaster-v2-base.png",
+        "bytes": 292615,
+        "gitBlobSha": "52f4620e8e3afcf1ad52b5626503086fddd7a9f5"
+      },
+      {
+        "path": "production/authoring/m4/textures/plaster-v2-normal.png",
+        "bytes": 1514602,
+        "gitBlobSha": "4e4ec7a00d6b68dd80bca12e39ee4587a0ab0028"
+      },
+      {
+        "path": "production/authoring/m4/textures/plaster-v2-rough.png",
+        "bytes": 275141,
+        "gitBlobSha": "d8019fe0c524292861213eeed7f6fbc4523652ef"
+      }
+    ],
+    "m4ReviewRenderImages": [
+      {
+        "path": "production/generated/m4-production/review/renders/BOOK-ceiling-oblique-1.png",
+        "bytes": 158431,
+        "gitBlobSha": "6d0f05a4e6901212f942d25ce32ba98a379135f2"
+      },
+      {
+        "path": "production/generated/m4-production/review/renders/BOOK-ceiling-oblique-2.png",
+        "bytes": 152737,
+        "gitBlobSha": "2ba3e51c4affbf8e34a984a0d1d0cdc028cfbe6b"
+      },
+      {
+        "path": "production/generated/m4-production/review/renders/BOOK-ceiling-up.png",
+        "bytes": 124909,
+        "gitBlobSha": "2ff159c27e254f2955ddb2071013e3912ee614e6"
+      },
+      {
+        "path": "production/generated/m4-production/review/renders/BOOK-corner-1.png",
+        "bytes": 149756,
+        "gitBlobSha": "2bb4d763a9988ea3985c62442bef84e5832c1b09"
+      },
+      {
+        "path": "production/generated/m4-production/review/renders/BOOK-corner-2.png",
+        "bytes": 153098,
+        "gitBlobSha": "12ea3402b950b8cbc7a331c7b0e41fcf8c9c8ddc"
+      },
+      {
+        "path": "production/generated/m4-production/review/renders/BOOK-corner-3.png",
+        "bytes": 115578,
+        "gitBlobSha": "0559641e0f7c1be8affe81e151f3b746b1fb4ebf"
+      },
+      {
+        "path": "production/generated/m4-production/review/renders/BOOK-corner-4.png",
+        "bytes": 122795,
+        "gitBlobSha": "a03719a4876e45d3e2580a16dead174286ea0dc0"
+      },
+      {
+        "path": "production/generated/m4-production/review/renders/HQ-01-detail.png",
+        "bytes": 165642,
+        "gitBlobSha": "bf182e1ba429e3b0d439c6e334d3480bb3aa9039"
+      },
+      {
+        "path": "production/generated/m4-production/review/renders/HQ-02-detail.png",
+        "bytes": 169056,
+        "gitBlobSha": "5b831fda64ab3e5558a6cc6c8e224fd5faa37ebf"
+      },
+      {
+        "path": "production/generated/m4-production/review/renders/HQ-03-detail.png",
+        "bytes": 181276,
+        "gitBlobSha": "5275eeb8b1b32433100ea3797ee5491d80ef8c2c"
+      },
+      {
+        "path": "production/generated/m4-production/review/renders/HQ-04-detail.png",
+        "bytes": 156435,
+        "gitBlobSha": "603c78df4797bbae58e7e5afe7b73738fa2e09f4"
+      },
+      {
+        "path": "production/generated/m4-production/review/renders/HQ-05-detail.png",
+        "bytes": 159793,
+        "gitBlobSha": "2b6698b5410db05e30704489913adec24f4d6803"
+      },
+      {
+        "path": "production/generated/m4-production/review/renders/HQ-06-detail.png",
+        "bytes": 180377,
+        "gitBlobSha": "a17d106cf6be60334a593eb19cb21a6d0e1cdb46"
+      },
+      {
+        "path": "production/generated/m4-production/review/renders/HQ-07-detail.png",
+        "bytes": 153099,
+        "gitBlobSha": "8b1ace1eecfb551a86a2fae995021accfe62316a"
+      },
+      {
+        "path": "production/generated/m4-production/review/renders/HQ-08-detail.png",
+        "bytes": 159679,
+        "gitBlobSha": "e78750fb661a60ba925ae099509db9ffe684dc7b"
+      },
+      {
+        "path": "production/generated/m4-production/review/renders/HQ-09-detail.png",
+        "bytes": 152633,
+        "gitBlobSha": "71aaa3538b635d48dcdd4143bcf0f0b8ac5ff788"
+      },
+      {
+        "path": "production/generated/m4-production/review/renders/HQ-10-detail.png",
+        "bytes": 161964,
+        "gitBlobSha": "08e31c2b5a35a3f109bca98b3582cb4f0ce688e4"
+      },
+      {
+        "path": "production/generated/m4-production/review/renders/HQ-11-detail.png",
+        "bytes": 156608,
+        "gitBlobSha": "9eeee8e4a3c778806534d5012c645a209ee5e214"
+      },
+      {
+        "path": "production/generated/m4-production/review/renders/HQ-12-detail.png",
+        "bytes": 151053,
+        "gitBlobSha": "8ee54838f9c056b8d5657e9fb8e39ed044f1556d"
+      },
+      {
+        "path": "production/generated/m4-production/review/renders/HQ-13-detail.png",
+        "bytes": 153735,
+        "gitBlobSha": "dc513322e6d3ba7cb26e89be79cf9b469696cb03"
+      },
+      {
+        "path": "production/generated/m4-production/review/renders/HQ-14-detail.png",
+        "bytes": 157066,
+        "gitBlobSha": "5e87091644edd34f79c800b5435d2e72ecc1f02f"
+      },
+      {
+        "path": "production/generated/m4-production/review/renders/HQ-15-detail.png",
+        "bytes": 140812,
+        "gitBlobSha": "7cedc41349fa7913058e9156853a149c40b0d84d"
+      },
+      {
+        "path": "production/generated/m4-production/review/renders/HQ-16-detail.png",
+        "bytes": 163776,
+        "gitBlobSha": "4c3829402f3bc5e7a50dcde13194275af884c1c3"
+      },
+      {
+        "path": "production/generated/m4-production/review/renders/HQ-ceiling-oblique-1.png",
+        "bytes": 151641,
+        "gitBlobSha": "21c3fb343c9b9be79b2a55565f07d2839780ccf3"
+      },
+      {
+        "path": "production/generated/m4-production/review/renders/HQ-ceiling-oblique-2.png",
+        "bytes": 156823,
+        "gitBlobSha": "265681e2a53296954965cd567bf658d922958d5d"
+      },
+      {
+        "path": "production/generated/m4-production/review/renders/HQ-ceiling-up.png",
+        "bytes": 118118,
+        "gitBlobSha": "19c4517233a37ed3d5d1b435293693b776c65472"
+      },
+      {
+        "path": "production/generated/m4-production/review/renders/HQ-corner-1.png",
+        "bytes": 158695,
+        "gitBlobSha": "41c3da14799481bdf215ef4377e8b9d8093b9dfb"
+      },
+      {
+        "path": "production/generated/m4-production/review/renders/HQ-corner-2.png",
+        "bytes": 163795,
+        "gitBlobSha": "18369585d3b6faf21a6a50289d23dedfb27352a5"
+      },
+      {
+        "path": "production/generated/m4-production/review/renders/HQ-corner-3.png",
+        "bytes": 152412,
+        "gitBlobSha": "4e011a8f4fc60e92fbc071febb48c173d6884ea2"
+      },
+      {
+        "path": "production/generated/m4-production/review/renders/HQ-corner-4.png",
+        "bytes": 157024,
+        "gitBlobSha": "66b56ad9f72cfff0fdee5e43aa4a70a1719ff262"
+      },
+      {
+        "path": "production/generated/m4-production/review/renders/V3-bookstore-right-secret-passage.png",
+        "bytes": 532492,
+        "gitBlobSha": "081b3b92cf5dfcf9b1a6e60b8304201e40be430c"
+      },
+      {
+        "path": "production/generated/m4-production/review/renders/V3-stair-upper-landing.png",
+        "bytes": 153289,
+        "gitBlobSha": "dbfac051518e5f303eeb9abb5436916e54b9938c"
+      },
+      {
+        "path": "production/generated/m4-production/review/renders/bookstore-cashier.png",
+        "bytes": 144632,
+        "gitBlobSha": "480b7e49c6dd1edc16e42b715a453a58e570becd"
+      },
+      {
+        "path": "production/generated/m4-production/review/renders/bookstore-reading.png",
+        "bytes": 164514,
+        "gitBlobSha": "f888cc47959b89883516d6bd67e6527a4a3c1e5f"
+      },
+      {
+        "path": "production/generated/m4-production/review/renders/command-close.png",
+        "bytes": 674242,
+        "gitBlobSha": "8fb7aa13def126732e0fcfbc15b67e661d391e13"
+      },
+      {
+        "path": "production/generated/m4-production/review/renders/hq-arrival.png",
+        "bytes": 162311,
+        "gitBlobSha": "8942ff92ea5f1c0d81b4c01f65ba84ef938cd04a"
+      },
+      {
+        "path": "production/generated/m4-production/review/renders/rack-close.png",
+        "bytes": 149862,
+        "gitBlobSha": "62f1ce1e7a83d37eeb5a8ef676fe1bcdfc9b748e"
+      },
+      {
+        "path": "production/generated/m4-production/review/renders/refinement-20261117/rack-close-after.png",
+        "bytes": 616934,
+        "gitBlobSha": "069c206be2964a682cfbd351acbc27f16d173ce3"
+      },
+      {
+        "path": "production/generated/m4-production/review/renders/refinement-20261117/stair-upper-after.png",
+        "bytes": 548984,
+        "gitBlobSha": "5cd37f43a5a05dbbb5cddbca016dd33de6b16f97"
+      },
+      {
+        "path": "production/generated/m4-production/review/renders/refinement-20261117/stair-upper-before.png",
+        "bytes": 526035,
+        "gitBlobSha": "1fa5c53f2da8017483b04925b03128b5ffcb382b"
+      },
+      {
+        "path": "production/generated/m4-production/review/renders/stair-lower.png",
+        "bytes": 140589,
+        "gitBlobSha": "14d43ec90294d79a767a756922307fa597f9f8b9"
+      },
+      {
+        "path": "production/generated/m4-production/review/renders/storefront.png",
+        "bytes": 140914,
+        "gitBlobSha": "d7f9ab8a78ec95c325219dc20e71032dd0e0e17b"
+      },
+      {
+        "path": "production/generated/m4-production/review/renders/street-arrival.png",
+        "bytes": 139158,
+        "gitBlobSha": "c257d45e5fcaef75d8a523f87db16e1bee67dec3"
+      }
+    ],
+    "evidencePlansMasksAndReferenceImages": [
+      {
+        "path": "production/evidence/mobile/hq-touch-arrival.png",
+        "bytes": 185689,
+        "gitBlobSha": "c440c630f8dbbdd3962705be64af25081a071387"
+      },
+      {
+        "path": "production/evidence/mobile/landscape-controls.png",
+        "bytes": 107360,
+        "gitBlobSha": "f4706c426bb1fa9a9be6f51bd7fb02d7a7d7a538"
+      },
+      {
+        "path": "production/evidence/mobile/portrait-controls.png",
+        "bytes": 90047,
+        "gitBlobSha": "e06484ae6f37d0aa695ad639d640da29bfb1f441"
+      },
+      {
+        "path": "production/evidence/runtime/01-street.png",
+        "bytes": 119755,
+        "gitBlobSha": "e4d913f51ac0bbb58daee75f746af19908f4fbb1"
+      },
+      {
+        "path": "production/evidence/runtime/02-hidden-book.png",
+        "bytes": 138962,
+        "gitBlobSha": "7c421e4cf5dc18021f200b5dd43f52d468a0b723"
+      },
+      {
+        "path": "production/evidence/runtime/03-passage-open.png",
+        "bytes": 164284,
+        "gitBlobSha": "56b0b0f67cf938b4282caf3835dd5ed4a1ec97e7"
+      },
+      {
+        "path": "production/evidence/runtime/04-upper-stair.png",
+        "bytes": 213445,
+        "gitBlobSha": "ff45f6421bab586d9980c23cdd9839b30ae881a0"
+      },
+      {
+        "path": "production/evidence/runtime/05-turn-landing.png",
+        "bytes": 105108,
+        "gitBlobSha": "86f29cc309c025d6c70ff5619dbec73bac9240ce"
+      },
+      {
+        "path": "production/evidence/runtime/06-hq-logo.png",
+        "bytes": 345872,
+        "gitBlobSha": "5e129a863ae278a903ee8175a07186dc2b248da6"
+      },
+      {
+        "path": "production/evidence/runtime/06a-hq-arrival.png",
+        "bytes": 202726,
+        "gitBlobSha": "35c7d295054803b10216fe181851b4071b0170e3"
+      },
+      {
+        "path": "production/evidence/runtime/07-return-street.png",
+        "bytes": 49393,
+        "gitBlobSha": "1bdac8cd362f4f6864e045df0bc7ee0f5d90558c"
+      },
+      {
+        "path": "production/evidence/runtime/08-hq-1920.png",
+        "bytes": 606358,
+        "gitBlobSha": "b96ac3d62a5adf290082ee4f0c890d964b98a9bc"
+      },
+      {
+        "path": "production/rooms/bookshop/images/shop.bookcase.-5.45.11.png",
+        "bytes": 10542,
+        "gitBlobSha": "2aa5fd6441756257c3e4624567c2b81701d7312c"
+      },
+      {
+        "path": "production/rooms/bookshop/images/shop.bookcase.-5.45.3.8.png",
+        "bytes": 10542,
+        "gitBlobSha": "2aa5fd6441756257c3e4624567c2b81701d7312c"
+      },
+      {
+        "path": "production/rooms/bookshop/images/shop.bookcase.-5.45.7.4.png",
+        "bytes": 10542,
+        "gitBlobSha": "2aa5fd6441756257c3e4624567c2b81701d7312c"
+      },
+      {
+        "path": "production/rooms/bookshop/images/shop.bookcase.5.45.11.png",
+        "bytes": 10542,
+        "gitBlobSha": "2aa5fd6441756257c3e4624567c2b81701d7312c"
+      },
+      {
+        "path": "production/rooms/bookshop/images/shop.bookcase.5.45.3.8.png",
+        "bytes": 10542,
+        "gitBlobSha": "2aa5fd6441756257c3e4624567c2b81701d7312c"
+      },
+      {
+        "path": "production/rooms/bookshop/images/shop.bookcase.5.45.7.4.png",
+        "bytes": 10542,
+        "gitBlobSha": "2aa5fd6441756257c3e4624567c2b81701d7312c"
+      },
+      {
+        "path": "production/rooms/bookshop/images/shop.cashier.png",
+        "bytes": 0,
+        "gitBlobSha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+      },
+      {
+        "path": "production/rooms/bookshop/images/shop.table.11.5.png",
+        "bytes": 12181,
+        "gitBlobSha": "da6614f369821deaa1397b611d610c480417f4bc"
+      },
+      {
+        "path": "production/rooms/bookshop/images/shop.table.6.5.png",
+        "bytes": 12181,
+        "gitBlobSha": "da6614f369821deaa1397b611d610c480417f4bc"
+      },
+      {
+        "path": "production/rooms/bookshop/masks/OP-EXT-01.png",
+        "bytes": 668,
+        "gitBlobSha": "41cc6a502e5a026070ec8c102bfec73ffa4bdc87"
+      },
+      {
+        "path": "production/rooms/bookshop/masks/OP-EXT-01.preview.png",
+        "bytes": 3778,
+        "gitBlobSha": "bddbe777cfd8d9b0496e3969498714e71b080288"
+      },
+      {
+        "path": "production/rooms/bookshop/masks/OP-EXT-02.png",
+        "bytes": 618,
+        "gitBlobSha": "cb8f86db4623f47525b7e9f903ad4289832659de"
+      },
+      {
+        "path": "production/rooms/bookshop/masks/OP-EXT-02.preview.png",
+        "bytes": 3908,
+        "gitBlobSha": "8f4518d31f7fd187377a4d168f16c61273cfc352"
+      },
+      {
+        "path": "production/rooms/bookshop/masks/OP-EXT-03.png",
+        "bytes": 618,
+        "gitBlobSha": "cb8f86db4623f47525b7e9f903ad4289832659de"
+      },
+      {
+        "path": "production/rooms/bookshop/masks/OP-EXT-03.preview.png",
+        "bytes": 3942,
+        "gitBlobSha": "05c70a7495214b72c4209a1d233150d93a8cb871"
+      },
+      {
+        "path": "production/rooms/bookshop/masks/OP-SEC-01.png",
+        "bytes": 668,
+        "gitBlobSha": "41cc6a502e5a026070ec8c102bfec73ffa4bdc87"
+      },
+      {
+        "path": "production/rooms/bookshop/masks/OP-SEC-01.preview.png",
+        "bytes": 3911,
+        "gitBlobSha": "a4bd3547c6f32f216b23eab0d9df2e63e9a44d52"
+      },
+      {
+        "path": "production/rooms/bookshop/masks/contact-sheet.png",
+        "bytes": 15121,
+        "gitBlobSha": "5cab15c89e4c1539511de3099ea5bd39b5ecf204"
+      },
+      {
+        "path": "production/rooms/bookshop/plans/geometry-isometric.png",
+        "bytes": 18466,
+        "gitBlobSha": "dbbbe6c3d17c46140612ed1dee97cfb3d5c725e6"
+      },
+      {
+        "path": "production/rooms/bookshop/plans/lower-room.png",
+        "bytes": 13155,
+        "gitBlobSha": "615bb82b09019a71149fab86df420b161eb26765"
+      },
+      {
+        "path": "production/rooms/bookshop/plans/reflected-ceiling.png",
+        "bytes": 12180,
+        "gitBlobSha": "3fa5475081e6d81082e97abb6ea8dcd7084ae101"
+      },
+      {
+        "path": "production/rooms/bookshop/plans/wall-elevation.png",
+        "bytes": 11750,
+        "gitBlobSha": "2426d0fd85f4a0daf22e01b898c0dd884e036d6e"
+      },
+      {
+        "path": "production/rooms/deddrop-hq/images/hq.command.png",
+        "bytes": 12132,
+        "gitBlobSha": "3111ffb6424940d8df79eb5128e7b3d7c60dacc5"
+      },
+      {
+        "path": "production/rooms/deddrop-hq/images/hq.desk.-5.6.13.png",
+        "bytes": 12069,
+        "gitBlobSha": "30f826f06ffc15b85f5ab6e0bc669cac8f7e34f2"
+      },
+      {
+        "path": "production/rooms/deddrop-hq/images/hq.desk.-5.6.5.png",
+        "bytes": 12069,
+        "gitBlobSha": "30f826f06ffc15b85f5ab6e0bc669cac8f7e34f2"
+      },
+      {
+        "path": "production/rooms/deddrop-hq/images/hq.desk.-5.6.9.png",
+        "bytes": 12069,
+        "gitBlobSha": "30f826f06ffc15b85f5ab6e0bc669cac8f7e34f2"
+      },
+      {
+        "path": "production/rooms/deddrop-hq/images/hq.desk.-7.8.13.png",
+        "bytes": 12069,
+        "gitBlobSha": "30f826f06ffc15b85f5ab6e0bc669cac8f7e34f2"
+      },
+      {
+        "path": "production/rooms/deddrop-hq/images/hq.desk.-7.8.5.png",
+        "bytes": 12069,
+        "gitBlobSha": "30f826f06ffc15b85f5ab6e0bc669cac8f7e34f2"
+      },
+      {
+        "path": "production/rooms/deddrop-hq/images/hq.desk.-7.8.9.png",
+        "bytes": 12069,
+        "gitBlobSha": "30f826f06ffc15b85f5ab6e0bc669cac8f7e34f2"
+      },
+      {
+        "path": "production/rooms/deddrop-hq/images/hq.server.11.png",
+        "bytes": 10200,
+        "gitBlobSha": "a8b30fd2389b83e07d0a1c7fe8acfdaf05569ba3"
+      },
+      {
+        "path": "production/rooms/deddrop-hq/images/hq.server.14.png",
+        "bytes": 10200,
+        "gitBlobSha": "a8b30fd2389b83e07d0a1c7fe8acfdaf05569ba3"
+      },
+      {
+        "path": "production/rooms/deddrop-hq/images/hq.server.5.png",
+        "bytes": 10200,
+        "gitBlobSha": "a8b30fd2389b83e07d0a1c7fe8acfdaf05569ba3"
+      },
+      {
+        "path": "production/rooms/deddrop-hq/images/hq.server.8.png",
+        "bytes": 10200,
+        "gitBlobSha": "a8b30fd2389b83e07d0a1c7fe8acfdaf05569ba3"
+      },
+      {
+        "path": "production/rooms/deddrop-hq/masks/OP-HQ-01.png",
+        "bytes": 668,
+        "gitBlobSha": "41cc6a502e5a026070ec8c102bfec73ffa4bdc87"
+      },
+      {
+        "path": "production/rooms/deddrop-hq/masks/OP-HQ-01.preview.png",
+        "bytes": 3713,
+        "gitBlobSha": "7ec24a732c94d5a4ee592b2ccdb77cf942545100"
+      },
+      {
+        "path": "production/rooms/deddrop-hq/masks/contact-sheet.png",
+        "bytes": 9106,
+        "gitBlobSha": "04636bb2bb6800ca441b55c480d98ff1cdb65df2"
+      },
+      {
+        "path": "production/rooms/deddrop-hq/plans/geometry-isometric.png",
+        "bytes": 16857,
+        "gitBlobSha": "232999d4365b4590555f0882533d9a5610e73c08"
+      },
+      {
+        "path": "production/rooms/deddrop-hq/plans/lower-room.png",
+        "bytes": 13087,
+        "gitBlobSha": "27dcefd111c3d743f1e8ee7179292571fe5158d9"
+      },
+      {
+        "path": "production/rooms/deddrop-hq/plans/reflected-ceiling.png",
+        "bytes": 11872,
+        "gitBlobSha": "2c85cc797be21022e888b8c563a216609da95928"
+      },
+      {
+        "path": "production/rooms/deddrop-hq/plans/wall-elevation.png",
+        "bytes": 11420,
+        "gitBlobSha": "fa92cd0778302c97f68cf620294148ca3cc5cc36"
+      },
+      {
+        "path": "production/rooms/passage/images/turn-landing.png",
+        "bytes": 12089,
+        "gitBlobSha": "8a9bae7718467c728831dd1382bb68726e77c76b"
+      },
+      {
+        "path": "production/rooms/passage/masks/OP-HQ-01.png",
+        "bytes": 668,
+        "gitBlobSha": "41cc6a502e5a026070ec8c102bfec73ffa4bdc87"
+      },
+      {
+        "path": "production/rooms/passage/masks/OP-HQ-01.preview.png",
+        "bytes": 3713,
+        "gitBlobSha": "7ec24a732c94d5a4ee592b2ccdb77cf942545100"
+      },
+      {
+        "path": "production/rooms/passage/masks/OP-SEC-01.png",
+        "bytes": 668,
+        "gitBlobSha": "41cc6a502e5a026070ec8c102bfec73ffa4bdc87"
+      },
+      {
+        "path": "production/rooms/passage/masks/OP-SEC-01.preview.png",
+        "bytes": 3911,
+        "gitBlobSha": "a4bd3547c6f32f216b23eab0d9df2e63e9a44d52"
+      },
+      {
+        "path": "production/rooms/passage/masks/contact-sheet.png",
+        "bytes": 11447,
+        "gitBlobSha": "cc734ee20627fe812a5bab0eee5110692129d313"
+      },
+      {
+        "path": "production/rooms/passage/plans/geometry-isometric.png",
+        "bytes": 22702,
+        "gitBlobSha": "9750c369b4c3b6508cf47bfd5b789552d62b8d4d"
+      },
+      {
+        "path": "production/rooms/passage/plans/lower-room.png",
+        "bytes": 12709,
+        "gitBlobSha": "67401e1f434605ecae68daa1d8e427d9b24dac0f"
+      },
+      {
+        "path": "production/rooms/passage/plans/reflected-ceiling.png",
+        "bytes": 11511,
+        "gitBlobSha": "b3827ebd0d7050dc4ce0a301ab54a42865c13bd3"
+      },
+      {
+        "path": "production/rooms/passage/plans/section-lower.png",
+        "bytes": 12335,
+        "gitBlobSha": "dc5ea6a0654c622ae69f1aa7c479925c8bf92856"
+      },
+      {
+        "path": "production/rooms/passage/plans/section-transverse.png",
+        "bytes": 11464,
+        "gitBlobSha": "f2bb0cc3187ee3fbfa3cb9c910793f20743a4e56"
+      },
+      {
+        "path": "production/rooms/passage/plans/section-upper.png",
+        "bytes": 12669,
+        "gitBlobSha": "d6929ea12c8109fc4dbbb4ec8d57e2ed74827601"
+      },
+      {
+        "path": "production/rooms/passage/plans/wall-elevation.png",
+        "bytes": 11674,
+        "gitBlobSha": "1ce2a5b566a6dd642d1887c069afd45788d0e43f"
+      },
+      {
+        "path": "public/assets/brand/deddrop/deddrop-logo-original.jpeg",
+        "bytes": 307880,
+        "gitBlobSha": "ec58de9cf794bc0d0884c0bd34ea4970b5bb5f46"
+      }
+    ],
+    "counts": {
+      "glbFiles": 31,
+      "runtimeGlbTiers": 15,
+      "blenderSceneFiles": 6,
+      "pbrAndAtlasMaps": 25,
+      "reviewRenderImages": 43,
+      "evidencePlanMaskReferenceImages": 66
+    }
   }
 }
