@@ -3,6 +3,7 @@ import { CuboidCollider, RigidBody } from "@react-three/rapier";
 import { SRGBColorSpace } from "three";
 import { logo, worldBoxes } from "./layout";
 import { RuntimeGlbAssets } from "./RuntimeGlbAssets";
+import { StructuralShell } from "./StructuralShell";
 import { SecretShelf } from "./SecretShelf";
 import { useSession } from "../game/runtime";
 import { qualityPresets } from "../game/config";
@@ -53,6 +54,7 @@ export function World() {
 
       {/* Full-detail review override selects High GLB assets while graphics quality
           continues to control DPR and shadows independently. */}
+      <StructuralShell />
       
       <RuntimeGlbAssets quality={assetQuality} />
 
