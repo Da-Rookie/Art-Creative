@@ -2,6 +2,7 @@ import { useMemo } from "react";
 import { useTexture } from "@react-three/drei";
 import {
   BoxGeometry,
+  MeshPhysicalMaterial,
   MeshStandardMaterial,
   NoColorSpace,
   RepeatWrapping,
@@ -21,10 +22,10 @@ import plasterBaseUrl from "../../production/authoring/m4/textures/plaster-v2-ba
 import plasterNormalUrl from "../../production/authoring/m4/textures/plaster-v2-normal.png";
 import plasterRoughUrl from "../../production/authoring/m4/textures/plaster-v2-rough.png";
 import { structuralShellBoxes } from "./structural-shell";
-import type { Box } from "./layout";
+import type { Box, Surface } from "./layout";
 
 type PbrSet = { base: Texture; normal: Texture; rough: Texture };
-type TextureSets = { concrete: PbrSet; oak: PbrSet; parquet: PbrSet; plaster: PbrSet };
+type SurfaceMaterials = Record<"concrete" | "plaster" | "green" | "wood" | "metal" | "glass", MeshStandardMaterial | MeshPhysicalMaterial>;
 
 function tileTexture(source: Texture, color: boolean): Texture {
   const texture = source.clone();
@@ -34,6 +35,20 @@ function tileTexture(source: Texture, color: boolean): Texture {
   texture.colorSpace = color ? SRGBColorSpace : NoColorSpace;
   texture.needsUpdate = true;
   return texture;
+}
+
+function makePbr(set: PbrSet, color: string, roughness: number, metalness: number) {
+  return new MeshStandardMaterial({
+    map: tileTexture(set.base, true),
+    normalMap: tileTexture(set.normal, false),
+    roughnessMap: tileTexture(set.rough, false),
+    color,
+    roughness,
+    metalness,
+    polygonOffset: true,
+    polygonOffsetFactor: -1,
+    polygonOffsetUnits: -1,
+  });
 }
 
 function StructuralBox({
@@ -51,7 +66,7 @@ function StructuralBox({
     const uvs = result.attributes.uv;
     const tile = 2.4;
 
-    // Use world-sized UVs per face so an 18m wall does not stretch one tiny tile.
+    // World-sized UVs prevent long walls and floors from stretching one texture tile.
     for (let i = 0; i < positions.count; i += 1) {
       const x = positions.getX(i);
       const y = positions.getY(i);
@@ -89,6 +104,24 @@ function StructuralBox({
   );
 }
 
+function surfaceMaterial(surface: Surface, materials: SurfaceMaterials) {
+  switch (surface) {
+    case "wood":
+      return materials.wood;
+    case "plaster":
+      return materials.plaster;
+    case "green":
+      return materials.green;
+    case "steel":
+    case "brass":
+      return materials.metal;
+    case "glass":
+      return materials.glass;
+    default:
+      return materials.concrete;
+  }
+}
+
 function BookstoreFinish() {
   const wood = useMemo(
     () =>
@@ -111,8 +144,8 @@ function BookstoreFinish() {
           </mesh>
         </group>
       ))}
-      {/* Timber reveal around the concealed rear passage; the moving shelf
-          remains the only door leaf and keeps its existing Rapier state. */}
+      {/* Timber reveal around the concealed rear passage. The moving shelf
+          remains the only door leaf and retains its existing Rapier state. */}
       <mesh position={[-5.43, 1.2, 17.78]} material={wood}>
         <boxGeometry args={[0.09, 2.5, 0.12]} />
       </mesh>
@@ -142,20 +175,37 @@ export function StructuralShell() {
     plasterRoughUrl,
   ]) as Texture[];
 
-  const textures = useMemo<TextureSets>(
-    () => ({
-      concrete: { base: source[0], normal: source[1], rough: source[2] },
-      oak: { base: source[3], normal: source[4], rough: source[5] },
-      parquet: { base: source[6], normal: source[7], rough: source[8] },
-      plaster: { base: source[9], normal: source[10], rough: source[11] },
-    }),
-    [source],
-  );
+  const materials = useMemo<SurfaceMaterials>(() => {
+    const concrete: PbrSet = { base: source[0], normal: source[1], rough: source[2] };
+    const oak: PbrSet = { base: source[3], normal: source[4], rough: source[5] };
+    const parquet: PbrSet = { base: source[6], normal: source[7], rough: source[8] };
+    const plaster: PbrSet = { base: source[9], normal: source[10], rough: source[11] };
+    return {
+      concrete: makePbr(concrete, "#ffffff", 0.9, 0.03),
+      plaster: makePbr(plaster, "#ffffff", 0.9, 0.02),
+      green: makePbr(plaster, "#365b4b", 0.84, 0.02),
+      wood: makePbr(parquet, "#ffffff", 0.68, 0.02),
+      metal: makePbr(oak, "#8a785b", 0.55, 0.42),
+      glass: new MeshPhysicalMaterial({
+        color: "#bed5cf",
+        transparent: true,
+        opacity: 0.28,
+        roughness: 0.16,
+        metalness: 0.04,
+        transmission: 0.12,
+        depthWrite: false,
+      }),
+    };
+  }, [source]);
 
   return (
     <group name="deddrop-visible-structural-shell">
       {structuralShellBoxes.map((box) => (
-        <StructuralBox key={box.id} box={box} textures={textures} />
+        <StructuralBox
+          key={box.id}
+          box={box}
+          material={surfaceMaterial(box.surface, materials)}
+        />
       ))}
       <BookstoreFinish />
     </group>
