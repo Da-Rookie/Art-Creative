@@ -15,11 +15,14 @@ interface Session {
   error: string;
   debug: boolean;
   touchControls: boolean;
+  /** Preview-only owner override: load High GLB tiers without changing GPU quality settings. */
+  fullDetailReview: boolean;
 }
 export const useSession = create<Session>(() => ({
   mode: "loading",
   quality: prefersTouchControls() ? "low" : "medium",
   touchControls: prefersTouchControls(),
+  fullDetailReview: true,
   zone: "street",
   prompt: false,
   door: "locked",
