@@ -135,3 +135,33 @@ This section supersedes the earlier “NOT RUN” statement above for the build 
 
 The preview is ready for owner inspection at:
 `https://deddrop-git-feat-engine-foundation-darookies-projects.vercel.app`
+
+
+## Structural shell restoration + complete asset audit — 21 Dec 2026
+
+### Root cause established from source and GLB contents
+- The M4 Blender authoring script deliberately hides accepted M2 envelope reference meshes before exporting detail GLBs (`hide_render=True`, `hide_set(True)`, “Exact accepted envelope reference, excluded from detail GLB”).
+- The previous M5 runtime mounted the detail GLBs but only mounted the accepted layout boxes as invisible Rapier colliders. It did not render the structural substrate.
+- GLB inspection confirms the Bookstore High scene has 23 material meshes, but no plaster/concrete structural material set. Stair High has 4 material meshes and no concrete shaft enclosure. Therefore, High LOD alone could not close these areas.
+- HQ High contains a concrete material shell and is intentionally excluded from the new visible shell to avoid double surfaces.
+
+### Implemented in runtime
+- Added `src/world/structural-shell.ts`: derives visible structural floor/wall/ceiling boxes from the same connected runtime layout and Stair V3 blocks.
+- Added `src/world/StructuralShell.tsx`: renders PBR textured structure for Street, Bookstore and Stair V3 using original local concrete-v2, plaster-v2, parquet and oak-v2 maps; world-sized UVs avoid long wall/floor texture stretching. Added Bookstore wall skirting/crown trim and a timber reveal around the secret shelf opening.
+- Mounted `<StructuralShell />` before runtime detail GLBs in `src/world/World.tsx`.
+- Rapier colliders remain independent and unchanged. The structural opening geometry comes from the same segmented wall cells, preserving the front entrance, windows and secret rear doorway.
+- HQ shell is not duplicated. Original logo source and display are unchanged.
+- Added test coverage in `tests/runtime-scene-wiring.test.ts` for visible shell wiring, PBR maps, Bookstore floor/ceiling and Stair shaft enclosure.
+
+### Asset and design-manifest reconciliation
+- Audited all **15 runtime GLB tiers** (five families × Low/Medium/High) against runtime manifest and GLB export receipts.
+- Audited **25 image assets** under `production/authoring/m4/textures/`: 24 original PBR maps plus the fictional-book atlas.
+- Reconciled all **50 Bookstore dressing groups** with the M4 native authoring receipt: 49 MODELED_REVIEW_CANDIDATE, 1 MATERIAL_REVIEW_CANDIDATE. The outdated all-NOT_STARTED Bookstore manifest fields are corrected to reflect the receipt.
+- Reconciled all **188 HQ microdetail groups** with native authoring receipt: 177 modeled, 4 assembly/material review, 1 immutable source, 5 reserved constraints, 1 runtime-camera review candidate. The stale design-stage mesh flags are reconciled with actual native object presence.
+- Added `production/generated/m4-production/review/owner-review-20261221/ASSET_AUDIT.md` and `asset-audit.json` with the full 15-GLB inventory, hashes, sizes, triangle counts, texture file list, group reconciliation and structural findings.
+- All present GLB assets and design groups have owner-preview review status. This does not turn reserved constraints into mesh assets or certify missing live Runtime evidence.
+
+### Verification boundary
+- Existing latest READY Preview from before the shell restoration must not be treated as containing this shell code.
+- **Pending in this update:** Vercel build for the structural-shell commit, browser/WebGL/mobile traversal, device performance profile, unit-test execution and final owner Form/Runtime acceptance.
+- Full-detail review override remains ON by default and applies to the world GLBs and moving shelf.
