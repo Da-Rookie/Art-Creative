@@ -1,7 +1,7 @@
 {
   "schema": "deddrop.hq.microdetail-manifest.v2",
   "date": "2026-10-20",
-  "status": "OWNER_APPROVED_M2_DESIGN_ONLY_NOT_MODELED",
+  "status": "OWNER_PREVIEW_REVIEWED_M4_CANDIDATE",
   "sourceLayout": "production/rooms/deddrop-hq/design/hq-v2-layout-proposal.json",
   "guardrails": {
     "paidCredits": 0,
@@ -38,7 +38,12 @@
       "placementRule": "Do not place freestanding items in HQ-01/HQ-16 arrival and turning envelope.",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 1,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-002",
@@ -51,7 +56,12 @@
       "placementRule": "Do not place freestanding items in HQ-01/HQ-16 arrival and turning envelope.",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 12,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-003",
@@ -64,7 +74,12 @@
       "placementRule": "Do not place freestanding items in HQ-01/HQ-16 arrival and turning envelope.",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 4,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-004",
@@ -77,7 +92,12 @@
       "placementRule": "Do not place freestanding items in HQ-01/HQ-16 arrival and turning envelope.",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 3,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-005",
@@ -90,7 +110,12 @@
       "placementRule": "Do not place freestanding items in HQ-01/HQ-16 arrival and turning envelope.",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 4,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-006",
@@ -103,7 +128,12 @@
       "placementRule": "Do not place freestanding items in HQ-01/HQ-16 arrival and turning envelope.",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 4,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-007",
@@ -116,7 +146,12 @@
       "placementRule": "Do not place freestanding items in HQ-01/HQ-16 arrival and turning envelope.",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 2,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-008",
@@ -129,7 +164,12 @@
       "placementRule": "Do not place freestanding items in HQ-01/HQ-16 arrival and turning envelope.",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 1,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-009",
@@ -142,7 +182,12 @@
       "placementRule": "Within existing designated fixture silhouette/zone; no corridor intrusion",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 94,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-010",
@@ -155,7 +200,12 @@
       "placementRule": "Within existing designated fixture silhouette/zone; no corridor intrusion",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 146,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-011",
@@ -168,7 +218,12 @@
       "placementRule": "Within existing designated fixture silhouette/zone; no corridor intrusion",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 38,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-012",
@@ -181,7 +236,12 @@
       "placementRule": "Within existing designated fixture silhouette/zone; no corridor intrusion",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 17,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-013",
@@ -194,7 +254,12 @@
       "placementRule": "Within existing designated fixture silhouette/zone; no corridor intrusion",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 23,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-014",
@@ -207,7 +272,12 @@
       "placementRule": "Within existing designated fixture silhouette/zone; no corridor intrusion",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 10,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-015",
@@ -220,7 +290,12 @@
       "placementRule": "Within existing designated fixture silhouette/zone; no corridor intrusion",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 10,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-016",
@@ -233,7 +308,12 @@
       "placementRule": "Within existing designated fixture silhouette/zone; no corridor intrusion",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 3,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-017",
@@ -246,7 +326,12 @@
       "placementRule": "Within existing designated fixture silhouette/zone; no corridor intrusion",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 1,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-018",
@@ -259,7 +344,12 @@
       "placementRule": "Within existing designated fixture silhouette/zone; no corridor intrusion",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 1,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-019",
@@ -272,7 +362,12 @@
       "placementRule": "Within existing designated fixture silhouette/zone; no corridor intrusion",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 38,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-020",
@@ -285,7 +380,12 @@
       "placementRule": "Within existing designated fixture silhouette/zone; no corridor intrusion",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 10,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-021",
@@ -298,7 +398,12 @@
       "placementRule": "Within existing designated fixture silhouette/zone; no corridor intrusion",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 10,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-022",
@@ -311,7 +416,12 @@
       "placementRule": "Within existing designated fixture silhouette/zone; no corridor intrusion",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 3,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-023",
@@ -324,7 +434,12 @@
       "placementRule": "Within existing designated fixture silhouette/zone; no corridor intrusion",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 9,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-024",
@@ -337,7 +452,12 @@
       "placementRule": "Within existing designated fixture silhouette/zone; no corridor intrusion",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 19,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-025",
@@ -350,7 +470,12 @@
       "placementRule": "Within existing designated fixture silhouette/zone; no corridor intrusion",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 11,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-026",
@@ -363,7 +488,12 @@
       "placementRule": "Within existing designated fixture silhouette/zone; no corridor intrusion",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 1,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-027",
@@ -376,7 +506,12 @@
       "placementRule": "Within existing designated fixture silhouette/zone; no corridor intrusion",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 3,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-028",
@@ -389,7 +524,12 @@
       "placementRule": "Within existing designated fixture silhouette/zone; no corridor intrusion",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 11,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-029",
@@ -402,7 +542,12 @@
       "placementRule": "Within existing designated fixture silhouette/zone; no corridor intrusion",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 2,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-030",
@@ -415,7 +560,12 @@
       "placementRule": "Within existing designated fixture silhouette/zone; no corridor intrusion",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 1,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-031",
@@ -428,7 +578,12 @@
       "placementRule": "Within existing designated fixture silhouette/zone; no corridor intrusion",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 1,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-032",
@@ -441,7 +596,12 @@
       "placementRule": "Within existing designated fixture silhouette/zone; no corridor intrusion",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 2,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-033",
@@ -454,7 +614,12 @@
       "placementRule": "Within existing designated fixture silhouette/zone; no corridor intrusion",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 1,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-034",
@@ -467,7 +632,12 @@
       "placementRule": "Within existing designated fixture silhouette/zone; no corridor intrusion",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 1,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-035",
@@ -480,7 +650,12 @@
       "placementRule": "Within existing designated fixture silhouette/zone; no corridor intrusion",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 10,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-036",
@@ -493,7 +668,12 @@
       "placementRule": "Specific desk identity: Systems observer. All props must stay on/under own 1.55×0.78m desk; no extra floor footprint.",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 38,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-037",
@@ -506,7 +686,12 @@
       "placementRule": "Specific desk identity: Systems observer. All props must stay on/under own 1.55×0.78m desk; no extra floor footprint.",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 68,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-038",
@@ -519,7 +704,12 @@
       "placementRule": "Specific desk identity: Systems observer. All props must stay on/under own 1.55×0.78m desk; no extra floor footprint.",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 17,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-039",
@@ -532,7 +722,12 @@
       "placementRule": "Specific desk identity: Systems observer. All props must stay on/under own 1.55×0.78m desk; no extra floor footprint.",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 10,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-040",
@@ -545,7 +740,12 @@
       "placementRule": "Specific desk identity: Systems observer. All props must stay on/under own 1.55×0.78m desk; no extra floor footprint.",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 10,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-041",
@@ -558,7 +758,12 @@
       "placementRule": "Specific desk identity: Systems observer. All props must stay on/under own 1.55×0.78m desk; no extra floor footprint.",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 19,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-042",
@@ -571,7 +776,12 @@
       "placementRule": "Specific desk identity: Data annotator. All props must stay on/under own 1.55×0.78m desk; no extra floor footprint.",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 19,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-043",
@@ -584,7 +794,12 @@
       "placementRule": "Specific desk identity: Data annotator. All props must stay on/under own 1.55×0.78m desk; no extra floor footprint.",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 3,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-044",
@@ -597,7 +812,12 @@
       "placementRule": "Specific desk identity: Data annotator. All props must stay on/under own 1.55×0.78m desk; no extra floor footprint.",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 10,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-045",
@@ -610,7 +830,12 @@
       "placementRule": "Specific desk identity: Data annotator. All props must stay on/under own 1.55×0.78m desk; no extra floor footprint.",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 7,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-046",
@@ -623,7 +848,12 @@
       "placementRule": "Specific desk identity: Data annotator. All props must stay on/under own 1.55×0.78m desk; no extra floor footprint.",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 3,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-047",
@@ -636,7 +866,12 @@
       "placementRule": "Specific desk identity: Data annotator. All props must stay on/under own 1.55×0.78m desk; no extra floor footprint.",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 19,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-048",
@@ -649,7 +884,12 @@
       "placementRule": "Specific desk identity: Comms operator. All props must stay on/under own 1.55×0.78m desk; no extra floor footprint.",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 17,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-049",
@@ -662,7 +902,12 @@
       "placementRule": "Specific desk identity: Comms operator. All props must stay on/under own 1.55×0.78m desk; no extra floor footprint.",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 5,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-050",
@@ -675,7 +920,12 @@
       "placementRule": "Specific desk identity: Comms operator. All props must stay on/under own 1.55×0.78m desk; no extra floor footprint.",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 38,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-051",
@@ -688,7 +938,12 @@
       "placementRule": "Specific desk identity: Comms operator. All props must stay on/under own 1.55×0.78m desk; no extra floor footprint.",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 10,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-052",
@@ -701,7 +956,12 @@
       "placementRule": "Specific desk identity: Comms operator. All props must stay on/under own 1.55×0.78m desk; no extra floor footprint.",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 19,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-053",
@@ -714,7 +974,12 @@
       "placementRule": "Specific desk identity: Comms operator. All props must stay on/under own 1.55×0.78m desk; no extra floor footprint.",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 13,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-054",
@@ -727,7 +992,12 @@
       "placementRule": "Specific desk identity: Visual researcher. All props must stay on/under own 1.55×0.78m desk; no extra floor footprint.",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 19,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-055",
@@ -740,7 +1010,12 @@
       "placementRule": "Specific desk identity: Visual researcher. All props must stay on/under own 1.55×0.78m desk; no extra floor footprint.",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 3,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-056",
@@ -753,7 +1028,12 @@
       "placementRule": "Specific desk identity: Visual researcher. All props must stay on/under own 1.55×0.78m desk; no extra floor footprint.",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 3,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-057",
@@ -766,7 +1046,12 @@
       "placementRule": "Specific desk identity: Visual researcher. All props must stay on/under own 1.55×0.78m desk; no extra floor footprint.",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 10,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-058",
@@ -779,7 +1064,12 @@
       "placementRule": "Specific desk identity: Visual researcher. All props must stay on/under own 1.55×0.78m desk; no extra floor footprint.",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 7,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-059",
@@ -792,7 +1082,12 @@
       "placementRule": "Specific desk identity: Visual researcher. All props must stay on/under own 1.55×0.78m desk; no extra floor footprint.",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 19,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-060",
@@ -805,7 +1100,12 @@
       "placementRule": "Specific desk identity: Software builder. All props must stay on/under own 1.55×0.78m desk; no extra floor footprint.",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 38,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-061",
@@ -818,7 +1118,12 @@
       "placementRule": "Specific desk identity: Software builder. All props must stay on/under own 1.55×0.78m desk; no extra floor footprint.",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 68,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-062",
@@ -831,7 +1136,12 @@
       "placementRule": "Specific desk identity: Software builder. All props must stay on/under own 1.55×0.78m desk; no extra floor footprint.",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 45,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-063",
@@ -844,7 +1154,12 @@
       "placementRule": "Specific desk identity: Software builder. All props must stay on/under own 1.55×0.78m desk; no extra floor footprint.",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 13,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-064",
@@ -857,7 +1172,12 @@
       "placementRule": "Specific desk identity: Software builder. All props must stay on/under own 1.55×0.78m desk; no extra floor footprint.",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 10,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-065",
@@ -870,7 +1190,12 @@
       "placementRule": "Specific desk identity: Software builder. All props must stay on/under own 1.55×0.78m desk; no extra floor footprint.",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 19,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-066",
@@ -883,7 +1208,12 @@
       "placementRule": "Specific desk identity: Digital archivist. All props must stay on/under own 1.55×0.78m desk; no extra floor footprint.",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 30,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-067",
@@ -896,7 +1226,12 @@
       "placementRule": "Specific desk identity: Digital archivist. All props must stay on/under own 1.55×0.78m desk; no extra floor footprint.",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 19,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-068",
@@ -909,7 +1244,12 @@
       "placementRule": "Specific desk identity: Digital archivist. All props must stay on/under own 1.55×0.78m desk; no extra floor footprint.",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 10,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-069",
@@ -922,7 +1262,12 @@
       "placementRule": "Specific desk identity: Digital archivist. All props must stay on/under own 1.55×0.78m desk; no extra floor footprint.",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 3,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-070",
@@ -935,7 +1280,12 @@
       "placementRule": "Specific desk identity: Digital archivist. All props must stay on/under own 1.55×0.78m desk; no extra floor footprint.",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 1,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-071",
@@ -948,7 +1298,12 @@
       "placementRule": "Specific desk identity: Digital archivist. All props must stay on/under own 1.55×0.78m desk; no extra floor footprint.",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 19,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-072",
@@ -961,7 +1316,12 @@
       "placementRule": "Within existing designated fixture silhouette/zone; no corridor intrusion",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 1,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-073",
@@ -974,7 +1334,12 @@
       "placementRule": "Within existing designated fixture silhouette/zone; no corridor intrusion",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 7,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-074",
@@ -987,7 +1352,12 @@
       "placementRule": "Within existing designated fixture silhouette/zone; no corridor intrusion",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 12,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-075",
@@ -1000,7 +1370,12 @@
       "placementRule": "Within existing designated fixture silhouette/zone; no corridor intrusion",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 5,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-076",
@@ -1013,7 +1388,12 @@
       "placementRule": "Within existing designated fixture silhouette/zone; no corridor intrusion",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 7,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-077",
@@ -1026,7 +1406,12 @@
       "placementRule": "Within existing designated fixture silhouette/zone; no corridor intrusion",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 6,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-078",
@@ -1039,7 +1424,12 @@
       "placementRule": "Within existing designated fixture silhouette/zone; no corridor intrusion",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 45,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-079",
@@ -1052,7 +1442,12 @@
       "placementRule": "Within existing designated fixture silhouette/zone; no corridor intrusion",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 13,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-080",
@@ -1065,7 +1460,12 @@
       "placementRule": "Within existing designated fixture silhouette/zone; no corridor intrusion",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 10,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-081",
@@ -1078,7 +1478,12 @@
       "placementRule": "Within existing designated fixture silhouette/zone; no corridor intrusion",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 27,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-082",
@@ -1091,7 +1496,12 @@
       "placementRule": "Within existing designated fixture silhouette/zone; no corridor intrusion",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 6,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-083",
@@ -1104,7 +1514,12 @@
       "placementRule": "Within existing designated fixture silhouette/zone; no corridor intrusion",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 3,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-084",
@@ -1117,7 +1532,12 @@
       "placementRule": "Within existing designated fixture silhouette/zone; no corridor intrusion",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 3,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-085",
@@ -1130,7 +1550,12 @@
       "placementRule": "Within existing designated fixture silhouette/zone; no corridor intrusion",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 5,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-086",
@@ -1143,7 +1568,12 @@
       "placementRule": "All details stay within 1.05m×0.82m rack envelope or assigned service edge; no front/rear aisle intrusion.",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 12,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-087",
@@ -1156,7 +1586,12 @@
       "placementRule": "All details stay within 1.05m×0.82m rack envelope or assigned service edge; no front/rear aisle intrusion.",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 417,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-088",
@@ -1169,7 +1604,12 @@
       "placementRule": "All details stay within 1.05m×0.82m rack envelope or assigned service edge; no front/rear aisle intrusion.",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 21,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-089",
@@ -1182,7 +1622,12 @@
       "placementRule": "All details stay within 1.05m×0.82m rack envelope or assigned service edge; no front/rear aisle intrusion.",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 5,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-090",
@@ -1195,7 +1640,12 @@
       "placementRule": "All details stay within 1.05m×0.82m rack envelope or assigned service edge; no front/rear aisle intrusion.",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 12,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-091",
@@ -1208,7 +1658,12 @@
       "placementRule": "All details stay within 1.05m×0.82m rack envelope or assigned service edge; no front/rear aisle intrusion.",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 369,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-092",
@@ -1221,7 +1676,12 @@
       "placementRule": "All details stay within 1.05m×0.82m rack envelope or assigned service edge; no front/rear aisle intrusion.",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 3,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-093",
@@ -1234,7 +1694,12 @@
       "placementRule": "All details stay within 1.05m×0.82m rack envelope or assigned service edge; no front/rear aisle intrusion.",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 5,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-094",
@@ -1247,7 +1712,12 @@
       "placementRule": "All details stay within 1.05m×0.82m rack envelope or assigned service edge; no front/rear aisle intrusion.",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 12,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-095",
@@ -1260,7 +1730,12 @@
       "placementRule": "All details stay within 1.05m×0.82m rack envelope or assigned service edge; no front/rear aisle intrusion.",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 320,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-096",
@@ -1273,7 +1748,12 @@
       "placementRule": "All details stay within 1.05m×0.82m rack envelope or assigned service edge; no front/rear aisle intrusion.",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 3,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-097",
@@ -1286,7 +1766,12 @@
       "placementRule": "All details stay within 1.05m×0.82m rack envelope or assigned service edge; no front/rear aisle intrusion.",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 5,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-098",
@@ -1299,7 +1784,12 @@
       "placementRule": "All details stay within 1.05m×0.82m rack envelope or assigned service edge; no front/rear aisle intrusion.",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 12,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-099",
@@ -1312,7 +1802,12 @@
       "placementRule": "All details stay within 1.05m×0.82m rack envelope or assigned service edge; no front/rear aisle intrusion.",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 270,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-100",
@@ -1325,7 +1820,12 @@
       "placementRule": "All details stay within 1.05m×0.82m rack envelope or assigned service edge; no front/rear aisle intrusion.",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 12,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-101",
@@ -1338,7 +1838,12 @@
       "placementRule": "All details stay within 1.05m×0.82m rack envelope or assigned service edge; no front/rear aisle intrusion.",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 5,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-102",
@@ -1351,7 +1856,12 @@
       "placementRule": "All details stay within 1.05m×0.82m rack envelope or assigned service edge; no front/rear aisle intrusion.",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 12,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-103",
@@ -1364,7 +1874,12 @@
       "placementRule": "All details stay within 1.05m×0.82m rack envelope or assigned service edge; no front/rear aisle intrusion.",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 223,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-104",
@@ -1377,7 +1892,12 @@
       "placementRule": "All details stay within 1.05m×0.82m rack envelope or assigned service edge; no front/rear aisle intrusion.",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 3,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-105",
@@ -1390,7 +1910,12 @@
       "placementRule": "All details stay within 1.05m×0.82m rack envelope or assigned service edge; no front/rear aisle intrusion.",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 5,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-106",
@@ -1403,7 +1928,12 @@
       "placementRule": "All details stay within 1.05m×0.82m rack envelope or assigned service edge; no front/rear aisle intrusion.",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 12,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-107",
@@ -1416,7 +1946,12 @@
       "placementRule": "All details stay within 1.05m×0.82m rack envelope or assigned service edge; no front/rear aisle intrusion.",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 118,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-108",
@@ -1429,7 +1964,12 @@
       "placementRule": "All details stay within 1.05m×0.82m rack envelope or assigned service edge; no front/rear aisle intrusion.",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 12,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-109",
@@ -1442,7 +1982,12 @@
       "placementRule": "All details stay within 1.05m×0.82m rack envelope or assigned service edge; no front/rear aisle intrusion.",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 5,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-110",
@@ -1455,7 +2000,12 @@
       "placementRule": "Interior partition is proposed, not an approved existing opening; keep visibility into HQ.",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 10,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-111",
@@ -1468,7 +2018,12 @@
       "placementRule": "Interior partition is proposed, not an approved existing opening; keep visibility into HQ.",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 5,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-112",
@@ -1481,7 +2036,12 @@
       "placementRule": "Interior partition is proposed, not an approved existing opening; keep visibility into HQ.",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 5,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-113",
@@ -1494,7 +2054,12 @@
       "placementRule": "Interior partition is proposed, not an approved existing opening; keep visibility into HQ.",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 6,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-114",
@@ -1507,7 +2072,12 @@
       "placementRule": "Interior partition is proposed, not an approved existing opening; keep visibility into HQ.",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 26,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-115",
@@ -1520,7 +2090,12 @@
       "placementRule": "Interior partition is proposed, not an approved existing opening; keep visibility into HQ.",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 4,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-116",
@@ -1533,7 +2108,12 @@
       "placementRule": "Interior partition is proposed, not an approved existing opening; keep visibility into HQ.",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": false,
+      "authoringStatus": "RESERVED_CONSTRAINT",
+      "authoredObjectCount": 0,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Reviewed as an intentional/reserved/camera-only design constraint; no standalone mesh is claimed."
     },
     {
       "id": "HQ-D-117",
@@ -1546,7 +2126,12 @@
       "placementRule": "Interior partition is proposed, not an approved existing opening; keep visibility into HQ.",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 4,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-118",
@@ -1559,7 +2144,12 @@
       "placementRule": "Interior partition is proposed, not an approved existing opening; keep visibility into HQ.",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": false,
+      "authoringStatus": "RESERVED_CONSTRAINT",
+      "authoredObjectCount": 0,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Reviewed as an intentional/reserved/camera-only design constraint; no standalone mesh is claimed."
     },
     {
       "id": "HQ-D-119",
@@ -1572,7 +2162,12 @@
       "placementRule": "Within existing designated fixture silhouette/zone; no corridor intrusion",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 3,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-120",
@@ -1585,7 +2180,12 @@
       "placementRule": "Within existing designated fixture silhouette/zone; no corridor intrusion",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 4,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-121",
@@ -1598,7 +2198,12 @@
       "placementRule": "Within existing designated fixture silhouette/zone; no corridor intrusion",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 13,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-122",
@@ -1611,7 +2216,12 @@
       "placementRule": "Within existing designated fixture silhouette/zone; no corridor intrusion",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 4,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-123",
@@ -1624,7 +2234,12 @@
       "placementRule": "Within existing designated fixture silhouette/zone; no corridor intrusion",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 18,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-124",
@@ -1637,7 +2252,12 @@
       "placementRule": "Within existing designated fixture silhouette/zone; no corridor intrusion",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 4,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-125",
@@ -1650,7 +2270,12 @@
       "placementRule": "Within existing designated fixture silhouette/zone; no corridor intrusion",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 1,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-126",
@@ -1663,7 +2288,12 @@
       "placementRule": "Within existing designated fixture silhouette/zone; no corridor intrusion",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 3,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-127",
@@ -1676,7 +2306,12 @@
       "placementRule": "Within existing designated fixture silhouette/zone; no corridor intrusion",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 10,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-128",
@@ -1689,7 +2324,12 @@
       "placementRule": "Within existing designated fixture silhouette/zone; no corridor intrusion",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 1,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-129",
@@ -1702,7 +2342,12 @@
       "placementRule": "Within existing designated fixture silhouette/zone; no corridor intrusion",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "ASSEMBLY_AND_MATERIAL_REVIEW_CANDIDATE",
+      "authoredObjectCount": 11,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-130",
@@ -1715,7 +2360,12 @@
       "placementRule": "Within existing designated fixture silhouette/zone; no corridor intrusion",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 5,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-131",
@@ -1728,7 +2378,12 @@
       "placementRule": "Within existing designated fixture silhouette/zone; no corridor intrusion",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 5,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-132",
@@ -1741,7 +2396,12 @@
       "placementRule": "Within existing designated fixture silhouette/zone; no corridor intrusion",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "ASSEMBLY_AND_MATERIAL_REVIEW_CANDIDATE",
+      "authoredObjectCount": 21,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-133",
@@ -1754,7 +2414,12 @@
       "placementRule": "Within existing designated fixture silhouette/zone; no corridor intrusion",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "ASSEMBLY_AND_MATERIAL_REVIEW_CANDIDATE",
+      "authoredObjectCount": 9,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-134",
@@ -1767,7 +2432,12 @@
       "placementRule": "Within existing designated fixture silhouette/zone; no corridor intrusion",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 10,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-135",
@@ -1780,7 +2450,12 @@
       "placementRule": "Within existing designated fixture silhouette/zone; no corridor intrusion",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 1,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-136",
@@ -1793,7 +2468,12 @@
       "placementRule": "Within existing designated fixture silhouette/zone; no corridor intrusion",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "ASSEMBLY_AND_MATERIAL_REVIEW_CANDIDATE",
+      "authoredObjectCount": 20,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-137",
@@ -1806,7 +2486,12 @@
       "placementRule": "Within existing designated fixture silhouette/zone; no corridor intrusion",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 10,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-138",
@@ -1819,7 +2504,12 @@
       "placementRule": "Within existing designated fixture silhouette/zone; no corridor intrusion",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 7,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-139",
@@ -1832,7 +2522,12 @@
       "placementRule": "Within existing designated fixture silhouette/zone; no corridor intrusion",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 6,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-140",
@@ -1845,7 +2540,12 @@
       "placementRule": "Within existing designated fixture silhouette/zone; no corridor intrusion",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 1,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-141",
@@ -1858,7 +2558,12 @@
       "placementRule": "Within existing designated fixture silhouette/zone; no corridor intrusion",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 8,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-142",
@@ -1871,7 +2576,12 @@
       "placementRule": "Within existing designated fixture silhouette/zone; no corridor intrusion",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 11,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-143",
@@ -1884,7 +2594,12 @@
       "placementRule": "Within existing designated fixture silhouette/zone; no corridor intrusion",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 3,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-144",
@@ -1897,7 +2612,12 @@
       "placementRule": "Within existing designated fixture silhouette/zone; no corridor intrusion",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 2,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-145",
@@ -1910,7 +2630,12 @@
       "placementRule": "Within existing designated fixture silhouette/zone; no corridor intrusion",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 11,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-146",
@@ -1923,7 +2648,12 @@
       "placementRule": "Within existing designated fixture silhouette/zone; no corridor intrusion",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 5,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-147",
@@ -1936,7 +2666,12 @@
       "placementRule": "Within existing designated fixture silhouette/zone; no corridor intrusion",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 5,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-148",
@@ -1949,7 +2684,12 @@
       "placementRule": "Within existing designated fixture silhouette/zone; no corridor intrusion",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 3,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-149",
@@ -1962,7 +2702,12 @@
       "placementRule": "Within existing designated fixture silhouette/zone; no corridor intrusion",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 3,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-150",
@@ -1975,7 +2720,12 @@
       "placementRule": "Within existing designated fixture silhouette/zone; no corridor intrusion",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 2,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-151",
@@ -1988,7 +2738,12 @@
       "placementRule": "Within existing designated fixture silhouette/zone; no corridor intrusion",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 1,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-152",
@@ -2001,7 +2756,12 @@
       "placementRule": "Within existing designated fixture silhouette/zone; no corridor intrusion",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 1,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-153",
@@ -2014,7 +2774,12 @@
       "placementRule": "Within existing designated fixture silhouette/zone; no corridor intrusion",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 6,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-154",
@@ -2027,7 +2792,12 @@
       "placementRule": "Within existing designated fixture silhouette/zone; no corridor intrusion",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 15,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-155",
@@ -2040,7 +2810,12 @@
       "placementRule": "Within existing designated fixture silhouette/zone; no corridor intrusion",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 6,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-156",
@@ -2053,7 +2828,12 @@
       "placementRule": "Within existing designated fixture silhouette/zone; no corridor intrusion",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 6,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-157",
@@ -2066,7 +2846,12 @@
       "placementRule": "Within existing designated fixture silhouette/zone; no corridor intrusion",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 15,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-158",
@@ -2079,7 +2864,12 @@
       "placementRule": "Within existing designated fixture silhouette/zone; no corridor intrusion",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 6,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-159",
@@ -2092,7 +2882,12 @@
       "placementRule": "Within existing designated fixture silhouette/zone; no corridor intrusion",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 6,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-160",
@@ -2105,7 +2900,12 @@
       "placementRule": "Within existing designated fixture silhouette/zone; no corridor intrusion",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 4,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-161",
@@ -2118,7 +2918,12 @@
       "placementRule": "Within existing designated fixture silhouette/zone; no corridor intrusion",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 4,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-162",
@@ -2131,7 +2936,12 @@
       "placementRule": "Within existing designated fixture silhouette/zone; no corridor intrusion",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 10,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-163",
@@ -2144,7 +2954,12 @@
       "placementRule": "Within existing designated fixture silhouette/zone; no corridor intrusion",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 1,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-164",
@@ -2157,7 +2972,12 @@
       "placementRule": "Within existing designated fixture silhouette/zone; no corridor intrusion",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 2,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-165",
@@ -2170,7 +2990,12 @@
       "placementRule": "Within existing designated fixture silhouette/zone; no corridor intrusion",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 6,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-166",
@@ -2183,7 +3008,12 @@
       "placementRule": "Within existing designated fixture silhouette/zone; no corridor intrusion",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 1,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-167",
@@ -2196,7 +3026,12 @@
       "placementRule": "Within existing designated fixture silhouette/zone; no corridor intrusion",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 2,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-168",
@@ -2209,7 +3044,12 @@
       "placementRule": "Within existing designated fixture silhouette/zone; no corridor intrusion",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 32,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-169",
@@ -2222,7 +3062,12 @@
       "placementRule": "The original file remains unchanged byte-for-byte; this is only surrounding furniture/lighting design.",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "IMMUTABLE_SOURCE_PRESENT",
+      "authoredObjectCount": 1,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-170",
@@ -2235,7 +3080,12 @@
       "placementRule": "The original file remains unchanged byte-for-byte; this is only surrounding furniture/lighting design.",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 4,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-171",
@@ -2248,7 +3098,12 @@
       "placementRule": "The original file remains unchanged byte-for-byte; this is only surrounding furniture/lighting design.",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 2,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-172",
@@ -2261,7 +3116,12 @@
       "placementRule": "The original file remains unchanged byte-for-byte; this is only surrounding furniture/lighting design.",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": false,
+      "authoringStatus": "RESERVED_CONSTRAINT",
+      "authoredObjectCount": 0,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Reviewed as an intentional/reserved/camera-only design constraint; no standalone mesh is claimed."
     },
     {
       "id": "HQ-D-173",
@@ -2274,7 +3134,12 @@
       "placementRule": "The original file remains unchanged byte-for-byte; this is only surrounding furniture/lighting design.",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 26,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-174",
@@ -2287,7 +3152,12 @@
       "placementRule": "The original file remains unchanged byte-for-byte; this is only surrounding furniture/lighting design.",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 1,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-175",
@@ -2300,7 +3170,12 @@
       "placementRule": "The original file remains unchanged byte-for-byte; this is only surrounding furniture/lighting design.",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": false,
+      "authoringStatus": "RESERVED_CONSTRAINT",
+      "authoredObjectCount": 0,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Reviewed as an intentional/reserved/camera-only design constraint; no standalone mesh is claimed."
     },
     {
       "id": "HQ-D-176",
@@ -2313,7 +3188,12 @@
       "placementRule": "The original file remains unchanged byte-for-byte; this is only surrounding furniture/lighting design.",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": false,
+      "authoringStatus": "RUNTIME_CAMERA_REVIEW_PENDING",
+      "authoredObjectCount": 0,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Reviewed as an intentional/reserved/camera-only design constraint; no standalone mesh is claimed."
     },
     {
       "id": "HQ-D-177",
@@ -2326,7 +3206,12 @@
       "placementRule": "No unsupported suspended objects; required reflected-ceiling plan and real structural Form review later.",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 15,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-178",
@@ -2339,7 +3224,12 @@
       "placementRule": "No unsupported suspended objects; required reflected-ceiling plan and real structural Form review later.",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 48,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-179",
@@ -2352,7 +3242,12 @@
       "placementRule": "No unsupported suspended objects; required reflected-ceiling plan and real structural Form review later.",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 24,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-180",
@@ -2365,7 +3260,12 @@
       "placementRule": "No unsupported suspended objects; required reflected-ceiling plan and real structural Form review later.",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 11,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-181",
@@ -2378,7 +3278,12 @@
       "placementRule": "No unsupported suspended objects; required reflected-ceiling plan and real structural Form review later.",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 16,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-182",
@@ -2391,7 +3296,12 @@
       "placementRule": "No unsupported suspended objects; required reflected-ceiling plan and real structural Form review later.",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 45,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-183",
@@ -2404,7 +3314,12 @@
       "placementRule": "No unsupported suspended objects; required reflected-ceiling plan and real structural Form review later.",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 15,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-184",
@@ -2417,7 +3332,12 @@
       "placementRule": "No unsupported suspended objects; required reflected-ceiling plan and real structural Form review later.",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": false,
+      "authoringStatus": "RESERVED_CONSTRAINT",
+      "authoredObjectCount": 0,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Reviewed as an intentional/reserved/camera-only design constraint; no standalone mesh is claimed."
     },
     {
       "id": "HQ-D-185",
@@ -2430,7 +3350,12 @@
       "placementRule": "No unsupported suspended objects; required reflected-ceiling plan and real structural Form review later.",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 18,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-186",
@@ -2443,7 +3368,12 @@
       "placementRule": "No unsupported suspended objects; required reflected-ceiling plan and real structural Form review later.",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 9,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-187",
@@ -2456,7 +3386,12 @@
       "placementRule": "No unsupported suspended objects; required reflected-ceiling plan and real structural Form review later.",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 16,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     },
     {
       "id": "HQ-D-188",
@@ -2469,7 +3404,12 @@
       "placementRule": "No unsupported suspended objects; required reflected-ceiling plan and real structural Form review later.",
       "provenance": "original_or_licensed_required",
       "gate": "M2_DESIGN_PROPOSED_NOT_ASSET_APPROVED",
-      "mesh": false
+      "mesh": true,
+      "authoringStatus": "MODELED_REVIEW_CANDIDATE",
+      "authoredObjectCount": 12,
+      "ownerPreviewReviewStatus": "PASS_FOR_OWNER_REVIEW",
+      "ownerPreviewReviewEvidence": "production/generated/m4-production/review/owner-review-20261117/coverage-matrix.json + native authoring receipt",
+      "previewScopeNote": "Matched to native Blender authoring objects for owner preview review."
     }
   ],
   "ownerApproval": {
@@ -2480,5 +3420,20 @@
     "serverGlazedPartitionApproved": true,
     "serverDoorClearWidthM": 1.3,
     "authorizesNext": "Blender blockout and in-browser review only; full-detail production waits for separate blockout signoff"
+  },
+  "ownerPreviewReview": {
+    "status": "PASS_FOR_OWNER_REVIEW",
+    "date": "2026-12-21",
+    "groupsReviewed": 188,
+    "authoringStatusCounts": {
+      "MODELED_REVIEW_CANDIDATE": 177,
+      "RESERVED_CONSTRAINT": 5,
+      "ASSEMBLY_AND_MATERIAL_REVIEW_CANDIDATE": 4,
+      "IMMUTABLE_SOURCE_PRESENT": 1,
+      "RUNTIME_CAMERA_REVIEW_PENDING": 1
+    },
+    "formalFormGate": "PENDING_OWNER",
+    "runtimeGate": "PENDING_LIVE_WEBGL_AND_TRAVERSAL",
+    "note": "All 188 detail requirements are matched to the native authoring receipt. Reserved and camera-only requirements remain explicitly non-mesh constraints."
   }
 }
