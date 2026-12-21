@@ -2,7 +2,6 @@ import { useMemo } from "react";
 import { useTexture } from "@react-three/drei";
 import {
   BoxGeometry,
-  MeshPhysicalMaterial,
   MeshStandardMaterial,
   NoColorSpace,
   RepeatWrapping,
@@ -22,7 +21,7 @@ import plasterBaseUrl from "../../production/authoring/m4/textures/plaster-v2-ba
 import plasterNormalUrl from "../../production/authoring/m4/textures/plaster-v2-normal.png";
 import plasterRoughUrl from "../../production/authoring/m4/textures/plaster-v2-rough.png";
 import { structuralShellBoxes } from "./structural-shell";
-import type { Box, Surface } from "./layout";
+import type { Box } from "./layout";
 
 type PbrSet = { base: Texture; normal: Texture; rough: Texture };
 type TextureSets = { concrete: PbrSet; oak: PbrSet; parquet: PbrSet; plaster: PbrSet };
@@ -39,10 +38,10 @@ function tileTexture(source: Texture, color: boolean): Texture {
 
 function StructuralBox({
   box,
-  textures,
+  material,
 }: {
   box: Box;
-  textures: TextureSets;
+  material: MeshStandardMaterial | MeshPhysicalMaterial;
 }) {
   const geometry = useMemo(() => {
     const [width, height, depth] = box.size;
@@ -52,7 +51,7 @@ function StructuralBox({
     const uvs = result.attributes.uv;
     const tile = 2.4;
 
-    // Use world-sized UVs per face so a 18m wall does not stretch one tiny tile.
+    // Use world-sized UVs per face so an 18m wall does not stretch one tiny tile.
     for (let i = 0; i < positions.count; i += 1) {
       const x = positions.getX(i);
       const y = positions.getY(i);
@@ -77,60 +76,6 @@ function StructuralBox({
     result.computeBoundingSphere();
     return result;
   }, [box]);
-
-  const material = useMemo(() => {
-    const source =
-      box.surface === "wood"
-        ? textures.parquet
-        : box.surface === "plaster" || box.surface === "green"
-          ? textures.plaster
-          : box.surface === "steel" || box.surface === "brass"
-            ? textures.oak
-            : textures.concrete;
-    const map = tileTexture(source.base, true);
-    const normalMap = tileTexture(source.normal, false);
-    const roughnessMap = tileTexture(source.rough, false);
-    const color =
-      box.surface === "green"
-        ? "#365b4b"
-        : box.surface === "steel"
-          ? "#76817d"
-          : box.surface === "brass"
-            ? "#b08a4e"
-            : "#ffffff";
-    return new MeshStandardMaterial({
-      map,
-      normalMap,
-      roughnessMap,
-      color,
-      roughness: box.surface === "wood" ? 0.72 : 0.88,
-      metalness: box.surface === "steel" ? 0.5 : box.surface === "brass" ? 0.62 : 0.03,
-      polygonOffset: true,
-      polygonOffsetFactor: -1,
-      polygonOffsetUnits: -1,
-    });
-  }, [box.surface, textures]);
-
-  if (box.surface === "glass") {
-    return (
-      <mesh
-        name={box.id}
-        position={box.position}
-        geometry={geometry}
-        receiveShadow
-      >
-        <meshPhysicalMaterial
-          color="#bed5cf"
-          transparent
-          opacity={0.28}
-          roughness={0.16}
-          metalness={0.04}
-          transmission={0.12}
-          depthWrite={false}
-        />
-      </mesh>
-    );
-  }
 
   return (
     <mesh
