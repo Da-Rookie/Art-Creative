@@ -30,6 +30,8 @@ function IdentityWall() {
 
 export function World() {
   const quality = useSession((s) => s.quality);
+  const fullDetailReview = useSession((s) => s.fullDetailReview);
+  const assetQuality = fullDetailReview ? "high" : quality;
   const preset = qualityPresets[quality];
 
   return (
@@ -49,8 +51,10 @@ export function World() {
         shadow-bias={-0.001}
       />
 
-      {/* Visual world geometry comes from the reviewed GLB tier set. */}
-      <RuntimeGlbAssets quality={quality} />
+      {/* Full-detail review override selects High GLB assets while graphics quality
+          continues to control DPR and shadows independently. */}
+      
+      <RuntimeGlbAssets quality={assetQuality} />
 
       {/*
         Keep each Rapier collider as a direct child of the fixed body.
