@@ -27,8 +27,12 @@ if (!Array.isArray(manifest.assets) || manifest.assets.length !== expectedCount)
 }
 
 const wiredUris = new Set(
-  [...runtimeSource.matchAll(/"((?:\\/assets\\/deddrop\\/runtime\\/)[^"]+\\.glb)"/g)]
-    .map((match) => match[1]),
+  [...runtimeSource.matchAll(/"[^"]+"/g)]
+    .map((match) => match[0].slice(1, -1))
+    .filter(
+      (uri) =>
+        uri.startsWith("/assets/deddrop/runtime/") && uri.endsWith(".glb"),
+    ),
 );
 if (wiredUris.size !== expectedCount) {
   throw new Error(
@@ -46,9 +50,10 @@ for (const asset of manifest.assets) {
   if (seenPairs.has(pair)) throw new Error(`Duplicate manifest tier: ${pair}`);
   seenPairs.add(pair);
 
+  const expectedUri = `/assets/deddrop/runtime/${asset.id}-${asset.tier}.glb`;
   if (
     typeof asset.uri !== "string" ||
-    !/^\\/assets\\/deddrop\\/runtime\\/[a-z]+-(low|medium|high)\\.glb$/.test(asset.uri) ||
+    asset.uri !== expectedUri ||
     asset.uri.includes("..") ||
     asset.uri.includes("//")
   ) {
