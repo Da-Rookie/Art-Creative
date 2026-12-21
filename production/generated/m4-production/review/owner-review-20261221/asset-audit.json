@@ -454,5 +454,26 @@
     "runtimeGlbCount": 15,
     "bookstoreGroupCount": 50,
     "hqGroupCount": 188
+  },
+  "previewDeployment": {
+    "id": "dpl_36W4m1CJ7oXRwM5pWzDkPCCLcCZR",
+    "url": "https://deddrop-9hq9s9p23-darookies-projects.vercel.app",
+    "branchAlias": "https://deddrop-git-feat-engine-foundation-darookies-projects.vercel.app",
+    "state": "READY",
+    "commit": "50e213930b4212444f7a7f4430d69306e73c384a",
+    "build": {
+      "typescript": "PASS",
+      "vite": "PASS_605_MODULES",
+      "runtimeGlbIntegrity": "PASS_15_OF_15",
+      "brandIntegrity": "PASS",
+      "bundledStructuralPbrMaps": 12
+    },
+    "warning": "Physics chunk 2,236.62 kB minified / 842.32 kB gzip.",
+    "githubActions": {
+      "runId": 50833662365,
+      "conclusion": "startup_failure",
+      "interpretation": "No job started; no test result."
+    },
+    "liveBrowserReview": "NOT_VERIFIED_VERCEL_SSO"
   }
 }
