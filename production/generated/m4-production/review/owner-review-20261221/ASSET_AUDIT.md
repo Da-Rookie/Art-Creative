@@ -168,3 +168,38 @@ The preview review override is a reversible owner-inspection status. It does not
 ## Latest Vercel build verification
 
 The structural shell implementation was built in Vercel Preview deployment `dpl_36W4m1CJ7oXRwM5pWzDkPCCLcCZR` (READY), commit `50e213930b4212444f7a7f4430d69306e73c384a`. TypeScript and Vite succeeded; Vite transformed 605 modules and bundled 12 shell PBR maps. All 15 runtime GLB size/hash checks and the original-logo hash passed. The physics chunk remains 2,236.62 kB minified / 842.32 kB gzip. GitHub Actions run `50833662365` ended at `startup_failure` before job creation, so it has no test result. The authenticated live WebGL scene remains unverified because the available browser session is redirected to Vercel SSO.
+
+
+## Complete repository asset inventory
+
+The companion machine-readable file `asset-audit.json` now includes every discovered 3D model, native Blender scene, authored texture, M4 review render, and source/evidence/plan/mask image in the current feature-branch tree. File sizes and Git blob IDs are included for non-GLB files; runtime and review-source GLBs additionally include verified SHA-256, bytes, tier and triangle counts.
+
+| Asset category | Count | Notes |
+|---|---:|---|
+| GLB files in repository | 31 | 15 runtime LOD files + 15 M4 review-source tiers + 1 M2 connected-blockout review GLB |
+| Runtime GLB tiers | 15 | 5 asset families × Low/Medium/High |
+| Native Blender scenes | 6 | M2 connected blockout, 3 M4 checkpoints/review variants, recovery checkpoint |
+| PBR maps + fictional book atlas | 25 | 24 PBR maps + 1 original fictional-book atlas |
+| M4 review renders | 43 | Storefront, Bookstore, Stair, 16 HQ zone details, HQ hero, racks, command, ceiling and refinements |
+| Evidence / plans / masks / source reference images | 66 | Mobile/runtime captures, room anchor references, opening masks, floor/ceiling plans, sections and immutable brand image |
+
+### Native Blender files
+
+| Role | Repository path | Size |
+|---|---|---:|
+| Connected M2 source | `production/generated/m2-pair/deddrop-M2-V3-CONNECTED-BLOCKOUT.blend` | 2.31 MB |
+| Historical checkpoint | `production/generated/m4-production/checkpoints/4894bca-original.blend` | 12.37 MB |
+| Command checkpoint | `production/generated/m4-production/checkpoints/ab97b2c-command.blend` | 12.04 MB |
+| Active refined M4 review candidate | `production/generated/m4-production/deddrop-M4-high-fidelity-review-refined-20261117.blend` | 10.88 MB |
+| Earlier M4 review candidate | `production/generated/m4-production/deddrop-M4-high-fidelity-review.blend` | 12.51 MB |
+| Recovery checkpoint | `production/generated/m4-production/recovery/a12af55-native.blend` | 10.86 MB |
+
+### Authored texture and atlas files
+
+`asset-audit.json` lists all 25 files, their exact repository paths, byte sizes and Git blob IDs. They include concrete, concrete-v2, oak, oak-v2, parquet, plaster, plaster-v2, fabric maps and `fictional-book-atlas.png`. The runtime shell consumes the concrete-v2, plaster-v2, parquet and oak-v2 PBR sets.
+
+### Review images and supporting references
+
+The audit JSON enumerates every one of the 43 M4 PNG review renders and all 66 evidence, room-reference, opening-mask, floorplan/ceiling-plan/section and original-brand images. This avoids collapsing multiple camera views or source masks into an untraceable count.
+
+**Inventory scope:** this is the complete visual/model asset inventory discovered in the current Git feature-branch tree for DedDrop production/evidence, M2/M4 generation, runtime and review. It does not imply every historical checkpoint is a production asset or that every reference image is mounted in the game runtime.
