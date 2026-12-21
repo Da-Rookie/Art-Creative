@@ -25,6 +25,8 @@ export function SecretShelf() {
   const body = useRef<RapierRigidBody>(null),
     visual = useRef<Group>(null);
   const quality = useSession((s) => s.quality);
+  const fullDetailReview = useSession((s) => s.fullDetailReview);
+  const assetQuality = fullDetailReview ? "high" : quality;
   const { world, rapier } = useRapier();
   useBeforePhysicsStep(() => {
     if (!body.current) return;
@@ -114,7 +116,7 @@ export function SecretShelf() {
         <group
           position={[-shelf.closed[0], -shelf.closed[1], -shelf.closed[2]]}
         >
-          <RuntimeShelfGlb quality={quality} />
+          <RuntimeShelfGlb quality={assetQuality} />
         </group>
       </group>
     </RigidBody>
