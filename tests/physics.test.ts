@@ -90,6 +90,49 @@ function setup(open = true) {
   }
   return { world, body, collider, controller, motion, door, tick, go };
 }
+describe("Bookstore floor contact regression", () => {
+  it.each([
+    [-5.5, 0.5], [-3, 0.5], [0, 0.5], [3, 0.5], [5.5, 0.5],
+    [-5.5, 5], [-3, 5], [0, 5], [3, 5], [5.5, 5],
+    [-5.5, 9], [-3, 9], [0, 9], [3, 9], [5.5, 9],
+    [-5.5, 13], [-3, 13], [0, 13], [3, 13], [5.5, 13],
+    [-5.5, 17.5], [-3, 17.5], [0, 17.5], [3, 17.5], [5.5, 17.5],
+  ])("supports the operative at x=%s z=%s", (x, z) => {
+    const world = new RAPIER.World({ x: 0, y: -9.81, z: 0 });
+    world.timestep = c.dt;
+    const floor = worldBoxes.find((b) => b.id === "shop.floor");
+    expect(floor, "Bookstore structural floor must exist").toBeTruthy();
+    expect(floor!.collision, "Bookstore floor must be physical").toBe(true);
+    world.createCollider(
+      RAPIER.ColliderDesc.cuboid(
+        floor!.size[0] / 2,
+        floor!.size[1] / 2,
+        floor!.size[2] / 2,
+      ).setTranslation(...floor!.position),
+    );
+    const body = world.createRigidBody(
+      RAPIER.RigidBodyDesc.kinematicPositionBased().setTranslation(x, 3, z),
+    );
+    const collider = world.createCollider(
+      RAPIER.ColliderDesc.capsule(c.halfHeight, c.radius),
+      body,
+    );
+    const controller = configureController(world);
+    const motion = newMotion();
+    try {
+      for (let i = 0; i < 180; i++) {
+        moveCharacter(body, collider, controller, motion, { x: 0, z: 0, run: false });
+        world.step();
+      }
+      expect(body.translation().y, "capsule must settle on the floor").toBeCloseTo(0.915, 1);
+      expect(motion.grounded, "character controller must report grounded").toBe(true);
+    } finally {
+      world.removeCharacterController(controller);
+      world.free();
+    }
+  });
+});
+
 describe("actual Rapier geometry and shared movement controller", () => {
   it.each([false, true])("traverses street → HQ → street, run=%s", (run) => {
     const sim = setup();
