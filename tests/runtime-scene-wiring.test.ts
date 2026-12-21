@@ -1,5 +1,8 @@
+import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
+import { spawn, worldBoxes } from "../src/world/layout";
+import { runtimeAssetManifest } from "../src/world/RuntimeGlbAssets";
 
 const readSource = (path: string): string =>
   readFileSync(new URL(path, import.meta.url), "utf8");
@@ -40,6 +43,38 @@ describe("runtime scene visual/physics wiring", () => {
     expect(shelfSource).toContain("<CuboidCollider");
     expect(shelfSource).toContain("shelf.size[0] / 2");
     expect(shelfSource).toContain('<RuntimeShelfGlb quality={quality} />');
+  });
+
+
+  it("keeps the Bookstore floor at the approved world elevation with a live collision contract", () => {
+    const floor = worldBoxes.find((box) => box.id === "shop.floor");
+    expect(floor).toBeDefined();
+    expect(floor!.role).toBe("floor");
+    expect(floor!.collision).toBe(true);
+    expect(floor!.size[0]).toBe(12);
+    expect(floor!.size[2]).toBe(18);
+    expect(floor!.position[1] + floor!.size[1] / 2).toBeCloseTo(0, 6);
+    // Capsule half-height + radius = 0.90m; spawn is slightly above the floor.
+    expect(spawn[1]).toBeGreaterThan(0.9);
+    expect(spawn[2]).toBeLessThan(0);
+  });
+
+  it("verifies every runtime GLB tier against the committed manifest and SHA-256", () => {
+    const manifest = JSON.parse(
+      readFileSync(new URL("../public/assets/deddrop/runtime/manifest.json", import.meta.url), "utf8"),
+    ) as {
+      assets: Array<{ uri: string; bytes: number; sha256: string; id: string; tier: string }>;
+    };
+    const runtimeUrls = new Set(
+      Object.values(runtimeAssetManifest).flatMap((tiers) => Object.values(tiers)),
+    );
+    expect(manifest.assets).toHaveLength(15);
+    for (const asset of manifest.assets) {
+      expect(runtimeUrls.has(asset.uri as never)).toBe(true);
+      const bytes = readFileSync(new URL(`../public${asset.uri}`, import.meta.url));
+      expect(bytes.byteLength).toBe(asset.bytes);
+      expect(createHash("sha256").update(bytes).digest("hex")).toBe(asset.sha256);
+    }
   });
 
   it("keeps HQ practical lighting localized and avoids a broad magenta wash", () => {
