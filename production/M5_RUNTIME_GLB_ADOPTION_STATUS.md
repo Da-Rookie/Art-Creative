@@ -26,6 +26,35 @@ This follow-up keeps the existing M5 review candidate reversible and does not ma
 
 No binary GLB or logo asset was modified. No `main` merge or production release was performed.
 
+
+## Build integrity + Bookstore floor regression follow-up — 21 Dec 2026
+
+### Implemented
+- Added `scripts/verify-runtime-assets.mjs` and wired it into `npm run build` before TypeScript/Vite. It checks the 15 manifest entries, all 15 runtime URLs, expected asset ID/tier coverage, file sizes, and SHA-256 hashes.
+- Added runtime regression assertions in `tests/runtime-scene-wiring.test.ts` for the Bookstore `shop.floor` collision contract and spawn elevation, plus every GLB tier's manifest URL, byte size, and SHA-256 hash.
+- Kept the connected V3/V2 layout as collision authority. No geometry, player spawn, shelf motion, original logo, or binary GLB was changed in this follow-up.
+
+### Build evidence
+- **PASS — Vercel preview READY:** commit `c83477225fe7a0573baa30a1c9e6fb615fa73623`.
+- **PASS — original brand:** canonical JPEG SHA-256 matches the locked value.
+- **PASS — runtime GLB integrity:** build log confirms `15 files, all sizes and SHA-256 hashes match`.
+- **PASS — TypeScript + Vite production build:** Vite 8.3.4 transformed 591 modules and completed the production build.
+- **WARNING:** physics chunk remains approximately 2.24 MB uncompressed (842 KB gzip); no device performance claim is made.
+
+### Automated test boundary
+- GitHub Actions was changed to run on pushes to `feat/engine-foundation` as well as manual dispatch.
+- The push did trigger the workflow, but GitHub reported `startup_failure` and created no jobs. This is a runner/workflow-startup blocker; it is not evidence that the test suite passed or failed.
+- **NOT RUN:** `npm test`, `npm run lint`, Playwright E2E, browser/WebGL walkthrough, device profiling, and actual end-to-end traversal in this execution.
+- The new regression test is committed but remains **unexecuted** until GitHub Actions can create a job or a full development runner is available.
+
+### Current preview and gates
+- Preview: https://deddrop-eeaslj0er-darookies-projects.vercel.app
+- Latest branch commit: `c83477225fe7a0573baa30a1c9e6fb615fa73623`.
+- Pending owner runtime review: Bookstore floor contact, facade/GLB alignment, shelf motion and passage clearance, stair transitions, HQ arrival, and unchanged logo framing.
+- Function blockout acceptance remains the project baseline. Form Gate, final Runtime Gate, target-device performance, and production release remain **PENDING**.
+- No merge to `main` and no production deployment were performed.
+
+
 ---
 
 **Branch:** `feat/engine-foundation`  
