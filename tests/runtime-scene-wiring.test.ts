@@ -3,6 +3,7 @@ import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import { spawn, worldBoxes } from "../src/world/layout";
 import { runtimeAssetManifest } from "../src/world/RuntimeGlbAssets";
+import { structuralShellBoxes, structuralShellSummary } from "../src/world/structural-shell";
 
 const readSource = (path: string): string =>
   readFileSync(new URL(path, import.meta.url), "utf8");
@@ -10,6 +11,7 @@ const readSource = (path: string): string =>
 const worldSource = readSource("../src/world/World.tsx");
 const runtimeAssetsSource = readSource("../src/world/RuntimeGlbAssets.tsx");
 const shelfSource = readSource("../src/world/SecretShelf.tsx");
+const structuralShellSource = readSource("../src/world/StructuralShell.tsx");
 
 describe("runtime scene visual/physics wiring", () => {
   it("uses the reviewed GLB scene without mounting the temporary art overlay", () => {
@@ -38,6 +40,24 @@ describe("runtime scene visual/physics wiring", () => {
     expect(worldSource).toContain("const assetQuality = fullDetailReview ? \"high\" : quality;");
     expect(shelfSource).toContain("const assetQuality = fullDetailReview ? \"high\" : quality;");
     expect(shelfSource).toContain("<RuntimeShelfGlb quality={assetQuality} />");
+  });
+
+  it("renders the accepted Bookstore and Stair structural substrate beside detail GLBs", () => {
+    expect(worldSource).toContain("<StructuralShell />");
+    expect(structuralShellSource).toContain("plaster-v2-base.png");
+    expect(structuralShellSource).toContain("parquet-base.png");
+    expect(structuralShellSource).toContain("concrete-v2-base.png");
+    expect(structuralShellSummary.zones).toEqual(["street", "bookshop", "passage"]);
+    expect(structuralShellBoxes.length).toBeGreaterThan(20);
+    expect(structuralShellBoxes.every((box) =>
+      ["floor", "wall", "ceiling"].includes(box.role),
+    )).toBe(true);
+    expect(structuralShellBoxes.some((box) => box.id === "shop.floor")).toBe(true);
+    expect(structuralShellBoxes.some((box) => box.id === "shop.ceiling")).toBe(true);
+    expect(structuralShellBoxes.some((box) => box.zone === "passage" && box.role === "wall")).toBe(true);
+    expect(structuralShellBoxes.some((box) => box.zone === "passage" && box.role === "ceiling")).toBe(true);
+    // HQ High already includes its concrete substrate; avoid double-rendering it.
+    expect(structuralShellBoxes.some((box) => box.zone === "hq")).toBe(false);
   });
 
   it("mounts world colliders directly on the fixed Rapier body from layout data", () => {
