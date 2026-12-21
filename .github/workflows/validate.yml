@@ -1,6 +1,9 @@
 name: Validate DedDrop prototype
 on:
   workflow_dispatch:
+  push:
+    branches:
+      - feat/engine-foundation
 permissions:
   contents: read
 jobs:
