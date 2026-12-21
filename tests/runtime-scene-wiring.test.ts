@@ -36,6 +36,8 @@ describe("runtime scene visual/physics wiring", () => {
     expect(appSource).toContain("fullDetailReview: e.target.checked");
     expect(worldSource).toContain("const preset = qualityPresets[quality];");
     expect(worldSource).toContain("const assetQuality = fullDetailReview ? \"high\" : quality;");
+    expect(shelfSource).toContain("const assetQuality = fullDetailReview ? \"high\" : quality;");
+    expect(shelfSource).toContain("<RuntimeShelfGlb quality={assetQuality} />");
   });
 
   it("mounts world colliders directly on the fixed Rapier body from layout data", () => {
