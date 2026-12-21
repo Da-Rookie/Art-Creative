@@ -102,3 +102,19 @@ The exact SHA-256 and file-size values are recorded in `public/assets/deddrop/ru
 The GLBs are loaded as visual geometry in the connected world coordinate frame. The original blockout visuals are no longer rendered by `World.tsx`, but their Rapier collision volumes remain. The Secret Shelf GLB is translated into the existing moving body's local frame.
 
 The first browser review should pay particular attention to coordinate alignment, storefront/facade fit, stair-to-landing transitions, shelf movement and clearance, HQ arrival, logo placement, and any visual overlap with the retained collision layout. Any mismatch should be corrected before Runtime Gate approval.
+
+
+## Owner-directed full-detail review override — 21 Dec 2026
+
+**Preview override status: PASS (owner-authorized for inspection only).**
+
+- Added `fullDetailReview` to the runtime session with a default of `true`.
+- The world now resolves the asset tier to `high` while this override is enabled. This applies to Bookstore, facade, stairs, HQ, and the shelf component because the same resolved asset tier is passed through the runtime quality selection.
+- The graphics preset is deliberately independent: Low still controls DPR and shadows on touch devices. The override does not force High shadow maps or raise the graphics preset.
+- Added a menu checkbox, **Full-detail asset review**, so the owner can disable the override and compare the normal Low/Medium/High LOD selection.
+- Added source-wiring regression coverage for the default override, menu control, and independent graphics preset.
+- No GLB binary, source Blender scene, collider, player route, shelf travel, or original logo was changed.
+
+**Gate boundary:** this PASS is only the owner-authorized *preview override*. It is not a formal M4 Form Gate approval or M5 Runtime Gate approval. The existing Form evidence matrix remains authoritative and still records incomplete Bookstore per-group closeups, incomplete individual HQ microdetail review, missing WebGL/live-route verification, and pending human artistic acceptance. These checks have not been converted to PASS. Runtime/device profiling and live browser route verification remain pending.
+
+**Verification in this execution:** source files and manifest wiring were re-read after the commits. Automated typecheck, lint, Vitest, production build, authenticated browser/WebGL inspection, and device profiling were not executed in the available workspace. The next deployment must be checked against the exact feature-branch commit before relying on the preview.
