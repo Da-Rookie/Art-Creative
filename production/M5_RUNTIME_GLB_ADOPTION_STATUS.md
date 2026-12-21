@@ -165,3 +165,17 @@ The preview is ready for owner inspection at:
 - Existing latest READY Preview from before the shell restoration must not be treated as containing this shell code.
 - **Pending in this update:** Vercel build for the structural-shell commit, browser/WebGL/mobile traversal, device performance profile, unit-test execution and final owner Form/Runtime acceptance.
 - Full-detail review override remains ON by default and applies to the world GLBs and moving shelf.
+
+
+### Vercel verification for structural shell commit — 21 Dec 2026
+
+- **PASS — Preview READY:** deployment `dpl_36W4m1CJ7oXRwM5pWzDkPCCLcCZR`, commit `50e213930b4212444f7a7f4430d69306e73c384a`.
+- **PASS — TypeScript:** `tsc --noEmit` completed; the production build proceeded to Vite bundling.
+- **PASS — brand integrity:** the original DedDrop JPEG byte hash matched the locked value.
+- **PASS — runtime GLB integrity:** all 15 files matched manifest byte sizes and SHA-256 hashes.
+- **PASS — Vite production build:** 605 modules transformed; the structural shell and 12 PBR map assets were bundled; build completed successfully.
+- **WARNING — bundle size:** physics chunk remains 2,236.62 kB minified / 842.32 kB gzip, above Vite's 500 kB warning threshold.
+- **GitHub Actions:** run `50833662365` ended as `startup_failure` before a job was created. This is not a test-suite result.
+- **Live browser boundary:** the available browser session redirects the private Preview URL to Vercel SSO. Live WebGL appearance and device traversal have not been inspected here.
+
+Preview alias: `https://deddrop-git-feat-engine-foundation-darookies-projects.vercel.app`
