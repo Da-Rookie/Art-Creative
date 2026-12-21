@@ -13,7 +13,8 @@ const shelfSource = readSource("../src/world/SecretShelf.tsx");
 
 describe("runtime scene visual/physics wiring", () => {
   it("uses the reviewed GLB scene without mounting the temporary art overlay", () => {
-    expect(worldSource).toContain('<RuntimeGlbAssets quality={quality} />');
+    expect(worldSource).toContain('<RuntimeGlbAssets quality={assetQuality} />');
+    expect(worldSource).toContain('const assetQuality = fullDetailReview ? "high" : quality;');
     expect(worldSource).not.toContain("ArtDirectionPass");
     for (const asset of [
       "bookstore",
@@ -25,6 +26,16 @@ describe("runtime scene visual/physics wiring", () => {
         `/assets/deddrop/runtime/${asset}-high.glb`,
       );
     }
+  });
+
+  it("keeps full-detail asset review separate from the GPU graphics preset", () => {
+    const sessionSource = readSource("../src/game/runtime.ts");
+    const appSource = readSource("../src/app/App.tsx");
+    expect(sessionSource).toContain("fullDetailReview: true");
+    expect(appSource).toContain("Full-detail asset review");
+    expect(appSource).toContain("fullDetailReview: e.target.checked");
+    expect(worldSource).toContain("const preset = qualityPresets[quality];");
+    expect(worldSource).toContain("const assetQuality = fullDetailReview ? \"high\" : quality;");
   });
 
   it("mounts world colliders directly on the fixed Rapier body from layout data", () => {
