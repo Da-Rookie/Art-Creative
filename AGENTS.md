@@ -1,6 +1,6 @@
 # AGENTS.md — Art Creative / DedDrop
 
- > **Current operating override:** This project is a standalone local IDE workspace. The opened project folder and its files are the only working context. Do not access hosted repositories, remotes, branches, PRs, or perform remote synchronization. See `LOCAL_WORKSPACE.md`.
+> **Current operating override:** This project is a standalone local IDE workspace. The opened project folder and its files are the only working context. Do not access hosted repositories, remotes, branches, PRs, or perform remote synchronization. See `LOCAL_WORKSPACE.md`.
 
 **Status:** Agent operating instructions · v1.0 · 2026-10-20  
 **Workspace:** local project folder (location determined by the IDE)  
@@ -73,7 +73,7 @@ If a file is missing, investigate and report the gap; never invent approval or p
 
 ## Work authorization and hard stop gates
 
-**Authorized when the Product Owner hands work to the agent:** inspect the local workspace; plan milestones; preserve a recoverable local working copy; create tooling/scaffold; implement and test player controller, camera, movement, colliders, state machines, loading, diagnostics and a clearly labeled greybox **validation prototype**; commit incremental engineering work to the feature branch. Do not wait for every design approval to perform these reversible tasks.
+**Authorized when the Product Owner hands work to the agent:** inspect the local workspace; plan milestones; preserve a recoverable local working copy; create tooling/scaffold; implement and test player controller, camera, movement, colliders, state machines, loading, diagnostics and a clearly labeled greybox **validation prototype**; record incremental engineering work as small, reviewable local file changes. Do not wait for every design approval to perform these reversible tasks.
 
 **Require specific approval before crossing these boundaries:**
 1. **Function Gate:** approve actual dimensioned, geometry-backed bookstore/HQ floor and ceiling plans, stair sections/headroom, opening schedule, player/camera clearance, room and prop manifests. Do not claim pass based only on `WORLD_BLOCKOUT_PROPOSAL.json` or a document diagram.
