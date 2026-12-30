@@ -2,8 +2,8 @@
 
 **Owner decision:** The latest M2 connected blockout has been walked through on mobile and accepted as visually/navigationally safe by the Product Owner. Authorization: advance to **M4 asset production using actual Blender**. This does NOT automatically pass Form or final Runtime gates, certify physics/performance metrics, or approve unlicensed/paid services.
 
-**Repository:** private https://github.com/Da-Rookie/Art-Creative
-**Current transition:** the present assistant performs repository recovery and cleanup on temporary branch `codex`, based on `main`. Do not switch to `feat/engine-foundation` for this work. The next agent is intended to start from `main` after owner-reviewed integration. No merge to `main` or deployment is performed without the owner's approval.
+**Repository:** https://github.com/Da-Rookie/Art-Creative
+**Current transition override — 31 Dec 2026:** repository recovery and cleanup are performed on temporary branch `codex`. For the current assistant's work, start with `git fetch origin && git switch codex && git pull --ff-only`; do not switch to `feat/engine-foundation`. After the owner-reviewed PR is integrated, the next agent must start from `main`. The historical commands and branch labels later in this document are retained as historical context, not current checkout instructions. No merge to `main` or deployment is implied by this document.
 
 ## HARD START — Source authority gate prevents old Blender layout regressions
 
