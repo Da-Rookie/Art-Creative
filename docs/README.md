@@ -1,6 +1,6 @@
 # ART CREATIVE — DOCUMENTATION GOVERNANCE
 
-> **31 Dec 2026 transition notice:** This governance document contains historical branch and stage wording. For current repository recovery, use the root `PROJECT_RECOVERY_PLAN.md` and `AGENT_HANDOFF.md`. The current assistant is working on `codex`; the next agent is intended to continue from `main` after owner-approved integration. Historical decision/evidence records below remain records and must not be silently rewritten.
+ > **31 Dec 2026 local-workspace override:** Open the project folder directly in an IDE and use its local files as the complete working context. Do not access hosted repositories, remotes, branches, PRs, or perform synchronization. Older repository/branch/publication wording in this document is retained as historical documentation context only. Follow `LOCAL_WORKSPACE.md`, `AGENTS.md`, and `PROJECT_STATUS.md` for current operating instructions.
 ## Master Source of Truth · DedDrop Underground Interactive 3D Experience
 
 ## CURRENT GEOMETRY & WORK HANDOFF OVERRIDE — 20 Oct 2026
@@ -19,10 +19,10 @@ Start Work with `AGENTS.md`, `production/M4_ACTIVE_GEOMETRY_AUTHORITY.json`, `pr
 | File | `docs/README.md` |
 | Version | `1.1 — Corrected & locally assembled` |
 | Document type | Documentation index, governance and change-control policy |
-| Status | **REVISED DRAFT — Full local documentation bundle assembled, approvals and GitHub publication pending** |
+| Status | **REVISED DRAFT — Local documentation bundle; approval and gate status tracked separately** |
 | Prepared | 20 October 2026 |
 | Repository | `Da-Rookie/Art-Creative` — private |
-| Default branch (verified at drafting) | `main` |
+| Local operating context | Opened IDE project folder; no remote branch dependency |
 | Project identity | **Art Creative** |
 | World / headquarters identity | **DedDrop** |
 | Design target | Playable, single-player, browser-native, AAA-inspired third-person 3D world |
@@ -104,11 +104,11 @@ Art-Creative/
     └── WORLD_BLOCKOUT_PROPOSAL.json # PROPOSED spatial manifest for review
 ```
 
-**This is the assembled local bundle layout, NOT a claim that the files are present in GitHub.** The root `README.md` and this `docs/README.md` are distinct: the root is a short orientation, while `docs/README.md` governs documentation.
+**This is the assembled local project layout.** The root `README.md` and this `docs/README.md` are distinct: the root is a short orientation, while `docs/README.md` governs documentation.
 
 ### Artifact inventory — revised local bundle as of 20 October 2026
 
-All of the following files are **physically present in this local downloadable bundle**, but none has been confirmed on GitHub `main`:
+The following entries describe the local documentation bundle as recorded at drafting time; verify each path in the opened workspace before relying on it:
 
 | File | Revised version | Local file type | Approval |
 |---|---|---|---|
@@ -131,7 +131,7 @@ All of the following files are **physically present in this local downloadable b
 
 ### File navigation conventions
 
-These companion files now exist in **this local staging bundle**. Relative links are valid here; remote GitHub publication remains pending:
+These companion files are intended to be read through relative paths in the opened local workspace. Verify their presence locally:
 
 - [`SCOPE.md`](./SCOPE.md) — reconstructed draft, pending ratification.
 - [`BLUEPRINT.md`](./BLUEPRINT.md) — reconstructed draft, pending ratification.
@@ -147,7 +147,7 @@ These companion files now exist in **this local staging bundle**. Relative links
 - [`DOCUMENTATION_AUDIT.md`](./DOCUMENTATION_AUDIT.md) — corrected audit.
 - [`WORLD_BLOCKOUT_PROPOSAL.json`](./WORLD_BLOCKOUT_PROPOSAL.json) — numeric **proposal only**.
 
-**Publishing rule:** Before committing this index as an official in-repo source of truth, ensure relative links resolve on the target branch or visibly flag missing planned artifacts. Do not pretend unavailable drafts are live repository files.
+**Local integrity rule:** Ensure relative links resolve in the opened folder or visibly flag missing planned artifacts. Do not retrieve missing drafts from a hosted repository or pretend unavailable files are present.
 
 ---
 
@@ -193,7 +193,7 @@ Approval is **explicit, target-specific and reviewable**. Statements like “loo
 - every numeric hypothesis,
 - paid credit use,
 - production export,
-- merging a pull request,
+- integrating a reviewed local change,
 - deployment, or
 - commercial licensing.
 
@@ -232,7 +232,7 @@ The canonical JPEG should be verified in the repository after the documentation 
 
 ### 5.3 QA and approval rule
 
-Logo changes are **LOCKED-RULE CHANGES** and require specific Product Owner approval. Every production asset/pull request touching the logo must provide a hash check and a visual review showing the entire image on its target display.
+Logo changes are **LOCKED-RULE CHANGES** and require specific Product Owner approval. Every production asset/file change touching the logo must provide a hash check and a visual review showing the entire image on its target display.
 
 ---
 
@@ -422,7 +422,7 @@ Major and Locked-Rule changes require explicit scope/owner review and downstream
 - [ ] Exact original DedDrop logo saved to canonical repo path with verified checksum and rights review.
 - [ ] Design evidence for Function Gate assembled, reviewed and explicitly approved.
 - [ ] Measurable target hardware and benchmark procedures recorded before locking hard asset ceilings.
-- [ ] Branch strategy and scoped implementation permission explicitly authorized.
+- [ ] Local workspace and scoped implementation permission explicitly authorized.
 
 ### 10.2 Development-readiness checklist
 
@@ -562,4 +562,4 @@ The original user-provided logo, physically connected world, hooded third-person
 - PRD now owns scope priorities/acceptance above Blueprint; optional HQ lore is P1 and original logo display is P0.
 - World State/Mechanism Controller directly drives visual and Rapier shelf collider through the same fixed-tick progress `p`.
 - Production blockers remain: approved real 3D geometry/section/headroom, per-room Function Gate artifacts, character visual approval, licenses, real runtime benchmarks and explicit permission to push/deploy.
-- GitHub `main` was **not** modified by creation of this local bundle.
+- Historical publication notes are retained as records; they are not current instructions for the local IDE workflow.
