@@ -1,9 +1,9 @@
 # AGENTS.md — Art Creative / DedDrop
 
-> **31 Dec 2026 transition override:** The current assistant performs the repository audit/refactor/cleanup on temporary branch `codex`. After owner-reviewed integration into `main`, the next agent must start from `main`. Older present-tense references below to `feat/engine-foundation` are historical and superseded for this transition. See `PROJECT_RECOVERY_PLAN.md` and `AGENT_HANDOFF.md`.
+ > **Current operating override:** This project is a standalone local IDE workspace. The opened project folder and its files are the only working context. Do not access hosted repositories, remotes, branches, PRs, or perform remote synchronization. See `LOCAL_WORKSPACE.md`.
 
 **Status:** Agent operating instructions · v1.0 · 2026-10-20  
-**Repository:** `Da-Rookie/Art-Creative` (private)  
+**Workspace:** local project folder (location determined by the IDE)  
 **Scope:** Entire repository unless a more-specific `AGENTS.md` overrides a local implementation convention without conflicting with these protected requirements.
 
 > You are joining an ongoing project. **Read the repository before editing.** The user has approved implementation handoff and explicitly authorized publication of these two instructions, but acceptance of these files **does not ratify pending design numbers, authorize paid generation, or authorize a production release**.
@@ -88,7 +88,7 @@ If an approval is pending, **continue parallel, reversible engineering** and rec
 ## Implementation expectations
 
 - Follow `docs/IMPLEMENTATION_HANDOFF.md` and the Build 3D Game Rooms `gameplay-room` Function → Form → Runtime methodology where available.
-- Before coding: inspect existing files/branches; never overwrite or delete unrelated work; start from current `main` and develop on a named feature branch (e.g. `feat/engine-foundation`).
+- Before coding: inspect the opened local folder and existing files; never overwrite or delete unrelated work. Do not require or access any remote repository or branch. Local Git is optional and must not be used for synchronization.
 - Establish lint/type-check/build/test commands early and keep them working; document the real commands in the repository. Add appropriate unit, physics/state-machine and end-to-end browser tests as functionality matures.
 - Use debug collision meshes and profiling overlays only in development; remove/gate them in release builds.
 - Avoid credentials or personal data in repository, logs, prompts, assets or reports.
@@ -96,12 +96,12 @@ If an approval is pending, **continue parallel, reversible engineering** and rec
 - Keep the original logo image unchanged. Verify SHA-256 on a locally checked out raw file and validate full-frame aspect on the actual 3D display.
 - Use graceful loading/error recovery, fallback hardware guidance, quality presets and safe respawn; accessibility/reduced motion for optional cinematics.
 - Treat performance numbers as hypotheses until real-device benchmarking; report actual build/runtime results, not invented metrics.
-- Prefer small reviewable commits, clear messages and a PR with screenshots or captures when ready.
+- Prefer small, reviewable file changes, clear local change notes and screenshots/captures when useful. Do not create or reference a remote PR.
 
 ## Required progress and completion reporting
 
 At each milestone, communicate:
-- Files actually changed, branch and latest commit/PR URL.
+- Files actually changed (relative local paths) and local change summary. Do not report remote branch or PR URLs.
 - What works **in a real browser** and what remains a proxy/placeholder.
 - Tests executed and their observed outcomes; performance data only when measured.
 - Gate status (`PENDING`, `PASS with evidence and owner approval`, `BLOCKED`).
@@ -110,14 +110,15 @@ At each milestone, communicate:
 
 **Never label a greybox, mockup, single screenshot or passing TypeScript build as production-complete.**
 
-## First action for a new Work agent — CURRENT M4 (DEC-024)
+## First action for a new IDE agent — local workspace
 
-**The previous instruction to create a new greybox from main is HISTORICAL ONLY.** The owner already accepted the connected M2 mobile walkthrough. Work must continue on existing `feat/engine-foundation`; do not reconstruct the player foundation, rerun PRD brainstorming or use old room-layout packets.
+1. Read `LOCAL_WORKSPACE.md`, `PROJECT_STATUS.md`, and this file.
+2. Inspect the opened folder and local file state. Do not run remote Git commands or assume any remote identity.
+3. Read `production/M4_ACTIVE_GEOMETRY_AUTHORITY.json` and `production/M4_WORK_BLENDER_PRODUCTION_HANDOFF.md` before Blender work.
+4. Run `node scripts/verify-m4-source-authority.mjs` locally to reject stale geometry sources.
+5. Run locally available checks and the live V3 exporter only after verifying the installed toolchain and preserving existing user changes.
+6. Use the active Blender driver and actual local Blender binary. Record real outputs and receipts; do not fabricate a generated scene or visual approval.
+7. Preserve all accepted passage/collider/shelf behavior. Form Gate, Runtime Gate and release approval remain separate evidence-based decisions.
 
-1. Read `production/M4_ACTIVE_GEOMETRY_AUTHORITY.json` and `production/M4_WORK_BLENDER_PRODUCTION_HANDOFF.md` immediately after this file. Confirm latest branch HEAD and current 208-part Stair V3 source.
-2. Run `node scripts/verify-m4-source-authority.mjs` to reject old/incorrect room geometry before Blender.
-3. Run tests and the LIVE V3 exporter `node --import tsx scripts/export-connected-blockout.mts`; perform the native Blender preflight and build using `scripts/blender/m2_two_rooms_blockout.py` with Work's actual Blender binary.
-4. Save and inspect a REAL editable Blender `.blend`, review renders, 5 Boolean openings, original-logo SHA and export receipt. Start high-detail authoring with HQ V2's 16-zone, 188-group specification, then the 50 Bookstore groups and Stair V3 details.
-5. Protect all tested M2 passage/collider/shelf behavior; request separate owner Form Gate approval before replacing runtime assets. No paid provider, `main` merge, Vercel or public deploy without explicit instruction.
 
 Older paragraphs above describing M2 dimensions as PROPOSED are the historical V1 planning viewpoint, superseded for ACTIVE V3 geometry by DEC-020 through DEC-024. Real FPS and M4 Form/M5 Runtime are still pending.
