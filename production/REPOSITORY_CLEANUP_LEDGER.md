@@ -204,3 +204,22 @@ The project must be usable by an agent opening the project folder directly in an
 ### Important transfer limitation
 
 These edits update the current cleanup working copy. They do not automatically alter an already-open local IDE folder. The owner must ensure the updated local-first documentation files are present in the folder handed to the next agent. The next agent must not be instructed to retrieve them from a hosted repository; if the files are not present locally, report the missing paths and wait for the owner to provide the intended local project snapshot.
+
+
+## Executable-surface audit — 31 December 2026
+
+### Findings and correction
+
+- Inspected the root project tree, package scripts, TypeScript configuration, Vite configuration, Playwright configuration, runtime asset verifier, brand verifier, M4 source-authority verifier, production smoke script and validation workflows.
+- Found a stale branch assertion in `scripts/verify-m4-source-authority.mjs`: it required `authority.branch === "feat/engine-foundation"` even though the active authority JSON had intentionally removed branch identity and declared `localWorkspaceOnly: true`.
+- Replaced the branch assertion with explicit checks for `localWorkspaceOnly === true` and the local-workspace authority warning. This aligns the executable preflight with the local IDE policy.
+- Confirmed `package.json` and the root lockfile package metadata agree on the declared dependency versions and Node engine floor by inspection of their root declarations.
+- Confirmed the available package scripts map to existing script entry points in the inspected tree. The E2E and production smoke scripts require a locally available Playwright browser; the smoke script also supports `BROWSER_EXECUTABLE_PATH`.
+
+### Verification boundary
+
+- The verifier source was updated, but it has **not** been executed in a local IDE checkout during this pass.
+- No npm install, typecheck, lint, unit test, build, browser E2E, production smoke, Python test, or Blender process was run.
+- This is a source-level consistency correction, not a claim that M4 Form, M5 Runtime, or M6 QA passed.
+- No production assets, Blender files, GLBs, manifests, receipts, or historical evidence were deleted.
+- The connected cleanup working copy is not the user's local IDE folder; these edits still require an explicit transfer into the intended local project snapshot before a local agent can use them.
