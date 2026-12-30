@@ -10,8 +10,8 @@
 ## 1. Git baseline
 
 - `main` baseline: `85aa5a03ae353ae816b78e59a158a68b61d2b78a`
-- `codex` at snapshot: `ccb2093d0e7f32123b3b2eea42029b845ac67b29`
-- Compare result: `codex` is 12 commits ahead of `main`, 0 behind.
+- `codex` at snapshot: `2e83f6731950c3b29157ad4c581f02b8cab0e804`
+- Compare result: `codex` is 16 commits ahead of `main`, 0 behind.
 - `feat/engine-foundation` remains a historical branch; it is not the current cleanup workspace.
 - Do not merge or delete branches as part of cleanup without a separately reviewed decision.
 
