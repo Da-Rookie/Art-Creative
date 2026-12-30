@@ -4,8 +4,8 @@
   "ownerDecision": "DEC-024",
   "stage": "M2_OWNER_ACCEPTED_M4_FORM_AUTHORING_AUTHORIZED",
   "repository": "Da-Rookie/Art-Creative",
-  "branch": "feat/engine-foundation",
-  "criticalWarning": "M4 Blender must consume live connected V3 geometry. Old room-layout snapshots and the m4_blender_review.py standalone CLI are HISTORICAL ONLY.",
+  "branch": "codex",
+  "criticalWarning": "Current agent transition: work on codex, based on main. M4 Blender must consume live connected V3 geometry. Old room-layout snapshots and the m4_blender_review.py standalone CLI are HISTORICAL ONLY.",
   "sourcePriority": [
     {
       "rank": 1,
