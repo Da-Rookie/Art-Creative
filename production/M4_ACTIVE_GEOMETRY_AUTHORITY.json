@@ -5,7 +5,7 @@
   "stage": "M2_OWNER_ACCEPTED_M4_FORM_AUTHORING_AUTHORIZED",
   "repository": "Da-Rookie/Art-Creative",
   "branch": "codex",
-  "criticalWarning": "Current agent transition: work on codex, based on main. M4 Blender must consume live connected V3 geometry. Old room-layout snapshots and the m4_blender_review.py standalone CLI are HISTORICAL ONLY.",
+  "criticalWarning": "Current transition: the present repository audit/refactor/cleanup is performed on temporary branch codex, based on main. Do not switch to feat/engine-foundation for this work. After owner-approved integration, the next agent starts from main. M4 Blender must consume live connected V3 geometry. Old room-layout snapshots and the m4_blender_review.py standalone CLI are HISTORICAL ONLY.",
   "sourcePriority": [
     {
       "rank": 1,
@@ -119,7 +119,7 @@
     "M5 Runtime Gate"
   ],
   "workFirstRun": [
-    "git fetch origin && git switch feat/engine-foundation && git pull --ff-only",
+    "git status --short && git branch --show-current",
     "node scripts/verify-m4-source-authority.mjs",
     "npm ci && npm run typecheck && npm run lint && npm test && npm run build",
     "node --import tsx scripts/export-connected-blockout.mts",
