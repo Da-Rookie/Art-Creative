@@ -21,7 +21,7 @@ Start Work with `AGENTS.md`, `production/M4_ACTIVE_GEOMETRY_AUTHORITY.json`, `pr
 | Document type | Documentation index, governance and change-control policy |
 | Status | **REVISED DRAFT — Local documentation bundle; approval and gate status tracked separately** |
 | Prepared | 20 October 2026 |
-| Repository | `Da-Rookie/Art-Creative` — private |
+| Working context | Standalone local IDE workspace |
 | Local operating context | Opened IDE project folder; no remote branch dependency |
 | Project identity | **Art Creative** |
 | World / headquarters identity | **DedDrop** |
