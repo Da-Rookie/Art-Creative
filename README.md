@@ -1,14 +1,14 @@
 # Art Creative — DedDrop
 
 **Project status:** Active development / recovery and consolidation  
-**Current execution branch:** `codex` (temporary workspace for the current repository audit and cleanup)  
-**Integration branch:** `main` (the next agent's starting point after the reviewed work is merged)
+**Working model:** standalone local IDE workspace; project files are the source of truth.
 
 Art Creative is a browser-native, third-person 3D exploration experience. The player enters a classic bookstore, discovers a concealed bookshelf passage, descends a physically traversable stairwell, and reaches the DedDrop headquarters directly beneath the bookstore.
 
 ## Start here
 
-1. **[Current Project Status](./PROJECT_STATUS.md)** — canonical current snapshot, gate truth, branch state and next actions.
+1. **[Local IDE Workspace](./LOCAL_WORKSPACE.md)** — mandatory file-first operating rules; no hosted repository or remote branch dependency.
+2. **[Current Project Status](./PROJECT_STATUS.md)** — canonical current snapshot, gate truth, branch state and next actions.
 2. **[Project Recovery & Continuation Plan](./PROJECT_RECOVERY_PLAN.md)** — recovery rationale and execution order.
 3. **[Agent Handoff](./AGENT_HANDOFF.md)** — operating instructions and the handoff contract for the next agent.
 4. **[Repository Cleanup Ledger](./production/REPOSITORY_CLEANUP_LEDGER.md)** — inventory and evidence-based cleanup candidates.
@@ -49,4 +49,4 @@ Browser E2E and production smoke checks are separate commands documented in `ENG
 
 The repository contains a playable engineering/runtime foundation and GLB runtime integration, alongside extensive Blender production sources, checkpoints and review evidence. This does **not** by itself establish that the latest scene has passed visual review, Form Gate, Runtime Gate, target-device performance checks or release QA. See the recovery plan for the current decision path.
 
-Historical documents and execution journals are retained as records. If they mention an old branch, old status or superseded workflow, follow the explicit current handoff and active authority rather than treating historical wording as a current instruction.
+Historical documents and execution journals are retained as records. If they mention hosted repositories, branch names, PRs or old synchronization commands, treat those references as historical only. The current workflow is defined by [LOCAL_WORKSPACE.md](./LOCAL_WORKSPACE.md) and uses files in the opened workspace.
