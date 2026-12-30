@@ -2,8 +2,7 @@
 
 **Owner decision:** The latest M2 connected blockout has been walked through on mobile and accepted as visually/navigationally safe by the Product Owner. Authorization: advance to **M4 asset production using actual Blender**. This does NOT automatically pass Form or final Runtime gates, certify physics/performance metrics, or approve unlicensed/paid services.
 
-**Repository:** https://github.com/Da-Rookie/Art-Creative
-**Current transition override — 31 Dec 2026:** repository recovery and cleanup are performed on temporary branch `codex`. For the current assistant's work, start with `git fetch origin && git switch codex && git pull --ff-only`; do not switch to `feat/engine-foundation`. After the owner-reviewed PR is integrated, the next agent must start from `main`. The historical commands and branch labels later in this document are retained as historical context, not current checkout instructions. No merge to `main` or deployment is implied by this document.
+**Current local-workspace override — 31 Dec 2026:** Open the Art Creative project folder directly in the IDE. The files in that folder are the complete working context. Do not access hosted repositories, remotes, branches, PRs, or run Git synchronization commands. Historical branch and publication references elsewhere in this document are records only, not current instructions. See `LOCAL_WORKSPACE.md`.
 
 ## HARD START — Source authority gate prevents old Blender layout regressions
 
@@ -40,7 +39,7 @@ Do not model from old `production/rooms/{bookshop,passage,deddrop-hq}/room-layou
 **Production tool guidance:** use available installed skill @Build 3D Game Rooms (gameplay-room adapter and Function->Form->Runtime), @Contour3D Professional 3D (editable Blender topology/assemblies/materials), @Game Asset Production (game-ready GLB/PBR). Use @Game Visual Debugging for real screenshots, and @Game Performance Optimization only for measured workloads. No Meshy/Tripo/Leonardo paid job, marketplace purchase, upload to third party, credit spend, or credential collection without separate explicit owner approval and spend/rights review. Prefer local Blender-generated meshes.
 
 **Sequence:**
-M4.0: Verify Blender 4.5.x executable in Work, checkout latest branch, validate brand/source, run tests and create FIRST REAL native .blend from connected V3 runtime geometry. Render and inspect it. Record actual Blender version and artifacts.
+M4.0: Verify the locally available Blender executable/version, validate brand/source, run local tests and create FIRST REAL native .blend from connected V3 runtime geometry. Render and inspect it. Record actual Blender version and artifacts.
 M4.1: Turn greyboxes into editable true structural architectural meshes: thick outer shell, five EXACT Boolean cuts, rear portal, stair details and safe sidewalls, shopfront trim, ceiling, HQ glazed partition, 1.30m server doorway. Preserve Rapier-authoritative physical route.
 M4.2: PRIORITIZE the 16-zone / 188-group HQ in logical batches. Hero command core, identity-wall original logo + complementary mural, realistic 6 server racks, power/UPS/cooling/cable structure, technical workstations, repair station, storage, lounge/pantry and maintenance marks. Each group needs a functional reason, physical attachment/support and credible scale; high fidelity near camera; optimize distant repeats.
 M4.3: Finish Bookstore V3 with 50 approved dressing groups; believable inventory taxonomy, varied books, reading area, cashier, archive, store windows, patina and functional movable shelf. No unlicensed real-world publisher logos.
@@ -48,12 +47,10 @@ M4.4: Finish Stair V3 trims/rail/brackets/lighting, without weakening 30-riser r
 M4.5: Advance original masked Operative rig/animations only after distinct owner visual reference approval.
 M4.6: Provide Blender sources, GLBs, textures/PBR/UV, review renders (corners, ceiling, each HQ zone hero detail, lower stairs + storefront), real topology checks, licenses/provenance, coordinate parity, and per-asset budgets. Ask owner to review Form Gate before replacing runtime mesh sources. Runtime Gate is separate, requires actual WebGL/mobile/device interaction/performance tests.
 
-## Work-first execution commands
+## Work-first local IDE execution commands
 
-git fetch origin
-git switch feat/engine-foundation
-git pull --ff-only
-git status --short
+Open the project folder directly in the IDE. Do not run remote Git commands or assume a branch/remote exists. Inspect the local workspace and preserve any user changes before continuing.
+
 node scripts/verify-m4-source-authority.mjs
 blender --version
 node --version
@@ -73,7 +70,7 @@ Expected first native output after successful Work execution: production/generat
 
 ## Git, size, rights and gates
 
-- Continue on feat/engine-foundation. Commit small reviewable changes with source/QA/provenance. Do not touch main, deploy or inspect Vercel without owner request. Avoid giant binary git pushes; check GitHub size/LFS constraints, make safe managed artifacts and declare exact file hashes/locations.
+- Work directly in the opened local folder. Keep changes small and reviewable; preserve source/QA/provenance. Do not deploy or inspect hosted services without owner request. Keep large binary assets and their provenance intact; report exact local paths, hashes and sizes when available.
 - Never fabricate testing, rendered outputs, measured FPS or provider/validator success. Report executed commands and real status separately.
 - Owner M2 mobile walkthrough is accepted; independent reproduced runtime automation and Form/Runtime approval for M4 final assets remain pending.
 - At each asset batch provide actual review renders and a concise approval decision; do not wait to restart planning. Stop at rights/spend, unapproved structural change or Form/Runtime gating conflicts, while continuing safe reversible modeling elsewhere.
