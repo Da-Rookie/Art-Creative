@@ -1,0 +1,112 @@
+{
+  "schema": "deddrop.m4.repeated-pruning-observation.v1",
+  "date": "2026-10-22",
+  "status": "BLOCKED_NATIVE_EXECUTION_WORKSPACE_REPEATEDLY_PRUNED",
+  "evidenceStrength": "Summary of actual observed execution outputs; detailed local JSON was removed by automated maintenance before commit. This is not a replacement machine receipt.",
+  "native": {
+    "file": "production/generated/m4-production/recovery/a12af55-native.blend",
+    "sha256": "a12af55fe8873e4391c31d3ec7c15397d806a5ac89f0f0db4602a89196da70a8",
+    "gitBlob": "015ec7d03c05e719261c869092833fb01a66085b",
+    "bytes": 10856095
+  },
+  "resources": {
+    "commit": "3260c5071dfdabb5766aabbc9fbee5d45b7537a5",
+    "maps": 9,
+    "totalBytes": 4527996,
+    "resolution": [
+      1024,
+      1024
+    ],
+    "recovery": "All nine generated PNG SHA-256 values matched their exact pre-pruning values"
+  },
+  "lastNativeInspection": {
+    "blender": "4.5.14 LTS",
+    "build": "62c1db4208e8",
+    "exitCode": 0,
+    "protectedMeshesAndTransforms": 283,
+    "parity": "IDENTICAL_TO_CFAAA44",
+    "packedLogoBytes": "PASS",
+    "externalMaps": 9,
+    "checkedHQObjects": 4289,
+    "exactDuplicateGroups": 34
+  },
+  "duplicateGroups": [
+    {
+      "ids": [
+        "HQ-D-020",
+        "HQ-D-021"
+      ],
+      "sets": 10,
+      "issue": "Repeated paper/notebook/pen/tabs/date geometry"
+    },
+    {
+      "ids": [
+        "HQ-D-039",
+        "HQ-D-040"
+      ],
+      "sets": 10,
+      "issue": "Repeated status-paper/reminder geometry"
+    },
+    {
+      "ids": [
+        "HQ-D-055",
+        "HQ-D-056"
+      ],
+      "sets": 3,
+      "issue": "Calibration group duplicates tablet/surface/stylus"
+    },
+    {
+      "ids": [
+        "HQ-D-111",
+        "HQ-D-112"
+      ],
+      "sets": 4,
+      "issue": "Same server-door leaf edges/rails authored twice"
+    },
+    {
+      "ids": [
+        "HQ-D-088",
+        "HQ-D-100",
+        "HQ-D-108"
+      ],
+      "sets": 4,
+      "issue": "Multiple network leads duplicate identical organizer clips"
+    },
+    {
+      "ids": [
+        "HQ-D-148",
+        "HQ-D-149"
+      ],
+      "sets": 3,
+      "issue": "Snack and coffee-supply groups duplicate jars"
+    }
+  ],
+  "currentPreflight": {
+    "terminal": "AVAILABLE",
+    "pwd": "/workspace",
+    "pythonAndNode": "AVAILABLE",
+    "checkout": "MISSING_AFTER_AUTOMATED_PRUNING",
+    "blender": "MISSING_AFTER_AUTOMATED_PRUNING",
+    "githubConnector": "AVAILABLE"
+  },
+  "lastCompleteCheckoutRecovery": {
+    "files": 296,
+    "tree": "8ad94254be00de911d46ab6f6ba699c38c2c4947",
+    "head": "3260c5071dfdabb5766aabbc9fbee5d45b7537a5",
+    "allGitBlobHashesVerified": true,
+    "headless": "BLENDER_HEADLESS_OK / exit 0"
+  },
+  "resume": [
+    "Restore workspace/runtime retention; repeat exact Blender 4.5.14 headless check",
+    "Restore feature branch; run surface_tiles_v2.py to reproduce/check the linked-resource manifest",
+    "Run m4_inspect_recovered.py; the recovery native requires rebased relative image paths, performed in memory by the inspector",
+    "Correct duplicate candidates in a new native checkpoint without changing protected geometry",
+    "Rebuild matching authoring receipt; cfaaa44 receipt does not certify a12af55",
+    "Complete 36 current-native inspected renders, 15 GLB tiers, reimports/WebGL and integrity sealing"
+  ],
+  "formGate": "PENDING_NOT_READY",
+  "runtimeGate": "NOT_ATTEMPTED",
+  "runtimeAssetsReplaced": false,
+  "mainMerged": false,
+  "deployed": false
+}

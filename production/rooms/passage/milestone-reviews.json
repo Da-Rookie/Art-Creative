@@ -1,0 +1,35 @@
+{
+  "schema": "game-room.milestone-reviews.v1",
+  "roomId": "passage",
+  "function": {
+    "status": "approved",
+    "approvedBy": "Product Owner — Setujui M2 A-D (2026-10-20)",
+    "approvedAt": "2026-10-20",
+    "evidence": [
+      "plans/lower-room.png",
+      "plans/reflected-ceiling.png",
+      "plans/wall-elevation.png",
+      "masks/contact-sheet.png",
+      "../../M2_FUNCTION_GATE_REVIEW.md",
+      "../../evidence/m2-independent-function-preflight.json"
+    ],
+    "strangestElement": "Primitive furniture and stair support promise a finished physical location; final structural/art assets are not yet produced.",
+    "notes": "Explicit Product Owner M2 A–D Function approval for measured spatial/circulation/apertures and procedural reference sheets as authoring/blockout targets ONLY. Prior upstream validator non-pass for mandatory Meshy/pricing fields is historical, not rerun and not claimed PASS. Form, Runtime and final assets remain unapproved."
+  },
+  "form": {
+    "status": "pending",
+    "approvedBy": "",
+    "approvedAt": "",
+    "evidence": [],
+    "strangestElement": "Primitive furniture and stair support promise a finished physical location; final structural/art assets are not yet produced.",
+    "notes": "Engineering prototype evidence does not approve the gate. Explicit owner review and complete final-design evidence remain required."
+  },
+  "runtime": {
+    "status": "pending",
+    "approvedBy": "",
+    "approvedAt": "",
+    "evidence": [],
+    "strangestElement": "Primitive furniture and stair support promise a finished physical location; final structural/art assets are not yet produced.",
+    "notes": "Engineering prototype evidence does not approve the gate. Explicit owner review and complete final-design evidence remain required."
+  }
+}

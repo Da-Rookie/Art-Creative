@@ -1,0 +1,30 @@
+{
+  "candidateSha256": "4158c2d5c5a76b7bd0b25fb30a96ddfe84da8590cfd67687b61b121b79d14b14",
+  "files": [
+    {
+      "file": "coverage-matrix.json",
+      "bytes": 737382,
+      "sha256": "5232521d148db6f9632e185df2eb498efc512a51f715e31c7f617a84302c7887"
+    },
+    {
+      "file": "form-gate-evidence-matrix.json",
+      "bytes": 3025,
+      "sha256": "4f6e2acddf6e4eb2a96287c2c3981157470228e6837cce52367e1245c1317884"
+    },
+    {
+      "file": "index.html",
+      "bytes": 354642,
+      "sha256": "85e005213606b68177ea6b1cc16d415b4841157a87327242f6d65e231e223ef8"
+    },
+    {
+      "file": "OWNER_REVIEW_INDEX.md",
+      "bytes": 836,
+      "sha256": "cff48d85fd49850c8cb6cee6e912d7a0a9f240b9bea9d2e3dfc9f92e1ef19792"
+    },
+    {
+      "file": "README.md",
+      "bytes": 547,
+      "sha256": "b20e90200aa13882e62e51f7d0ddfc92b21061ad4ec67a5192f1f8458ebee9d5"
+    }
+  ]
+}

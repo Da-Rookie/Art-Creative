@@ -1,0 +1,16 @@
+{
+  "nativeSha256": "5211d626db68d812e28d5a2e8beae25280c8c23b764e4d72c526cb3d1f90e348",
+  "status": "PASS_EVALUATED_VERTEX_AABB_ONLY",
+  "checkedDetailObjects": 17320,
+  "toleranceM": 0.001,
+  "verticalBand": "floor+0.05 to floor+2.5; floor/overhead finishes excluded",
+  "violations": [],
+  "outsideLateralShell": [],
+  "outsideVerticalShell": [],
+  "notProven": [
+    "Dynamic shelf swept fit",
+    "Ray/BVH exact support/contact",
+    "Gameplay camera envelope",
+    "M5 runtime collision integration"
+  ]
+}

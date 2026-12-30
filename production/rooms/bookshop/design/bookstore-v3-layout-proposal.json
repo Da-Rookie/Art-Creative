@@ -1,0 +1,493 @@
+{
+  "schema": "deddrop.bookstore.design-v3.proposal",
+  "status": "OWNER_APPROVED_BOOKSTORE_V3_DESIGN_REORIENTED_CONNECTED_BLOCKOUT_PENDING_RUNTIME",
+  "date": "2026-10-20",
+  "sourceAuthority": [
+    "docs/PRD.md FR-004..FR-009",
+    "docs/WORLD_DESIGN.md §5",
+    "docs/DECISION_REGISTER.md M2 A-D",
+    "production/M2_BOOKSTORE_SPATIAL_REDESIGN_V2_DRAFT.md",
+    "docs/DECISION_REGISTER.md DEC-021 (M2 Bookstore V3 detailing approved 2026-10-20)"
+  ],
+  "coordinateSystem": {
+    "unit": "meter",
+    "x": "lateral",
+    "z": "rearward",
+    "y": "up",
+    "groundFloorY": 0
+  },
+  "approvedShell": {
+    "x": [
+      -6,
+      6
+    ],
+    "z": [
+      0,
+      18
+    ],
+    "frontDoorX": 0,
+    "frontDoorClearWidthM": 2.4,
+    "secretDoorX": -4.55,
+    "secretDoorZ": 18,
+    "secretDoorClearWidthM": 1.6,
+    "shelfTravelX": 2.15
+  },
+  "fixtures": [
+    {
+      "id": "ENT-01",
+      "name": "Recessed worn coir entry mat",
+      "center": [
+        0,
+        0.92
+      ],
+      "footprint": [
+        2.1,
+        1.25
+      ],
+      "height": 0.025,
+      "category": "entry",
+      "collision": false,
+      "placementRationale": "Align with existing centered 2.4m door. Flush and visually-only; not an obstacle."
+    },
+    {
+      "id": "WIN-L01",
+      "name": "Left curated travel books window podium",
+      "center": [
+        3.65,
+        1.26
+      ],
+      "footprint": [
+        2.1,
+        0.7
+      ],
+      "height": 0.76,
+      "category": "window-display",
+      "collision": true,
+      "placementRationale": "Inside glazed left window with a genuine behind-glass display and daylight."
+    },
+    {
+      "id": "WIN-R01",
+      "name": "Right featured editions window podium",
+      "center": [
+        -3.65,
+        1.26
+      ],
+      "footprint": [
+        2.1,
+        0.7
+      ],
+      "height": 0.76,
+      "category": "window-display",
+      "collision": true,
+      "placementRationale": "Counterbalance storefront, different display staging."
+    },
+    {
+      "id": "READ-01",
+      "name": "Reader armchair A",
+      "center": [
+        4.72,
+        3.34
+      ],
+      "footprint": [
+        0.82,
+        0.86
+      ],
+      "height": 1,
+      "category": "reading",
+      "collision": true,
+      "placementRationale": "Window-side seating angled in look direction toward shared low reading table."
+    },
+    {
+      "id": "READ-02",
+      "name": "Reader armchair B",
+      "center": [
+        2.93,
+        3.34
+      ],
+      "footprint": [
+        0.82,
+        0.86
+      ],
+      "height": 1,
+      "category": "reading",
+      "collision": true,
+      "placementRationale": "Faces same shared reading table; allow human-scale knee room."
+    },
+    {
+      "id": "READ-03",
+      "name": "Reading tea table",
+      "center": [
+        3.825,
+        4.17
+      ],
+      "footprint": [
+        0.7,
+        0.58
+      ],
+      "height": 0.48,
+      "category": "reading",
+      "collision": true,
+      "placementRationale": "Shared focus of both seats, not placed in public through-route."
+    },
+    {
+      "id": "LIB-L01",
+      "name": "Left wall shelf travel and culture",
+      "center": [
+        5.55,
+        5.95
+      ],
+      "footprint": [
+        0.68,
+        2.18
+      ],
+      "height": 2.88,
+      "category": "wall-shelf",
+      "collision": true,
+      "placementRationale": "Full-height built-in against west wall with category logic."
+    },
+    {
+      "id": "LIB-L02",
+      "name": "Left wall shelf literature classics",
+      "center": [
+        5.55,
+        8.51
+      ],
+      "footprint": [
+        0.68,
+        2.18
+      ],
+      "height": 2.88,
+      "category": "wall-shelf",
+      "collision": true,
+      "placementRationale": "Sequence continues with a separate bay and visibly varied book content."
+    },
+    {
+      "id": "LIB-L03",
+      "name": "Left wall shelf history and biography",
+      "center": [
+        5.55,
+        11.07
+      ],
+      "footprint": [
+        0.68,
+        2.18
+      ],
+      "height": 2.88,
+      "category": "wall-shelf",
+      "collision": true,
+      "placementRationale": "Terminated before the cashier queue so customers can turn."
+    },
+    {
+      "id": "LIB-R01",
+      "name": "Right wall shelf science and design",
+      "center": [
+        -5.55,
+        5.95
+      ],
+      "footprint": [
+        0.68,
+        2.18
+      ],
+      "height": 2.88,
+      "category": "wall-shelf",
+      "collision": true,
+      "placementRationale": "Mirrored architectural bay, but not copied inventory."
+    },
+    {
+      "id": "LIB-R02",
+      "name": "Right wall shelf art and photography",
+      "center": [
+        -5.55,
+        8.51
+      ],
+      "footprint": [
+        0.68,
+        2.18
+      ],
+      "height": 2.88,
+      "category": "wall-shelf",
+      "collision": true,
+      "placementRationale": "Art books allow deliberate taller/lower shelf variation."
+    },
+    {
+      "id": "LIB-R03",
+      "name": "Right wall shelf contemporary fiction",
+      "center": [
+        -5.55,
+        11.07
+      ],
+      "footprint": [
+        0.68,
+        2.18
+      ],
+      "height": 2.88,
+      "category": "wall-shelf",
+      "collision": true,
+      "placementRationale": "Ends before rear turn."
+    },
+    {
+      "id": "ISLE-L01",
+      "name": "Low freestanding curated fiction shelving",
+      "center": [
+        3.15,
+        6.55
+      ],
+      "footprint": [
+        0.76,
+        1.8
+      ],
+      "height": 1.48,
+      "category": "island",
+      "collision": true,
+      "placementRationale": "Allows 1.68m perimeter browse aisle against left built-ins."
+    },
+    {
+      "id": "ISLE-L02",
+      "name": "Low freestanding mystery and poetry shelving",
+      "center": [
+        3.15,
+        10.15
+      ],
+      "footprint": [
+        0.76,
+        1.8
+      ],
+      "height": 1.38,
+      "category": "island",
+      "collision": true,
+      "placementRationale": "Different book format/dressing, 1.8m cross gap from prior island."
+    },
+    {
+      "id": "ISLE-R01",
+      "name": "Low freestanding design and architecture shelving",
+      "center": [
+        -3.15,
+        6.55
+      ],
+      "footprint": [
+        0.76,
+        1.8
+      ],
+      "height": 1.45,
+      "category": "island",
+      "collision": true,
+      "placementRationale": "Opposes one island but does not duplicate the full sequence."
+    },
+    {
+      "id": "FEATURE-R01",
+      "name": "Right-side illustrated books display table",
+      "center": [
+        -3.05,
+        10.45
+      ],
+      "footprint": [
+        1.1,
+        1.22
+      ],
+      "height": 0.82,
+      "category": "feature",
+      "collision": true,
+      "placementRationale": "Open top table replaces a fourth island; 1.61m to the right wall shelf."
+    },
+    {
+      "id": "CASH-01",
+      "name": "Back-left service and gift-wrap counter",
+      "center": [
+        4.35,
+        14.4
+      ],
+      "footprint": [
+        2.4,
+        0.75
+      ],
+      "height": 1.02,
+      "category": "checkout",
+      "collision": true,
+      "placementRationale": "Faces toward entrance (-Z), visible from long aisle; leaves separate staff side."
+    },
+    {
+      "id": "CASH-02",
+      "name": "Staff stool behind cashier",
+      "center": [
+        4.18,
+        15.47
+      ],
+      "footprint": [
+        0.51,
+        0.51
+      ],
+      "height": 0.76,
+      "category": "checkout",
+      "collision": true,
+      "placementRationale": "Within back-of-house working pocket, behind counter."
+    },
+    {
+      "id": "STOCK-01",
+      "name": "Rear-left locked restock cabinet",
+      "center": [
+        5.52,
+        16.68
+      ],
+      "footprint": [
+        0.62,
+        1.28
+      ],
+      "height": 2.05,
+      "category": "staff",
+      "collision": true,
+      "placementRationale": "Mounted along west wall behind service counter, not a fake door."
+    },
+    {
+      "id": "ARCH-01",
+      "name": "Rear rare-book glazed archive cabinets",
+      "center": [
+        2,
+        17.5
+      ],
+      "footprint": [
+        3.3,
+        0.6
+      ],
+      "height": 2.78,
+      "category": "archive",
+      "collision": true,
+      "placementRationale": "Fixed to rear wall, clear of leftward secret-shelf sweep."
+    }
+  ],
+  "zones": [
+    {
+      "id": "arrival-spine",
+      "bounds": {
+        "x": [
+          -1.25,
+          1.25
+        ],
+        "z": [
+          0,
+          13.25
+        ]
+      },
+      "kind": "keep-clear",
+      "minimumClearWidthM": 2.5,
+      "notes": "2.5m nominal unoccupied public main spine, aligned with entrance."
+    },
+    {
+      "id": "rear-cross-circulation",
+      "bounds": {
+        "x": [
+          -5.2,
+          -1.25
+        ],
+        "z": [
+          13.2,
+          16.95
+        ]
+      },
+      "kind": "keep-clear",
+      "notes": "Mirrored passage toward player-right secret shelf as seen entering bookstore toward +Z."
+    },
+    {
+      "id": "shelf-mechanical-sweep",
+      "bounds": {
+        "x": [
+          -5.5,
+          -1.45
+        ],
+        "z": [
+          17.13,
+          17.83
+        ]
+      },
+      "kind": "dynamic-exclusion",
+      "notes": "Revised player-right rear shelf swept volume; closed X=-4.55, +2.15m world-X slide, nonintersecting opening after activation."
+    },
+    {
+      "id": "checkout-queue",
+      "bounds": {
+        "x": [
+          3.1,
+          5
+        ],
+        "z": [
+          12.5,
+          13.95
+        ]
+      },
+      "kind": "managed-queue",
+      "notes": "Service area left off main spine, not a forced blocker."
+    }
+  ],
+  "lightingConcept": [
+    {
+      "id": "LGT-01",
+      "mount": "pendant",
+      "x": 0,
+      "z": 4.8,
+      "heightBelowCeilingM": 0.75,
+      "cctKelvin": 2850,
+      "function": "Entry-to-browsing transition without glaring front windows."
+    },
+    {
+      "id": "LGT-02",
+      "mount": "pendant",
+      "x": 0,
+      "z": 9.2,
+      "heightBelowCeilingM": 0.8,
+      "cctKelvin": 2850,
+      "function": "Ambient pool above open aisle rather than in shelf aisle."
+    },
+    {
+      "id": "LGT-03",
+      "mount": "pendant",
+      "x": 0,
+      "z": 13.2,
+      "heightBelowCeilingM": 0.75,
+      "cctKelvin": 2850,
+      "function": "Warm wayfinding to rear, fixture not centered on secret trigger."
+    },
+    {
+      "id": "LGT-04",
+      "mount": "table task lamp",
+      "x": -3.825,
+      "z": 4.17,
+      "cctKelvin": 2700,
+      "function": "Readability and warmth; anchored to reading table."
+    },
+    {
+      "id": "LGT-05",
+      "mount": "cashier task lamp",
+      "x": -4.35,
+      "z": 14.4,
+      "cctKelvin": 3000,
+      "function": "Checkout is functional, with softer light spill near rear."
+    }
+  ],
+  "fixtureStyleRule": "Furniture positions/dimensions are owner-review candidates, never treated as verified or authorized mesh inputs.",
+  "materialStory": {
+    "public": "forest-green painted timber trim, aged natural oak/walnut, plaster, worn stone/wood, brass, amber practicals",
+    "intermediate": "paper edges, linen, threadbinding, subtle glass, register metal and leather",
+    "secret": "same ordinary finish as surrounding rear rare-book joinery; no visible DedDrop mark"
+  },
+  "noMesh": true,
+  "noRuntimeModification": true,
+  "noBlenderExecution": true,
+  "noPaidGeneration": true,
+  "ownerReview": {
+    "date": "2026-10-20",
+    "decision": "Owner approved all Bookstore V3 M2 detailing and previously accepted spatial arrangement; entrance-visible open reading corner and existing 20 fixture placements remain fixed.",
+    "limit": "M2 design approval only; no Form/Runtime certification, final mesh or copyrighted art/asset licensing, validated clearances, paid generation or deployment. Browser blockout owner review still required before full-detail production.",
+    "dressingSpecification": "production/rooms/bookshop/design/BOOKSTORE_V3_INTERIOR_DRESSING_BIBLE_V1.md",
+    "dressingManifest": "production/rooms/bookshop/design/bookstore-v3-dressing-manifest.json",
+    "approvalVerbatim": "Approve M2 Detailing Bookstore V3.",
+    "approvalDecisionId": "DEC-021",
+    "dressingDesignGroupsApproved": 50,
+    "nextStep": "Blender furniture/architecture blockout then real-browser walkthrough and owner approval"
+  },
+  "orientationRevision": {
+    "date": "2026-10-20",
+    "decision": "DEC-023",
+    "scope": "Mirrored X for 20 existing anchors and circulation masks, without losing intended zoning/50 dressing groups; player entry faces +Z, cashier and open reading corner on screen-left; secret shelf on screen-right",
+    "supersedes": "Old prototype +X secret door, -X cashier and disconnected legacy stairs",
+    "validation": "Browser screenshots and physical traversal/door collider test still pending"
+  }
+}

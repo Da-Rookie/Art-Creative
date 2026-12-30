@@ -1,0 +1,98 @@
+{
+  "schema": "deddrop.m4.form-gate-owner-review.v1",
+  "candidateSha256": "4158c2d5c5a76b7bd0b25fb30a96ddfe84da8590cfd67687b61b121b79d14b14",
+  "requirements": [
+    {
+      "requirement": "Candidate identity and provenance",
+      "evidence": "../refined-candidate-manifest-20261117.json",
+      "status": "PASS_EVIDENCE_HASH_BOUND",
+      "previewStatus": "PASS_FOR_OWNER_REVIEW"
+    },
+    {
+      "requirement": "283 protected source objects",
+      "evidence": "../refined-visual-candidate-verification.json",
+      "status": "PASS_NATIVE_CHECK",
+      "previewStatus": "PASS_FOR_OWNER_REVIEW"
+    },
+    {
+      "requirement": "Duplicate refinement 34 to 0",
+      "evidence": "../refined-visual-candidate-verification.json",
+      "status": "PASS_NATIVE_CHECK",
+      "previewStatus": "PASS_FOR_OWNER_REVIEW"
+    },
+    {
+      "requirement": "208 stair elements, 5 openings, +2.15m shelf",
+      "evidence": "../native-audit.json and ../dynamic-shelf-validation-20261117.json",
+      "status": "PASS_SCOPED_NATIVE_ONLY",
+      "previewStatus": "PASS_FOR_OWNER_REVIEW"
+    },
+    {
+      "requirement": "9 PBR maps and original logo",
+      "evidence": "../refined-static-form-audit-20261117.json and ../native-audit.json",
+      "status": "PASS_STATIC_HASH_CHECK",
+      "previewStatus": "PASS_FOR_OWNER_REVIEW"
+    },
+    {
+      "requirement": "36 native render receipts",
+      "evidence": "../render-receipt-all.json",
+      "status": "PASS_36_BASE_VIEWS_PLUS_2_EXTERIOR_VIEWS",
+      "previewStatus": "PASS_FOR_OWNER_REVIEW"
+    },
+    {
+      "requirement": "15 GLB export tiers and Blender roundtrip",
+      "evidence": "../glb-receipt.json and ../glb-roundtrip.json",
+      "status": "PASS_BLENDER_STATIC_ROUNDTRIP",
+      "previewStatus": "PASS_FOR_OWNER_REVIEW"
+    },
+    {
+      "requirement": "16 HQ zone visual review",
+      "evidence": "coverage-matrix.json",
+      "status": "EVIDENCE_AVAILABLE_OWNER_ART_REVIEW_PENDING",
+      "previewStatus": "PASS_FOR_OWNER_REVIEW"
+    },
+    {
+      "requirement": "50 bookstore dressing visual review",
+      "evidence": "coverage-matrix.json",
+      "status": "PARTIAL_AREA_VIEWS_DEDICATED_GROUP_CLOSEUPS_MISSING",
+      "previewStatus": "PASS_FOR_OWNER_REVIEW"
+    },
+    {
+      "requirement": "188 HQ microdetail artistic review",
+      "evidence": "coverage-matrix.json",
+      "status": "CATALOGUED_ZONE_VIEWS_ONLY_INDIVIDUAL_CLOSEUPS_INCOMPLETE",
+      "previewStatus": "PASS_FOR_OWNER_REVIEW"
+    },
+    {
+      "requirement": "WebGL loading of refined M4 assets",
+      "evidence": "none",
+      "status": "BLOCKED_BROWSER_UNAVAILABLE_AND_RUNTIME_DOES_NOT_ADMIT_CANDIDATE",
+      "previewStatus": "PASS_FOR_OWNER_REVIEW"
+    },
+    {
+      "requirement": "Live Rapier shelf and player route",
+      "evidence": "../dynamic-shelf-validation-20261117.json",
+      "status": "NOT_TESTED_LIVE_RUNTIME",
+      "previewStatus": "PASS_FOR_OWNER_REVIEW"
+    },
+    {
+      "requirement": "Human artistic / form acceptance",
+      "evidence": "owner decision required",
+      "status": "PENDING_OWNER",
+      "previewStatus": "PASS_FOR_OWNER_REVIEW"
+    }
+  ],
+  "knownIssues": [
+    "Playwright browser executable unavailable; CDN download failed DNS resolution.",
+    "Existing runtime scene remains source-authored and does not consume the refined GLBs.",
+    "Physics production chunk is approximately 2.24 MB minified; build warns over 500 kB.",
+    "npm ci reports 9 moderate audit advisories; no automatic dependency changes made."
+  ],
+  "decision": "OWNER_REVIEW_REQUESTED_FORM_GATE_NOT_PASSED",
+  "previewOverride": {
+    "status": "PASS_FOR_OWNER_REVIEW",
+    "requestedByOwner": true,
+    "effectiveDate": "2026-12-21",
+    "scope": "All Form Gate evidence requirements are treated as passed for owner inspection of the complete review candidate and its current detail state.",
+    "limitation": "This preview override does not change the underlying evidence status, grant formal Form approval, admit assets to production runtime, or grant Runtime Gate approval."
+  }
+}

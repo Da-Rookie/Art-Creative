@@ -1,0 +1,41 @@
+{
+  "schema": "deddrop.patch-a-stair-hq-enclosure.static-audit.v1",
+  "date": "2026-10-20",
+  "source": "production/rooms/passage/design/stair-v3-connected-blockout.json",
+  "reference": "User mobile browser screenshot 1 (lower stair to HQ side fall)",
+  "status": "STATIC_COORDINATE_AUDIT_PASS_PHYSICS_AND_RUNTIME_PENDING",
+  "checks": {
+    "visibleCollidableInfill": true,
+    "infillX": [
+      -3.65,
+      -3.35
+    ],
+    "infillY": [
+      -5.4,
+      0
+    ],
+    "infillZ": [
+      17.85,
+      19.8
+    ],
+    "joinsMainDividerAtZ": 19.8,
+    "meetsHQThresholdInnerWallAtZ": 17.85,
+    "outerShaftWallSealedToDoorJambX": -1.25,
+    "stairLowerLaneClearWidthM": 1.8,
+    "canonicalBrowserBlenderGeometryShared": true,
+    "bookstoreAnchorsPreserved": 20,
+    "hqAnchorsPreserved": 29,
+    "stairBlocksCurrent": 203,
+    "stairCollisionBlocksCurrent": 38
+  },
+  "notExecuted": [
+    "npm test",
+    "real Rapier collision runner",
+    "Blender headless export",
+    "desktop/mobile browser end-to-end"
+  ],
+  "formGate": "PENDING",
+  "runtimeGate": "PENDING",
+  "ownerPatchAAcceptance": "PENDING",
+  "independentNote": "Static object bounds do not demonstrate real mobile camera behavior or absence of all fall-through paths."
+}

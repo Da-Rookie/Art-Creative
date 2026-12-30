@@ -1,0 +1,90 @@
+{
+  "schema": "deddrop.m4.native-audit.v1",
+  "blender": "4.5.14 LTS",
+  "nativeSha256": "5211d626db68d812e28d5a2e8beae25280c8c23b764e4d72c526cb3d1f90e348",
+  "geometrySourceSha256": "2ab67d0d6e9bd5f861339b5bc9490ff933639b87fd80f899e36505d0d7071a80",
+  "sourceParity": {
+    "checkedSourceBoxes": 280,
+    "stairSourceBoxes": 208,
+    "errors": [],
+    "toleranceM": 1e-05,
+    "status": "PASS"
+  },
+  "booleans": [
+    {
+      "id": "OP-EXT-01",
+      "solver": "EXACT_APPLIED_IN_BASE",
+      "nonManifoldEdges": 0,
+      "clearGridRays": 25,
+      "testedRays": 25,
+      "status": "PASS"
+    },
+    {
+      "id": "OP-EXT-02",
+      "solver": "EXACT_APPLIED_IN_BASE",
+      "nonManifoldEdges": 0,
+      "clearGridRays": 25,
+      "testedRays": 25,
+      "status": "PASS"
+    },
+    {
+      "id": "OP-EXT-03",
+      "solver": "EXACT_APPLIED_IN_BASE",
+      "nonManifoldEdges": 0,
+      "clearGridRays": 25,
+      "testedRays": 25,
+      "status": "PASS"
+    },
+    {
+      "id": "OP-SEC-01",
+      "solver": "EXACT_APPLIED_IN_BASE",
+      "nonManifoldEdges": 0,
+      "clearGridRays": 25,
+      "testedRays": 25,
+      "status": "PASS"
+    },
+    {
+      "id": "OP-HQ-01",
+      "solver": "EXACT_APPLIED_IN_BASE",
+      "nonManifoldEdges": 0,
+      "clearGridRays": 25,
+      "testedRays": 25,
+      "status": "PASS"
+    }
+  ],
+  "formGate": "PENDING",
+  "runtimeGate": "NOT_ATTEMPTED",
+  "logoSha256": "b93279dc28105205aa8f6242b55b1f004f20056cae0a2a7f639a6ba11747542f",
+  "missingImageFiles": [],
+  "nativeLogo": {
+    "packedOriginalBytes": true,
+    "fullFrameUV": [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.0
+      ],
+      [
+        1.0,
+        1.0
+      ],
+      [
+        0.0,
+        1.0
+      ]
+    ],
+    "aspectRatio": 1.79020965056613,
+    "sourceAspectRatio": 1.7902097902097902,
+    "status": "PASS_BYTES_FULL_FRAME_ASPECT"
+  },
+  "claimsNotMade": [
+    "Exhaustive BVH support/collision sweep",
+    "Per-asset artistic acceptance",
+    "Runtime device performance",
+    "Final texture/UV/lightmap quality",
+    "Human Form approval"
+  ]
+}

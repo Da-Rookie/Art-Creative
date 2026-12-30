@@ -1,0 +1,41 @@
+name: Validate DedDrop prototype
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - feat/engine-foundation
+permissions:
+  contents: read
+jobs:
+  engineering:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - name: Reject historical M2 geometry before Blender handoff
+        run: npm run verify:m4-source
+      - run: node --import tsx scripts/export-connected-blockout.mts
+      - run: python scripts/blender/m2_two_rooms_blockout.py --repo-root . --preflight-only
+      - run: python -m unittest discover -s tests/python -v
+      - run: npm run typecheck
+      - run: npm run lint
+      - run: npm test
+      - run: npm run build
+      - run: npx playwright install --with-deps chromium
+      - run: npm run test:e2e
+      - run: npm run test:production
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: prototype-validation
+          path: |
+            production/evidence/runtime/
+            production/evidence/mobile/
+            playwright-report/
+            test-results/
+          retention-days: 14

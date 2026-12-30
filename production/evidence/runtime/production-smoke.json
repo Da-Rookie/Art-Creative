@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "build": "Vite production dist",
+  "browser": "133.0.6943.0",
+  "debugHookPresent": false,
+  "canvasCount": 1,
+  "errors": [],
+  "mobileErrors": [],
+  "checks": [
+    "dist loads critical assets",
+    "enter/movement input/pause/resume UI",
+    "one canvas",
+    "development telemetry absent",
+    "mobile touch UI auto-detection, run toggle and pause/resume reset"
+  ],
+  "limitations": "Full traversal measured separately against the development build. This smoke test does not assert displacement because the production build exposes no telemetry."
+}

@@ -1,0 +1,5418 @@
+{
+  "schema": "deddrop.m2.connected-world-source.v3",
+  "status": "M2_OWNER_ACCEPTED_MOBILE_WALKTHROUGH_FORM_AND_FINAL_RUNTIME_UNVERIFIED",
+  "date": "2026-10-20",
+  "sourcePath": "src/world/layout.ts",
+  "sourceGeometrySha256": "2ab67d0d6e9bd5f861339b5bc9490ff933639b87fd80f899e36505d0d7071a80",
+  "logoSha256": "b93279dc28105205aa8f6242b55b1f004f20056cae0a2a7f639a6ba11747542f",
+  "coordinateSystem": "Y_UP_METERS",
+  "stair": {
+    "rise": 0.17333333333333334,
+    "tread": 0.29,
+    "count": 15,
+    "startZ": 19.8,
+    "turnZ": 23.86,
+    "endZ": 25.66,
+    "upperX": -4.55,
+    "lowerX": -2.45,
+    "laneWidth": 1.8
+  },
+  "shelf": {
+    "closed": [
+      -4.55,
+      1.2,
+      17.48
+    ],
+    "size": [
+      1.9,
+      2.4,
+      0.7
+    ],
+    "travel": 2.15,
+    "duration": 2.6,
+    "target": [
+      -4.55,
+      1.35,
+      17.1
+    ]
+  },
+  "openings": [
+    {
+      "id": "OP-EXT-01",
+      "wall": "shop.front",
+      "centerMeters": [
+        0,
+        1.3,
+        0
+      ],
+      "widthMeters": 2.4,
+      "heightMeters": 2.6,
+      "depthMeters": 0.3,
+      "approved": true
+    },
+    {
+      "id": "OP-EXT-02",
+      "wall": "shop.front",
+      "centerMeters": [
+        -3.6,
+        1.65,
+        0
+      ],
+      "widthMeters": 2.8,
+      "heightMeters": 2,
+      "depthMeters": 0.3,
+      "approved": true
+    },
+    {
+      "id": "OP-EXT-03",
+      "wall": "shop.front",
+      "centerMeters": [
+        3.6,
+        1.65,
+        0
+      ],
+      "widthMeters": 2.8,
+      "heightMeters": 2,
+      "depthMeters": 0.3,
+      "approved": true
+    },
+    {
+      "id": "OP-SEC-01",
+      "wall": "shop.rear",
+      "centerMeters": [
+        -4.55,
+        1.175,
+        18
+      ],
+      "widthMeters": 1.6,
+      "heightMeters": 2.35,
+      "depthMeters": 0.3,
+      "approved": true
+    },
+    {
+      "id": "OP-HQ-01",
+      "wall": "hq.rear",
+      "centerMeters": [
+        -2.45,
+        -3.95,
+        18
+      ],
+      "widthMeters": 2.4,
+      "heightMeters": 2.5,
+      "depthMeters": 0.3,
+      "approved": true
+    }
+  ],
+  "boxes": [
+    {
+      "id": "street.floor",
+      "zone": "street",
+      "position": [
+        0,
+        -0.1,
+        -4.5
+      ],
+      "size": [
+        18,
+        0.2,
+        9
+      ],
+      "surface": "stone",
+      "role": "floor",
+      "collision": true
+    },
+    {
+      "id": "street.boundary.left",
+      "zone": "street",
+      "position": [
+        -9.15,
+        2,
+        -4.5
+      ],
+      "size": [
+        0.3,
+        4,
+        9
+      ],
+      "surface": "plaster",
+      "role": "wall",
+      "collision": true
+    },
+    {
+      "id": "street.boundary.right",
+      "zone": "street",
+      "position": [
+        9.15,
+        2,
+        -4.5
+      ],
+      "size": [
+        0.3,
+        4,
+        9
+      ],
+      "surface": "plaster",
+      "role": "wall",
+      "collision": true
+    },
+    {
+      "id": "street.boundary.back",
+      "zone": "street",
+      "position": [
+        0,
+        1.1,
+        -9.15
+      ],
+      "size": [
+        18.6,
+        2.2,
+        0.3
+      ],
+      "surface": "stone",
+      "role": "wall",
+      "collision": true
+    },
+    {
+      "id": "shop.floor",
+      "zone": "bookshop",
+      "position": [
+        0,
+        -0.1,
+        9
+      ],
+      "size": [
+        12,
+        0.2,
+        18
+      ],
+      "surface": "wood",
+      "role": "floor",
+      "collision": true
+    },
+    {
+      "id": "shop.ceiling",
+      "zone": "bookshop",
+      "position": [
+        0,
+        4.1000000000000005,
+        9
+      ],
+      "size": [
+        12.3,
+        0.2,
+        18.3
+      ],
+      "surface": "plaster",
+      "role": "ceiling",
+      "collision": true
+    },
+    {
+      "id": "shop.side.-6.15",
+      "zone": "bookshop",
+      "position": [
+        -6.15,
+        2,
+        9
+      ],
+      "size": [
+        0.3,
+        4,
+        18.3
+      ],
+      "surface": "plaster",
+      "role": "wall",
+      "collision": true
+    },
+    {
+      "id": "shop.side.6.15",
+      "zone": "bookshop",
+      "position": [
+        6.15,
+        2,
+        9
+      ],
+      "size": [
+        0.3,
+        4,
+        18.3
+      ],
+      "surface": "plaster",
+      "role": "wall",
+      "collision": true
+    },
+    {
+      "id": "shop.front.0.0",
+      "zone": "bookshop",
+      "position": [
+        -5.5,
+        0.32499999999999996,
+        0
+      ],
+      "size": [
+        1,
+        0.6499999999999999,
+        0.3
+      ],
+      "surface": "green",
+      "role": "wall",
+      "collision": true
+    },
+    {
+      "id": "shop.front.0.1",
+      "zone": "bookshop",
+      "position": [
+        -5.5,
+        1.625,
+        0
+      ],
+      "size": [
+        1,
+        1.9500000000000002,
+        0.3
+      ],
+      "surface": "green",
+      "role": "wall",
+      "collision": true
+    },
+    {
+      "id": "shop.front.0.2",
+      "zone": "bookshop",
+      "position": [
+        -5.5,
+        2.625,
+        0
+      ],
+      "size": [
+        1,
+        0.04999999999999982,
+        0.3
+      ],
+      "surface": "green",
+      "role": "wall",
+      "collision": true
+    },
+    {
+      "id": "shop.front.0.3",
+      "zone": "bookshop",
+      "position": [
+        -5.5,
+        3.325,
+        0
+      ],
+      "size": [
+        1,
+        1.35,
+        0.3
+      ],
+      "surface": "green",
+      "role": "wall",
+      "collision": true
+    },
+    {
+      "id": "shop.front.1.0",
+      "zone": "bookshop",
+      "position": [
+        -3.6,
+        0.32499999999999996,
+        0
+      ],
+      "size": [
+        2.8,
+        0.6499999999999999,
+        0.3
+      ],
+      "surface": "green",
+      "role": "wall",
+      "collision": true
+    },
+    {
+      "id": "shop.front.1.3",
+      "zone": "bookshop",
+      "position": [
+        -3.6,
+        3.325,
+        0
+      ],
+      "size": [
+        2.8,
+        1.35,
+        0.3
+      ],
+      "surface": "green",
+      "role": "wall",
+      "collision": true
+    },
+    {
+      "id": "shop.front.2.0",
+      "zone": "bookshop",
+      "position": [
+        -1.7000000000000002,
+        0.32499999999999996,
+        0
+      ],
+      "size": [
+        1.0000000000000002,
+        0.6499999999999999,
+        0.3
+      ],
+      "surface": "green",
+      "role": "wall",
+      "collision": true
+    },
+    {
+      "id": "shop.front.2.1",
+      "zone": "bookshop",
+      "position": [
+        -1.7000000000000002,
+        1.625,
+        0
+      ],
+      "size": [
+        1.0000000000000002,
+        1.9500000000000002,
+        0.3
+      ],
+      "surface": "green",
+      "role": "wall",
+      "collision": true
+    },
+    {
+      "id": "shop.front.2.2",
+      "zone": "bookshop",
+      "position": [
+        -1.7000000000000002,
+        2.625,
+        0
+      ],
+      "size": [
+        1.0000000000000002,
+        0.04999999999999982,
+        0.3
+      ],
+      "surface": "green",
+      "role": "wall",
+      "collision": true
+    },
+    {
+      "id": "shop.front.2.3",
+      "zone": "bookshop",
+      "position": [
+        -1.7000000000000002,
+        3.325,
+        0
+      ],
+      "size": [
+        1.0000000000000002,
+        1.35,
+        0.3
+      ],
+      "surface": "green",
+      "role": "wall",
+      "collision": true
+    },
+    {
+      "id": "shop.front.3.2",
+      "zone": "bookshop",
+      "position": [
+        0,
+        2.625,
+        0
+      ],
+      "size": [
+        2.4,
+        0.04999999999999982,
+        0.3
+      ],
+      "surface": "green",
+      "role": "wall",
+      "collision": true
+    },
+    {
+      "id": "shop.front.3.3",
+      "zone": "bookshop",
+      "position": [
+        0,
+        3.325,
+        0
+      ],
+      "size": [
+        2.4,
+        1.35,
+        0.3
+      ],
+      "surface": "green",
+      "role": "wall",
+      "collision": true
+    },
+    {
+      "id": "shop.front.4.0",
+      "zone": "bookshop",
+      "position": [
+        1.7000000000000002,
+        0.32499999999999996,
+        0
+      ],
+      "size": [
+        1.0000000000000002,
+        0.6499999999999999,
+        0.3
+      ],
+      "surface": "green",
+      "role": "wall",
+      "collision": true
+    },
+    {
+      "id": "shop.front.4.1",
+      "zone": "bookshop",
+      "position": [
+        1.7000000000000002,
+        1.625,
+        0
+      ],
+      "size": [
+        1.0000000000000002,
+        1.9500000000000002,
+        0.3
+      ],
+      "surface": "green",
+      "role": "wall",
+      "collision": true
+    },
+    {
+      "id": "shop.front.4.2",
+      "zone": "bookshop",
+      "position": [
+        1.7000000000000002,
+        2.625,
+        0
+      ],
+      "size": [
+        1.0000000000000002,
+        0.04999999999999982,
+        0.3
+      ],
+      "surface": "green",
+      "role": "wall",
+      "collision": true
+    },
+    {
+      "id": "shop.front.4.3",
+      "zone": "bookshop",
+      "position": [
+        1.7000000000000002,
+        3.325,
+        0
+      ],
+      "size": [
+        1.0000000000000002,
+        1.35,
+        0.3
+      ],
+      "surface": "green",
+      "role": "wall",
+      "collision": true
+    },
+    {
+      "id": "shop.front.5.0",
+      "zone": "bookshop",
+      "position": [
+        3.6,
+        0.32499999999999996,
+        0
+      ],
+      "size": [
+        2.8,
+        0.6499999999999999,
+        0.3
+      ],
+      "surface": "green",
+      "role": "wall",
+      "collision": true
+    },
+    {
+      "id": "shop.front.5.3",
+      "zone": "bookshop",
+      "position": [
+        3.6,
+        3.325,
+        0
+      ],
+      "size": [
+        2.8,
+        1.35,
+        0.3
+      ],
+      "surface": "green",
+      "role": "wall",
+      "collision": true
+    },
+    {
+      "id": "shop.front.6.0",
+      "zone": "bookshop",
+      "position": [
+        5.5,
+        0.32499999999999996,
+        0
+      ],
+      "size": [
+        1,
+        0.6499999999999999,
+        0.3
+      ],
+      "surface": "green",
+      "role": "wall",
+      "collision": true
+    },
+    {
+      "id": "shop.front.6.1",
+      "zone": "bookshop",
+      "position": [
+        5.5,
+        1.625,
+        0
+      ],
+      "size": [
+        1,
+        1.9500000000000002,
+        0.3
+      ],
+      "surface": "green",
+      "role": "wall",
+      "collision": true
+    },
+    {
+      "id": "shop.front.6.2",
+      "zone": "bookshop",
+      "position": [
+        5.5,
+        2.625,
+        0
+      ],
+      "size": [
+        1,
+        0.04999999999999982,
+        0.3
+      ],
+      "surface": "green",
+      "role": "wall",
+      "collision": true
+    },
+    {
+      "id": "shop.front.6.3",
+      "zone": "bookshop",
+      "position": [
+        5.5,
+        3.325,
+        0
+      ],
+      "size": [
+        1,
+        1.35,
+        0.3
+      ],
+      "surface": "green",
+      "role": "wall",
+      "collision": true
+    },
+    {
+      "id": "shop.rear.0.0",
+      "zone": "bookshop",
+      "position": [
+        -5.675,
+        1.175,
+        18
+      ],
+      "size": [
+        0.6500000000000004,
+        2.35,
+        0.3
+      ],
+      "surface": "plaster",
+      "role": "wall",
+      "collision": true
+    },
+    {
+      "id": "shop.rear.0.1",
+      "zone": "bookshop",
+      "position": [
+        -5.675,
+        3.175,
+        18
+      ],
+      "size": [
+        0.6500000000000004,
+        1.65,
+        0.3
+      ],
+      "surface": "plaster",
+      "role": "wall",
+      "collision": true
+    },
+    {
+      "id": "shop.rear.1.1",
+      "zone": "bookshop",
+      "position": [
+        -4.55,
+        3.175,
+        18
+      ],
+      "size": [
+        1.5999999999999996,
+        1.65,
+        0.3
+      ],
+      "surface": "plaster",
+      "role": "wall",
+      "collision": true
+    },
+    {
+      "id": "shop.rear.2.0",
+      "zone": "bookshop",
+      "position": [
+        1.125,
+        1.175,
+        18
+      ],
+      "size": [
+        9.75,
+        2.35,
+        0.3
+      ],
+      "surface": "plaster",
+      "role": "wall",
+      "collision": true
+    },
+    {
+      "id": "shop.rear.2.1",
+      "zone": "bookshop",
+      "position": [
+        1.125,
+        3.175,
+        18
+      ],
+      "size": [
+        9.75,
+        1.65,
+        0.3
+      ],
+      "surface": "plaster",
+      "role": "wall",
+      "collision": true
+    },
+    {
+      "id": "shop.front.corner-endcap.left",
+      "zone": "bookshop",
+      "position": [
+        -6.15,
+        2,
+        -0.173
+      ],
+      "size": [
+        0.3,
+        4,
+        0.035
+      ],
+      "surface": "green",
+      "role": "prop",
+      "collision": false
+    },
+    {
+      "id": "shop.front.corner-endcap.right",
+      "zone": "bookshop",
+      "position": [
+        6.15,
+        2,
+        -0.173
+      ],
+      "size": [
+        0.3,
+        4,
+        0.035
+      ],
+      "surface": "green",
+      "role": "prop",
+      "collision": false
+    },
+    {
+      "id": "OP-EXT-02.glazing",
+      "zone": "bookshop",
+      "position": [
+        -3.6,
+        1.65,
+        0
+      ],
+      "size": [
+        2.8,
+        2,
+        0.04
+      ],
+      "surface": "glass",
+      "role": "wall",
+      "collision": true
+    },
+    {
+      "id": "OP-EXT-03.glazing",
+      "zone": "bookshop",
+      "position": [
+        3.6,
+        1.65,
+        0
+      ],
+      "size": [
+        2.8,
+        2,
+        0.04
+      ],
+      "surface": "glass",
+      "role": "wall",
+      "collision": true
+    },
+    {
+      "id": "hq.floor",
+      "zone": "hq",
+      "position": [
+        0,
+        -5.3,
+        8.5
+      ],
+      "size": [
+        22,
+        0.2,
+        19
+      ],
+      "surface": "concrete",
+      "role": "floor",
+      "collision": true
+    },
+    {
+      "id": "hq.ceiling",
+      "zone": "hq",
+      "position": [
+        0,
+        -0.7,
+        8.5
+      ],
+      "size": [
+        22.3,
+        0.2,
+        19.3
+      ],
+      "surface": "concrete",
+      "role": "ceiling",
+      "collision": true
+    },
+    {
+      "id": "hq.side.-11.15",
+      "zone": "hq",
+      "position": [
+        -11.15,
+        -3,
+        8.5
+      ],
+      "size": [
+        0.3,
+        4.4,
+        19.3
+      ],
+      "surface": "concrete",
+      "role": "wall",
+      "collision": true
+    },
+    {
+      "id": "hq.side.11.15",
+      "zone": "hq",
+      "position": [
+        11.15,
+        -3,
+        8.5
+      ],
+      "size": [
+        0.3,
+        4.4,
+        19.3
+      ],
+      "surface": "concrete",
+      "role": "wall",
+      "collision": true
+    },
+    {
+      "id": "hq.front",
+      "zone": "hq",
+      "position": [
+        0,
+        -3,
+        -1.15
+      ],
+      "size": [
+        22.6,
+        4.4,
+        0.3
+      ],
+      "surface": "concrete",
+      "role": "wall",
+      "collision": true
+    },
+    {
+      "id": "hq.rear.0.0",
+      "zone": "hq",
+      "position": [
+        -7.4750000000000005,
+        -3.95,
+        18
+      ],
+      "size": [
+        7.65,
+        2.5,
+        0.3
+      ],
+      "surface": "concrete",
+      "role": "wall",
+      "collision": true
+    },
+    {
+      "id": "hq.rear.0.1",
+      "zone": "hq",
+      "position": [
+        -7.4750000000000005,
+        -1.75,
+        18
+      ],
+      "size": [
+        7.65,
+        1.9000000000000001,
+        0.3
+      ],
+      "surface": "concrete",
+      "role": "wall",
+      "collision": true
+    },
+    {
+      "id": "hq.rear.1.1",
+      "zone": "hq",
+      "position": [
+        -2.45,
+        -1.75,
+        18
+      ],
+      "size": [
+        2.4000000000000004,
+        1.9000000000000001,
+        0.3
+      ],
+      "surface": "concrete",
+      "role": "wall",
+      "collision": true
+    },
+    {
+      "id": "hq.rear.2.0",
+      "zone": "hq",
+      "position": [
+        5.025,
+        -3.95,
+        18
+      ],
+      "size": [
+        12.55,
+        2.5,
+        0.3
+      ],
+      "surface": "concrete",
+      "role": "wall",
+      "collision": true
+    },
+    {
+      "id": "hq.rear.2.1",
+      "zone": "hq",
+      "position": [
+        5.025,
+        -1.75,
+        18
+      ],
+      "size": [
+        12.55,
+        1.9000000000000001,
+        0.3
+      ],
+      "surface": "concrete",
+      "role": "wall",
+      "collision": true
+    },
+    {
+      "id": "stair.v3.upper.landing",
+      "zone": "passage",
+      "position": [
+        -4.55,
+        -0.1,
+        18.9
+      ],
+      "size": [
+        1.8,
+        0.2,
+        1.8
+      ],
+      "surface": "concrete",
+      "role": "floor",
+      "collision": true
+    },
+    {
+      "id": "stair.v3.lower.landing",
+      "zone": "passage",
+      "position": [
+        -2.45,
+        -5.3,
+        18.9
+      ],
+      "size": [
+        1.8,
+        0.2,
+        1.8
+      ],
+      "surface": "concrete",
+      "role": "floor",
+      "collision": true
+    },
+    {
+      "id": "stair.v3.turn.landing",
+      "zone": "passage",
+      "position": [
+        -3.5,
+        -2.7,
+        24.76
+      ],
+      "size": [
+        3.9,
+        0.2,
+        1.8
+      ],
+      "surface": "concrete",
+      "role": "floor",
+      "collision": true
+    },
+    {
+      "id": "stair.v3.upper.tread.1",
+      "zone": "passage",
+      "position": [
+        -4.55,
+        -0.263333,
+        19.945
+      ],
+      "size": [
+        1.8,
+        0.18,
+        0.29
+      ],
+      "surface": "steel",
+      "role": "stair",
+      "collision": true
+    },
+    {
+      "id": "stair.v3.upper.nosing.1",
+      "zone": "passage",
+      "position": [
+        -4.55,
+        -0.159333,
+        20.054
+      ],
+      "size": [
+        1.75,
+        0.028,
+        0.045
+      ],
+      "surface": "brass",
+      "role": "prop",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.upper.riser-face.1",
+      "zone": "passage",
+      "position": [
+        -4.55,
+        -0.26,
+        19.805
+      ],
+      "size": [
+        1.77,
+        0.156333,
+        0.028
+      ],
+      "surface": "steel",
+      "role": "prop",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.upper.handrail.segment.1.-1",
+      "zone": "passage",
+      "position": [
+        -5.38,
+        0.806667,
+        19.945
+      ],
+      "size": [
+        0.09,
+        0.08,
+        0.308
+      ],
+      "surface": "steel",
+      "role": "railing",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.upper.handrail.post.1.-1",
+      "zone": "passage",
+      "position": [
+        -5.38,
+        0.356667,
+        19.945
+      ],
+      "size": [
+        0.055,
+        0.91,
+        0.055
+      ],
+      "surface": "steel",
+      "role": "railing",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.upper.handrail.base.1.-1",
+      "zone": "passage",
+      "position": [
+        -5.38,
+        -0.160333,
+        19.945
+      ],
+      "size": [
+        0.13,
+        0.025,
+        0.13
+      ],
+      "surface": "brass",
+      "role": "prop",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.upper.handrail.segment.1.1",
+      "zone": "passage",
+      "position": [
+        -3.72,
+        0.806667,
+        19.945
+      ],
+      "size": [
+        0.09,
+        0.08,
+        0.308
+      ],
+      "surface": "steel",
+      "role": "railing",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.upper.handrail.post.1.1",
+      "zone": "passage",
+      "position": [
+        -3.72,
+        0.356667,
+        19.945
+      ],
+      "size": [
+        0.055,
+        0.91,
+        0.055
+      ],
+      "surface": "steel",
+      "role": "railing",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.upper.handrail.base.1.1",
+      "zone": "passage",
+      "position": [
+        -3.72,
+        -0.160333,
+        19.945
+      ],
+      "size": [
+        0.13,
+        0.025,
+        0.13
+      ],
+      "surface": "brass",
+      "role": "prop",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.lower.tread.1",
+      "zone": "passage",
+      "position": [
+        -2.45,
+        -2.863333,
+        23.715
+      ],
+      "size": [
+        1.8,
+        0.18,
+        0.29
+      ],
+      "surface": "steel",
+      "role": "stair",
+      "collision": true
+    },
+    {
+      "id": "stair.v3.lower.nosing.1",
+      "zone": "passage",
+      "position": [
+        -2.45,
+        -2.759333,
+        23.606
+      ],
+      "size": [
+        1.75,
+        0.028,
+        0.045
+      ],
+      "surface": "brass",
+      "role": "prop",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.lower.riser-face.1",
+      "zone": "passage",
+      "position": [
+        -2.45,
+        -2.86,
+        23.855
+      ],
+      "size": [
+        1.77,
+        0.156333,
+        0.028
+      ],
+      "surface": "steel",
+      "role": "prop",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.lower.handrail.segment.1.-1",
+      "zone": "passage",
+      "position": [
+        -3.28,
+        -1.793333,
+        23.715
+      ],
+      "size": [
+        0.09,
+        0.08,
+        0.308
+      ],
+      "surface": "steel",
+      "role": "railing",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.lower.handrail.post.1.-1",
+      "zone": "passage",
+      "position": [
+        -3.28,
+        -2.243333,
+        23.715
+      ],
+      "size": [
+        0.055,
+        0.91,
+        0.055
+      ],
+      "surface": "steel",
+      "role": "railing",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.lower.handrail.base.1.-1",
+      "zone": "passage",
+      "position": [
+        -3.28,
+        -2.760333,
+        23.715
+      ],
+      "size": [
+        0.13,
+        0.025,
+        0.13
+      ],
+      "surface": "brass",
+      "role": "prop",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.lower.handrail.segment.1.1",
+      "zone": "passage",
+      "position": [
+        -1.62,
+        -1.793333,
+        23.715
+      ],
+      "size": [
+        0.09,
+        0.08,
+        0.308
+      ],
+      "surface": "steel",
+      "role": "railing",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.lower.handrail.post.1.1",
+      "zone": "passage",
+      "position": [
+        -1.62,
+        -2.243333,
+        23.715
+      ],
+      "size": [
+        0.055,
+        0.91,
+        0.055
+      ],
+      "surface": "steel",
+      "role": "railing",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.lower.handrail.base.1.1",
+      "zone": "passage",
+      "position": [
+        -1.62,
+        -2.760333,
+        23.715
+      ],
+      "size": [
+        0.13,
+        0.025,
+        0.13
+      ],
+      "surface": "brass",
+      "role": "prop",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.upper.tread.2",
+      "zone": "passage",
+      "position": [
+        -4.55,
+        -0.436667,
+        20.235
+      ],
+      "size": [
+        1.8,
+        0.18,
+        0.29
+      ],
+      "surface": "steel",
+      "role": "stair",
+      "collision": true
+    },
+    {
+      "id": "stair.v3.upper.nosing.2",
+      "zone": "passage",
+      "position": [
+        -4.55,
+        -0.332667,
+        20.344
+      ],
+      "size": [
+        1.75,
+        0.028,
+        0.045
+      ],
+      "surface": "brass",
+      "role": "prop",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.upper.riser-face.2",
+      "zone": "passage",
+      "position": [
+        -4.55,
+        -0.433333,
+        20.095
+      ],
+      "size": [
+        1.77,
+        0.156333,
+        0.028
+      ],
+      "surface": "steel",
+      "role": "prop",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.upper.handrail.segment.2.-1",
+      "zone": "passage",
+      "position": [
+        -5.38,
+        0.633333,
+        20.235
+      ],
+      "size": [
+        0.09,
+        0.08,
+        0.308
+      ],
+      "surface": "steel",
+      "role": "railing",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.upper.handrail.segment.2.1",
+      "zone": "passage",
+      "position": [
+        -3.72,
+        0.633333,
+        20.235
+      ],
+      "size": [
+        0.09,
+        0.08,
+        0.308
+      ],
+      "surface": "steel",
+      "role": "railing",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.lower.tread.2",
+      "zone": "passage",
+      "position": [
+        -2.45,
+        -3.036667,
+        23.425
+      ],
+      "size": [
+        1.8,
+        0.18,
+        0.29
+      ],
+      "surface": "steel",
+      "role": "stair",
+      "collision": true
+    },
+    {
+      "id": "stair.v3.lower.nosing.2",
+      "zone": "passage",
+      "position": [
+        -2.45,
+        -2.932667,
+        23.316
+      ],
+      "size": [
+        1.75,
+        0.028,
+        0.045
+      ],
+      "surface": "brass",
+      "role": "prop",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.lower.riser-face.2",
+      "zone": "passage",
+      "position": [
+        -2.45,
+        -3.033333,
+        23.565
+      ],
+      "size": [
+        1.77,
+        0.156333,
+        0.028
+      ],
+      "surface": "steel",
+      "role": "prop",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.lower.handrail.segment.2.-1",
+      "zone": "passage",
+      "position": [
+        -3.28,
+        -1.966667,
+        23.425
+      ],
+      "size": [
+        0.09,
+        0.08,
+        0.308
+      ],
+      "surface": "steel",
+      "role": "railing",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.lower.handrail.segment.2.1",
+      "zone": "passage",
+      "position": [
+        -1.62,
+        -1.966667,
+        23.425
+      ],
+      "size": [
+        0.09,
+        0.08,
+        0.308
+      ],
+      "surface": "steel",
+      "role": "railing",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.upper.tread.3",
+      "zone": "passage",
+      "position": [
+        -4.55,
+        -0.61,
+        20.525
+      ],
+      "size": [
+        1.8,
+        0.18,
+        0.29
+      ],
+      "surface": "steel",
+      "role": "stair",
+      "collision": true
+    },
+    {
+      "id": "stair.v3.upper.nosing.3",
+      "zone": "passage",
+      "position": [
+        -4.55,
+        -0.506,
+        20.634
+      ],
+      "size": [
+        1.75,
+        0.028,
+        0.045
+      ],
+      "surface": "brass",
+      "role": "prop",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.upper.riser-face.3",
+      "zone": "passage",
+      "position": [
+        -4.55,
+        -0.606667,
+        20.385
+      ],
+      "size": [
+        1.77,
+        0.156333,
+        0.028
+      ],
+      "surface": "steel",
+      "role": "prop",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.upper.handrail.segment.3.-1",
+      "zone": "passage",
+      "position": [
+        -5.38,
+        0.46,
+        20.525
+      ],
+      "size": [
+        0.09,
+        0.08,
+        0.308
+      ],
+      "surface": "steel",
+      "role": "railing",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.upper.handrail.segment.3.1",
+      "zone": "passage",
+      "position": [
+        -3.72,
+        0.46,
+        20.525
+      ],
+      "size": [
+        0.09,
+        0.08,
+        0.308
+      ],
+      "surface": "steel",
+      "role": "railing",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.lower.tread.3",
+      "zone": "passage",
+      "position": [
+        -2.45,
+        -3.21,
+        23.135
+      ],
+      "size": [
+        1.8,
+        0.18,
+        0.29
+      ],
+      "surface": "steel",
+      "role": "stair",
+      "collision": true
+    },
+    {
+      "id": "stair.v3.lower.nosing.3",
+      "zone": "passage",
+      "position": [
+        -2.45,
+        -3.106,
+        23.026
+      ],
+      "size": [
+        1.75,
+        0.028,
+        0.045
+      ],
+      "surface": "brass",
+      "role": "prop",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.lower.riser-face.3",
+      "zone": "passage",
+      "position": [
+        -2.45,
+        -3.206667,
+        23.275
+      ],
+      "size": [
+        1.77,
+        0.156333,
+        0.028
+      ],
+      "surface": "steel",
+      "role": "prop",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.lower.handrail.segment.3.-1",
+      "zone": "passage",
+      "position": [
+        -3.28,
+        -2.14,
+        23.135
+      ],
+      "size": [
+        0.09,
+        0.08,
+        0.308
+      ],
+      "surface": "steel",
+      "role": "railing",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.lower.handrail.segment.3.1",
+      "zone": "passage",
+      "position": [
+        -1.62,
+        -2.14,
+        23.135
+      ],
+      "size": [
+        0.09,
+        0.08,
+        0.308
+      ],
+      "surface": "steel",
+      "role": "railing",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.upper.tread.4",
+      "zone": "passage",
+      "position": [
+        -4.55,
+        -0.783333,
+        20.815
+      ],
+      "size": [
+        1.8,
+        0.18,
+        0.29
+      ],
+      "surface": "steel",
+      "role": "stair",
+      "collision": true
+    },
+    {
+      "id": "stair.v3.upper.nosing.4",
+      "zone": "passage",
+      "position": [
+        -4.55,
+        -0.679333,
+        20.924
+      ],
+      "size": [
+        1.75,
+        0.028,
+        0.045
+      ],
+      "surface": "brass",
+      "role": "prop",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.upper.riser-face.4",
+      "zone": "passage",
+      "position": [
+        -4.55,
+        -0.78,
+        20.675
+      ],
+      "size": [
+        1.77,
+        0.156333,
+        0.028
+      ],
+      "surface": "steel",
+      "role": "prop",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.upper.handrail.segment.4.-1",
+      "zone": "passage",
+      "position": [
+        -5.38,
+        0.286667,
+        20.815
+      ],
+      "size": [
+        0.09,
+        0.08,
+        0.308
+      ],
+      "surface": "steel",
+      "role": "railing",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.upper.handrail.post.4.-1",
+      "zone": "passage",
+      "position": [
+        -5.38,
+        -0.163333,
+        20.815
+      ],
+      "size": [
+        0.055,
+        0.91,
+        0.055
+      ],
+      "surface": "steel",
+      "role": "railing",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.upper.handrail.base.4.-1",
+      "zone": "passage",
+      "position": [
+        -5.38,
+        -0.680333,
+        20.815
+      ],
+      "size": [
+        0.13,
+        0.025,
+        0.13
+      ],
+      "surface": "brass",
+      "role": "prop",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.upper.handrail.segment.4.1",
+      "zone": "passage",
+      "position": [
+        -3.72,
+        0.286667,
+        20.815
+      ],
+      "size": [
+        0.09,
+        0.08,
+        0.308
+      ],
+      "surface": "steel",
+      "role": "railing",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.upper.handrail.post.4.1",
+      "zone": "passage",
+      "position": [
+        -3.72,
+        -0.163333,
+        20.815
+      ],
+      "size": [
+        0.055,
+        0.91,
+        0.055
+      ],
+      "surface": "steel",
+      "role": "railing",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.upper.handrail.base.4.1",
+      "zone": "passage",
+      "position": [
+        -3.72,
+        -0.680333,
+        20.815
+      ],
+      "size": [
+        0.13,
+        0.025,
+        0.13
+      ],
+      "surface": "brass",
+      "role": "prop",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.lower.tread.4",
+      "zone": "passage",
+      "position": [
+        -2.45,
+        -3.383333,
+        22.845
+      ],
+      "size": [
+        1.8,
+        0.18,
+        0.29
+      ],
+      "surface": "steel",
+      "role": "stair",
+      "collision": true
+    },
+    {
+      "id": "stair.v3.lower.nosing.4",
+      "zone": "passage",
+      "position": [
+        -2.45,
+        -3.279333,
+        22.736
+      ],
+      "size": [
+        1.75,
+        0.028,
+        0.045
+      ],
+      "surface": "brass",
+      "role": "prop",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.lower.riser-face.4",
+      "zone": "passage",
+      "position": [
+        -2.45,
+        -3.38,
+        22.985
+      ],
+      "size": [
+        1.77,
+        0.156333,
+        0.028
+      ],
+      "surface": "steel",
+      "role": "prop",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.lower.handrail.segment.4.-1",
+      "zone": "passage",
+      "position": [
+        -3.28,
+        -2.313333,
+        22.845
+      ],
+      "size": [
+        0.09,
+        0.08,
+        0.308
+      ],
+      "surface": "steel",
+      "role": "railing",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.lower.handrail.post.4.-1",
+      "zone": "passage",
+      "position": [
+        -3.28,
+        -2.763333,
+        22.845
+      ],
+      "size": [
+        0.055,
+        0.91,
+        0.055
+      ],
+      "surface": "steel",
+      "role": "railing",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.lower.handrail.base.4.-1",
+      "zone": "passage",
+      "position": [
+        -3.28,
+        -3.280333,
+        22.845
+      ],
+      "size": [
+        0.13,
+        0.025,
+        0.13
+      ],
+      "surface": "brass",
+      "role": "prop",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.lower.handrail.segment.4.1",
+      "zone": "passage",
+      "position": [
+        -1.62,
+        -2.313333,
+        22.845
+      ],
+      "size": [
+        0.09,
+        0.08,
+        0.308
+      ],
+      "surface": "steel",
+      "role": "railing",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.lower.handrail.post.4.1",
+      "zone": "passage",
+      "position": [
+        -1.62,
+        -2.763333,
+        22.845
+      ],
+      "size": [
+        0.055,
+        0.91,
+        0.055
+      ],
+      "surface": "steel",
+      "role": "railing",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.lower.handrail.base.4.1",
+      "zone": "passage",
+      "position": [
+        -1.62,
+        -3.280333,
+        22.845
+      ],
+      "size": [
+        0.13,
+        0.025,
+        0.13
+      ],
+      "surface": "brass",
+      "role": "prop",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.upper.tread.5",
+      "zone": "passage",
+      "position": [
+        -4.55,
+        -0.956667,
+        21.105
+      ],
+      "size": [
+        1.8,
+        0.18,
+        0.29
+      ],
+      "surface": "steel",
+      "role": "stair",
+      "collision": true
+    },
+    {
+      "id": "stair.v3.upper.nosing.5",
+      "zone": "passage",
+      "position": [
+        -4.55,
+        -0.852667,
+        21.214
+      ],
+      "size": [
+        1.75,
+        0.028,
+        0.045
+      ],
+      "surface": "brass",
+      "role": "prop",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.upper.riser-face.5",
+      "zone": "passage",
+      "position": [
+        -4.55,
+        -0.953333,
+        20.965
+      ],
+      "size": [
+        1.77,
+        0.156333,
+        0.028
+      ],
+      "surface": "steel",
+      "role": "prop",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.upper.handrail.segment.5.-1",
+      "zone": "passage",
+      "position": [
+        -5.38,
+        0.113333,
+        21.105
+      ],
+      "size": [
+        0.09,
+        0.08,
+        0.308
+      ],
+      "surface": "steel",
+      "role": "railing",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.upper.handrail.segment.5.1",
+      "zone": "passage",
+      "position": [
+        -3.72,
+        0.113333,
+        21.105
+      ],
+      "size": [
+        0.09,
+        0.08,
+        0.308
+      ],
+      "surface": "steel",
+      "role": "railing",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.lower.tread.5",
+      "zone": "passage",
+      "position": [
+        -2.45,
+        -3.556667,
+        22.555
+      ],
+      "size": [
+        1.8,
+        0.18,
+        0.29
+      ],
+      "surface": "steel",
+      "role": "stair",
+      "collision": true
+    },
+    {
+      "id": "stair.v3.lower.nosing.5",
+      "zone": "passage",
+      "position": [
+        -2.45,
+        -3.452667,
+        22.446
+      ],
+      "size": [
+        1.75,
+        0.028,
+        0.045
+      ],
+      "surface": "brass",
+      "role": "prop",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.lower.riser-face.5",
+      "zone": "passage",
+      "position": [
+        -2.45,
+        -3.553333,
+        22.695
+      ],
+      "size": [
+        1.77,
+        0.156333,
+        0.028
+      ],
+      "surface": "steel",
+      "role": "prop",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.lower.handrail.segment.5.-1",
+      "zone": "passage",
+      "position": [
+        -3.28,
+        -2.486667,
+        22.555
+      ],
+      "size": [
+        0.09,
+        0.08,
+        0.308
+      ],
+      "surface": "steel",
+      "role": "railing",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.lower.handrail.segment.5.1",
+      "zone": "passage",
+      "position": [
+        -1.62,
+        -2.486667,
+        22.555
+      ],
+      "size": [
+        0.09,
+        0.08,
+        0.308
+      ],
+      "surface": "steel",
+      "role": "railing",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.upper.tread.6",
+      "zone": "passage",
+      "position": [
+        -4.55,
+        -1.13,
+        21.395
+      ],
+      "size": [
+        1.8,
+        0.18,
+        0.29
+      ],
+      "surface": "steel",
+      "role": "stair",
+      "collision": true
+    },
+    {
+      "id": "stair.v3.upper.nosing.6",
+      "zone": "passage",
+      "position": [
+        -4.55,
+        -1.026,
+        21.504
+      ],
+      "size": [
+        1.75,
+        0.028,
+        0.045
+      ],
+      "surface": "brass",
+      "role": "prop",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.upper.riser-face.6",
+      "zone": "passage",
+      "position": [
+        -4.55,
+        -1.126667,
+        21.255
+      ],
+      "size": [
+        1.77,
+        0.156333,
+        0.028
+      ],
+      "surface": "steel",
+      "role": "prop",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.upper.handrail.segment.6.-1",
+      "zone": "passage",
+      "position": [
+        -5.38,
+        -0.06,
+        21.395
+      ],
+      "size": [
+        0.09,
+        0.08,
+        0.308
+      ],
+      "surface": "steel",
+      "role": "railing",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.upper.handrail.segment.6.1",
+      "zone": "passage",
+      "position": [
+        -3.72,
+        -0.06,
+        21.395
+      ],
+      "size": [
+        0.09,
+        0.08,
+        0.308
+      ],
+      "surface": "steel",
+      "role": "railing",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.lower.tread.6",
+      "zone": "passage",
+      "position": [
+        -2.45,
+        -3.73,
+        22.265
+      ],
+      "size": [
+        1.8,
+        0.18,
+        0.29
+      ],
+      "surface": "steel",
+      "role": "stair",
+      "collision": true
+    },
+    {
+      "id": "stair.v3.lower.nosing.6",
+      "zone": "passage",
+      "position": [
+        -2.45,
+        -3.626,
+        22.156
+      ],
+      "size": [
+        1.75,
+        0.028,
+        0.045
+      ],
+      "surface": "brass",
+      "role": "prop",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.lower.riser-face.6",
+      "zone": "passage",
+      "position": [
+        -2.45,
+        -3.726667,
+        22.405
+      ],
+      "size": [
+        1.77,
+        0.156333,
+        0.028
+      ],
+      "surface": "steel",
+      "role": "prop",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.lower.handrail.segment.6.-1",
+      "zone": "passage",
+      "position": [
+        -3.28,
+        -2.66,
+        22.265
+      ],
+      "size": [
+        0.09,
+        0.08,
+        0.308
+      ],
+      "surface": "steel",
+      "role": "railing",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.lower.handrail.segment.6.1",
+      "zone": "passage",
+      "position": [
+        -1.62,
+        -2.66,
+        22.265
+      ],
+      "size": [
+        0.09,
+        0.08,
+        0.308
+      ],
+      "surface": "steel",
+      "role": "railing",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.upper.tread.7",
+      "zone": "passage",
+      "position": [
+        -4.55,
+        -1.303333,
+        21.685
+      ],
+      "size": [
+        1.8,
+        0.18,
+        0.29
+      ],
+      "surface": "steel",
+      "role": "stair",
+      "collision": true
+    },
+    {
+      "id": "stair.v3.upper.nosing.7",
+      "zone": "passage",
+      "position": [
+        -4.55,
+        -1.199333,
+        21.794
+      ],
+      "size": [
+        1.75,
+        0.028,
+        0.045
+      ],
+      "surface": "brass",
+      "role": "prop",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.upper.riser-face.7",
+      "zone": "passage",
+      "position": [
+        -4.55,
+        -1.3,
+        21.545
+      ],
+      "size": [
+        1.77,
+        0.156333,
+        0.028
+      ],
+      "surface": "steel",
+      "role": "prop",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.upper.handrail.segment.7.-1",
+      "zone": "passage",
+      "position": [
+        -5.38,
+        -0.233333,
+        21.685
+      ],
+      "size": [
+        0.09,
+        0.08,
+        0.308
+      ],
+      "surface": "steel",
+      "role": "railing",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.upper.handrail.post.7.-1",
+      "zone": "passage",
+      "position": [
+        -5.38,
+        -0.683333,
+        21.685
+      ],
+      "size": [
+        0.055,
+        0.91,
+        0.055
+      ],
+      "surface": "steel",
+      "role": "railing",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.upper.handrail.base.7.-1",
+      "zone": "passage",
+      "position": [
+        -5.38,
+        -1.200333,
+        21.685
+      ],
+      "size": [
+        0.13,
+        0.025,
+        0.13
+      ],
+      "surface": "brass",
+      "role": "prop",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.upper.handrail.segment.7.1",
+      "zone": "passage",
+      "position": [
+        -3.72,
+        -0.233333,
+        21.685
+      ],
+      "size": [
+        0.09,
+        0.08,
+        0.308
+      ],
+      "surface": "steel",
+      "role": "railing",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.upper.handrail.post.7.1",
+      "zone": "passage",
+      "position": [
+        -3.72,
+        -0.683333,
+        21.685
+      ],
+      "size": [
+        0.055,
+        0.91,
+        0.055
+      ],
+      "surface": "steel",
+      "role": "railing",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.upper.handrail.base.7.1",
+      "zone": "passage",
+      "position": [
+        -3.72,
+        -1.200333,
+        21.685
+      ],
+      "size": [
+        0.13,
+        0.025,
+        0.13
+      ],
+      "surface": "brass",
+      "role": "prop",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.lower.tread.7",
+      "zone": "passage",
+      "position": [
+        -2.45,
+        -3.903333,
+        21.975
+      ],
+      "size": [
+        1.8,
+        0.18,
+        0.29
+      ],
+      "surface": "steel",
+      "role": "stair",
+      "collision": true
+    },
+    {
+      "id": "stair.v3.lower.nosing.7",
+      "zone": "passage",
+      "position": [
+        -2.45,
+        -3.799333,
+        21.866
+      ],
+      "size": [
+        1.75,
+        0.028,
+        0.045
+      ],
+      "surface": "brass",
+      "role": "prop",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.lower.riser-face.7",
+      "zone": "passage",
+      "position": [
+        -2.45,
+        -3.9,
+        22.115
+      ],
+      "size": [
+        1.77,
+        0.156333,
+        0.028
+      ],
+      "surface": "steel",
+      "role": "prop",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.lower.handrail.segment.7.-1",
+      "zone": "passage",
+      "position": [
+        -3.28,
+        -2.833333,
+        21.975
+      ],
+      "size": [
+        0.09,
+        0.08,
+        0.308
+      ],
+      "surface": "steel",
+      "role": "railing",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.lower.handrail.post.7.-1",
+      "zone": "passage",
+      "position": [
+        -3.28,
+        -3.283333,
+        21.975
+      ],
+      "size": [
+        0.055,
+        0.91,
+        0.055
+      ],
+      "surface": "steel",
+      "role": "railing",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.lower.handrail.base.7.-1",
+      "zone": "passage",
+      "position": [
+        -3.28,
+        -3.800333,
+        21.975
+      ],
+      "size": [
+        0.13,
+        0.025,
+        0.13
+      ],
+      "surface": "brass",
+      "role": "prop",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.lower.handrail.segment.7.1",
+      "zone": "passage",
+      "position": [
+        -1.62,
+        -2.833333,
+        21.975
+      ],
+      "size": [
+        0.09,
+        0.08,
+        0.308
+      ],
+      "surface": "steel",
+      "role": "railing",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.lower.handrail.post.7.1",
+      "zone": "passage",
+      "position": [
+        -1.62,
+        -3.283333,
+        21.975
+      ],
+      "size": [
+        0.055,
+        0.91,
+        0.055
+      ],
+      "surface": "steel",
+      "role": "railing",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.lower.handrail.base.7.1",
+      "zone": "passage",
+      "position": [
+        -1.62,
+        -3.800333,
+        21.975
+      ],
+      "size": [
+        0.13,
+        0.025,
+        0.13
+      ],
+      "surface": "brass",
+      "role": "prop",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.upper.tread.8",
+      "zone": "passage",
+      "position": [
+        -4.55,
+        -1.476667,
+        21.975
+      ],
+      "size": [
+        1.8,
+        0.18,
+        0.29
+      ],
+      "surface": "steel",
+      "role": "stair",
+      "collision": true
+    },
+    {
+      "id": "stair.v3.upper.nosing.8",
+      "zone": "passage",
+      "position": [
+        -4.55,
+        -1.372667,
+        22.084
+      ],
+      "size": [
+        1.75,
+        0.028,
+        0.045
+      ],
+      "surface": "brass",
+      "role": "prop",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.upper.riser-face.8",
+      "zone": "passage",
+      "position": [
+        -4.55,
+        -1.473333,
+        21.835
+      ],
+      "size": [
+        1.77,
+        0.156333,
+        0.028
+      ],
+      "surface": "steel",
+      "role": "prop",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.upper.handrail.segment.8.-1",
+      "zone": "passage",
+      "position": [
+        -5.38,
+        -0.406667,
+        21.975
+      ],
+      "size": [
+        0.09,
+        0.08,
+        0.308
+      ],
+      "surface": "steel",
+      "role": "railing",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.upper.handrail.segment.8.1",
+      "zone": "passage",
+      "position": [
+        -3.72,
+        -0.406667,
+        21.975
+      ],
+      "size": [
+        0.09,
+        0.08,
+        0.308
+      ],
+      "surface": "steel",
+      "role": "railing",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.lower.tread.8",
+      "zone": "passage",
+      "position": [
+        -2.45,
+        -4.076667,
+        21.685
+      ],
+      "size": [
+        1.8,
+        0.18,
+        0.29
+      ],
+      "surface": "steel",
+      "role": "stair",
+      "collision": true
+    },
+    {
+      "id": "stair.v3.lower.nosing.8",
+      "zone": "passage",
+      "position": [
+        -2.45,
+        -3.972667,
+        21.576
+      ],
+      "size": [
+        1.75,
+        0.028,
+        0.045
+      ],
+      "surface": "brass",
+      "role": "prop",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.lower.riser-face.8",
+      "zone": "passage",
+      "position": [
+        -2.45,
+        -4.073333,
+        21.825
+      ],
+      "size": [
+        1.77,
+        0.156333,
+        0.028
+      ],
+      "surface": "steel",
+      "role": "prop",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.lower.handrail.segment.8.-1",
+      "zone": "passage",
+      "position": [
+        -3.28,
+        -3.006667,
+        21.685
+      ],
+      "size": [
+        0.09,
+        0.08,
+        0.308
+      ],
+      "surface": "steel",
+      "role": "railing",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.lower.handrail.segment.8.1",
+      "zone": "passage",
+      "position": [
+        -1.62,
+        -3.006667,
+        21.685
+      ],
+      "size": [
+        0.09,
+        0.08,
+        0.308
+      ],
+      "surface": "steel",
+      "role": "railing",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.upper.tread.9",
+      "zone": "passage",
+      "position": [
+        -4.55,
+        -1.65,
+        22.265
+      ],
+      "size": [
+        1.8,
+        0.18,
+        0.29
+      ],
+      "surface": "steel",
+      "role": "stair",
+      "collision": true
+    },
+    {
+      "id": "stair.v3.upper.nosing.9",
+      "zone": "passage",
+      "position": [
+        -4.55,
+        -1.546,
+        22.374
+      ],
+      "size": [
+        1.75,
+        0.028,
+        0.045
+      ],
+      "surface": "brass",
+      "role": "prop",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.upper.riser-face.9",
+      "zone": "passage",
+      "position": [
+        -4.55,
+        -1.646667,
+        22.125
+      ],
+      "size": [
+        1.77,
+        0.156333,
+        0.028
+      ],
+      "surface": "steel",
+      "role": "prop",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.upper.handrail.segment.9.-1",
+      "zone": "passage",
+      "position": [
+        -5.38,
+        -0.58,
+        22.265
+      ],
+      "size": [
+        0.09,
+        0.08,
+        0.308
+      ],
+      "surface": "steel",
+      "role": "railing",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.upper.handrail.segment.9.1",
+      "zone": "passage",
+      "position": [
+        -3.72,
+        -0.58,
+        22.265
+      ],
+      "size": [
+        0.09,
+        0.08,
+        0.308
+      ],
+      "surface": "steel",
+      "role": "railing",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.lower.tread.9",
+      "zone": "passage",
+      "position": [
+        -2.45,
+        -4.25,
+        21.395
+      ],
+      "size": [
+        1.8,
+        0.18,
+        0.29
+      ],
+      "surface": "steel",
+      "role": "stair",
+      "collision": true
+    },
+    {
+      "id": "stair.v3.lower.nosing.9",
+      "zone": "passage",
+      "position": [
+        -2.45,
+        -4.146,
+        21.286
+      ],
+      "size": [
+        1.75,
+        0.028,
+        0.045
+      ],
+      "surface": "brass",
+      "role": "prop",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.lower.riser-face.9",
+      "zone": "passage",
+      "position": [
+        -2.45,
+        -4.246667,
+        21.535
+      ],
+      "size": [
+        1.77,
+        0.156333,
+        0.028
+      ],
+      "surface": "steel",
+      "role": "prop",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.lower.handrail.segment.9.-1",
+      "zone": "passage",
+      "position": [
+        -3.28,
+        -3.18,
+        21.395
+      ],
+      "size": [
+        0.09,
+        0.08,
+        0.308
+      ],
+      "surface": "steel",
+      "role": "railing",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.lower.handrail.segment.9.1",
+      "zone": "passage",
+      "position": [
+        -1.62,
+        -3.18,
+        21.395
+      ],
+      "size": [
+        0.09,
+        0.08,
+        0.308
+      ],
+      "surface": "steel",
+      "role": "railing",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.upper.tread.10",
+      "zone": "passage",
+      "position": [
+        -4.55,
+        -1.823333,
+        22.555
+      ],
+      "size": [
+        1.8,
+        0.18,
+        0.29
+      ],
+      "surface": "steel",
+      "role": "stair",
+      "collision": true
+    },
+    {
+      "id": "stair.v3.upper.nosing.10",
+      "zone": "passage",
+      "position": [
+        -4.55,
+        -1.719333,
+        22.664
+      ],
+      "size": [
+        1.75,
+        0.028,
+        0.045
+      ],
+      "surface": "brass",
+      "role": "prop",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.upper.riser-face.10",
+      "zone": "passage",
+      "position": [
+        -4.55,
+        -1.82,
+        22.415
+      ],
+      "size": [
+        1.77,
+        0.156333,
+        0.028
+      ],
+      "surface": "steel",
+      "role": "prop",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.upper.handrail.segment.10.-1",
+      "zone": "passage",
+      "position": [
+        -5.38,
+        -0.753333,
+        22.555
+      ],
+      "size": [
+        0.09,
+        0.08,
+        0.308
+      ],
+      "surface": "steel",
+      "role": "railing",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.upper.handrail.post.10.-1",
+      "zone": "passage",
+      "position": [
+        -5.38,
+        -1.203333,
+        22.555
+      ],
+      "size": [
+        0.055,
+        0.91,
+        0.055
+      ],
+      "surface": "steel",
+      "role": "railing",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.upper.handrail.base.10.-1",
+      "zone": "passage",
+      "position": [
+        -5.38,
+        -1.720333,
+        22.555
+      ],
+      "size": [
+        0.13,
+        0.025,
+        0.13
+      ],
+      "surface": "brass",
+      "role": "prop",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.upper.handrail.segment.10.1",
+      "zone": "passage",
+      "position": [
+        -3.72,
+        -0.753333,
+        22.555
+      ],
+      "size": [
+        0.09,
+        0.08,
+        0.308
+      ],
+      "surface": "steel",
+      "role": "railing",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.upper.handrail.post.10.1",
+      "zone": "passage",
+      "position": [
+        -3.72,
+        -1.203333,
+        22.555
+      ],
+      "size": [
+        0.055,
+        0.91,
+        0.055
+      ],
+      "surface": "steel",
+      "role": "railing",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.upper.handrail.base.10.1",
+      "zone": "passage",
+      "position": [
+        -3.72,
+        -1.720333,
+        22.555
+      ],
+      "size": [
+        0.13,
+        0.025,
+        0.13
+      ],
+      "surface": "brass",
+      "role": "prop",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.lower.tread.10",
+      "zone": "passage",
+      "position": [
+        -2.45,
+        -4.423333,
+        21.105
+      ],
+      "size": [
+        1.8,
+        0.18,
+        0.29
+      ],
+      "surface": "steel",
+      "role": "stair",
+      "collision": true
+    },
+    {
+      "id": "stair.v3.lower.nosing.10",
+      "zone": "passage",
+      "position": [
+        -2.45,
+        -4.319333,
+        20.996
+      ],
+      "size": [
+        1.75,
+        0.028,
+        0.045
+      ],
+      "surface": "brass",
+      "role": "prop",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.lower.riser-face.10",
+      "zone": "passage",
+      "position": [
+        -2.45,
+        -4.42,
+        21.245
+      ],
+      "size": [
+        1.77,
+        0.156333,
+        0.028
+      ],
+      "surface": "steel",
+      "role": "prop",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.lower.handrail.segment.10.-1",
+      "zone": "passage",
+      "position": [
+        -3.28,
+        -3.353333,
+        21.105
+      ],
+      "size": [
+        0.09,
+        0.08,
+        0.308
+      ],
+      "surface": "steel",
+      "role": "railing",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.lower.handrail.post.10.-1",
+      "zone": "passage",
+      "position": [
+        -3.28,
+        -3.803333,
+        21.105
+      ],
+      "size": [
+        0.055,
+        0.91,
+        0.055
+      ],
+      "surface": "steel",
+      "role": "railing",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.lower.handrail.base.10.-1",
+      "zone": "passage",
+      "position": [
+        -3.28,
+        -4.320333,
+        21.105
+      ],
+      "size": [
+        0.13,
+        0.025,
+        0.13
+      ],
+      "surface": "brass",
+      "role": "prop",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.lower.handrail.segment.10.1",
+      "zone": "passage",
+      "position": [
+        -1.62,
+        -3.353333,
+        21.105
+      ],
+      "size": [
+        0.09,
+        0.08,
+        0.308
+      ],
+      "surface": "steel",
+      "role": "railing",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.lower.handrail.post.10.1",
+      "zone": "passage",
+      "position": [
+        -1.62,
+        -3.803333,
+        21.105
+      ],
+      "size": [
+        0.055,
+        0.91,
+        0.055
+      ],
+      "surface": "steel",
+      "role": "railing",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.lower.handrail.base.10.1",
+      "zone": "passage",
+      "position": [
+        -1.62,
+        -4.320333,
+        21.105
+      ],
+      "size": [
+        0.13,
+        0.025,
+        0.13
+      ],
+      "surface": "brass",
+      "role": "prop",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.upper.tread.11",
+      "zone": "passage",
+      "position": [
+        -4.55,
+        -1.996667,
+        22.845
+      ],
+      "size": [
+        1.8,
+        0.18,
+        0.29
+      ],
+      "surface": "steel",
+      "role": "stair",
+      "collision": true
+    },
+    {
+      "id": "stair.v3.upper.nosing.11",
+      "zone": "passage",
+      "position": [
+        -4.55,
+        -1.892667,
+        22.954
+      ],
+      "size": [
+        1.75,
+        0.028,
+        0.045
+      ],
+      "surface": "brass",
+      "role": "prop",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.upper.riser-face.11",
+      "zone": "passage",
+      "position": [
+        -4.55,
+        -1.993333,
+        22.705
+      ],
+      "size": [
+        1.77,
+        0.156333,
+        0.028
+      ],
+      "surface": "steel",
+      "role": "prop",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.upper.handrail.segment.11.-1",
+      "zone": "passage",
+      "position": [
+        -5.38,
+        -0.926667,
+        22.845
+      ],
+      "size": [
+        0.09,
+        0.08,
+        0.308
+      ],
+      "surface": "steel",
+      "role": "railing",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.upper.handrail.segment.11.1",
+      "zone": "passage",
+      "position": [
+        -3.72,
+        -0.926667,
+        22.845
+      ],
+      "size": [
+        0.09,
+        0.08,
+        0.308
+      ],
+      "surface": "steel",
+      "role": "railing",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.lower.tread.11",
+      "zone": "passage",
+      "position": [
+        -2.45,
+        -4.596667,
+        20.815
+      ],
+      "size": [
+        1.8,
+        0.18,
+        0.29
+      ],
+      "surface": "steel",
+      "role": "stair",
+      "collision": true
+    },
+    {
+      "id": "stair.v3.lower.nosing.11",
+      "zone": "passage",
+      "position": [
+        -2.45,
+        -4.492667,
+        20.706
+      ],
+      "size": [
+        1.75,
+        0.028,
+        0.045
+      ],
+      "surface": "brass",
+      "role": "prop",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.lower.riser-face.11",
+      "zone": "passage",
+      "position": [
+        -2.45,
+        -4.593333,
+        20.955
+      ],
+      "size": [
+        1.77,
+        0.156333,
+        0.028
+      ],
+      "surface": "steel",
+      "role": "prop",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.lower.handrail.segment.11.-1",
+      "zone": "passage",
+      "position": [
+        -3.28,
+        -3.526667,
+        20.815
+      ],
+      "size": [
+        0.09,
+        0.08,
+        0.308
+      ],
+      "surface": "steel",
+      "role": "railing",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.lower.handrail.segment.11.1",
+      "zone": "passage",
+      "position": [
+        -1.62,
+        -3.526667,
+        20.815
+      ],
+      "size": [
+        0.09,
+        0.08,
+        0.308
+      ],
+      "surface": "steel",
+      "role": "railing",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.upper.tread.12",
+      "zone": "passage",
+      "position": [
+        -4.55,
+        -2.17,
+        23.135
+      ],
+      "size": [
+        1.8,
+        0.18,
+        0.29
+      ],
+      "surface": "steel",
+      "role": "stair",
+      "collision": true
+    },
+    {
+      "id": "stair.v3.upper.nosing.12",
+      "zone": "passage",
+      "position": [
+        -4.55,
+        -2.066,
+        23.244
+      ],
+      "size": [
+        1.75,
+        0.028,
+        0.045
+      ],
+      "surface": "brass",
+      "role": "prop",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.upper.riser-face.12",
+      "zone": "passage",
+      "position": [
+        -4.55,
+        -2.166667,
+        22.995
+      ],
+      "size": [
+        1.77,
+        0.156333,
+        0.028
+      ],
+      "surface": "steel",
+      "role": "prop",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.upper.handrail.segment.12.-1",
+      "zone": "passage",
+      "position": [
+        -5.38,
+        -1.1,
+        23.135
+      ],
+      "size": [
+        0.09,
+        0.08,
+        0.308
+      ],
+      "surface": "steel",
+      "role": "railing",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.upper.handrail.segment.12.1",
+      "zone": "passage",
+      "position": [
+        -3.72,
+        -1.1,
+        23.135
+      ],
+      "size": [
+        0.09,
+        0.08,
+        0.308
+      ],
+      "surface": "steel",
+      "role": "railing",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.lower.tread.12",
+      "zone": "passage",
+      "position": [
+        -2.45,
+        -4.77,
+        20.525
+      ],
+      "size": [
+        1.8,
+        0.18,
+        0.29
+      ],
+      "surface": "steel",
+      "role": "stair",
+      "collision": true
+    },
+    {
+      "id": "stair.v3.lower.nosing.12",
+      "zone": "passage",
+      "position": [
+        -2.45,
+        -4.666,
+        20.416
+      ],
+      "size": [
+        1.75,
+        0.028,
+        0.045
+      ],
+      "surface": "brass",
+      "role": "prop",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.lower.riser-face.12",
+      "zone": "passage",
+      "position": [
+        -2.45,
+        -4.766667,
+        20.665
+      ],
+      "size": [
+        1.77,
+        0.156333,
+        0.028
+      ],
+      "surface": "steel",
+      "role": "prop",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.lower.handrail.segment.12.-1",
+      "zone": "passage",
+      "position": [
+        -3.28,
+        -3.7,
+        20.525
+      ],
+      "size": [
+        0.09,
+        0.08,
+        0.308
+      ],
+      "surface": "steel",
+      "role": "railing",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.lower.handrail.segment.12.1",
+      "zone": "passage",
+      "position": [
+        -1.62,
+        -3.7,
+        20.525
+      ],
+      "size": [
+        0.09,
+        0.08,
+        0.308
+      ],
+      "surface": "steel",
+      "role": "railing",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.upper.tread.13",
+      "zone": "passage",
+      "position": [
+        -4.55,
+        -2.343333,
+        23.425
+      ],
+      "size": [
+        1.8,
+        0.18,
+        0.29
+      ],
+      "surface": "steel",
+      "role": "stair",
+      "collision": true
+    },
+    {
+      "id": "stair.v3.upper.nosing.13",
+      "zone": "passage",
+      "position": [
+        -4.55,
+        -2.239333,
+        23.534
+      ],
+      "size": [
+        1.75,
+        0.028,
+        0.045
+      ],
+      "surface": "brass",
+      "role": "prop",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.upper.riser-face.13",
+      "zone": "passage",
+      "position": [
+        -4.55,
+        -2.34,
+        23.285
+      ],
+      "size": [
+        1.77,
+        0.156333,
+        0.028
+      ],
+      "surface": "steel",
+      "role": "prop",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.upper.handrail.segment.13.-1",
+      "zone": "passage",
+      "position": [
+        -5.38,
+        -1.273333,
+        23.425
+      ],
+      "size": [
+        0.09,
+        0.08,
+        0.308
+      ],
+      "surface": "steel",
+      "role": "railing",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.upper.handrail.post.13.-1",
+      "zone": "passage",
+      "position": [
+        -5.38,
+        -1.723333,
+        23.425
+      ],
+      "size": [
+        0.055,
+        0.91,
+        0.055
+      ],
+      "surface": "steel",
+      "role": "railing",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.upper.handrail.base.13.-1",
+      "zone": "passage",
+      "position": [
+        -5.38,
+        -2.240333,
+        23.425
+      ],
+      "size": [
+        0.13,
+        0.025,
+        0.13
+      ],
+      "surface": "brass",
+      "role": "prop",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.upper.handrail.segment.13.1",
+      "zone": "passage",
+      "position": [
+        -3.72,
+        -1.273333,
+        23.425
+      ],
+      "size": [
+        0.09,
+        0.08,
+        0.308
+      ],
+      "surface": "steel",
+      "role": "railing",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.upper.handrail.post.13.1",
+      "zone": "passage",
+      "position": [
+        -3.72,
+        -1.723333,
+        23.425
+      ],
+      "size": [
+        0.055,
+        0.91,
+        0.055
+      ],
+      "surface": "steel",
+      "role": "railing",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.upper.handrail.base.13.1",
+      "zone": "passage",
+      "position": [
+        -3.72,
+        -2.240333,
+        23.425
+      ],
+      "size": [
+        0.13,
+        0.025,
+        0.13
+      ],
+      "surface": "brass",
+      "role": "prop",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.lower.tread.13",
+      "zone": "passage",
+      "position": [
+        -2.45,
+        -4.943333,
+        20.235
+      ],
+      "size": [
+        1.8,
+        0.18,
+        0.29
+      ],
+      "surface": "steel",
+      "role": "stair",
+      "collision": true
+    },
+    {
+      "id": "stair.v3.lower.nosing.13",
+      "zone": "passage",
+      "position": [
+        -2.45,
+        -4.839333,
+        20.126
+      ],
+      "size": [
+        1.75,
+        0.028,
+        0.045
+      ],
+      "surface": "brass",
+      "role": "prop",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.lower.riser-face.13",
+      "zone": "passage",
+      "position": [
+        -2.45,
+        -4.94,
+        20.375
+      ],
+      "size": [
+        1.77,
+        0.156333,
+        0.028
+      ],
+      "surface": "steel",
+      "role": "prop",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.lower.handrail.segment.13.-1",
+      "zone": "passage",
+      "position": [
+        -3.28,
+        -3.873333,
+        20.235
+      ],
+      "size": [
+        0.09,
+        0.08,
+        0.308
+      ],
+      "surface": "steel",
+      "role": "railing",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.lower.handrail.post.13.-1",
+      "zone": "passage",
+      "position": [
+        -3.28,
+        -4.323333,
+        20.235
+      ],
+      "size": [
+        0.055,
+        0.91,
+        0.055
+      ],
+      "surface": "steel",
+      "role": "railing",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.lower.handrail.base.13.-1",
+      "zone": "passage",
+      "position": [
+        -3.28,
+        -4.840333,
+        20.235
+      ],
+      "size": [
+        0.13,
+        0.025,
+        0.13
+      ],
+      "surface": "brass",
+      "role": "prop",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.lower.handrail.segment.13.1",
+      "zone": "passage",
+      "position": [
+        -1.62,
+        -3.873333,
+        20.235
+      ],
+      "size": [
+        0.09,
+        0.08,
+        0.308
+      ],
+      "surface": "steel",
+      "role": "railing",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.lower.handrail.post.13.1",
+      "zone": "passage",
+      "position": [
+        -1.62,
+        -4.323333,
+        20.235
+      ],
+      "size": [
+        0.055,
+        0.91,
+        0.055
+      ],
+      "surface": "steel",
+      "role": "railing",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.lower.handrail.base.13.1",
+      "zone": "passage",
+      "position": [
+        -1.62,
+        -4.840333,
+        20.235
+      ],
+      "size": [
+        0.13,
+        0.025,
+        0.13
+      ],
+      "surface": "brass",
+      "role": "prop",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.upper.tread.14",
+      "zone": "passage",
+      "position": [
+        -4.55,
+        -2.516667,
+        23.715
+      ],
+      "size": [
+        1.8,
+        0.18,
+        0.29
+      ],
+      "surface": "steel",
+      "role": "stair",
+      "collision": true
+    },
+    {
+      "id": "stair.v3.upper.nosing.14",
+      "zone": "passage",
+      "position": [
+        -4.55,
+        -2.412667,
+        23.824
+      ],
+      "size": [
+        1.75,
+        0.028,
+        0.045
+      ],
+      "surface": "brass",
+      "role": "prop",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.upper.riser-face.14",
+      "zone": "passage",
+      "position": [
+        -4.55,
+        -2.513333,
+        23.575
+      ],
+      "size": [
+        1.77,
+        0.156333,
+        0.028
+      ],
+      "surface": "steel",
+      "role": "prop",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.upper.handrail.segment.14.-1",
+      "zone": "passage",
+      "position": [
+        -5.38,
+        -1.446667,
+        23.715
+      ],
+      "size": [
+        0.09,
+        0.08,
+        0.308
+      ],
+      "surface": "steel",
+      "role": "railing",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.upper.handrail.segment.14.1",
+      "zone": "passage",
+      "position": [
+        -3.72,
+        -1.446667,
+        23.715
+      ],
+      "size": [
+        0.09,
+        0.08,
+        0.308
+      ],
+      "surface": "steel",
+      "role": "railing",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.lower.tread.14",
+      "zone": "passage",
+      "position": [
+        -2.45,
+        -5.116667,
+        19.945
+      ],
+      "size": [
+        1.8,
+        0.18,
+        0.29
+      ],
+      "surface": "steel",
+      "role": "stair",
+      "collision": true
+    },
+    {
+      "id": "stair.v3.lower.nosing.14",
+      "zone": "passage",
+      "position": [
+        -2.45,
+        -5.012667,
+        19.836
+      ],
+      "size": [
+        1.75,
+        0.028,
+        0.045
+      ],
+      "surface": "brass",
+      "role": "prop",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.lower.riser-face.14",
+      "zone": "passage",
+      "position": [
+        -2.45,
+        -5.113333,
+        20.085
+      ],
+      "size": [
+        1.77,
+        0.156333,
+        0.028
+      ],
+      "surface": "steel",
+      "role": "prop",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.lower.handrail.segment.14.-1",
+      "zone": "passage",
+      "position": [
+        -3.28,
+        -4.046667,
+        19.945
+      ],
+      "size": [
+        0.09,
+        0.08,
+        0.308
+      ],
+      "surface": "steel",
+      "role": "railing",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.lower.handrail.segment.14.1",
+      "zone": "passage",
+      "position": [
+        -1.62,
+        -4.046667,
+        19.945
+      ],
+      "size": [
+        0.09,
+        0.08,
+        0.308
+      ],
+      "surface": "steel",
+      "role": "railing",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.shaft.side.-5.55",
+      "zone": "passage",
+      "position": [
+        -5.55,
+        -2.7,
+        21.83
+      ],
+      "size": [
+        0.2,
+        5.4,
+        7.96
+      ],
+      "surface": "concrete",
+      "role": "wall",
+      "collision": true
+    },
+    {
+      "id": "stair.v3.shaft.side.-1.45",
+      "zone": "passage",
+      "position": [
+        -1.4,
+        -2.7,
+        21.83
+      ],
+      "size": [
+        0.3,
+        5.4,
+        7.96
+      ],
+      "surface": "concrete",
+      "role": "wall",
+      "collision": true
+    },
+    {
+      "id": "stair.v3.shaft.end",
+      "zone": "passage",
+      "position": [
+        -3.5,
+        -1.1,
+        25.76
+      ],
+      "size": [
+        4.3,
+        8.6,
+        0.2
+      ],
+      "surface": "concrete",
+      "role": "wall",
+      "collision": true
+    },
+    {
+      "id": "stair.v3.shaft.divider",
+      "zone": "passage",
+      "position": [
+        -3.5,
+        -1,
+        21.83
+      ],
+      "size": [
+        0.3,
+        8.4,
+        4.06
+      ],
+      "surface": "concrete",
+      "role": "wall",
+      "collision": true
+    },
+    {
+      "id": "stair.v3.top.landing.guard",
+      "zone": "passage",
+      "position": [
+        -3.5,
+        1.6,
+        18.995
+      ],
+      "size": [
+        0.3,
+        3.2,
+        1.61
+      ],
+      "surface": "concrete",
+      "role": "wall",
+      "collision": true
+    },
+    {
+      "id": "stair.v3.shaft.ceiling",
+      "zone": "passage",
+      "position": [
+        -3.5,
+        3.3,
+        22
+      ],
+      "size": [
+        4.3,
+        0.2,
+        7.62
+      ],
+      "surface": "concrete",
+      "role": "ceiling",
+      "collision": true
+    },
+    {
+      "id": "stair.v3.wayfinding.top",
+      "zone": "passage",
+      "position": [
+        -4.55,
+        2.5,
+        18.27
+      ],
+      "size": [
+        0.38,
+        0.16,
+        0.05
+      ],
+      "surface": "brass",
+      "role": "prop",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.wayfinding.turn",
+      "zone": "passage",
+      "position": [
+        -3.5,
+        -0.9,
+        25.5
+      ],
+      "size": [
+        0.38,
+        0.16,
+        0.05
+      ],
+      "surface": "brass",
+      "role": "prop",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.wayfinding.bottom",
+      "zone": "passage",
+      "position": [
+        -2.45,
+        -2.5,
+        18.27
+      ],
+      "size": [
+        0.38,
+        0.16,
+        0.05
+      ],
+      "surface": "brass",
+      "role": "prop",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.wall-light.upper.1",
+      "zone": "passage",
+      "position": [
+        -5.405,
+        -0.38,
+        20.65
+      ],
+      "size": [
+        0.06,
+        0.14,
+        0.23
+      ],
+      "surface": "brass",
+      "role": "prop",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.wall-light.upper.2",
+      "zone": "passage",
+      "position": [
+        -5.405,
+        -0.88,
+        21.5
+      ],
+      "size": [
+        0.06,
+        0.14,
+        0.23
+      ],
+      "surface": "brass",
+      "role": "prop",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.wall-light.upper.3",
+      "zone": "passage",
+      "position": [
+        -5.405,
+        -1.38,
+        22.35
+      ],
+      "size": [
+        0.06,
+        0.14,
+        0.23
+      ],
+      "surface": "brass",
+      "role": "prop",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.wall-light.upper.4",
+      "zone": "passage",
+      "position": [
+        -5.405,
+        -1.88,
+        23.2
+      ],
+      "size": [
+        0.06,
+        0.14,
+        0.23
+      ],
+      "surface": "brass",
+      "role": "prop",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.wall-light.lower.1",
+      "zone": "passage",
+      "position": [
+        -1.595,
+        -0.38,
+        20.65
+      ],
+      "size": [
+        0.06,
+        0.14,
+        0.23
+      ],
+      "surface": "brass",
+      "role": "prop",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.wall-light.lower.2",
+      "zone": "passage",
+      "position": [
+        -1.595,
+        -0.88,
+        21.5
+      ],
+      "size": [
+        0.06,
+        0.14,
+        0.23
+      ],
+      "surface": "brass",
+      "role": "prop",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.wall-light.lower.3",
+      "zone": "passage",
+      "position": [
+        -1.595,
+        -1.38,
+        22.35
+      ],
+      "size": [
+        0.06,
+        0.14,
+        0.23
+      ],
+      "surface": "brass",
+      "role": "prop",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.wall-light.lower.4",
+      "zone": "passage",
+      "position": [
+        -1.595,
+        -1.88,
+        23.2
+      ],
+      "size": [
+        0.06,
+        0.14,
+        0.23
+      ],
+      "surface": "brass",
+      "role": "prop",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.hq.transition.divider-infill-wall",
+      "zone": "passage",
+      "position": [
+        -3.5,
+        -2.7,
+        18.825
+      ],
+      "size": [
+        0.3,
+        5.4,
+        1.95
+      ],
+      "surface": "concrete",
+      "role": "wall",
+      "collision": true
+    },
+    {
+      "id": "stair.v3.hq.transition.divider-foot-trim",
+      "zone": "passage",
+      "position": [
+        -3.327,
+        -5.08,
+        18.825
+      ],
+      "size": [
+        0.028,
+        0.13,
+        1.89
+      ],
+      "surface": "steel",
+      "role": "prop",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.hq.transition.return-wayfinding",
+      "zone": "passage",
+      "position": [
+        -3.327,
+        -3.47,
+        18.9
+      ],
+      "size": [
+        0.038,
+        0.22,
+        0.25
+      ],
+      "surface": "brass",
+      "role": "prop",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.portal.bookstore.left-reveal",
+      "zone": "passage",
+      "position": [
+        -5.385,
+        1.185,
+        18.205
+      ],
+      "size": [
+        0.05,
+        2.32,
+        0.06
+      ],
+      "surface": "wood",
+      "role": "prop",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.portal.bookstore.right-reveal",
+      "zone": "passage",
+      "position": [
+        -3.715,
+        1.185,
+        18.205
+      ],
+      "size": [
+        0.05,
+        2.32,
+        0.06
+      ],
+      "surface": "wood",
+      "role": "prop",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.portal.bookstore.head-reveal",
+      "zone": "passage",
+      "position": [
+        -4.55,
+        2.415,
+        18.205
+      ],
+      "size": [
+        1.78,
+        0.075,
+        0.06
+      ],
+      "surface": "wood",
+      "role": "prop",
+      "collision": false
+    },
+    {
+      "id": "stair.v3.shaft.side.upper.left",
+      "zone": "passage",
+      "position": [
+        -5.55,
+        1.6,
+        22
+      ],
+      "size": [
+        0.2,
+        3.2,
+        7.62
+      ],
+      "surface": "concrete",
+      "role": "wall",
+      "collision": true
+    },
+    {
+      "id": "stair.v3.shaft.side.upper.right",
+      "zone": "passage",
+      "position": [
+        -1.4,
+        1.6,
+        22
+      ],
+      "size": [
+        0.3,
+        3.2,
+        7.62
+      ],
+      "surface": "concrete",
+      "role": "wall",
+      "collision": true
+    },
+    {
+      "id": "bookstore.v3.ENT-01",
+      "zone": "bookshop",
+      "position": [
+        0,
+        0.0125,
+        0.92
+      ],
+      "size": [
+        2.1,
+        0.025,
+        1.25
+      ],
+      "surface": "stone",
+      "role": "prop",
+      "collision": false
+    },
+    {
+      "id": "bookstore.v3.WIN-L01",
+      "zone": "bookshop",
+      "position": [
+        3.65,
+        0.38,
+        1.26
+      ],
+      "size": [
+        2.1,
+        0.76,
+        0.7
+      ],
+      "surface": "brass",
+      "role": "prop",
+      "collision": true
+    },
+    {
+      "id": "bookstore.v3.WIN-R01",
+      "zone": "bookshop",
+      "position": [
+        -3.65,
+        0.38,
+        1.26
+      ],
+      "size": [
+        2.1,
+        0.76,
+        0.7
+      ],
+      "surface": "brass",
+      "role": "prop",
+      "collision": true
+    },
+    {
+      "id": "bookstore.v3.READ-01",
+      "zone": "bookshop",
+      "position": [
+        4.72,
+        0.5,
+        3.34
+      ],
+      "size": [
+        0.82,
+        1,
+        0.86
+      ],
+      "surface": "green",
+      "role": "prop",
+      "collision": true
+    },
+    {
+      "id": "bookstore.v3.READ-02",
+      "zone": "bookshop",
+      "position": [
+        2.93,
+        0.5,
+        3.34
+      ],
+      "size": [
+        0.82,
+        1,
+        0.86
+      ],
+      "surface": "green",
+      "role": "prop",
+      "collision": true
+    },
+    {
+      "id": "bookstore.v3.READ-03",
+      "zone": "bookshop",
+      "position": [
+        3.825,
+        0.24,
+        4.17
+      ],
+      "size": [
+        0.7,
+        0.48,
+        0.58
+      ],
+      "surface": "green",
+      "role": "prop",
+      "collision": true
+    },
+    {
+      "id": "bookstore.v3.LIB-L01",
+      "zone": "bookshop",
+      "position": [
+        5.55,
+        1.44,
+        5.95
+      ],
+      "size": [
+        0.68,
+        2.88,
+        2.18
+      ],
+      "surface": "wood",
+      "role": "prop",
+      "collision": true
+    },
+    {
+      "id": "bookstore.v3.LIB-L02",
+      "zone": "bookshop",
+      "position": [
+        5.55,
+        1.44,
+        8.51
+      ],
+      "size": [
+        0.68,
+        2.88,
+        2.18
+      ],
+      "surface": "wood",
+      "role": "prop",
+      "collision": true
+    },
+    {
+      "id": "bookstore.v3.LIB-L03",
+      "zone": "bookshop",
+      "position": [
+        5.55,
+        1.44,
+        11.07
+      ],
+      "size": [
+        0.68,
+        2.88,
+        2.18
+      ],
+      "surface": "wood",
+      "role": "prop",
+      "collision": true
+    },
+    {
+      "id": "bookstore.v3.LIB-R01",
+      "zone": "bookshop",
+      "position": [
+        -5.55,
+        1.44,
+        5.95
+      ],
+      "size": [
+        0.68,
+        2.88,
+        2.18
+      ],
+      "surface": "wood",
+      "role": "prop",
+      "collision": true
+    },
+    {
+      "id": "bookstore.v3.LIB-R02",
+      "zone": "bookshop",
+      "position": [
+        -5.55,
+        1.44,
+        8.51
+      ],
+      "size": [
+        0.68,
+        2.88,
+        2.18
+      ],
+      "surface": "wood",
+      "role": "prop",
+      "collision": true
+    },
+    {
+      "id": "bookstore.v3.LIB-R03",
+      "zone": "bookshop",
+      "position": [
+        -5.55,
+        1.44,
+        11.07
+      ],
+      "size": [
+        0.68,
+        2.88,
+        2.18
+      ],
+      "surface": "wood",
+      "role": "prop",
+      "collision": true
+    },
+    {
+      "id": "bookstore.v3.ISLE-L01",
+      "zone": "bookshop",
+      "position": [
+        3.15,
+        0.74,
+        6.55
+      ],
+      "size": [
+        0.76,
+        1.48,
+        1.8
+      ],
+      "surface": "wood",
+      "role": "prop",
+      "collision": true
+    },
+    {
+      "id": "bookstore.v3.ISLE-L02",
+      "zone": "bookshop",
+      "position": [
+        3.15,
+        0.69,
+        10.15
+      ],
+      "size": [
+        0.76,
+        1.38,
+        1.8
+      ],
+      "surface": "wood",
+      "role": "prop",
+      "collision": true
+    },
+    {
+      "id": "bookstore.v3.ISLE-R01",
+      "zone": "bookshop",
+      "position": [
+        -3.15,
+        0.725,
+        6.55
+      ],
+      "size": [
+        0.76,
+        1.45,
+        1.8
+      ],
+      "surface": "wood",
+      "role": "prop",
+      "collision": true
+    },
+    {
+      "id": "bookstore.v3.FEATURE-R01",
+      "zone": "bookshop",
+      "position": [
+        -3.05,
+        0.41,
+        10.45
+      ],
+      "size": [
+        1.1,
+        0.82,
+        1.22
+      ],
+      "surface": "wood",
+      "role": "prop",
+      "collision": true
+    },
+    {
+      "id": "bookstore.v3.CASH-01",
+      "zone": "bookshop",
+      "position": [
+        4.35,
+        0.51,
+        14.4
+      ],
+      "size": [
+        2.4,
+        1.02,
+        0.75
+      ],
+      "surface": "wood",
+      "role": "prop",
+      "collision": true
+    },
+    {
+      "id": "bookstore.v3.CASH-02",
+      "zone": "bookshop",
+      "position": [
+        4.18,
+        0.38,
+        15.47
+      ],
+      "size": [
+        0.51,
+        0.76,
+        0.51
+      ],
+      "surface": "wood",
+      "role": "prop",
+      "collision": true
+    },
+    {
+      "id": "bookstore.v3.STOCK-01",
+      "zone": "bookshop",
+      "position": [
+        5.52,
+        1.025,
+        16.68
+      ],
+      "size": [
+        0.62,
+        2.05,
+        1.28
+      ],
+      "surface": "wood",
+      "role": "prop",
+      "collision": true
+    },
+    {
+      "id": "bookstore.v3.ARCH-01",
+      "zone": "bookshop",
+      "position": [
+        2,
+        1.39,
+        17.5
+      ],
+      "size": [
+        3.3,
+        2.78,
+        0.6
+      ],
+      "surface": "wood",
+      "role": "prop",
+      "collision": true
+    },
+    {
+      "id": "hq.v2.CMD-01",
+      "zone": "hq",
+      "position": [
+        -2.72,
+        -4.7700000000000005,
+        9.1
+      ],
+      "size": [
+        3.05,
+        0.86,
+        1.6
+      ],
+      "surface": "steel",
+      "role": "prop",
+      "collision": true
+    },
+    {
+      "id": "hq.v2.CMD-02",
+      "zone": "hq",
+      "position": [
+        -2.7,
+        -4.79,
+        12.25
+      ],
+      "size": [
+        2.45,
+        0.82,
+        0.78
+      ],
+      "surface": "steel",
+      "role": "prop",
+      "collision": true
+    },
+    {
+      "id": "hq.v2.CMD-03",
+      "zone": "hq",
+      "position": [
+        -2.8,
+        -4.7700000000000005,
+        6.65
+      ],
+      "size": [
+        2.15,
+        0.86,
+        1
+      ],
+      "surface": "steel",
+      "role": "prop",
+      "collision": true
+    },
+    {
+      "id": "hq.v2.CMD-04",
+      "zone": "hq",
+      "position": [
+        -4.35,
+        -4.1,
+        4.7
+      ],
+      "size": [
+        0.1,
+        2.2,
+        2.4
+      ],
+      "surface": "steel",
+      "role": "prop",
+      "collision": false
+    },
+    {
+      "id": "hq.v2.WORK-A1",
+      "zone": "hq",
+      "position": [
+        -9.2,
+        -4.815,
+        5
+      ],
+      "size": [
+        1.55,
+        0.77,
+        0.78
+      ],
+      "surface": "steel",
+      "role": "prop",
+      "collision": true
+    },
+    {
+      "id": "hq.v2.WORK-A2",
+      "zone": "hq",
+      "position": [
+        -9.2,
+        -4.815,
+        9.1
+      ],
+      "size": [
+        1.55,
+        0.77,
+        0.78
+      ],
+      "surface": "steel",
+      "role": "prop",
+      "collision": true
+    },
+    {
+      "id": "hq.v2.WORK-A3",
+      "zone": "hq",
+      "position": [
+        -9.2,
+        -4.815,
+        13.2
+      ],
+      "size": [
+        1.55,
+        0.77,
+        0.78
+      ],
+      "surface": "steel",
+      "role": "prop",
+      "collision": true
+    },
+    {
+      "id": "hq.v2.WORK-B1",
+      "zone": "hq",
+      "position": [
+        -6,
+        -4.815,
+        5
+      ],
+      "size": [
+        1.55,
+        0.77,
+        0.78
+      ],
+      "surface": "steel",
+      "role": "prop",
+      "collision": true
+    },
+    {
+      "id": "hq.v2.WORK-B2",
+      "zone": "hq",
+      "position": [
+        -6,
+        -4.815,
+        9.1
+      ],
+      "size": [
+        1.55,
+        0.77,
+        0.78
+      ],
+      "surface": "steel",
+      "role": "prop",
+      "collision": true
+    },
+    {
+      "id": "hq.v2.WORK-B3",
+      "zone": "hq",
+      "position": [
+        -6,
+        -4.815,
+        13.2
+      ],
+      "size": [
+        1.55,
+        0.77,
+        0.78
+      ],
+      "surface": "steel",
+      "role": "prop",
+      "collision": true
+    },
+    {
+      "id": "hq.v2.REP-01",
+      "zone": "hq",
+      "position": [
+        -8.1,
+        -4.76,
+        16.3
+      ],
+      "size": [
+        3.4,
+        0.88,
+        0.85
+      ],
+      "surface": "steel",
+      "role": "prop",
+      "collision": true
+    },
+    {
+      "id": "hq.v2.REP-02",
+      "zone": "hq",
+      "position": [
+        -5.25,
+        -4.7,
+        16.65
+      ],
+      "size": [
+        0.8,
+        1,
+        0.55
+      ],
+      "surface": "steel",
+      "role": "prop",
+      "collision": true
+    },
+    {
+      "id": "hq.v2.SRV-01",
+      "zone": "hq",
+      "position": [
+        8.85,
+        -4.0600000000000005,
+        7.5
+      ],
+      "size": [
+        1.05,
+        2.28,
+        0.82
+      ],
+      "surface": "steel",
+      "role": "prop",
+      "collision": true
+    },
+    {
+      "id": "hq.v2.SRV-02",
+      "zone": "hq",
+      "position": [
+        8.85,
+        -4.0600000000000005,
+        8.75
+      ],
+      "size": [
+        1.05,
+        2.28,
+        0.82
+      ],
+      "surface": "steel",
+      "role": "prop",
+      "collision": true
+    },
+    {
+      "id": "hq.v2.SRV-03",
+      "zone": "hq",
+      "position": [
+        8.85,
+        -4.0600000000000005,
+        10
+      ],
+      "size": [
+        1.05,
+        2.28,
+        0.82
+      ],
+      "surface": "steel",
+      "role": "prop",
+      "collision": true
+    },
+    {
+      "id": "hq.v2.SRV-04",
+      "zone": "hq",
+      "position": [
+        8.85,
+        -4.0600000000000005,
+        11.25
+      ],
+      "size": [
+        1.05,
+        2.28,
+        0.82
+      ],
+      "surface": "steel",
+      "role": "prop",
+      "collision": true
+    },
+    {
+      "id": "hq.v2.SRV-05",
+      "zone": "hq",
+      "position": [
+        8.85,
+        -4.0600000000000005,
+        12.5
+      ],
+      "size": [
+        1.05,
+        2.28,
+        0.82
+      ],
+      "surface": "steel",
+      "role": "prop",
+      "collision": true
+    },
+    {
+      "id": "hq.v2.SRV-06",
+      "zone": "hq",
+      "position": [
+        8.85,
+        -4.0600000000000005,
+        13.75
+      ],
+      "size": [
+        1.05,
+        2.28,
+        0.82
+      ],
+      "surface": "steel",
+      "role": "prop",
+      "collision": true
+    },
+    {
+      "id": "hq.v2.UPS-01",
+      "zone": "hq",
+      "position": [
+        9.15,
+        -4.3,
+        16.05
+      ],
+      "size": [
+        1.3,
+        1.8,
+        0.8
+      ],
+      "surface": "steel",
+      "role": "prop",
+      "collision": true
+    },
+    {
+      "id": "hq.v2.MEP-01",
+      "zone": "hq",
+      "position": [
+        6.6,
+        -4.375,
+        16.1
+      ],
+      "size": [
+        0.55,
+        1.65,
+        0.8
+      ],
+      "surface": "steel",
+      "role": "prop",
+      "collision": true
+    },
+    {
+      "id": "hq.v2.LOU-01",
+      "zone": "hq",
+      "position": [
+        7.65,
+        -4.775,
+        4.2
+      ],
+      "size": [
+        2.45,
+        0.85,
+        0.86
+      ],
+      "surface": "wood",
+      "role": "prop",
+      "collision": true
+    },
+    {
+      "id": "hq.v2.LOU-02",
+      "zone": "hq",
+      "position": [
+        5.25,
+        -4.75,
+        3.2
+      ],
+      "size": [
+        0.88,
+        0.9,
+        0.84
+      ],
+      "surface": "wood",
+      "role": "prop",
+      "collision": true
+    },
+    {
+      "id": "hq.v2.LOU-03",
+      "zone": "hq",
+      "position": [
+        7.4,
+        -4.98,
+        2.8
+      ],
+      "size": [
+        1.25,
+        0.44,
+        0.75
+      ],
+      "surface": "wood",
+      "role": "prop",
+      "collision": true
+    },
+    {
+      "id": "hq.v2.LOU-04",
+      "zone": "hq",
+      "position": [
+        10.03,
+        -4.6000000000000005,
+        4.3
+      ],
+      "size": [
+        0.55,
+        1.2,
+        1.1
+      ],
+      "surface": "wood",
+      "role": "prop",
+      "collision": true
+    },
+    {
+      "id": "hq.v2.PAN-01",
+      "zone": "hq",
+      "position": [
+        9.2,
+        -4.75,
+        0.6
+      ],
+      "size": [
+        2.2,
+        0.9,
+        0.62
+      ],
+      "surface": "brass",
+      "role": "prop",
+      "collision": true
+    },
+    {
+      "id": "hq.v2.STO-01",
+      "zone": "hq",
+      "position": [
+        -9.8,
+        -4.3,
+        1
+      ],
+      "size": [
+        0.72,
+        1.8,
+        2
+      ],
+      "surface": "concrete",
+      "role": "prop",
+      "collision": true
+    },
+    {
+      "id": "hq.v2.STO-02",
+      "zone": "hq",
+      "position": [
+        -7.3,
+        -4.45,
+        1
+      ],
+      "size": [
+        1.15,
+        1.5,
+        0.58
+      ],
+      "surface": "concrete",
+      "role": "prop",
+      "collision": true
+    },
+    {
+      "id": "hq.v2.LORE-01",
+      "zone": "hq",
+      "position": [
+        -4.2,
+        -4.2250000000000005,
+        1.55
+      ],
+      "size": [
+        0.11,
+        1.95,
+        2.2
+      ],
+      "surface": "steel",
+      "role": "prop",
+      "collision": false
+    },
+    {
+      "id": "hq.v2.server.glass.west.before-door",
+      "zone": "hq",
+      "position": [
+        6.25,
+        -3,
+        9.825
+      ],
+      "size": [
+        0.08,
+        4.4,
+        6.65
+      ],
+      "surface": "glass",
+      "role": "wall",
+      "collision": true
+    },
+    {
+      "id": "hq.v2.server.glass.west.after-door",
+      "zone": "hq",
+      "position": [
+        6.25,
+        -3,
+        14.524999999999999
+      ],
+      "size": [
+        0.08,
+        4.4,
+        0.15000000000000036
+      ],
+      "surface": "glass",
+      "role": "wall",
+      "collision": true
+    },
+    {
+      "id": "hq.v2.server.glass.door-header",
+      "zone": "hq",
+      "position": [
+        6.25,
+        -1.8,
+        13.8
+      ],
+      "size": [
+        0.08,
+        2,
+        1.3
+      ],
+      "surface": "glass",
+      "role": "wall",
+      "collision": true
+    },
+    {
+      "id": "hq.v2.server.glass.south",
+      "zone": "hq",
+      "position": [
+        8.5,
+        -3,
+        6.5
+      ],
+      "size": [
+        4.5,
+        4.4,
+        0.08
+      ],
+      "surface": "glass",
+      "role": "wall",
+      "collision": true
+    },
+    {
+      "id": "hq.v2.server.glass.north",
+      "zone": "hq",
+      "position": [
+        8.5,
+        -3,
+        14.6
+      ],
+      "size": [
+        4.5,
+        4.4,
+        0.08
+      ],
+      "surface": "glass",
+      "role": "wall",
+      "collision": true
+    },
+    {
+      "id": "hq.v2.server.door-open-leaf.visual-only",
+      "zone": "hq",
+      "position": [
+        6.36,
+        -4,
+        12.48
+      ],
+      "size": [
+        0.045,
+        2.4,
+        1.27
+      ],
+      "surface": "steel",
+      "role": "prop",
+      "collision": false
+    },
+    {
+      "id": "bookstore.review-only.hidden-shelf-closed",
+      "zone": "bookshop",
+      "position": [
+        -4.55,
+        1.2,
+        17.48
+      ],
+      "size": [
+        1.9,
+        2.4,
+        0.7
+      ],
+      "surface": "wood",
+      "role": "prop",
+      "collision": false
+    }
+  ],
+  "gates": {
+    "design": "M2_OWNER_ACCEPTED_DEC_024",
+    "form": "PENDING",
+    "runtime": "PENDING"
+  },
+  "note": "All collidable browser boxes and one additional visual-only closed shelf pose for Blender. Do not add duplicate shelf to browser or treat GLB as a validated collider source."
+}

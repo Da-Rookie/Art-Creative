@@ -6,6 +6,14 @@
 
 > You are joining an ongoing project. **Read the repository before editing.** The user has approved implementation handoff and explicitly authorized publication of these two instructions, but acceptance of these files **does not ratify pending design numbers, authorize paid generation, or authorize a production release**.
 
+## Latest M2 → M4 handoff override (2026-10-20; DEC-024)
+
+**Current stage:** The owner has completed and accepted the latest mobile browser walkthrough of the actual connected Bookstore V3 → Stair V3 → HQ V2 blockout (including follow-up patches for stair anti-fall walls, secret doorway, opaque book archive, full stair-height walls and facade corner glitches). The owner explicitly requests **ChatGPT Work + headless Blender asset authoring** next. Read `production/M4_WORK_BLENDER_PRODUCTION_HANDOFF.md` immediately after this AGENTS.md. The M2 walkthrough **acceptance is an owner observation, not independently measured CI/FPS or final Form/Runtime Gate**.
+
+**Supersession:** Older paragraphs in this file about unapproved M2 coordinates / creating the first greybox refer to the repo's INITIAL stage; DEC-020 to DEC-024 supersede them. Current connected runtime `src/world/layout.ts` and room V3/V2 manifests, not obsolete M2 packets, govern real Blender geometry. In Work, verify actual Blender executable, then run `scripts/blender/m2_two_rooms_blockout.py` via its V3 exporter; the old direct `scripts/blender/m4_blender_review.py` authoring CLI is intentionally retired. Do not redo PRD/blockout planning.
+
+**M4 authority:** Owner authorizes **local, reversible, Blender-based high-fidelity model/asset creation**, with HQ much more detailed than Bookstore, but no purchased/provider-generated assets, third-party uploads, logo modification, main merge, Vercel deployment or final Form/Runtime approval. Preserve existing tested physical journey and mobile controls; report actual Blender-generated .blend, GLB and view evidence before requesting later signoff.
+
 ## Mission
 
 Build a **playable, production-quality, desktop-first browser-native third-person 3D exploration experience**, not just a static 3D landing page or polished render. The product is **Art Creative**; the hidden underground headquarters is **DedDrop**.
@@ -100,6 +108,14 @@ At each milestone, communicate:
 
 **Never label a greybox, mockup, single screenshot or passing TypeScript build as production-complete.**
 
-## First action for a new Work agent
+## First action for a new Work agent — CURRENT M4 (DEC-024)
 
-Read the sources above, perform a concise repository/status audit, then **begin the authorized playable-foundation implementation** (tooling, running Canvas, physics, controller, camera, safe scene scaffolding) on a feature branch while preparing dimensioned Function Gate evidence. Refer to `docs/IMPLEMENTATION_HANDOFF.md` for deliverables, sequencing and explicit stop conditions. Do not restart the PRD brainstorming process.
+**The previous instruction to create a new greybox from main is HISTORICAL ONLY.** The owner already accepted the connected M2 mobile walkthrough. Work must continue on existing `feat/engine-foundation`; do not reconstruct the player foundation, rerun PRD brainstorming or use old room-layout packets.
+
+1. Read `production/M4_ACTIVE_GEOMETRY_AUTHORITY.json` and `production/M4_WORK_BLENDER_PRODUCTION_HANDOFF.md` immediately after this file. Confirm latest branch HEAD and current 208-part Stair V3 source.
+2. Run `node scripts/verify-m4-source-authority.mjs` to reject old/incorrect room geometry before Blender.
+3. Run tests and the LIVE V3 exporter `node --import tsx scripts/export-connected-blockout.mts`; perform the native Blender preflight and build using `scripts/blender/m2_two_rooms_blockout.py` with Work's actual Blender binary.
+4. Save and inspect a REAL editable Blender `.blend`, review renders, 5 Boolean openings, original-logo SHA and export receipt. Start high-detail authoring with HQ V2's 16-zone, 188-group specification, then the 50 Bookstore groups and Stair V3 details.
+5. Protect all tested M2 passage/collider/shelf behavior; request separate owner Form Gate approval before replacing runtime assets. No paid provider, `main` merge, Vercel or public deploy without explicit instruction.
+
+Older paragraphs above describing M2 dimensions as PROPOSED are the historical V1 planning viewpoint, superseded for ACTIVE V3 geometry by DEC-020 through DEC-024. Real FPS and M4 Form/M5 Runtime are still pending.

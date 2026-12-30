@@ -1,0 +1,39 @@
+{
+  "schema": "deddrop.function-validation-summary.v1",
+  "status": "OWNER_APPROVED_FUNCTION_BLOCKOUT_UPSTREAM_VALIDATOR_HISTORICAL_FAIL",
+  "rooms": [
+    {
+      "roomId": "bookshop",
+      "validatorExitCode": 1,
+      "gateStatus": "OWNER_APPROVED_M2_A_D_FUNCTION_BLOCKOUT",
+      "expectedFailures": "Historical validator failure predates 2026-10-20 Product Owner M2 A-D approval. Function approval now recorded but upstream validator not rerun; Meshy-only provider/pricing/positive-credit schema still incompatible with procedural zero-credit method.",
+      "historicalValidatorExitCode": 1
+    },
+    {
+      "roomId": "passage",
+      "validatorExitCode": 1,
+      "gateStatus": "OWNER_APPROVED_M2_A_D_FUNCTION_BLOCKOUT",
+      "expectedFailures": "Historical validator failure predates 2026-10-20 Product Owner M2 A-D approval. Function approval now recorded but upstream validator not rerun; Meshy-only provider/pricing/positive-credit schema still incompatible with procedural zero-credit method.",
+      "historicalValidatorExitCode": 1
+    },
+    {
+      "roomId": "deddrop-hq",
+      "validatorExitCode": 1,
+      "gateStatus": "OWNER_APPROVED_M2_A_D_FUNCTION_BLOCKOUT",
+      "expectedFailures": "Historical validator failure predates 2026-10-20 Product Owner M2 A-D approval. Function approval now recorded but upstream validator not rerun; Meshy-only provider/pricing/positive-credit schema still incompatible with procedural zero-credit method.",
+      "historicalValidatorExitCode": 1
+    }
+  ],
+  "paidCreditsUsed": 0,
+  "sourceSha256": "3f08a065e1c3f0e55b3f0bf7b33855d3ce81bd2563acd9c3c7414a6753cbcbad",
+  "ownerApproval": {
+    "approvedAt": "2026-10-20",
+    "approvedBy": "Product Owner",
+    "statement": "Setujui M2 A-D",
+    "scope": "Function blockout, geometry, openings, gameplay circulation, references only",
+    "upstreamValidatorPassed": false,
+    "formGatePassed": false,
+    "runtimeGatePassed": false,
+    "paidGenerationAuthorized": false
+  }
+}

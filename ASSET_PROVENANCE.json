@@ -1,0 +1,77 @@
+{
+  "schema": "deddrop.asset-provenance.v1",
+  "status": "M2_ACCEPTED_RUNTIME_AND_M4_NATIVE_REVIEW_CANDIDATES",
+  "assets": [
+    {
+      "id": "hq.identity_wall",
+      "source": "public/assets/brand/deddrop/deddrop-logo-original.jpeg",
+      "origin": "User supplied, unchanged existing repository asset",
+      "sha256": "b93279dc28105205aa8f6242b55b1f004f20056cae0a2a7f639a6ba11747542f",
+      "dimensions": [
+        1536,
+        858
+      ],
+      "processing": "None; full UV frame, sRGB, unlit, tone mapping disabled",
+      "publicCommercialRights": "PENDING_OWNER_CONFIRMATION"
+    },
+    {
+      "id": "operative-engineering-proxy",
+      "source": "src/game/OperativeProxy.tsx",
+      "origin": "Original procedural geometry and skeleton authored for this project",
+      "animation": "Original procedural in-place joint motion driven by actual controller speed",
+      "status": "UNAPPROVED_VISUAL_PROXY_NOT_FINAL_CHARACTER",
+      "externalAssets": []
+    },
+    {
+      "id": "world-validation-geometry",
+      "source": "src/world/layout.ts",
+      "origin": "Original procedural candidate derived from project V1.1 proposals",
+      "status": "PROPOSED_NOT_FINAL_GEOMETRY",
+      "externalAssets": []
+    },
+    {
+      "id": "book-instances-and-signage",
+      "source": "src/world/World.tsx",
+      "origin": "Original procedural envelopes and CanvasTexture text using system fonts",
+      "status": "PROTOTYPE",
+      "externalAssets": []
+    },
+    {
+      "id": "world-art-direction-pass",
+      "source": "src/world/art-pass-plan.ts + src/world/ArtDirectionPass.tsx",
+      "origin": "Original procedural, geometry-aligned, instanced visual-only dressing",
+      "status": "REVERSIBLE_VISUAL_CANDIDATE_NOT_FINAL_M4_ASSET",
+      "authoring": "Six reusable InstancedMesh material families; built-in boxes, no imported texture or 3D provider",
+      "collision": "None; all existing Rapier worldBoxes and shelf authority unchanged",
+      "qualityTiers": [
+        "low",
+        "medium",
+        "high"
+      ],
+      "externalAssets": []
+    },
+    {
+      "id": "m4-native-environment-candidates",
+      "source": [
+        "scripts/blender/m4_high_fidelity.py",
+        "scripts/blender/m4_asset_library.py",
+        "production/authoring/m4/material_tiles.py",
+        "production/authoring/m4/book_atlas.py"
+      ],
+      "native": "production/generated/m4-production/deddrop-M4-high-fidelity-review.blend",
+      "origin": "Original local Blender authoring on accepted Bookstore V3 / Stair V3 / HQ V2. Original procedural PBR maps and fictional text/jacket artwork. No external models or paid providers.",
+      "provenanceReceipt": "production/generated/m4-production/authoring-receipt.json",
+      "status": "FORM_REVIEW_CANDIDATE_NOT_RUNTIME_ADMITTED",
+      "fontNotices": "production/authoring/m4/licenses/; Blender built-in text and DejaVu Sans for original jacket atlas",
+      "scope": "188 HQ and 50 bookstore detail intentions mapped; reserved circulation/UI checks distinguished from geometry. All 16 HQ zones retained, two intentionally clear.",
+      "brand": "Canonical JPEG unchanged; base GLB embedded JPEG independently hashes to canonical source",
+      "externalAssets": [
+        "Blender-distributed font glyphs and DejaVu Sans under included permissive notices"
+      ],
+      "paidServicesUsed": [],
+      "creditsConsumed": 0
+    }
+  ],
+  "paidServicesUsed": [],
+  "creditsConsumed": 0
+}

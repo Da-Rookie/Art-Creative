@@ -1,0 +1,928 @@
+{
+  "schema": "game-room.plan-metadata.v1",
+  "roomId": "passage",
+  "style": "monochrome-engineering",
+  "projectionSource": "actual-meshes",
+  "projectionMethod": "Project the exact eight BoxGeometry vertices from runtime descriptors onto orthographic image plane; no generic symbolic substitutes.",
+  "layers": [
+    "lower-room",
+    "reflected-ceiling"
+  ],
+  "semanticLabelsOutsideImage": true,
+  "aiInspirationIncluded": false,
+  "aiInspirationReason": "",
+  "coverage": [
+    "room-outline",
+    "cutouts",
+    "openings",
+    "exterior-apron",
+    "main-sign",
+    "ingress-props",
+    "floor-markers",
+    "barriers",
+    "columns",
+    "circulation",
+    "placed-features"
+  ],
+  "coverageNotes": {
+    "main-sign": "Final public store name unresolved; no invented approved storefront brand.",
+    "columns": "No column geometry in current prototype; structural Form design pending.",
+    "floor-markers": "Route trace is review overlay only, not claimed runtime asset.",
+    "placed-features": "All exported box descriptors included; procedural visual embellishments outside the export require later parity audit.",
+    "cutouts": "Actual cell-subtracted wall apertures; not certified Blender Boolean export."
+  },
+  "objects": [
+    {
+      "id": "stair.upper.landing",
+      "zone": "passage",
+      "position": [
+        4.55,
+        -0.1,
+        18.9
+      ],
+      "size": [
+        1.8,
+        0.2,
+        1.8
+      ],
+      "surface": "concrete",
+      "role": "floor",
+      "collision": true
+    },
+    {
+      "id": "stair.lower.landing",
+      "zone": "passage",
+      "position": [
+        2.45,
+        -5.3,
+        18.9
+      ],
+      "size": [
+        1.8,
+        0.2,
+        1.8
+      ],
+      "surface": "concrete",
+      "role": "floor",
+      "collision": true
+    },
+    {
+      "id": "stair.turn.landing",
+      "zone": "passage",
+      "position": [
+        3.5,
+        -2.7,
+        24.76
+      ],
+      "size": [
+        3.9,
+        0.2,
+        1.8
+      ],
+      "surface": "concrete",
+      "role": "floor",
+      "collision": true
+    },
+    {
+      "id": "stair.upper.tread.1",
+      "zone": "passage",
+      "position": [
+        4.55,
+        -0.2633333333333333,
+        19.945
+      ],
+      "size": [
+        1.8,
+        0.18,
+        0.29
+      ],
+      "surface": "steel",
+      "role": "stair",
+      "collision": true
+    },
+    {
+      "id": "stair.lower.tread.1",
+      "zone": "passage",
+      "position": [
+        2.45,
+        -2.8633333333333333,
+        23.715
+      ],
+      "size": [
+        1.8,
+        0.18,
+        0.29
+      ],
+      "surface": "steel",
+      "role": "stair",
+      "collision": true
+    },
+    {
+      "id": "stair.upper.tread.2",
+      "zone": "passage",
+      "position": [
+        4.55,
+        -0.43666666666666665,
+        20.235
+      ],
+      "size": [
+        1.8,
+        0.18,
+        0.29
+      ],
+      "surface": "steel",
+      "role": "stair",
+      "collision": true
+    },
+    {
+      "id": "stair.lower.tread.2",
+      "zone": "passage",
+      "position": [
+        2.45,
+        -3.0366666666666666,
+        23.425
+      ],
+      "size": [
+        1.8,
+        0.18,
+        0.29
+      ],
+      "surface": "steel",
+      "role": "stair",
+      "collision": true
+    },
+    {
+      "id": "stair.upper.tread.3",
+      "zone": "passage",
+      "position": [
+        4.55,
+        -0.61,
+        20.525000000000002
+      ],
+      "size": [
+        1.8,
+        0.18,
+        0.29
+      ],
+      "surface": "steel",
+      "role": "stair",
+      "collision": true
+    },
+    {
+      "id": "stair.lower.tread.3",
+      "zone": "passage",
+      "position": [
+        2.45,
+        -3.21,
+        23.134999999999998
+      ],
+      "size": [
+        1.8,
+        0.18,
+        0.29
+      ],
+      "surface": "steel",
+      "role": "stair",
+      "collision": true
+    },
+    {
+      "id": "stair.upper.tread.4",
+      "zone": "passage",
+      "position": [
+        4.55,
+        -0.7833333333333333,
+        20.815
+      ],
+      "size": [
+        1.8,
+        0.18,
+        0.29
+      ],
+      "surface": "steel",
+      "role": "stair",
+      "collision": true
+    },
+    {
+      "id": "stair.lower.tread.4",
+      "zone": "passage",
+      "position": [
+        2.45,
+        -3.3833333333333333,
+        22.845
+      ],
+      "size": [
+        1.8,
+        0.18,
+        0.29
+      ],
+      "surface": "steel",
+      "role": "stair",
+      "collision": true
+    },
+    {
+      "id": "stair.upper.tread.5",
+      "zone": "passage",
+      "position": [
+        4.55,
+        -0.9566666666666667,
+        21.105
+      ],
+      "size": [
+        1.8,
+        0.18,
+        0.29
+      ],
+      "surface": "steel",
+      "role": "stair",
+      "collision": true
+    },
+    {
+      "id": "stair.lower.tread.5",
+      "zone": "passage",
+      "position": [
+        2.45,
+        -3.5566666666666666,
+        22.555
+      ],
+      "size": [
+        1.8,
+        0.18,
+        0.29
+      ],
+      "surface": "steel",
+      "role": "stair",
+      "collision": true
+    },
+    {
+      "id": "stair.upper.tread.6",
+      "zone": "passage",
+      "position": [
+        4.55,
+        -1.1300000000000001,
+        21.395
+      ],
+      "size": [
+        1.8,
+        0.18,
+        0.29
+      ],
+      "surface": "steel",
+      "role": "stair",
+      "collision": true
+    },
+    {
+      "id": "stair.lower.tread.6",
+      "zone": "passage",
+      "position": [
+        2.45,
+        -3.73,
+        22.265
+      ],
+      "size": [
+        1.8,
+        0.18,
+        0.29
+      ],
+      "surface": "steel",
+      "role": "stair",
+      "collision": true
+    },
+    {
+      "id": "stair.upper.tread.7",
+      "zone": "passage",
+      "position": [
+        4.55,
+        -1.3033333333333335,
+        21.685000000000002
+      ],
+      "size": [
+        1.8,
+        0.18,
+        0.29
+      ],
+      "surface": "steel",
+      "role": "stair",
+      "collision": true
+    },
+    {
+      "id": "stair.lower.tread.7",
+      "zone": "passage",
+      "position": [
+        2.45,
+        -3.9033333333333333,
+        21.975
+      ],
+      "size": [
+        1.8,
+        0.18,
+        0.29
+      ],
+      "surface": "steel",
+      "role": "stair",
+      "collision": true
+    },
+    {
+      "id": "stair.upper.tread.8",
+      "zone": "passage",
+      "position": [
+        4.55,
+        -1.4766666666666668,
+        21.975
+      ],
+      "size": [
+        1.8,
+        0.18,
+        0.29
+      ],
+      "surface": "steel",
+      "role": "stair",
+      "collision": true
+    },
+    {
+      "id": "stair.lower.tread.8",
+      "zone": "passage",
+      "position": [
+        2.45,
+        -4.076666666666667,
+        21.685
+      ],
+      "size": [
+        1.8,
+        0.18,
+        0.29
+      ],
+      "surface": "steel",
+      "role": "stair",
+      "collision": true
+    },
+    {
+      "id": "stair.upper.tread.9",
+      "zone": "passage",
+      "position": [
+        4.55,
+        -1.6500000000000001,
+        22.265
+      ],
+      "size": [
+        1.8,
+        0.18,
+        0.29
+      ],
+      "surface": "steel",
+      "role": "stair",
+      "collision": true
+    },
+    {
+      "id": "stair.lower.tread.9",
+      "zone": "passage",
+      "position": [
+        2.45,
+        -4.25,
+        21.395
+      ],
+      "size": [
+        1.8,
+        0.18,
+        0.29
+      ],
+      "surface": "steel",
+      "role": "stair",
+      "collision": true
+    },
+    {
+      "id": "stair.upper.tread.10",
+      "zone": "passage",
+      "position": [
+        4.55,
+        -1.8233333333333335,
+        22.555
+      ],
+      "size": [
+        1.8,
+        0.18,
+        0.29
+      ],
+      "surface": "steel",
+      "role": "stair",
+      "collision": true
+    },
+    {
+      "id": "stair.lower.tread.10",
+      "zone": "passage",
+      "position": [
+        2.45,
+        -4.423333333333334,
+        21.105
+      ],
+      "size": [
+        1.8,
+        0.18,
+        0.29
+      ],
+      "surface": "steel",
+      "role": "stair",
+      "collision": true
+    },
+    {
+      "id": "stair.upper.tread.11",
+      "zone": "passage",
+      "position": [
+        4.55,
+        -1.9966666666666668,
+        22.845
+      ],
+      "size": [
+        1.8,
+        0.18,
+        0.29
+      ],
+      "surface": "steel",
+      "role": "stair",
+      "collision": true
+    },
+    {
+      "id": "stair.lower.tread.11",
+      "zone": "passage",
+      "position": [
+        2.45,
+        -4.596666666666667,
+        20.814999999999998
+      ],
+      "size": [
+        1.8,
+        0.18,
+        0.29
+      ],
+      "surface": "steel",
+      "role": "stair",
+      "collision": true
+    },
+    {
+      "id": "stair.upper.tread.12",
+      "zone": "passage",
+      "position": [
+        4.55,
+        -2.17,
+        23.135
+      ],
+      "size": [
+        1.8,
+        0.18,
+        0.29
+      ],
+      "surface": "steel",
+      "role": "stair",
+      "collision": true
+    },
+    {
+      "id": "stair.lower.tread.12",
+      "zone": "passage",
+      "position": [
+        2.45,
+        -4.77,
+        20.525
+      ],
+      "size": [
+        1.8,
+        0.18,
+        0.29
+      ],
+      "surface": "steel",
+      "role": "stair",
+      "collision": true
+    },
+    {
+      "id": "stair.upper.tread.13",
+      "zone": "passage",
+      "position": [
+        4.55,
+        -2.3433333333333333,
+        23.425
+      ],
+      "size": [
+        1.8,
+        0.18,
+        0.29
+      ],
+      "surface": "steel",
+      "role": "stair",
+      "collision": true
+    },
+    {
+      "id": "stair.lower.tread.13",
+      "zone": "passage",
+      "position": [
+        2.45,
+        -4.943333333333333,
+        20.235
+      ],
+      "size": [
+        1.8,
+        0.18,
+        0.29
+      ],
+      "surface": "steel",
+      "role": "stair",
+      "collision": true
+    },
+    {
+      "id": "stair.upper.tread.14",
+      "zone": "passage",
+      "position": [
+        4.55,
+        -2.5166666666666666,
+        23.715
+      ],
+      "size": [
+        1.8,
+        0.18,
+        0.29
+      ],
+      "surface": "steel",
+      "role": "stair",
+      "collision": true
+    },
+    {
+      "id": "stair.lower.tread.14",
+      "zone": "passage",
+      "position": [
+        2.45,
+        -5.116666666666667,
+        19.945
+      ],
+      "size": [
+        1.8,
+        0.18,
+        0.29
+      ],
+      "surface": "steel",
+      "role": "stair",
+      "collision": true
+    },
+    {
+      "id": "shaft.side.1.45",
+      "zone": "passage",
+      "position": [
+        1.45,
+        -1.1,
+        21.83
+      ],
+      "size": [
+        0.2,
+        8.6,
+        7.96
+      ],
+      "surface": "concrete",
+      "role": "wall",
+      "collision": true
+    },
+    {
+      "id": "shaft.side.5.55",
+      "zone": "passage",
+      "position": [
+        5.55,
+        -1.1,
+        21.83
+      ],
+      "size": [
+        0.2,
+        8.6,
+        7.96
+      ],
+      "surface": "concrete",
+      "role": "wall",
+      "collision": true
+    },
+    {
+      "id": "shaft.end",
+      "zone": "passage",
+      "position": [
+        3.5,
+        -1.1,
+        25.76
+      ],
+      "size": [
+        4.3,
+        8.6,
+        0.2
+      ],
+      "surface": "concrete",
+      "role": "wall",
+      "collision": true
+    },
+    {
+      "id": "shaft.divider",
+      "zone": "passage",
+      "position": [
+        3.5,
+        -1.9,
+        21.83
+      ],
+      "size": [
+        0.3,
+        6.6,
+        4.06
+      ],
+      "surface": "steel",
+      "role": "railing",
+      "collision": true
+    },
+    {
+      "id": "shaft.top.landing.guard",
+      "zone": "passage",
+      "position": [
+        3.5,
+        0.55,
+        18.9
+      ],
+      "size": [
+        0.3,
+        1.1,
+        1.8
+      ],
+      "surface": "steel",
+      "role": "railing",
+      "collision": true
+    },
+    {
+      "id": "shaft.ceiling",
+      "zone": "passage",
+      "position": [
+        3.5,
+        3.3,
+        21.83
+      ],
+      "size": [
+        4.3,
+        0.2,
+        7.96
+      ],
+      "surface": "concrete",
+      "role": "ceiling",
+      "collision": true
+    }
+  ],
+  "projections": [
+    {
+      "path": "rooms/passage/plans/lower-room.png",
+      "projection": "floor",
+      "sourceBoxIds": [
+        "stair.upper.landing",
+        "stair.lower.landing",
+        "stair.turn.landing",
+        "stair.upper.tread.1",
+        "stair.lower.tread.1",
+        "stair.upper.tread.2",
+        "stair.lower.tread.2",
+        "stair.upper.tread.3",
+        "stair.lower.tread.3",
+        "stair.upper.tread.4",
+        "stair.lower.tread.4",
+        "stair.upper.tread.5",
+        "stair.lower.tread.5",
+        "stair.upper.tread.6",
+        "stair.lower.tread.6",
+        "stair.upper.tread.7",
+        "stair.lower.tread.7",
+        "stair.upper.tread.8",
+        "stair.lower.tread.8",
+        "stair.upper.tread.9",
+        "stair.lower.tread.9",
+        "stair.upper.tread.10",
+        "stair.lower.tread.10",
+        "stair.upper.tread.11",
+        "stair.lower.tread.11",
+        "stair.upper.tread.12",
+        "stair.lower.tread.12",
+        "stair.upper.tread.13",
+        "stair.lower.tread.13",
+        "stair.upper.tread.14",
+        "stair.lower.tread.14",
+        "shaft.side.1.45",
+        "shaft.side.5.55",
+        "shaft.end",
+        "shaft.divider",
+        "shaft.top.landing.guard"
+      ],
+      "projectedBoundsMeters": [
+        [
+          1.3499999999999999,
+          -25.860000000000003
+        ],
+        [
+          5.65,
+          -17.849999999999998
+        ]
+      ],
+      "pixelsPerMeter": 143.5705368289637,
+      "dimensionsMeaning": "Overall projected geometry bounds, including wall thickness; not clear room dimensions."
+    },
+    {
+      "path": "rooms/passage/plans/reflected-ceiling.png",
+      "projection": "ceiling",
+      "sourceBoxIds": [
+        "shaft.side.1.45",
+        "shaft.side.5.55",
+        "shaft.end",
+        "shaft.ceiling"
+      ],
+      "projectedBoundsMeters": [
+        [
+          1.3499999999999999,
+          -25.860000000000003
+        ],
+        [
+          5.65,
+          -17.849999999999998
+        ]
+      ],
+      "pixelsPerMeter": 143.5705368289637,
+      "dimensionsMeaning": "Overall projected geometry bounds, including wall thickness; not clear room dimensions."
+    },
+    {
+      "path": "rooms/passage/plans/wall-elevation.png",
+      "projection": "elevation",
+      "sourceBoxIds": [
+        "shaft.end"
+      ],
+      "projectedBoundsMeters": [
+        [
+          1.35,
+          -3.1999999999999997
+        ],
+        [
+          5.65,
+          5.4
+        ]
+      ],
+      "pixelsPerMeter": 133.72093023255815,
+      "dimensionsMeaning": "Overall projected geometry bounds, including wall thickness; not clear room dimensions."
+    },
+    {
+      "path": "rooms/passage/plans/geometry-isometric.png",
+      "projection": "isometric",
+      "sourceBoxIds": [
+        "stair.upper.landing",
+        "stair.lower.landing",
+        "stair.turn.landing",
+        "stair.upper.tread.1",
+        "stair.lower.tread.1",
+        "stair.upper.tread.2",
+        "stair.lower.tread.2",
+        "stair.upper.tread.3",
+        "stair.lower.tread.3",
+        "stair.upper.tread.4",
+        "stair.lower.tread.4",
+        "stair.upper.tread.5",
+        "stair.lower.tread.5",
+        "stair.upper.tread.6",
+        "stair.lower.tread.6",
+        "stair.upper.tread.7",
+        "stair.lower.tread.7",
+        "stair.upper.tread.8",
+        "stair.lower.tread.8",
+        "stair.upper.tread.9",
+        "stair.lower.tread.9",
+        "stair.upper.tread.10",
+        "stair.lower.tread.10",
+        "stair.upper.tread.11",
+        "stair.lower.tread.11",
+        "stair.upper.tread.12",
+        "stair.lower.tread.12",
+        "stair.upper.tread.13",
+        "stair.lower.tread.13",
+        "stair.upper.tread.14",
+        "stair.lower.tread.14",
+        "shaft.divider",
+        "shaft.top.landing.guard"
+      ],
+      "projectedBoundsMeters": [
+        [
+          -17.048181,
+          5.732000000000001
+        ],
+        [
+          -8.874105,
+          14.0032
+        ]
+      ],
+      "pixelsPerMeter": 139.03665731695523,
+      "dimensionsMeaning": "Overall projected geometry bounds, including wall thickness; not clear room dimensions."
+    },
+    {
+      "path": "rooms/passage/plans/section-upper.png",
+      "projection": "section",
+      "sourceBoxIds": [
+        "stair.upper.landing",
+        "stair.turn.landing",
+        "stair.upper.tread.1",
+        "stair.upper.tread.2",
+        "stair.upper.tread.3",
+        "stair.upper.tread.4",
+        "stair.upper.tread.5",
+        "stair.upper.tread.6",
+        "stair.upper.tread.7",
+        "stair.upper.tread.8",
+        "stair.upper.tread.9",
+        "stair.upper.tread.10",
+        "stair.upper.tread.11",
+        "stair.upper.tread.12",
+        "stair.upper.tread.13",
+        "stair.upper.tread.14",
+        "shaft.ceiling"
+      ],
+      "projectedBoundsMeters": [
+        [
+          17.849999999999998,
+          -3.4
+        ],
+        [
+          25.81,
+          2.8000000000000003
+        ]
+      ],
+      "pixelsPerMeter": 157.03517587939697,
+      "dimensionsMeaning": "Overall projected geometry bounds, including wall thickness; not clear room dimensions."
+    },
+    {
+      "path": "rooms/passage/plans/section-lower.png",
+      "projection": "section",
+      "sourceBoxIds": [
+        "stair.lower.landing",
+        "stair.turn.landing",
+        "stair.lower.tread.1",
+        "stair.lower.tread.2",
+        "stair.lower.tread.3",
+        "stair.lower.tread.4",
+        "stair.lower.tread.5",
+        "stair.lower.tread.6",
+        "stair.lower.tread.7",
+        "stair.lower.tread.8",
+        "stair.lower.tread.9",
+        "stair.lower.tread.10",
+        "stair.lower.tread.11",
+        "stair.lower.tread.12",
+        "stair.lower.tread.13",
+        "stair.lower.tread.14",
+        "shaft.ceiling"
+      ],
+      "projectedBoundsMeters": [
+        [
+          17.849999999999998,
+          -3.4
+        ],
+        [
+          25.81,
+          5.3999999999999995
+        ]
+      ],
+      "pixelsPerMeter": 130.6818181818182,
+      "dimensionsMeaning": "Overall projected geometry bounds, including wall thickness; not clear room dimensions."
+    },
+    {
+      "path": "rooms/passage/plans/section-transverse.png",
+      "projection": "elevation",
+      "sourceBoxIds": [
+        "stair.turn.landing",
+        "shaft.side.1.45",
+        "shaft.side.5.55",
+        "shaft.ceiling"
+      ],
+      "projectedBoundsMeters": [
+        [
+          1.3499999999999999,
+          -3.4
+        ],
+        [
+          5.65,
+          5.4
+        ]
+      ],
+      "pixelsPerMeter": 130.68181818181816,
+      "dimensionsMeaning": "Overall projected geometry bounds, including wall thickness; not clear room dimensions."
+    }
+  ],
+  "route": [
+    [
+      4.55,
+      0,
+      19.2
+    ],
+    [
+      4.55,
+      -2.6,
+      24.65
+    ],
+    [
+      2.45,
+      -2.6,
+      24.65
+    ],
+    [
+      2.45,
+      -5.2,
+      19.1
+    ]
+  ],
+  "sourceSha256": "3f08a065e1c3f0e55b3f0bf7b33855d3ce81bd2563acd9c3c7414a6753cbcbad"
+}

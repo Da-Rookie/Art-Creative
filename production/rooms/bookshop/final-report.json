@@ -1,0 +1,41 @@
+{
+  "schema": "game-room.room-final-report.v1",
+  "roomId": "bookshop",
+  "gates": {
+    "function": true,
+    "form": false,
+    "runtime": false
+  },
+  "formChecks": {},
+  "reviewRenders": {
+    "corners": [],
+    "ceiling": [],
+    "environment": {}
+  },
+  "runtimeChecks": {
+    "vlow": false,
+    "textureTiers": false,
+    "lightmap": false,
+    "lightingManifest": false,
+    "performance": false,
+    "browserCapture": "",
+    "errors": [
+      "Final runtime approval not attempted."
+    ]
+  },
+  "postmortem": {
+    "observations": [
+      "Actual exported prototype geometry now has reproducible orthographic projections and opening masks.",
+      "2026-10-20 M2 A–D Function/blockout baseline explicitly approved by Product Owner; not a stock Meshy validator PASS nor a final artistic/structural certification."
+    ],
+    "corrections": [],
+    "remainingRisks": [
+      "No structural engineering or accessibility certification.",
+      "Headroom probes do not replace live rig/camera validation.",
+      "No final .blend, UV, PBR, GLB, BVH or lightmap validation.",
+      "Box-partition apertures are real empty prototype geometry but not approved Blender Boolean authoring.",
+      "Build 3D Game Rooms upstream Function validator historical FAIL for Meshy-only schema; zero-credit procedural workflow unchanged and validator not rerun."
+    ]
+  },
+  "proposedLessons": []
+}

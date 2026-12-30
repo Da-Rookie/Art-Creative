@@ -1,0 +1,1014 @@
+{
+  "schema": "game-room.plan-metadata.v1",
+  "roomId": "bookshop",
+  "style": "monochrome-engineering",
+  "projectionSource": "actual-meshes",
+  "projectionMethod": "Project the exact eight BoxGeometry vertices from runtime descriptors onto orthographic image plane; no generic symbolic substitutes.",
+  "layers": [
+    "lower-room",
+    "reflected-ceiling"
+  ],
+  "semanticLabelsOutsideImage": true,
+  "aiInspirationIncluded": false,
+  "aiInspirationReason": "",
+  "coverage": [
+    "room-outline",
+    "cutouts",
+    "openings",
+    "exterior-apron",
+    "main-sign",
+    "ingress-props",
+    "floor-markers",
+    "barriers",
+    "columns",
+    "circulation",
+    "placed-features"
+  ],
+  "coverageNotes": {
+    "main-sign": "Final public store name unresolved; no invented approved storefront brand.",
+    "columns": "No column geometry in current prototype; structural Form design pending.",
+    "floor-markers": "Route trace is review overlay only, not claimed runtime asset.",
+    "placed-features": "All exported box descriptors included; procedural visual embellishments outside the export require later parity audit.",
+    "cutouts": "Actual cell-subtracted wall apertures; not certified Blender Boolean export."
+  },
+  "objects": [
+    {
+      "id": "street.floor",
+      "zone": "street",
+      "position": [
+        0,
+        -0.1,
+        -4.5
+      ],
+      "size": [
+        18,
+        0.2,
+        9
+      ],
+      "surface": "stone",
+      "role": "floor",
+      "collision": true
+    },
+    {
+      "id": "street.boundary.left",
+      "zone": "street",
+      "position": [
+        -9.15,
+        2,
+        -4.5
+      ],
+      "size": [
+        0.3,
+        4,
+        9
+      ],
+      "surface": "plaster",
+      "role": "wall",
+      "collision": true
+    },
+    {
+      "id": "street.boundary.right",
+      "zone": "street",
+      "position": [
+        9.15,
+        2,
+        -4.5
+      ],
+      "size": [
+        0.3,
+        4,
+        9
+      ],
+      "surface": "plaster",
+      "role": "wall",
+      "collision": true
+    },
+    {
+      "id": "street.boundary.back",
+      "zone": "street",
+      "position": [
+        0,
+        1.1,
+        -9.15
+      ],
+      "size": [
+        18.6,
+        2.2,
+        0.3
+      ],
+      "surface": "stone",
+      "role": "wall",
+      "collision": true
+    },
+    {
+      "id": "shop.floor",
+      "zone": "bookshop",
+      "position": [
+        0,
+        -0.1,
+        9
+      ],
+      "size": [
+        12,
+        0.2,
+        18
+      ],
+      "surface": "wood",
+      "role": "floor",
+      "collision": true
+    },
+    {
+      "id": "shop.ceiling",
+      "zone": "bookshop",
+      "position": [
+        0,
+        4.1000000000000005,
+        9
+      ],
+      "size": [
+        12.3,
+        0.2,
+        18.3
+      ],
+      "surface": "plaster",
+      "role": "ceiling",
+      "collision": true
+    },
+    {
+      "id": "shop.side.-6.15",
+      "zone": "bookshop",
+      "position": [
+        -6.15,
+        2,
+        9
+      ],
+      "size": [
+        0.3,
+        4,
+        18.3
+      ],
+      "surface": "plaster",
+      "role": "wall",
+      "collision": true
+    },
+    {
+      "id": "shop.side.6.15",
+      "zone": "bookshop",
+      "position": [
+        6.15,
+        2,
+        9
+      ],
+      "size": [
+        0.3,
+        4,
+        18.3
+      ],
+      "surface": "plaster",
+      "role": "wall",
+      "collision": true
+    },
+    {
+      "id": "shop.front.0.0",
+      "zone": "bookshop",
+      "position": [
+        -5.65,
+        0.32499999999999996,
+        0
+      ],
+      "size": [
+        1.2999999999999998,
+        0.6499999999999999,
+        0.3
+      ],
+      "surface": "green",
+      "role": "wall",
+      "collision": true
+    },
+    {
+      "id": "shop.front.0.1",
+      "zone": "bookshop",
+      "position": [
+        -5.65,
+        1.625,
+        0
+      ],
+      "size": [
+        1.2999999999999998,
+        1.9500000000000002,
+        0.3
+      ],
+      "surface": "green",
+      "role": "wall",
+      "collision": true
+    },
+    {
+      "id": "shop.front.0.2",
+      "zone": "bookshop",
+      "position": [
+        -5.65,
+        2.625,
+        0
+      ],
+      "size": [
+        1.2999999999999998,
+        0.04999999999999982,
+        0.3
+      ],
+      "surface": "green",
+      "role": "wall",
+      "collision": true
+    },
+    {
+      "id": "shop.front.0.3",
+      "zone": "bookshop",
+      "position": [
+        -5.65,
+        3.325,
+        0
+      ],
+      "size": [
+        1.2999999999999998,
+        1.35,
+        0.3
+      ],
+      "surface": "green",
+      "role": "wall",
+      "collision": true
+    },
+    {
+      "id": "shop.front.1.0",
+      "zone": "bookshop",
+      "position": [
+        -3.6,
+        0.32499999999999996,
+        0
+      ],
+      "size": [
+        2.8,
+        0.6499999999999999,
+        0.3
+      ],
+      "surface": "green",
+      "role": "wall",
+      "collision": true
+    },
+    {
+      "id": "shop.front.1.3",
+      "zone": "bookshop",
+      "position": [
+        -3.6,
+        3.325,
+        0
+      ],
+      "size": [
+        2.8,
+        1.35,
+        0.3
+      ],
+      "surface": "green",
+      "role": "wall",
+      "collision": true
+    },
+    {
+      "id": "shop.front.2.0",
+      "zone": "bookshop",
+      "position": [
+        -1.7000000000000002,
+        0.32499999999999996,
+        0
+      ],
+      "size": [
+        1.0000000000000002,
+        0.6499999999999999,
+        0.3
+      ],
+      "surface": "green",
+      "role": "wall",
+      "collision": true
+    },
+    {
+      "id": "shop.front.2.1",
+      "zone": "bookshop",
+      "position": [
+        -1.7000000000000002,
+        1.625,
+        0
+      ],
+      "size": [
+        1.0000000000000002,
+        1.9500000000000002,
+        0.3
+      ],
+      "surface": "green",
+      "role": "wall",
+      "collision": true
+    },
+    {
+      "id": "shop.front.2.2",
+      "zone": "bookshop",
+      "position": [
+        -1.7000000000000002,
+        2.625,
+        0
+      ],
+      "size": [
+        1.0000000000000002,
+        0.04999999999999982,
+        0.3
+      ],
+      "surface": "green",
+      "role": "wall",
+      "collision": true
+    },
+    {
+      "id": "shop.front.2.3",
+      "zone": "bookshop",
+      "position": [
+        -1.7000000000000002,
+        3.325,
+        0
+      ],
+      "size": [
+        1.0000000000000002,
+        1.35,
+        0.3
+      ],
+      "surface": "green",
+      "role": "wall",
+      "collision": true
+    },
+    {
+      "id": "shop.front.3.2",
+      "zone": "bookshop",
+      "position": [
+        0,
+        2.625,
+        0
+      ],
+      "size": [
+        2.4,
+        0.04999999999999982,
+        0.3
+      ],
+      "surface": "green",
+      "role": "wall",
+      "collision": true
+    },
+    {
+      "id": "shop.front.3.3",
+      "zone": "bookshop",
+      "position": [
+        0,
+        3.325,
+        0
+      ],
+      "size": [
+        2.4,
+        1.35,
+        0.3
+      ],
+      "surface": "green",
+      "role": "wall",
+      "collision": true
+    },
+    {
+      "id": "shop.front.4.0",
+      "zone": "bookshop",
+      "position": [
+        1.7000000000000002,
+        0.32499999999999996,
+        0
+      ],
+      "size": [
+        1.0000000000000002,
+        0.6499999999999999,
+        0.3
+      ],
+      "surface": "green",
+      "role": "wall",
+      "collision": true
+    },
+    {
+      "id": "shop.front.4.1",
+      "zone": "bookshop",
+      "position": [
+        1.7000000000000002,
+        1.625,
+        0
+      ],
+      "size": [
+        1.0000000000000002,
+        1.9500000000000002,
+        0.3
+      ],
+      "surface": "green",
+      "role": "wall",
+      "collision": true
+    },
+    {
+      "id": "shop.front.4.2",
+      "zone": "bookshop",
+      "position": [
+        1.7000000000000002,
+        2.625,
+        0
+      ],
+      "size": [
+        1.0000000000000002,
+        0.04999999999999982,
+        0.3
+      ],
+      "surface": "green",
+      "role": "wall",
+      "collision": true
+    },
+    {
+      "id": "shop.front.4.3",
+      "zone": "bookshop",
+      "position": [
+        1.7000000000000002,
+        3.325,
+        0
+      ],
+      "size": [
+        1.0000000000000002,
+        1.35,
+        0.3
+      ],
+      "surface": "green",
+      "role": "wall",
+      "collision": true
+    },
+    {
+      "id": "shop.front.5.0",
+      "zone": "bookshop",
+      "position": [
+        3.6,
+        0.32499999999999996,
+        0
+      ],
+      "size": [
+        2.8,
+        0.6499999999999999,
+        0.3
+      ],
+      "surface": "green",
+      "role": "wall",
+      "collision": true
+    },
+    {
+      "id": "shop.front.5.3",
+      "zone": "bookshop",
+      "position": [
+        3.6,
+        3.325,
+        0
+      ],
+      "size": [
+        2.8,
+        1.35,
+        0.3
+      ],
+      "surface": "green",
+      "role": "wall",
+      "collision": true
+    },
+    {
+      "id": "shop.front.6.0",
+      "zone": "bookshop",
+      "position": [
+        5.65,
+        0.32499999999999996,
+        0
+      ],
+      "size": [
+        1.2999999999999998,
+        0.6499999999999999,
+        0.3
+      ],
+      "surface": "green",
+      "role": "wall",
+      "collision": true
+    },
+    {
+      "id": "shop.front.6.1",
+      "zone": "bookshop",
+      "position": [
+        5.65,
+        1.625,
+        0
+      ],
+      "size": [
+        1.2999999999999998,
+        1.9500000000000002,
+        0.3
+      ],
+      "surface": "green",
+      "role": "wall",
+      "collision": true
+    },
+    {
+      "id": "shop.front.6.2",
+      "zone": "bookshop",
+      "position": [
+        5.65,
+        2.625,
+        0
+      ],
+      "size": [
+        1.2999999999999998,
+        0.04999999999999982,
+        0.3
+      ],
+      "surface": "green",
+      "role": "wall",
+      "collision": true
+    },
+    {
+      "id": "shop.front.6.3",
+      "zone": "bookshop",
+      "position": [
+        5.65,
+        3.325,
+        0
+      ],
+      "size": [
+        1.2999999999999998,
+        1.35,
+        0.3
+      ],
+      "surface": "green",
+      "role": "wall",
+      "collision": true
+    },
+    {
+      "id": "shop.rear.0.0",
+      "zone": "bookshop",
+      "position": [
+        -1.275,
+        1.175,
+        18
+      ],
+      "size": [
+        10.05,
+        2.35,
+        0.3
+      ],
+      "surface": "plaster",
+      "role": "wall",
+      "collision": true
+    },
+    {
+      "id": "shop.rear.0.1",
+      "zone": "bookshop",
+      "position": [
+        -1.275,
+        3.175,
+        18
+      ],
+      "size": [
+        10.05,
+        1.65,
+        0.3
+      ],
+      "surface": "plaster",
+      "role": "wall",
+      "collision": true
+    },
+    {
+      "id": "shop.rear.1.1",
+      "zone": "bookshop",
+      "position": [
+        4.55,
+        3.175,
+        18
+      ],
+      "size": [
+        1.5999999999999996,
+        1.65,
+        0.3
+      ],
+      "surface": "plaster",
+      "role": "wall",
+      "collision": true
+    },
+    {
+      "id": "shop.rear.2.0",
+      "zone": "bookshop",
+      "position": [
+        5.824999999999999,
+        1.175,
+        18
+      ],
+      "size": [
+        0.9500000000000002,
+        2.35,
+        0.3
+      ],
+      "surface": "plaster",
+      "role": "wall",
+      "collision": true
+    },
+    {
+      "id": "shop.rear.2.1",
+      "zone": "bookshop",
+      "position": [
+        5.824999999999999,
+        3.175,
+        18
+      ],
+      "size": [
+        0.9500000000000002,
+        1.65,
+        0.3
+      ],
+      "surface": "plaster",
+      "role": "wall",
+      "collision": true
+    },
+    {
+      "id": "OP-EXT-02.glazing",
+      "zone": "bookshop",
+      "position": [
+        -3.6,
+        1.65,
+        0
+      ],
+      "size": [
+        2.8,
+        2,
+        0.04
+      ],
+      "surface": "glass",
+      "role": "wall",
+      "collision": true
+    },
+    {
+      "id": "OP-EXT-03.glazing",
+      "zone": "bookshop",
+      "position": [
+        3.6,
+        1.65,
+        0
+      ],
+      "size": [
+        2.8,
+        2,
+        0.04
+      ],
+      "surface": "glass",
+      "role": "wall",
+      "collision": true
+    },
+    {
+      "id": "shop.bookcase.-5.45.3.8",
+      "zone": "bookshop",
+      "position": [
+        -5.45,
+        1.4,
+        3.8
+      ],
+      "size": [
+        0.7,
+        2.8,
+        2.6
+      ],
+      "surface": "wood",
+      "role": "prop",
+      "collision": true
+    },
+    {
+      "id": "shop.bookcase.-5.45.7.4",
+      "zone": "bookshop",
+      "position": [
+        -5.45,
+        1.4,
+        7.4
+      ],
+      "size": [
+        0.7,
+        2.8,
+        2.6
+      ],
+      "surface": "wood",
+      "role": "prop",
+      "collision": true
+    },
+    {
+      "id": "shop.bookcase.-5.45.11",
+      "zone": "bookshop",
+      "position": [
+        -5.45,
+        1.4,
+        11
+      ],
+      "size": [
+        0.7,
+        2.8,
+        2.6
+      ],
+      "surface": "wood",
+      "role": "prop",
+      "collision": true
+    },
+    {
+      "id": "shop.bookcase.5.45.3.8",
+      "zone": "bookshop",
+      "position": [
+        5.45,
+        1.4,
+        3.8
+      ],
+      "size": [
+        0.7,
+        2.8,
+        2.6
+      ],
+      "surface": "wood",
+      "role": "prop",
+      "collision": true
+    },
+    {
+      "id": "shop.bookcase.5.45.7.4",
+      "zone": "bookshop",
+      "position": [
+        5.45,
+        1.4,
+        7.4
+      ],
+      "size": [
+        0.7,
+        2.8,
+        2.6
+      ],
+      "surface": "wood",
+      "role": "prop",
+      "collision": true
+    },
+    {
+      "id": "shop.bookcase.5.45.11",
+      "zone": "bookshop",
+      "position": [
+        5.45,
+        1.4,
+        11
+      ],
+      "size": [
+        0.7,
+        2.8,
+        2.6
+      ],
+      "surface": "wood",
+      "role": "prop",
+      "collision": true
+    },
+    {
+      "id": "shop.table.6.5",
+      "zone": "bookshop",
+      "position": [
+        -2.7,
+        0.4,
+        6.5
+      ],
+      "size": [
+        2.2,
+        0.8,
+        1.3
+      ],
+      "surface": "wood",
+      "role": "prop",
+      "collision": true
+    },
+    {
+      "id": "shop.table.11.5",
+      "zone": "bookshop",
+      "position": [
+        -2.7,
+        0.4,
+        11.5
+      ],
+      "size": [
+        2.2,
+        0.8,
+        1.3
+      ],
+      "surface": "wood",
+      "role": "prop",
+      "collision": true
+    },
+    {
+      "id": "shop.cashier",
+      "zone": "bookshop",
+      "position": [
+        -3.8,
+        0.5,
+        15.4
+      ],
+      "size": [
+        2.8,
+        1,
+        1.2
+      ],
+      "surface": "wood",
+      "role": "prop",
+      "collision": true
+    }
+  ],
+  "projections": [
+    {
+      "path": "rooms/bookshop/plans/lower-room.png",
+      "projection": "floor",
+      "sourceBoxIds": [
+        "street.floor",
+        "street.boundary.left",
+        "street.boundary.right",
+        "street.boundary.back",
+        "shop.floor",
+        "shop.side.-6.15",
+        "shop.side.6.15",
+        "shop.front.0.0",
+        "shop.front.0.1",
+        "shop.front.1.0",
+        "shop.front.2.0",
+        "shop.front.2.1",
+        "shop.front.4.0",
+        "shop.front.4.1",
+        "shop.front.5.0",
+        "shop.front.6.0",
+        "shop.front.6.1",
+        "shop.rear.0.0",
+        "shop.rear.2.0",
+        "OP-EXT-02.glazing",
+        "OP-EXT-03.glazing",
+        "shop.bookcase.-5.45.3.8",
+        "shop.bookcase.-5.45.7.4",
+        "shop.bookcase.-5.45.11",
+        "shop.bookcase.5.45.3.8",
+        "shop.bookcase.5.45.7.4",
+        "shop.bookcase.5.45.11",
+        "shop.table.6.5",
+        "shop.table.11.5",
+        "shop.cashier",
+        "shop.secret_bookshelf_01.closed-collision-envelope"
+      ],
+      "projectedBoundsMeters": [
+        [
+          -9.3,
+          -18.15
+        ],
+        [
+          9.3,
+          9.3
+        ]
+      ],
+      "pixelsPerMeter": 41.89435336976321,
+      "dimensionsMeaning": "Overall projected geometry bounds, including wall thickness; not clear room dimensions."
+    },
+    {
+      "path": "rooms/bookshop/plans/reflected-ceiling.png",
+      "projection": "ceiling",
+      "sourceBoxIds": [
+        "street.boundary.left",
+        "street.boundary.right",
+        "street.boundary.back",
+        "shop.ceiling",
+        "shop.side.-6.15",
+        "shop.side.6.15",
+        "shop.front.0.0",
+        "shop.front.0.1",
+        "shop.front.0.2",
+        "shop.front.0.3",
+        "shop.front.1.0",
+        "shop.front.1.3",
+        "shop.front.2.0",
+        "shop.front.2.1",
+        "shop.front.2.2",
+        "shop.front.2.3",
+        "shop.front.3.2",
+        "shop.front.3.3",
+        "shop.front.4.0",
+        "shop.front.4.1",
+        "shop.front.4.2",
+        "shop.front.4.3",
+        "shop.front.5.0",
+        "shop.front.5.3",
+        "shop.front.6.0",
+        "shop.front.6.1",
+        "shop.front.6.2",
+        "shop.front.6.3",
+        "shop.rear.0.0",
+        "shop.rear.0.1",
+        "shop.rear.1.1",
+        "shop.rear.2.0",
+        "shop.rear.2.1",
+        "OP-EXT-02.glazing",
+        "OP-EXT-03.glazing"
+      ],
+      "projectedBoundsMeters": [
+        [
+          -9.3,
+          -18.15
+        ],
+        [
+          9.3,
+          9.3
+        ]
+      ],
+      "pixelsPerMeter": 41.89435336976321,
+      "dimensionsMeaning": "Overall projected geometry bounds, including wall thickness; not clear room dimensions."
+    },
+    {
+      "path": "rooms/bookshop/plans/wall-elevation.png",
+      "projection": "elevation",
+      "sourceBoxIds": [
+        "shop.front.0.0",
+        "shop.front.0.1",
+        "shop.front.0.2",
+        "shop.front.0.3",
+        "shop.front.1.0",
+        "shop.front.1.3",
+        "shop.front.2.0",
+        "shop.front.2.1",
+        "shop.front.2.2",
+        "shop.front.2.3",
+        "shop.front.3.2",
+        "shop.front.3.3",
+        "shop.front.4.0",
+        "shop.front.4.1",
+        "shop.front.4.2",
+        "shop.front.4.3",
+        "shop.front.5.0",
+        "shop.front.5.3",
+        "shop.front.6.0",
+        "shop.front.6.1",
+        "shop.front.6.2",
+        "shop.front.6.3"
+      ],
+      "projectedBoundsMeters": [
+        [
+          -6.300000000000001,
+          -4.0
+        ],
+        [
+          6.300000000000001,
+          -0.0
+        ]
+      ],
+      "pixelsPerMeter": 99.2063492063492,
+      "dimensionsMeaning": "Overall projected geometry bounds, including wall thickness; not clear room dimensions."
+    },
+    {
+      "path": "rooms/bookshop/plans/geometry-isometric.png",
+      "projection": "isometric",
+      "sourceBoxIds": [
+        "street.floor",
+        "shop.floor",
+        "shop.bookcase.-5.45.3.8",
+        "shop.bookcase.-5.45.7.4",
+        "shop.bookcase.-5.45.11",
+        "shop.bookcase.5.45.3.8",
+        "shop.bookcase.5.45.7.4",
+        "shop.bookcase.5.45.11",
+        "shop.table.6.5",
+        "shop.table.11.5",
+        "shop.cashier"
+      ],
+      "projectedBoundsMeters": [
+        [
+          -16.970399999999998,
+          -5.76
+        ],
+        [
+          12.727799999999998,
+          7.88
+        ]
+      ],
+      "pixelsPerMeter": 42.090093002269505,
+      "dimensionsMeaning": "Overall projected geometry bounds, including wall thickness; not clear room dimensions."
+    }
+  ],
+  "route": [
+    [
+      0,
+      0,
+      -6
+    ],
+    [
+      0,
+      0,
+      3
+    ],
+    [
+      0,
+      0,
+      14.8
+    ],
+    [
+      4.55,
+      0,
+      15.7
+    ]
+  ],
+  "sourceSha256": "3f08a065e1c3f0e55b3f0bf7b33855d3ce81bd2563acd9c3c7414a6753cbcbad"
+}

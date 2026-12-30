@@ -1,0 +1,382 @@
+{
+  "schema": "deddrop.geometry-review.v1",
+  "status": "MEASURED_STATIC_PROTOTYPE_ONLY",
+  "sourceSha256": "3f08a065e1c3f0e55b3f0bf7b33855d3ce81bd2563acd9c3c7414a6753cbcbad",
+  "gateStatus": "PENDING",
+  "apertures": [
+    {
+      "openingId": "OP-EXT-01",
+      "staticWallIntersections": [],
+      "emptyCellAperture": true,
+      "method": "3-axis box-volume intersection against wall cells; not Blender Boolean/manifold proof",
+      "openingAreaSquareMeters": 6.24
+    },
+    {
+      "openingId": "OP-EXT-02",
+      "staticWallIntersections": [],
+      "emptyCellAperture": true,
+      "method": "3-axis box-volume intersection against wall cells; not Blender Boolean/manifold proof",
+      "openingAreaSquareMeters": 5.6
+    },
+    {
+      "openingId": "OP-EXT-03",
+      "staticWallIntersections": [],
+      "emptyCellAperture": true,
+      "method": "3-axis box-volume intersection against wall cells; not Blender Boolean/manifold proof",
+      "openingAreaSquareMeters": 5.6
+    },
+    {
+      "openingId": "OP-SEC-01",
+      "staticWallIntersections": [],
+      "emptyCellAperture": true,
+      "method": "3-axis box-volume intersection against wall cells; not Blender Boolean/manifold proof",
+      "openingAreaSquareMeters": 3.7600000000000002
+    },
+    {
+      "openingId": "OP-HQ-01",
+      "staticWallIntersections": [],
+      "emptyCellAperture": true,
+      "method": "3-axis box-volume intersection against wall cells; not Blender Boolean/manifold proof",
+      "openingAreaSquareMeters": 6.0
+    }
+  ],
+  "stairHeadroomSamples": [
+    {
+      "surface": "stair.upper.landing",
+      "sample": [
+        4.55,
+        0.0,
+        18.9
+      ],
+      "headroomMeters": 3.1999999999999997,
+      "overheadSurface": "shaft.ceiling"
+    },
+    {
+      "surface": "stair.lower.landing",
+      "sample": [
+        2.45,
+        -5.2,
+        18.9
+      ],
+      "headroomMeters": 8.4,
+      "overheadSurface": "shaft.ceiling"
+    },
+    {
+      "surface": "stair.turn.landing",
+      "sample": [
+        3.5,
+        -2.6,
+        24.76
+      ],
+      "headroomMeters": 5.8,
+      "overheadSurface": "shaft.ceiling"
+    },
+    {
+      "surface": "stair.upper.tread.1",
+      "sample": [
+        4.55,
+        -0.1733333333333333,
+        19.945
+      ],
+      "headroomMeters": 3.373333333333333,
+      "overheadSurface": "shaft.ceiling"
+    },
+    {
+      "surface": "stair.lower.tread.1",
+      "sample": [
+        2.45,
+        -2.7733333333333334,
+        23.715
+      ],
+      "headroomMeters": 5.973333333333333,
+      "overheadSurface": "shaft.ceiling"
+    },
+    {
+      "surface": "stair.upper.tread.2",
+      "sample": [
+        4.55,
+        -0.3466666666666667,
+        20.235
+      ],
+      "headroomMeters": 3.5466666666666664,
+      "overheadSurface": "shaft.ceiling"
+    },
+    {
+      "surface": "stair.lower.tread.2",
+      "sample": [
+        2.45,
+        -2.9466666666666668,
+        23.425
+      ],
+      "headroomMeters": 6.1466666666666665,
+      "overheadSurface": "shaft.ceiling"
+    },
+    {
+      "surface": "stair.upper.tread.3",
+      "sample": [
+        4.55,
+        -0.52,
+        20.525000000000002
+      ],
+      "headroomMeters": 3.7199999999999998,
+      "overheadSurface": "shaft.ceiling"
+    },
+    {
+      "surface": "stair.lower.tread.3",
+      "sample": [
+        2.45,
+        -3.12,
+        23.134999999999998
+      ],
+      "headroomMeters": 6.32,
+      "overheadSurface": "shaft.ceiling"
+    },
+    {
+      "surface": "stair.upper.tread.4",
+      "sample": [
+        4.55,
+        -0.6933333333333334,
+        20.815
+      ],
+      "headroomMeters": 3.893333333333333,
+      "overheadSurface": "shaft.ceiling"
+    },
+    {
+      "surface": "stair.lower.tread.4",
+      "sample": [
+        2.45,
+        -3.2933333333333334,
+        22.845
+      ],
+      "headroomMeters": 6.493333333333333,
+      "overheadSurface": "shaft.ceiling"
+    },
+    {
+      "surface": "stair.upper.tread.5",
+      "sample": [
+        4.55,
+        -0.8666666666666667,
+        21.105
+      ],
+      "headroomMeters": 4.066666666666666,
+      "overheadSurface": "shaft.ceiling"
+    },
+    {
+      "surface": "stair.lower.tread.5",
+      "sample": [
+        2.45,
+        -3.466666666666667,
+        22.555
+      ],
+      "headroomMeters": 6.666666666666666,
+      "overheadSurface": "shaft.ceiling"
+    },
+    {
+      "surface": "stair.upper.tread.6",
+      "sample": [
+        4.55,
+        -1.04,
+        21.395
+      ],
+      "headroomMeters": 4.24,
+      "overheadSurface": "shaft.ceiling"
+    },
+    {
+      "surface": "stair.lower.tread.6",
+      "sample": [
+        2.45,
+        -3.64,
+        22.265
+      ],
+      "headroomMeters": 6.84,
+      "overheadSurface": "shaft.ceiling"
+    },
+    {
+      "surface": "stair.upper.tread.7",
+      "sample": [
+        4.55,
+        -1.2133333333333334,
+        21.685000000000002
+      ],
+      "headroomMeters": 4.413333333333333,
+      "overheadSurface": "shaft.ceiling"
+    },
+    {
+      "surface": "stair.lower.tread.7",
+      "sample": [
+        2.45,
+        -3.8133333333333335,
+        21.975
+      ],
+      "headroomMeters": 7.013333333333334,
+      "overheadSurface": "shaft.ceiling"
+    },
+    {
+      "surface": "stair.upper.tread.8",
+      "sample": [
+        4.55,
+        -1.3866666666666667,
+        21.975
+      ],
+      "headroomMeters": 4.586666666666666,
+      "overheadSurface": "shaft.ceiling"
+    },
+    {
+      "surface": "stair.lower.tread.8",
+      "sample": [
+        2.45,
+        -3.9866666666666672,
+        21.685
+      ],
+      "headroomMeters": 7.186666666666667,
+      "overheadSurface": "shaft.ceiling"
+    },
+    {
+      "surface": "stair.upper.tread.9",
+      "sample": [
+        4.55,
+        -1.56,
+        22.265
+      ],
+      "headroomMeters": 4.76,
+      "overheadSurface": "shaft.ceiling"
+    },
+    {
+      "surface": "stair.lower.tread.9",
+      "sample": [
+        2.45,
+        -4.16,
+        21.395
+      ],
+      "headroomMeters": 7.359999999999999,
+      "overheadSurface": "shaft.ceiling"
+    },
+    {
+      "surface": "stair.upper.tread.10",
+      "sample": [
+        4.55,
+        -1.7333333333333334,
+        22.555
+      ],
+      "headroomMeters": 4.933333333333334,
+      "overheadSurface": "shaft.ceiling"
+    },
+    {
+      "surface": "stair.lower.tread.10",
+      "sample": [
+        2.45,
+        -4.333333333333334,
+        21.105
+      ],
+      "headroomMeters": 7.533333333333333,
+      "overheadSurface": "shaft.ceiling"
+    },
+    {
+      "surface": "stair.upper.tread.11",
+      "sample": [
+        4.55,
+        -1.9066666666666667,
+        22.845
+      ],
+      "headroomMeters": 5.1066666666666665,
+      "overheadSurface": "shaft.ceiling"
+    },
+    {
+      "surface": "stair.lower.tread.11",
+      "sample": [
+        2.45,
+        -4.506666666666667,
+        20.814999999999998
+      ],
+      "headroomMeters": 7.706666666666667,
+      "overheadSurface": "shaft.ceiling"
+    },
+    {
+      "surface": "stair.upper.tread.12",
+      "sample": [
+        4.55,
+        -2.08,
+        23.135
+      ],
+      "headroomMeters": 5.279999999999999,
+      "overheadSurface": "shaft.ceiling"
+    },
+    {
+      "surface": "stair.lower.tread.12",
+      "sample": [
+        2.45,
+        -4.68,
+        20.525
+      ],
+      "headroomMeters": 7.879999999999999,
+      "overheadSurface": "shaft.ceiling"
+    },
+    {
+      "surface": "stair.upper.tread.13",
+      "sample": [
+        4.55,
+        -2.2533333333333334,
+        23.425
+      ],
+      "headroomMeters": 5.453333333333333,
+      "overheadSurface": "shaft.ceiling"
+    },
+    {
+      "surface": "stair.lower.tread.13",
+      "sample": [
+        2.45,
+        -4.8533333333333335,
+        20.235
+      ],
+      "headroomMeters": 8.053333333333333,
+      "overheadSurface": "shaft.ceiling"
+    },
+    {
+      "surface": "stair.upper.tread.14",
+      "sample": [
+        4.55,
+        -2.4266666666666667,
+        23.715
+      ],
+      "headroomMeters": 5.626666666666667,
+      "overheadSurface": "shaft.ceiling"
+    },
+    {
+      "surface": "stair.lower.tread.14",
+      "sample": [
+        2.45,
+        -5.026666666666667,
+        19.945
+      ],
+      "headroomMeters": 8.226666666666667,
+      "overheadSurface": "shaft.ceiling"
+    }
+  ],
+  "minimumSampledHeadroomMeters": 3.1999999999999997,
+  "sampleCoverage": "Tread and landing centers only; full animation/camera swept-volume and boundary headroom remain runtime review work.",
+  "shopFootprintSquareMeters": 216.0,
+  "hqFootprintSquareMeters": 418.0,
+  "shopHqOverlapSquareMeters": 216.0,
+  "footprintMethod": "Computed from actual shop.floor and hq.floor box x/z extents.",
+  "shelfSweep": {
+    "closedCenter": [
+      4.55,
+      1.2,
+      17.48
+    ],
+    "size": [
+      1.9,
+      2.4,
+      0.7
+    ],
+    "translationX": -2.15,
+    "mechanismStatus": "PROPOSED"
+  },
+  "limitations": [
+    "No structural engineering or accessibility certification.",
+    "Headroom probes do not replace live rig/camera validation.",
+    "No final .blend, UV, PBR, GLB, BVH or lightmap validation.",
+    "Box-partition apertures are real empty prototype geometry but not approved Blender Boolean authoring."
+  ],
+  "entireShopInsideHq": true
+}

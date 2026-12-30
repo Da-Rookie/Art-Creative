@@ -1,0 +1,80 @@
+{
+  "status": "GEOMETRY_SOURCE_AUDITED_NOT_BLENDER_VERIFIED",
+  "shaAgreement": true,
+  "sourceSha256": "3f08a065e1c3f0e55b3f0bf7b33855d3ce81bd2563acd9c3c7414a6753cbcbad",
+  "uniqueBoxes": 84,
+  "uniqueOpenings": 5,
+  "booleanWallReview": [
+    {
+      "wall": "shop.front",
+      "fragments": 22,
+      "low": [
+        -6.300000000000001,
+        0,
+        -0.15
+      ],
+      "high": [
+        6.300000000000001,
+        4,
+        0.15
+      ],
+      "openings": [
+        {
+          "id": "OP-EXT-01",
+          "fits": true
+        },
+        {
+          "id": "OP-EXT-02",
+          "fits": true
+        },
+        {
+          "id": "OP-EXT-03",
+          "fits": true
+        }
+      ]
+    },
+    {
+      "wall": "shop.rear",
+      "fragments": 5,
+      "low": [
+        -6.300000000000001,
+        0,
+        17.85
+      ],
+      "high": [
+        6.299999999999999,
+        4,
+        18.15
+      ],
+      "openings": [
+        {
+          "id": "OP-SEC-01",
+          "fits": true
+        }
+      ]
+    },
+    {
+      "wall": "hq.rear",
+      "fragments": 5,
+      "low": [
+        -11.3,
+        -5.2,
+        17.85
+      ],
+      "high": [
+        11.3,
+        -0.7999999999999999,
+        18.15
+      ],
+      "openings": [
+        {
+          "id": "OP-HQ-01",
+          "fits": true
+        }
+      ]
+    }
+  ],
+  "allAperturesWithinBounds": true,
+  "functionGate": "PENDING",
+  "formGate": "PENDING"
+}

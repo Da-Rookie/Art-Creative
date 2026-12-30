@@ -1,0 +1,34 @@
+{
+  "schema": "game-room.opening-schedule.v1",
+  "roomId": "deddrop-hq",
+  "primaryArrival": {
+    "openingId": "OP-HQ-01",
+    "exception": ""
+  },
+  "openings": [
+    {
+      "id": "OP-HQ-01",
+      "kind": "door",
+      "wall": "hq.rear",
+      "centerMeters": [
+        2.45,
+        -3.95,
+        18
+      ],
+      "widthMeters": 2.4,
+      "heightMeters": 2.5,
+      "depthMeters": 0.3,
+      "sillMeters": 0,
+      "thresholdWorldY": -5.2,
+      "destination": "lower landing ↔ HQ",
+      "mask": "masks/OP-HQ-01.png",
+      "cutter": "masks/OP-HQ-01.json",
+      "approved": true,
+      "dimensionsStatus": "M2_FUNCTION_OWNER_APPROVED_A_C_BLOCKOUT_NOT_FORM",
+      "approvedBy": "Product Owner — Setujui M2 A-D (2026-10-20)",
+      "approvedAt": "2026-10-20",
+      "approvalScope": "Dimensions, mask and passage semantics only; final Blender Boolean and geometry audit pending Form approval."
+    }
+  ],
+  "unscheduledVolumeNote": "Stair shaft is a full-height enclosure without an internal horizontal closure; OP-STAIR-01 is represented by actual tread/landing geometry, not an invented wall door."
+}

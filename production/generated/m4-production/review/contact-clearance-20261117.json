@@ -1,0 +1,35 @@
+{
+  "schema": "deddrop.m4.contact-clearance.v1",
+  "candidateNativeSha256": "90ba76757b3aed91ba8f068fa47350276787c10765f4cc43265f0bfd219dced2",
+  "authority": "src/world/layout.ts plus M4_ACTIVE_GEOMETRY_AUTHORITY.json",
+  "playerColliderFromActiveImplementation": {
+    "heightM": 1.8,
+    "radiusM": 0.3,
+    "halfHeightM": 0.6,
+    "offsetM": 0.015,
+    "source": "src/game/config.ts"
+  },
+  "staticCapsuleMargins": [
+    {"id": "OP-EXT-01", "openingWidthM": 2.4, "openingHeightM": 2.6, "widthMarginAfterDiameterM": 1.8, "heightMarginAfterCapsuleHeightM": 0.8, "status": "PASS_STATIC_MARGIN"},
+    {"id": "OP-SEC-01", "openingWidthM": 1.6, "openingHeightM": 2.35, "widthMarginAfterDiameterM": 1.0, "heightMarginAfterCapsuleHeightM": 0.55, "status": "PASS_STATIC_MARGIN"},
+    {"id": "OP-HQ-01", "openingWidthM": 2.4, "openingHeightM": 2.5, "widthMarginAfterDiameterM": 1.8, "heightMarginAfterCapsuleHeightM": 0.7, "status": "PASS_STATIC_MARGIN"},
+    {"id": "STAIR-V3-LANE", "laneWidthM": 1.8, "widthMarginAfterDiameterM": 1.2, "status": "PASS_STATIC_MARGIN"}
+  ],
+  "nativeChecks": {
+    "sourceParity": "PASS_280_BOXES",
+    "stairSourceBoxes": 208,
+    "booleanOpenings": "5_OF_5_PASS_25_OF_25_RAYS",
+    "detailAabb": "PASS_17395_OBJECTS",
+    "measuredInterfaces": "29_OF_29_PASS",
+    "floorAnchors": "26_OF_26_MEASURED_PASS",
+    "shelfSweep": "PASS_CONSERVATIVE_CONTINUOUS_ENVELOPE_TRAVEL_2.15M",
+    "staticSweepCandidates": 0
+  },
+  "notProven": [
+    "Live Rapier capsule traversal and reverse route",
+    "Dynamic shelf animation under gameplay camera",
+    "Device/WebGL performance",
+    "Human Form Gate approval"
+  ],
+  "status": "PASS_STATIC_AND_SCOPED_NATIVE_CHECKS_ONLY"
+}

@@ -1,0 +1,498 @@
+{
+  "schema": "deddrop.m4.recovered-native-inspection.v1",
+  "inputNativeSha256": "a12af55fe8873e4391c31d3ec7c15397d806a5ac89f0f0db4602a89196da70a8",
+  "blender": "4.5.14 LTS",
+  "protectedObjectsCompared": 283,
+  "protectedMeshAndTransforms": "IDENTICAL_TO_CFAAA44",
+  "externalResourcesVerified": [
+    {
+      "id": "oak-v2-base",
+      "file": "production/authoring/m4/textures/oak-v2-base.png",
+      "sha256": "6dfb7db06eb0baff7ec562eb999a2a6679d2c288db9f9c125efe7b40d5b192c4",
+      "bytes": 93979
+    },
+    {
+      "id": "oak-v2-rough",
+      "file": "production/authoring/m4/textures/oak-v2-rough.png",
+      "sha256": "acb923234152f7f690d4cd86935cfb5674ffc87b82a19fc505f38e1af67946e0",
+      "bytes": 59934
+    },
+    {
+      "id": "oak-v2-normal",
+      "file": "production/authoring/m4/textures/oak-v2-normal.png",
+      "sha256": "32d9391805b37d8307fec1b8a5de3e658a8493b976e333603b69f9e0d27a7e53",
+      "bytes": 181382
+    },
+    {
+      "id": "concrete-v2-base",
+      "file": "production/authoring/m4/textures/concrete-v2-base.png",
+      "sha256": "5132ad8bfcd7e7f50cae10ac3cff977230d4298342383b0621ce3122d019b027",
+      "bytes": 308503
+    },
+    {
+      "id": "concrete-v2-rough",
+      "file": "production/authoring/m4/textures/concrete-v2-rough.png",
+      "sha256": "b12839ff71f08e3d3c3779070ec9e8b36d793a25de5f04043199a9f04a637a72",
+      "bytes": 278967
+    },
+    {
+      "id": "concrete-v2-normal",
+      "file": "production/authoring/m4/textures/concrete-v2-normal.png",
+      "sha256": "ec73a726d529407522d4a1b722e659eced67ecd25acb385860420d30d6802ca9",
+      "bytes": 1522873
+    },
+    {
+      "id": "plaster-v2-base",
+      "file": "production/authoring/m4/textures/plaster-v2-base.png",
+      "sha256": "16a58f2017125896bf177f1e596a5054518f00b116aa218eeb7a1774fcc6eaf6",
+      "bytes": 292615
+    },
+    {
+      "id": "plaster-v2-rough",
+      "file": "production/authoring/m4/textures/plaster-v2-rough.png",
+      "sha256": "9c497bbf7c78fd717ca8c607b45c743116426b491b898c0e0c7ae7d7a4793c21",
+      "bytes": 275141
+    },
+    {
+      "id": "plaster-v2-normal",
+      "file": "production/authoring/m4/textures/plaster-v2-normal.png",
+      "sha256": "9c975c163439c59b850e444fcd8cd9f2d99223ab6ec395824fa3fbca6f781d2c",
+      "bytes": 1514602
+    }
+  ],
+  "logoBytes": "PASS_PACKED_ORIGINAL",
+  "sceneObjects": 19152,
+  "checkedHQObjects": 4289,
+  "exactDuplicateCandidates": [
+    [
+      {
+        "object": "HQ-D-020.page0",
+        "group": "HQ-D-020",
+        "anchor": "CMD-02"
+      },
+      {
+        "object": "HQ-D-021.page0",
+        "group": "HQ-D-021",
+        "anchor": "CMD-02"
+      }
+    ],
+    [
+      {
+        "object": "HQ-D-020.page1",
+        "group": "HQ-D-020",
+        "anchor": "CMD-02"
+      },
+      {
+        "object": "HQ-D-021.page1",
+        "group": "HQ-D-021",
+        "anchor": "CMD-02"
+      }
+    ],
+    [
+      {
+        "object": "HQ-D-020.page2",
+        "group": "HQ-D-020",
+        "anchor": "CMD-02"
+      },
+      {
+        "object": "HQ-D-021.page2",
+        "group": "HQ-D-021",
+        "anchor": "CMD-02"
+      }
+    ],
+    [
+      {
+        "object": "HQ-D-020.notes.binding",
+        "group": "HQ-D-020",
+        "anchor": "CMD-02"
+      },
+      {
+        "object": "HQ-D-021.notes.binding",
+        "group": "HQ-D-021",
+        "anchor": "CMD-02"
+      }
+    ],
+    [
+      {
+        "object": "HQ-D-020.notes.pages",
+        "group": "HQ-D-020",
+        "anchor": "CMD-02"
+      },
+      {
+        "object": "HQ-D-021.notes.pages",
+        "group": "HQ-D-021",
+        "anchor": "CMD-02"
+      }
+    ],
+    [
+      {
+        "object": "HQ-D-020.notes.pen",
+        "group": "HQ-D-020",
+        "anchor": "CMD-02"
+      },
+      {
+        "object": "HQ-D-021.notes.pen",
+        "group": "HQ-D-021",
+        "anchor": "CMD-02"
+      }
+    ],
+    [
+      {
+        "object": "HQ-D-020.notes.tab",
+        "group": "HQ-D-020",
+        "anchor": "CMD-02"
+      },
+      {
+        "object": "HQ-D-021.notes.tab",
+        "group": "HQ-D-021",
+        "anchor": "CMD-02"
+      }
+    ],
+    [
+      {
+        "object": "HQ-D-020.notes.tab.001",
+        "group": "HQ-D-020",
+        "anchor": "CMD-02"
+      },
+      {
+        "object": "HQ-D-021.notes.tab.001",
+        "group": "HQ-D-021",
+        "anchor": "CMD-02"
+      }
+    ],
+    [
+      {
+        "object": "HQ-D-020.notes.tab.002",
+        "group": "HQ-D-020",
+        "anchor": "CMD-02"
+      },
+      {
+        "object": "HQ-D-021.notes.tab.002",
+        "group": "HQ-D-021",
+        "anchor": "CMD-02"
+      }
+    ],
+    [
+      {
+        "object": "HQ-D-020.date",
+        "group": "HQ-D-020",
+        "anchor": "CMD-02"
+      },
+      {
+        "object": "HQ-D-021.date",
+        "group": "HQ-D-021",
+        "anchor": "CMD-02"
+      }
+    ],
+    [
+      {
+        "object": "HQ-D-039.page0",
+        "group": "HQ-D-039",
+        "anchor": "WORK-A1"
+      },
+      {
+        "object": "HQ-D-040.page0",
+        "group": "HQ-D-040",
+        "anchor": "WORK-A1"
+      }
+    ],
+    [
+      {
+        "object": "HQ-D-039.page1",
+        "group": "HQ-D-039",
+        "anchor": "WORK-A1"
+      },
+      {
+        "object": "HQ-D-040.page1",
+        "group": "HQ-D-040",
+        "anchor": "WORK-A1"
+      }
+    ],
+    [
+      {
+        "object": "HQ-D-039.page2",
+        "group": "HQ-D-039",
+        "anchor": "WORK-A1"
+      },
+      {
+        "object": "HQ-D-040.page2",
+        "group": "HQ-D-040",
+        "anchor": "WORK-A1"
+      }
+    ],
+    [
+      {
+        "object": "HQ-D-039.notes.binding",
+        "group": "HQ-D-039",
+        "anchor": "WORK-A1"
+      },
+      {
+        "object": "HQ-D-040.notes.binding",
+        "group": "HQ-D-040",
+        "anchor": "WORK-A1"
+      }
+    ],
+    [
+      {
+        "object": "HQ-D-039.notes.pages",
+        "group": "HQ-D-039",
+        "anchor": "WORK-A1"
+      },
+      {
+        "object": "HQ-D-040.notes.pages",
+        "group": "HQ-D-040",
+        "anchor": "WORK-A1"
+      }
+    ],
+    [
+      {
+        "object": "HQ-D-039.notes.pen",
+        "group": "HQ-D-039",
+        "anchor": "WORK-A1"
+      },
+      {
+        "object": "HQ-D-040.notes.pen",
+        "group": "HQ-D-040",
+        "anchor": "WORK-A1"
+      }
+    ],
+    [
+      {
+        "object": "HQ-D-039.notes.tab",
+        "group": "HQ-D-039",
+        "anchor": "WORK-A1"
+      },
+      {
+        "object": "HQ-D-040.notes.tab",
+        "group": "HQ-D-040",
+        "anchor": "WORK-A1"
+      }
+    ],
+    [
+      {
+        "object": "HQ-D-039.notes.tab.001",
+        "group": "HQ-D-039",
+        "anchor": "WORK-A1"
+      },
+      {
+        "object": "HQ-D-040.notes.tab.001",
+        "group": "HQ-D-040",
+        "anchor": "WORK-A1"
+      }
+    ],
+    [
+      {
+        "object": "HQ-D-039.notes.tab.002",
+        "group": "HQ-D-039",
+        "anchor": "WORK-A1"
+      },
+      {
+        "object": "HQ-D-040.notes.tab.002",
+        "group": "HQ-D-040",
+        "anchor": "WORK-A1"
+      }
+    ],
+    [
+      {
+        "object": "HQ-D-039.date",
+        "group": "HQ-D-039",
+        "anchor": "WORK-A1"
+      },
+      {
+        "object": "HQ-D-040.date",
+        "group": "HQ-D-040",
+        "anchor": "WORK-A1"
+      }
+    ],
+    [
+      {
+        "object": "HQ-D-055.tablet",
+        "group": "HQ-D-055",
+        "anchor": "WORK-B1"
+      },
+      {
+        "object": "HQ-D-056.tablet",
+        "group": "HQ-D-056",
+        "anchor": "WORK-B1"
+      }
+    ],
+    [
+      {
+        "object": "HQ-D-055.surface",
+        "group": "HQ-D-055",
+        "anchor": "WORK-B1"
+      },
+      {
+        "object": "HQ-D-056.surface",
+        "group": "HQ-D-056",
+        "anchor": "WORK-B1"
+      }
+    ],
+    [
+      {
+        "object": "HQ-D-055.stylus",
+        "group": "HQ-D-055",
+        "anchor": "WORK-B1"
+      },
+      {
+        "object": "HQ-D-056.stylus",
+        "group": "HQ-D-056",
+        "anchor": "WORK-B1"
+      }
+    ],
+    [
+      {
+        "object": "HQ-D-111.leafEdge",
+        "group": "HQ-D-111",
+        "anchor": "ZONE:HQ-08"
+      },
+      {
+        "object": "HQ-D-112.leafEdge",
+        "group": "HQ-D-112",
+        "anchor": "ZONE:HQ-08"
+      }
+    ],
+    [
+      {
+        "object": "HQ-D-111.leafEdge.001",
+        "group": "HQ-D-111",
+        "anchor": "ZONE:HQ-08"
+      },
+      {
+        "object": "HQ-D-112.leafEdge.001",
+        "group": "HQ-D-112",
+        "anchor": "ZONE:HQ-08"
+      }
+    ],
+    [
+      {
+        "object": "HQ-D-111.leafRail",
+        "group": "HQ-D-111",
+        "anchor": "ZONE:HQ-08"
+      },
+      {
+        "object": "HQ-D-112.leafRail",
+        "group": "HQ-D-112",
+        "anchor": "ZONE:HQ-08"
+      }
+    ],
+    [
+      {
+        "object": "HQ-D-111.leafRail.001",
+        "group": "HQ-D-111",
+        "anchor": "ZONE:HQ-08"
+      },
+      {
+        "object": "HQ-D-112.leafRail.001",
+        "group": "HQ-D-112",
+        "anchor": "ZONE:HQ-08"
+      }
+    ],
+    [
+      {
+        "object": "SRV-01.network.organizerClip",
+        "group": "HQ-D-088",
+        "anchor": "SRV-01"
+      },
+      {
+        "object": "SRV-01.network.organizerClip.001",
+        "group": "HQ-D-088",
+        "anchor": "SRV-01"
+      },
+      {
+        "object": "SRV-01.network.organizerClip.002",
+        "group": "HQ-D-088",
+        "anchor": "SRV-01"
+      }
+    ],
+    [
+      {
+        "object": "SRV-01.network.organizerClip.003",
+        "group": "HQ-D-088",
+        "anchor": "SRV-01"
+      },
+      {
+        "object": "SRV-01.network.organizerClip.004",
+        "group": "HQ-D-088",
+        "anchor": "SRV-01"
+      },
+      {
+        "object": "SRV-01.network.organizerClip.005",
+        "group": "HQ-D-088",
+        "anchor": "SRV-01"
+      }
+    ],
+    [
+      {
+        "object": "SRV-04.network.organizerClip",
+        "group": "HQ-D-100",
+        "anchor": "SRV-04"
+      },
+      {
+        "object": "SRV-04.network.organizerClip.001",
+        "group": "HQ-D-100",
+        "anchor": "SRV-04"
+      },
+      {
+        "object": "SRV-04.network.organizerClip.002",
+        "group": "HQ-D-100",
+        "anchor": "SRV-04"
+      }
+    ],
+    [
+      {
+        "object": "SRV-06.network.organizerClip",
+        "group": "HQ-D-108",
+        "anchor": "SRV-06"
+      },
+      {
+        "object": "SRV-06.network.organizerClip.001",
+        "group": "HQ-D-108",
+        "anchor": "SRV-06"
+      },
+      {
+        "object": "SRV-06.network.organizerClip.002",
+        "group": "HQ-D-108",
+        "anchor": "SRV-06"
+      }
+    ],
+    [
+      {
+        "object": "HQ-D-148.jar",
+        "group": "HQ-D-148",
+        "anchor": "PAN-01"
+      },
+      {
+        "object": "HQ-D-149.jar",
+        "group": "HQ-D-149",
+        "anchor": "PAN-01"
+      }
+    ],
+    [
+      {
+        "object": "HQ-D-148.jar.001",
+        "group": "HQ-D-148",
+        "anchor": "PAN-01"
+      },
+      {
+        "object": "HQ-D-149.jar.001",
+        "group": "HQ-D-149",
+        "anchor": "PAN-01"
+      }
+    ],
+    [
+      {
+        "object": "HQ-D-148.jar.002",
+        "group": "HQ-D-148",
+        "anchor": "PAN-01"
+      },
+      {
+        "object": "HQ-D-149.jar.002",
+        "group": "HQ-D-149",
+        "anchor": "PAN-01"
+      }
+    ]
+  ],
+  "method": "Evaluated world vertices rounded to 10 micrometres plus ordered face topology; identical geometry is a candidate requiring semantic review",
+  "formGate": "PENDING"
+}

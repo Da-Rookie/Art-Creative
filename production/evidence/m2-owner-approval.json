@@ -1,0 +1,23 @@
+{
+  "schema": "deddrop.m2-product-owner-function-approval.v1",
+  "decision": "APPROVED",
+  "approvedAt": "2026-10-20",
+  "approvedBy": "Product Owner",
+  "approvalStatement": "Setujui M2 A-D",
+  "scope": [
+    "M2-A dimensioned bookshop/HQ under-store world",
+    "M2-B 30-riser U-return and physical traversal",
+    "M2-C five openings and hidden-book sliding shelf V1",
+    "M2-D procedural reference images for blockout/authoring only"
+  ],
+  "evidence": [
+    "production/M2_FUNCTION_GATE_REVIEW.md",
+    "production/evidence/m2-independent-function-preflight.json"
+  ],
+  "upstreamValidator": "HISTORICAL_NON_PASS_MESHY_ONLY_REQUIREMENTS_NOT_RERUN",
+  "paidGenerationApproved": false,
+  "formApproved": false,
+  "runtimeApproved": false,
+  "releaseApproved": false,
+  "mainMergeApproved": false
+}

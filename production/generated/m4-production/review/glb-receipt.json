@@ -1,0 +1,407 @@
+[
+  {
+    "asset": "hq",
+    "tier": "high",
+    "file": "production\\generated\\m4-production\\review\\glb\\hq-high-DETAIL-REVIEW.glb",
+    "bytes": 9191160,
+    "sha256": "82d24c47e3242201bbc5f4c17c63c0ad4f977e920ad5d390417148a57aa811bf",
+    "triangles": 627418,
+    "batchedMaterialMeshes": 32,
+    "omittedMicroObjects": 0,
+    "worldBoundsBlender": [
+      [
+        -11.0,
+        -19.79400062561035,
+        -5.199999809265137
+      ],
+      [
+        11.0,
+        0.9950000047683716,
+        -0.800000011920929
+      ]
+    ],
+    "nativeSha256": "4158c2d5c5a76b7bd0b25fb30a96ddfe84da8590cfd67687b61b121b79d14b14",
+    "geometryCompression": "KHR_draco_mesh_compression / level 6 / position 16 bits",
+    "exportRecipeSha256": "43ba653ac9f0968298d4ab6d8720bac24da5afb8f63d2a2cb64fd51dfe498e3a",
+    "purpose": "FORM_REVIEW_ONLY_NOT_RUNTIME_REPLACEMENT",
+    "LOD": "High: full evaluated source. Medium: single-segment bevels and reduced curves. Low: omit bevels, text under 35mm and meshes under 20mm; reduced curves. Medium/Low glass uses alpha instead of transmission. Shared texture resolution; artistic acceptance and M5 device profiling pending."
+  },
+  {
+    "asset": "hq",
+    "tier": "medium",
+    "file": "production\\generated\\m4-production\\review\\glb\\hq-medium-DETAIL-REVIEW.glb",
+    "bytes": 7302720,
+    "sha256": "08d9e58b0973d138096b90c4963fd7ed039b30854b6fb111da8bd6a4b54d0286",
+    "triangles": 264578,
+    "batchedMaterialMeshes": 32,
+    "omittedMicroObjects": 0,
+    "worldBoundsBlender": [
+      [
+        -11.0,
+        -19.79400062561035,
+        -5.199999809265137
+      ],
+      [
+        11.0,
+        0.9950000047683716,
+        -0.800000011920929
+      ]
+    ],
+    "nativeSha256": "4158c2d5c5a76b7bd0b25fb30a96ddfe84da8590cfd67687b61b121b79d14b14",
+    "geometryCompression": "KHR_draco_mesh_compression / level 6 / position 16 bits",
+    "exportRecipeSha256": "43ba653ac9f0968298d4ab6d8720bac24da5afb8f63d2a2cb64fd51dfe498e3a",
+    "purpose": "FORM_REVIEW_ONLY_NOT_RUNTIME_REPLACEMENT",
+    "LOD": "High: full evaluated source. Medium: single-segment bevels and reduced curves. Low: omit bevels, text under 35mm and meshes under 20mm; reduced curves. Medium/Low glass uses alpha instead of transmission. Shared texture resolution; artistic acceptance and M5 device profiling pending."
+  },
+  {
+    "asset": "hq",
+    "tier": "low",
+    "file": "production\\generated\\m4-production\\review\\glb\\hq-low-DETAIL-REVIEW.glb",
+    "bytes": 6462260,
+    "sha256": "54e9bb932a2753926681c96ff724e8648f8d18f02d031cf669b33ecf290e7f47",
+    "triangles": 124750,
+    "batchedMaterialMeshes": 32,
+    "omittedMicroObjects": 1073,
+    "worldBoundsBlender": [
+      [
+        -11.0,
+        -19.79400062561035,
+        -5.199999809265137
+      ],
+      [
+        11.0,
+        0.9950000047683716,
+        -0.800000011920929
+      ]
+    ],
+    "nativeSha256": "4158c2d5c5a76b7bd0b25fb30a96ddfe84da8590cfd67687b61b121b79d14b14",
+    "geometryCompression": "KHR_draco_mesh_compression / level 6 / position 16 bits",
+    "exportRecipeSha256": "43ba653ac9f0968298d4ab6d8720bac24da5afb8f63d2a2cb64fd51dfe498e3a",
+    "purpose": "FORM_REVIEW_ONLY_NOT_RUNTIME_REPLACEMENT",
+    "LOD": "High: full evaluated source. Medium: single-segment bevels and reduced curves. Low: omit bevels, text under 35mm and meshes under 20mm; reduced curves. Medium/Low glass uses alpha instead of transmission. Shared texture resolution; artistic acceptance and M5 device profiling pending."
+  },
+  {
+    "asset": "bookstore",
+    "tier": "high",
+    "file": "production\\generated\\m4-production\\review\\glb\\bookstore-high-DETAIL-REVIEW.glb",
+    "bytes": 7564988,
+    "sha256": "a631a9b70f10e67f353e04c035f8c9042ab738ceea754142ac935d299e763194",
+    "triangles": 1226158,
+    "batchedMaterialMeshes": 23,
+    "omittedMicroObjects": 0,
+    "worldBoundsBlender": [
+      [
+        -5.994999885559082,
+        -17.850000381469727,
+        0.0
+      ],
+      [
+        5.994999885559082,
+        0.026499999687075615,
+        4.0
+      ]
+    ],
+    "nativeSha256": "4158c2d5c5a76b7bd0b25fb30a96ddfe84da8590cfd67687b61b121b79d14b14",
+    "geometryCompression": "KHR_draco_mesh_compression / level 6 / position 16 bits",
+    "exportRecipeSha256": "43ba653ac9f0968298d4ab6d8720bac24da5afb8f63d2a2cb64fd51dfe498e3a",
+    "purpose": "FORM_REVIEW_ONLY_NOT_RUNTIME_REPLACEMENT",
+    "LOD": "High: full evaluated source. Medium: single-segment bevels and reduced curves. Low: omit bevels, text under 35mm and meshes under 20mm; reduced curves. Medium/Low glass uses alpha instead of transmission. Shared texture resolution; artistic acceptance and M5 device profiling pending."
+  },
+  {
+    "asset": "bookstore",
+    "tier": "medium",
+    "file": "production\\generated\\m4-production\\review\\glb\\bookstore-medium-DETAIL-REVIEW.glb",
+    "bytes": 3000932,
+    "sha256": "6e52bd97b04d19eba87807fdd3f8e4ab6ff541e82b9045abc69f29bfe9369124",
+    "triangles": 349486,
+    "batchedMaterialMeshes": 23,
+    "omittedMicroObjects": 0,
+    "worldBoundsBlender": [
+      [
+        -5.994999885559082,
+        -17.850000381469727,
+        0.0
+      ],
+      [
+        5.994999885559082,
+        0.026499999687075615,
+        4.0
+      ]
+    ],
+    "nativeSha256": "4158c2d5c5a76b7bd0b25fb30a96ddfe84da8590cfd67687b61b121b79d14b14",
+    "geometryCompression": "KHR_draco_mesh_compression / level 6 / position 16 bits",
+    "exportRecipeSha256": "43ba653ac9f0968298d4ab6d8720bac24da5afb8f63d2a2cb64fd51dfe498e3a",
+    "purpose": "FORM_REVIEW_ONLY_NOT_RUNTIME_REPLACEMENT",
+    "LOD": "High: full evaluated source. Medium: single-segment bevels and reduced curves. Low: omit bevels, text under 35mm and meshes under 20mm; reduced curves. Medium/Low glass uses alpha instead of transmission. Shared texture resolution; artistic acceptance and M5 device profiling pending."
+  },
+  {
+    "asset": "bookstore",
+    "tier": "low",
+    "file": "production\\generated\\m4-production\\review\\glb\\bookstore-low-DETAIL-REVIEW.glb",
+    "bytes": 1472012,
+    "sha256": "b8088cfd9033aabf64b02ab490ed1f3f0b96cd143259ceea93f818492cf0d9f1",
+    "triangles": 134066,
+    "batchedMaterialMeshes": 23,
+    "omittedMicroObjects": 124,
+    "worldBoundsBlender": [
+      [
+        -5.994999885559082,
+        -17.850000381469727,
+        0.0
+      ],
+      [
+        5.994999885559082,
+        0.026499999687075615,
+        4.0
+      ]
+    ],
+    "nativeSha256": "4158c2d5c5a76b7bd0b25fb30a96ddfe84da8590cfd67687b61b121b79d14b14",
+    "geometryCompression": "KHR_draco_mesh_compression / level 6 / position 16 bits",
+    "exportRecipeSha256": "43ba653ac9f0968298d4ab6d8720bac24da5afb8f63d2a2cb64fd51dfe498e3a",
+    "purpose": "FORM_REVIEW_ONLY_NOT_RUNTIME_REPLACEMENT",
+    "LOD": "High: full evaluated source. Medium: single-segment bevels and reduced curves. Low: omit bevels, text under 35mm and meshes under 20mm; reduced curves. Medium/Low glass uses alpha instead of transmission. Shared texture resolution; artistic acceptance and M5 device profiling pending."
+  },
+  {
+    "asset": "stairs",
+    "tier": "high",
+    "file": "production\\generated\\m4-production\\review\\glb\\stairs-high-DETAIL-REVIEW.glb",
+    "bytes": 58916,
+    "sha256": "75c36d19e10bbd58490917cce81cc206635f5c18b5a434e6a770e8b6d4a5a584",
+    "triangles": 9236,
+    "batchedMaterialMeshes": 4,
+    "omittedMicroObjects": 0,
+    "worldBoundsBlender": [
+      [
+        -5.508999824523926,
+        -24.25,
+        -5.028666973114014
+      ],
+      [
+        -1.4910000562667847,
+        -19.75,
+        1.0800000429153442
+      ]
+    ],
+    "nativeSha256": "4158c2d5c5a76b7bd0b25fb30a96ddfe84da8590cfd67687b61b121b79d14b14",
+    "geometryCompression": "KHR_draco_mesh_compression / level 6 / position 16 bits",
+    "exportRecipeSha256": "43ba653ac9f0968298d4ab6d8720bac24da5afb8f63d2a2cb64fd51dfe498e3a",
+    "purpose": "FORM_REVIEW_ONLY_NOT_RUNTIME_REPLACEMENT",
+    "LOD": "High: full evaluated source. Medium: single-segment bevels and reduced curves. Low: omit bevels, text under 35mm and meshes under 20mm; reduced curves. Medium/Low glass uses alpha instead of transmission. Shared texture resolution; artistic acceptance and M5 device profiling pending."
+  },
+  {
+    "asset": "stairs",
+    "tier": "medium",
+    "file": "production\\generated\\m4-production\\review\\glb\\stairs-medium-DETAIL-REVIEW.glb",
+    "bytes": 47184,
+    "sha256": "49b06bf17ec74f0cf49780941ef43932b2a0cb339149175d8724d412a8501df7",
+    "triangles": 7652,
+    "batchedMaterialMeshes": 4,
+    "omittedMicroObjects": 0,
+    "worldBoundsBlender": [
+      [
+        -5.508999824523926,
+        -24.25,
+        -5.028666973114014
+      ],
+      [
+        -1.4910000562667847,
+        -19.75,
+        1.0800000429153442
+      ]
+    ],
+    "nativeSha256": "4158c2d5c5a76b7bd0b25fb30a96ddfe84da8590cfd67687b61b121b79d14b14",
+    "geometryCompression": "KHR_draco_mesh_compression / level 6 / position 16 bits",
+    "exportRecipeSha256": "43ba653ac9f0968298d4ab6d8720bac24da5afb8f63d2a2cb64fd51dfe498e3a",
+    "purpose": "FORM_REVIEW_ONLY_NOT_RUNTIME_REPLACEMENT",
+    "LOD": "High: full evaluated source. Medium: single-segment bevels and reduced curves. Low: omit bevels, text under 35mm and meshes under 20mm; reduced curves. Medium/Low glass uses alpha instead of transmission. Shared texture resolution; artistic acceptance and M5 device profiling pending."
+  },
+  {
+    "asset": "stairs",
+    "tier": "low",
+    "file": "production\\generated\\m4-production\\review\\glb\\stairs-low-DETAIL-REVIEW.glb",
+    "bytes": 4012,
+    "sha256": "61804520f6a56300e2bbba95534176fefe244c78dad20f7842ec7a4aa4b4fdf5",
+    "triangles": 132,
+    "batchedMaterialMeshes": 2,
+    "omittedMicroObjects": 448,
+    "worldBoundsBlender": [
+      [
+        -5.508999824523926,
+        -24.25,
+        -3.380000114440918
+      ],
+      [
+        -1.4910000562667847,
+        -19.75,
+        1.0800000429153442
+      ]
+    ],
+    "nativeSha256": "4158c2d5c5a76b7bd0b25fb30a96ddfe84da8590cfd67687b61b121b79d14b14",
+    "geometryCompression": "KHR_draco_mesh_compression / level 6 / position 16 bits",
+    "exportRecipeSha256": "43ba653ac9f0968298d4ab6d8720bac24da5afb8f63d2a2cb64fd51dfe498e3a",
+    "purpose": "FORM_REVIEW_ONLY_NOT_RUNTIME_REPLACEMENT",
+    "LOD": "High: full evaluated source. Medium: single-segment bevels and reduced curves. Low: omit bevels, text under 35mm and meshes under 20mm; reduced curves. Medium/Low glass uses alpha instead of transmission. Shared texture resolution; artistic acceptance and M5 device profiling pending."
+  },
+  {
+    "asset": "facade",
+    "tier": "high",
+    "file": "production\\generated\\m4-production\\review\\glb\\facade-high-DETAIL-REVIEW.glb",
+    "bytes": 47244,
+    "sha256": "2704baa7d6913295a47c551401ae269df8987f11ec18a569e200a77dc4ce9f7e",
+    "triangles": 8080,
+    "batchedMaterialMeshes": 2,
+    "omittedMicroObjects": 0,
+    "worldBoundsBlender": [
+      [
+        -5.980000019073486,
+        0.10000000149011612,
+        0.0
+      ],
+      [
+        5.980000019073486,
+        0.3799999952316284,
+        3.924999952316284
+      ]
+    ],
+    "nativeSha256": "4158c2d5c5a76b7bd0b25fb30a96ddfe84da8590cfd67687b61b121b79d14b14",
+    "geometryCompression": "KHR_draco_mesh_compression / level 6 / position 16 bits",
+    "exportRecipeSha256": "43ba653ac9f0968298d4ab6d8720bac24da5afb8f63d2a2cb64fd51dfe498e3a",
+    "purpose": "FORM_REVIEW_ONLY_NOT_RUNTIME_REPLACEMENT",
+    "LOD": "High: full evaluated source. Medium: single-segment bevels and reduced curves. Low: omit bevels, text under 35mm and meshes under 20mm; reduced curves. Medium/Low glass uses alpha instead of transmission. Shared texture resolution; artistic acceptance and M5 device profiling pending."
+  },
+  {
+    "asset": "facade",
+    "tier": "medium",
+    "file": "production\\generated\\m4-production\\review\\glb\\facade-medium-DETAIL-REVIEW.glb",
+    "bytes": 19528,
+    "sha256": "2df601a91b80f6880b043d5b4f81eb039539c02db50dfe8a4bd892f6a13c356d",
+    "triangles": 2784,
+    "batchedMaterialMeshes": 2,
+    "omittedMicroObjects": 0,
+    "worldBoundsBlender": [
+      [
+        -5.980000019073486,
+        0.10000000149011612,
+        0.0
+      ],
+      [
+        5.980000019073486,
+        0.3799999952316284,
+        3.924999952316284
+      ]
+    ],
+    "nativeSha256": "4158c2d5c5a76b7bd0b25fb30a96ddfe84da8590cfd67687b61b121b79d14b14",
+    "geometryCompression": "KHR_draco_mesh_compression / level 6 / position 16 bits",
+    "exportRecipeSha256": "43ba653ac9f0968298d4ab6d8720bac24da5afb8f63d2a2cb64fd51dfe498e3a",
+    "purpose": "FORM_REVIEW_ONLY_NOT_RUNTIME_REPLACEMENT",
+    "LOD": "High: full evaluated source. Medium: single-segment bevels and reduced curves. Low: omit bevels, text under 35mm and meshes under 20mm; reduced curves. Medium/Low glass uses alpha instead of transmission. Shared texture resolution; artistic acceptance and M5 device profiling pending."
+  },
+  {
+    "asset": "facade",
+    "tier": "low",
+    "file": "production\\generated\\m4-production\\review\\glb\\facade-low-DETAIL-REVIEW.glb",
+    "bytes": 12340,
+    "sha256": "25289d20e5c78649850103fd76201e54de75a36ca833e086c584f1b7e12371b5",
+    "triangles": 1520,
+    "batchedMaterialMeshes": 2,
+    "omittedMicroObjects": 0,
+    "worldBoundsBlender": [
+      [
+        -5.980000019073486,
+        0.10000000149011612,
+        0.0
+      ],
+      [
+        5.980000019073486,
+        0.3799999952316284,
+        3.924999952316284
+      ]
+    ],
+    "nativeSha256": "4158c2d5c5a76b7bd0b25fb30a96ddfe84da8590cfd67687b61b121b79d14b14",
+    "geometryCompression": "KHR_draco_mesh_compression / level 6 / position 16 bits",
+    "exportRecipeSha256": "43ba653ac9f0968298d4ab6d8720bac24da5afb8f63d2a2cb64fd51dfe498e3a",
+    "purpose": "FORM_REVIEW_ONLY_NOT_RUNTIME_REPLACEMENT",
+    "LOD": "High: full evaluated source. Medium: single-segment bevels and reduced curves. Low: omit bevels, text under 35mm and meshes under 20mm; reduced curves. Medium/Low glass uses alpha instead of transmission. Shared texture resolution; artistic acceptance and M5 device profiling pending."
+  },
+  {
+    "asset": "shelf",
+    "tier": "high",
+    "file": "production\\generated\\m4-production\\review\\glb\\shelf-high-DETAIL-REVIEW.glb",
+    "bytes": 1297256,
+    "sha256": "055d487166cbde0df5629160115c520827ef0525c540dd0b42483d46abeae152",
+    "triangles": 80662,
+    "batchedMaterialMeshes": 14,
+    "omittedMicroObjects": 0,
+    "worldBoundsBlender": [
+      [
+        -5.5,
+        -17.829999923706055,
+        -0.005000000819563866
+      ],
+      [
+        -3.5999999046325684,
+        -17.1299991607666,
+        2.4000000953674316
+      ]
+    ],
+    "nativeSha256": "4158c2d5c5a76b7bd0b25fb30a96ddfe84da8590cfd67687b61b121b79d14b14",
+    "geometryCompression": "KHR_draco_mesh_compression / level 6 / position 16 bits",
+    "exportRecipeSha256": "43ba653ac9f0968298d4ab6d8720bac24da5afb8f63d2a2cb64fd51dfe498e3a",
+    "purpose": "FORM_REVIEW_ONLY_NOT_RUNTIME_REPLACEMENT",
+    "LOD": "High: full evaluated source. Medium: single-segment bevels and reduced curves. Low: omit bevels, text under 35mm and meshes under 20mm; reduced curves. Medium/Low glass uses alpha instead of transmission. Shared texture resolution; artistic acceptance and M5 device profiling pending."
+  },
+  {
+    "asset": "shelf",
+    "tier": "medium",
+    "file": "production\\generated\\m4-production\\review\\glb\\shelf-medium-DETAIL-REVIEW.glb",
+    "bytes": 900860,
+    "sha256": "6b0e8c07d6771fd0c2351c4db96cee6f0ce5ceed43d813fd110b8c5385cda4e5",
+    "triangles": 21334,
+    "batchedMaterialMeshes": 14,
+    "omittedMicroObjects": 0,
+    "worldBoundsBlender": [
+      [
+        -5.5,
+        -17.829999923706055,
+        -0.005000000819563866
+      ],
+      [
+        -3.5999999046325684,
+        -17.1299991607666,
+        2.4000000953674316
+      ]
+    ],
+    "nativeSha256": "4158c2d5c5a76b7bd0b25fb30a96ddfe84da8590cfd67687b61b121b79d14b14",
+    "geometryCompression": "KHR_draco_mesh_compression / level 6 / position 16 bits",
+    "exportRecipeSha256": "43ba653ac9f0968298d4ab6d8720bac24da5afb8f63d2a2cb64fd51dfe498e3a",
+    "purpose": "FORM_REVIEW_ONLY_NOT_RUNTIME_REPLACEMENT",
+    "LOD": "High: full evaluated source. Medium: single-segment bevels and reduced curves. Low: omit bevels, text under 35mm and meshes under 20mm; reduced curves. Medium/Low glass uses alpha instead of transmission. Shared texture resolution; artistic acceptance and M5 device profiling pending."
+  },
+  {
+    "asset": "shelf",
+    "tier": "low",
+    "file": "production\\generated\\m4-production\\review\\glb\\shelf-low-DETAIL-REVIEW.glb",
+    "bytes": 808684,
+    "sha256": "e744d00335597ac1a33f62107e37c0e9c5460311d1f422253f4721db8b92d57e",
+    "triangles": 8150,
+    "batchedMaterialMeshes": 14,
+    "omittedMicroObjects": 0,
+    "worldBoundsBlender": [
+      [
+        -5.5,
+        -17.829999923706055,
+        -0.005000000819563866
+      ],
+      [
+        -3.5999999046325684,
+        -17.1299991607666,
+        2.4000000953674316
+      ]
+    ],
+    "nativeSha256": "4158c2d5c5a76b7bd0b25fb30a96ddfe84da8590cfd67687b61b121b79d14b14",
+    "geometryCompression": "KHR_draco_mesh_compression / level 6 / position 16 bits",
+    "exportRecipeSha256": "43ba653ac9f0968298d4ab6d8720bac24da5afb8f63d2a2cb64fd51dfe498e3a",
+    "purpose": "FORM_REVIEW_ONLY_NOT_RUNTIME_REPLACEMENT",
+    "LOD": "High: full evaluated source. Medium: single-segment bevels and reduced curves. Low: omit bevels, text under 35mm and meshes under 20mm; reduced curves. Medium/Low glass uses alpha instead of transmission. Shared texture resolution; artistic acceptance and M5 device profiling pending."
+  }
+]

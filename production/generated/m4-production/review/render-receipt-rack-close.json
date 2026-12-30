@@ -1,0 +1,42 @@
+[
+  {
+    "renderRecipeSha256": "f38678c0b023259c80dd7faae1d00b7ed0c32ccde61360a9363ca6550a4ae184",
+    "camera": "rack-close",
+    "file": "production/generated/m4-production/review/renders/rack-close.png",
+    "sha256": "8ea59cb1eff6b6ec72658211504de286fc1ec8ef80087629419bf2020effa88b",
+    "seconds": 93.68,
+    "samples": 8,
+    "width": 800,
+    "nativeSha256": "5211d626db68d812e28d5a2e8beae25280c8c23b764e4d72c526cb3d1f90e348"
+  },
+  {
+    "renderRecipeSha256": "f38678c0b023259c80dd7faae1d00b7ed0c32ccde61360a9363ca6550a4ae184",
+    "camera": "HQ-08-detail",
+    "file": "production/generated/m4-production/review/renders/HQ-08-detail.png",
+    "sha256": "ab3334b84c00871d00554aec00187809d8592b6471b05d13e42ad0b5b27f6008",
+    "seconds": 87.27,
+    "samples": 8,
+    "width": 800,
+    "nativeSha256": "5211d626db68d812e28d5a2e8beae25280c8c23b764e4d72c526cb3d1f90e348"
+  },
+  {
+    "renderRecipeSha256": "f38678c0b023259c80dd7faae1d00b7ed0c32ccde61360a9363ca6550a4ae184",
+    "camera": "HQ-09-detail",
+    "file": "production/generated/m4-production/review/renders/HQ-09-detail.png",
+    "sha256": "9afd8a35668c8bc8fd34561bcb877d5b478d817ab51cf580deb18cf6365a81bb",
+    "seconds": 87.29,
+    "samples": 8,
+    "width": 800,
+    "nativeSha256": "5211d626db68d812e28d5a2e8beae25280c8c23b764e4d72c526cb3d1f90e348"
+  },
+  {
+    "renderRecipeSha256": "f38678c0b023259c80dd7faae1d00b7ed0c32ccde61360a9363ca6550a4ae184",
+    "camera": "HQ-15-detail",
+    "file": "production/generated/m4-production/review/renders/HQ-15-detail.png",
+    "sha256": "f62794bce9ed52690abb87d5ce829cbf736e5dbb7947d13ec7a9d93f4ae62b4a",
+    "seconds": 102.24,
+    "samples": 8,
+    "width": 800,
+    "nativeSha256": "5211d626db68d812e28d5a2e8beae25280c8c23b764e4d72c526cb3d1f90e348"
+  }
+]

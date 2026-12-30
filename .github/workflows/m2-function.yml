@@ -1,0 +1,36 @@
+name: V3 Connected Stair Blockout Preflight
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  connected-geometry:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - name: Verify Work M4 source authority follows live V3
+        run: npm run verify:m4-source
+      - name: Export active V3 Bookstore / Stair / HQ geometry
+        run: node --import tsx scripts/export-connected-blockout.mts
+      - name: Verify active source and returnable corridor
+        run: python scripts/blender/m2_two_rooms_blockout.py --repo-root . --preflight-only
+      - name: Static and live-Rapier unit tests
+        run: npm test
+      - name: Truthful gate summary
+        run: |
+          node --input-type=module -e 'import fs from "node:fs"; const r=JSON.parse(fs.readFileSync("production/generated/m2-pair/m2-two-rooms-blockout-receipt.json","utf8")); console.log(JSON.stringify({status:r.status,stairBlocks:r.stairV3Blocks,formGate:r.formGate,runtimeGate:r.runtimeGate,ownerReview:r.ownerBlockoutReview}))'
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v3-connected-blockout-static-evidence
+          path: |
+            production/generated/m2-pair/connected-world-source-v3.json
+            production/generated/m2-pair/m2-two-rooms-blockout-receipt.json
+          if-no-files-found: warn
+          retention-days: 14

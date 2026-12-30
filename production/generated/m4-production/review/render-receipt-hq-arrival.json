@@ -1,0 +1,102 @@
+[
+  {
+    "renderRecipeSha256": "43ba653ac9f0968298d4ab6d8720bac24da5afb8f63d2a2cb64fd51dfe498e3a",
+    "camera": "hq-arrival",
+    "file": "production\\generated\\m4-production\\review\\renders\\hq-arrival.png",
+    "sha256": "354e4a3397613bb3fd270b2e9d046841d587d5b8551b487f12b8254e6a10102c",
+    "seconds": 32.44,
+    "samples": 8,
+    "width": 800,
+    "nativeSha256": "90ba76757b3aed91ba8f068fa47350276787c10765f4cc43265f0bfd219dced2"
+  },
+  {
+    "renderRecipeSha256": "43ba653ac9f0968298d4ab6d8720bac24da5afb8f63d2a2cb64fd51dfe498e3a",
+    "camera": "HQ-14-detail",
+    "file": "production\\generated\\m4-production\\review\\renders\\HQ-14-detail.png",
+    "sha256": "7e8bd91184b9005f0c53d73ccc43a44b80da3fc35864763cbcdd526198808378",
+    "seconds": 30.77,
+    "samples": 8,
+    "width": 800,
+    "nativeSha256": "90ba76757b3aed91ba8f068fa47350276787c10765f4cc43265f0bfd219dced2"
+  },
+  {
+    "renderRecipeSha256": "43ba653ac9f0968298d4ab6d8720bac24da5afb8f63d2a2cb64fd51dfe498e3a",
+    "camera": "rack-close",
+    "file": "production\\generated\\m4-production\\review\\renders\\rack-close.png",
+    "sha256": "9b49b2e0ddf0f2f4d709f5e5764bdb509f61b188c17743f5a2783c4053e9a9a9",
+    "seconds": 28.53,
+    "samples": 8,
+    "width": 800,
+    "nativeSha256": "90ba76757b3aed91ba8f068fa47350276787c10765f4cc43265f0bfd219dced2"
+  },
+  {
+    "renderRecipeSha256": "43ba653ac9f0968298d4ab6d8720bac24da5afb8f63d2a2cb64fd51dfe498e3a",
+    "camera": "command-close",
+    "file": "production\\generated\\m4-production\\review\\renders\\command-close.png",
+    "sha256": "50a29df936e28bded38c62e23222ee331d95abcccf602e2a12d5a7871a3ba70b",
+    "seconds": 26.47,
+    "samples": 8,
+    "width": 800,
+    "nativeSha256": "90ba76757b3aed91ba8f068fa47350276787c10765f4cc43265f0bfd219dced2"
+  },
+  {
+    "renderRecipeSha256": "43ba653ac9f0968298d4ab6d8720bac24da5afb8f63d2a2cb64fd51dfe498e3a",
+    "camera": "V3-bookstore-right-secret-passage",
+    "file": "production\\generated\\m4-production\\review\\renders\\V3-bookstore-right-secret-passage.png",
+    "sha256": "fcc2e58e5c49c7dec74b59e86e386f59fbd83e7094a043b606c233b2db558270",
+    "seconds": 30.52,
+    "samples": 8,
+    "width": 800,
+    "nativeSha256": "90ba76757b3aed91ba8f068fa47350276787c10765f4cc43265f0bfd219dced2"
+  },
+  {
+    "renderRecipeSha256": "43ba653ac9f0968298d4ab6d8720bac24da5afb8f63d2a2cb64fd51dfe498e3a",
+    "camera": "stair-lower",
+    "file": "production\\generated\\m4-production\\review\\renders\\stair-lower.png",
+    "sha256": "6415d62cd3da4b13bfbdbeb1299e8dc1d15ed3016a9bf1d0cfa137392ecc56ed",
+    "seconds": 26.91,
+    "samples": 8,
+    "width": 800,
+    "nativeSha256": "90ba76757b3aed91ba8f068fa47350276787c10765f4cc43265f0bfd219dced2"
+  },
+  {
+    "renderRecipeSha256": "43ba653ac9f0968298d4ab6d8720bac24da5afb8f63d2a2cb64fd51dfe498e3a",
+    "camera": "bookstore-reading",
+    "file": "production\\generated\\m4-production\\review\\renders\\bookstore-reading.png",
+    "sha256": "27c2c309a914b5eb4f6adc97947cda954595f64425eee81ad76c88807a1175fb",
+    "seconds": 28.77,
+    "samples": 8,
+    "width": 800,
+    "nativeSha256": "90ba76757b3aed91ba8f068fa47350276787c10765f4cc43265f0bfd219dced2"
+  },
+  {
+    "renderRecipeSha256": "43ba653ac9f0968298d4ab6d8720bac24da5afb8f63d2a2cb64fd51dfe498e3a",
+    "camera": "V3-stair-upper-landing",
+    "file": "production\\generated\\m4-production\\review\\renders\\V3-stair-upper-landing.png",
+    "sha256": "201113254845534b2364803888b44c487bcb1d35e3bab768403e2eb81df0dd78",
+    "seconds": 27.22,
+    "samples": 8,
+    "width": 800,
+    "nativeSha256": "90ba76757b3aed91ba8f068fa47350276787c10765f4cc43265f0bfd219dced2"
+  },
+  {
+    "renderRecipeSha256": "43ba653ac9f0968298d4ab6d8720bac24da5afb8f63d2a2cb64fd51dfe498e3a",
+    "camera": "bookstore-cashier",
+    "file": "production\\generated\\m4-production\\review\\renders\\bookstore-cashier.png",
+    "sha256": "08f306f072627b7b6ccb011285e200ede481854c54c95e4189a639c757401f4e",
+    "seconds": 31.17,
+    "samples": 8,
+    "width": 800,
+    "nativeSha256": "90ba76757b3aed91ba8f068fa47350276787c10765f4cc43265f0bfd219dced2"
+  },
+  {
+    "renderRecipeSha256": "43ba653ac9f0968298d4ab6d8720bac24da5afb8f63d2a2cb64fd51dfe498e3a",
+    "camera": "HQ-08-detail",
+    "file": "production\\generated\\m4-production\\review\\renders\\HQ-08-detail.png",
+    "sha256": "7216834a7163d3db8835caab16eba822842985f3a841e454875a81bf5b56f01a",
+    "seconds": 30.16,
+    "samples": 8,
+    "width": 800,
+    "nativeSha256": "90ba76757b3aed91ba8f068fa47350276787c10765f4cc43265f0bfd219dced2"
+  }
+]

@@ -1,0 +1,111 @@
+{
+  "schema": "deddrop.m4.refined-static-form-audit.v1",
+  "candidateSha256": "4158c2d5c5a76b7bd0b25fb30a96ddfe84da8590cfd67687b61b121b79d14b14",
+  "blender": "4.5.14 LTS",
+  "topology": {
+    "meshDatablocks": 18878,
+    "meshesWithPolygons": 18878,
+    "zeroPolygonMeshes": [],
+    "nonfiniteVertices": 0,
+    "status": "PASS"
+  },
+  "materials": {
+    "meshObjectsWithoutMaterialSlots": 0,
+    "status": "PASS_WITH_EXPLICIT_UNASSIGNED_COUNT"
+  },
+  "uv": {
+    "meshObjectsWithActiveUVMatchingLoops": 18878,
+    "status": "PASS_STATIC_PRESENCE_AUDIT",
+    "claimScope": "Presence/cardinality only; artistic unwrap and lightmap quality not claimed"
+  },
+  "externalTexturePaths": {
+    "verified": [
+      {
+        "id": "oak-v2-base",
+        "file": "production/authoring/m4/textures/oak-v2-base.png",
+        "exists": true,
+        "bytes": 93979,
+        "expectedSha256": "6dfb7db06eb0baff7ec562eb999a2a6679d2c288db9f9c125efe7b40d5b192c4",
+        "actualSha256": "6dfb7db06eb0baff7ec562eb999a2a6679d2c288db9f9c125efe7b40d5b192c4",
+        "status": "PASS"
+      },
+      {
+        "id": "oak-v2-rough",
+        "file": "production/authoring/m4/textures/oak-v2-rough.png",
+        "exists": true,
+        "bytes": 59934,
+        "expectedSha256": "acb923234152f7f690d4cd86935cfb5674ffc87b82a19fc505f38e1af67946e0",
+        "actualSha256": "acb923234152f7f690d4cd86935cfb5674ffc87b82a19fc505f38e1af67946e0",
+        "status": "PASS"
+      },
+      {
+        "id": "oak-v2-normal",
+        "file": "production/authoring/m4/textures/oak-v2-normal.png",
+        "exists": true,
+        "bytes": 181382,
+        "expectedSha256": "32d9391805b37d8307fec1b8a5de3e658a8493b976e333603b69f9e0d27a7e53",
+        "actualSha256": "32d9391805b37d8307fec1b8a5de3e658a8493b976e333603b69f9e0d27a7e53",
+        "status": "PASS"
+      },
+      {
+        "id": "concrete-v2-base",
+        "file": "production/authoring/m4/textures/concrete-v2-base.png",
+        "exists": true,
+        "bytes": 308503,
+        "expectedSha256": "5132ad8bfcd7e7f50cae10ac3cff977230d4298342383b0621ce3122d019b027",
+        "actualSha256": "5132ad8bfcd7e7f50cae10ac3cff977230d4298342383b0621ce3122d019b027",
+        "status": "PASS"
+      },
+      {
+        "id": "concrete-v2-rough",
+        "file": "production/authoring/m4/textures/concrete-v2-rough.png",
+        "exists": true,
+        "bytes": 278967,
+        "expectedSha256": "b12839ff71f08e3d3c3779070ec9e8b36d793a25de5f04043199a9f04a637a72",
+        "actualSha256": "b12839ff71f08e3d3c3779070ec9e8b36d793a25de5f04043199a9f04a637a72",
+        "status": "PASS"
+      },
+      {
+        "id": "concrete-v2-normal",
+        "file": "production/authoring/m4/textures/concrete-v2-normal.png",
+        "exists": true,
+        "bytes": 1522873,
+        "expectedSha256": "ec73a726d529407522d4a1b722e659eced67ecd25acb385860420d30d6802ca9",
+        "actualSha256": "ec73a726d529407522d4a1b722e659eced67ecd25acb385860420d30d6802ca9",
+        "status": "PASS"
+      },
+      {
+        "id": "plaster-v2-base",
+        "file": "production/authoring/m4/textures/plaster-v2-base.png",
+        "exists": true,
+        "bytes": 292615,
+        "expectedSha256": "16a58f2017125896bf177f1e596a5054518f00b116aa218eeb7a1774fcc6eaf6",
+        "actualSha256": "16a58f2017125896bf177f1e596a5054518f00b116aa218eeb7a1774fcc6eaf6",
+        "status": "PASS"
+      },
+      {
+        "id": "plaster-v2-rough",
+        "file": "production/authoring/m4/textures/plaster-v2-rough.png",
+        "exists": true,
+        "bytes": 275141,
+        "expectedSha256": "9c497bbf7c78fd717ca8c607b45c743116426b491b898c0e0c7ae7d7a4793c21",
+        "actualSha256": "9c497bbf7c78fd717ca8c607b45c743116426b491b898c0e0c7ae7d7a4793c21",
+        "status": "PASS"
+      },
+      {
+        "id": "plaster-v2-normal",
+        "file": "production/authoring/m4/textures/plaster-v2-normal.png",
+        "exists": true,
+        "bytes": 1514602,
+        "expectedSha256": "9c975c163439c59b850e444fcd8cd9f2d99223ab6ec395824fa3fbca6f781d2c",
+        "actualSha256": "9c975c163439c59b850e444fcd8cd9f2d99223ab6ec395824fa3fbca6f781d2c",
+        "status": "PASS"
+      }
+    ],
+    "count": 9,
+    "status": "PASS",
+    "missingUnpackedImages": []
+  },
+  "formGate": "PENDING_REVIEW_NOT_PASS",
+  "runtimeGate": "NOT_ATTEMPTED"
+}

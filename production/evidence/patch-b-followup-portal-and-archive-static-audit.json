@@ -1,0 +1,62 @@
+{
+  "schema": "deddrop.patch-b.followup-portal-archive.source-audit.v1",
+  "date": "2026-10-20",
+  "status": "STATIC_SOURCE_REVIEW_PASS_REAL_BROWSER_FORM_RUNTIME_PENDING",
+  "ownerScreenshots": [
+    "mobile secret doorway screenshot at 17:46",
+    "large milky block near rear shelf screenshot at 17:47"
+  ],
+  "identifiedObjects": {
+    "doorStripes": "Likely upper shaft roof and 2 shaft sidewalls touching the rear-wall back face, requiring proof with new mobile screenshot",
+    "milkyBlock": "bookstore.v3.ARCH-01 approved archive rare-book fixture, old glass whole-box visual proxy"
+  },
+  "measurements": {
+    "rearBookstoreWallBackFaceZ": 18.15,
+    "revisedStructuralUpperEdges": [
+      {
+        "id": "stair.v3.shaft.ceiling",
+        "frontZ": 18.19,
+        "rearZ": 25.81,
+        "offsetFromShopRearWallM": 0.04,
+        "collidable": true
+      },
+      {
+        "id": "stair.v3.shaft.side.upper.left",
+        "frontZ": 18.19,
+        "rearZ": 25.81,
+        "offsetFromShopRearWallM": 0.04,
+        "collidable": true
+      },
+      {
+        "id": "stair.v3.shaft.side.upper.right",
+        "frontZ": 18.19,
+        "rearZ": 25.81,
+        "offsetFromShopRearWallM": 0.04,
+        "collidable": true
+      }
+    ]
+  },
+  "checkResults": {
+    "allUpperFacesSeparated4cm": true,
+    "allUpperFarEndsPreserved": true,
+    "patchAInfillCollidable": true,
+    "structuralPartsStableCount": true,
+    "archiveCustomVisual": true,
+    "archivePhysicsColliderStillRendered": true,
+    "opaqueEmptyGlassArchiveProxySkipped": true
+  },
+  "sourceCommits": {
+    "stairSha": "d4bd2c26f393586f869bada8a6d50707dc4e826e",
+    "worldSha": "0b19fcdcf182304a5360a3bc25939e996b7b062b"
+  },
+  "artNote": "ARCH-01 now renders visibly framed wooden bookshelf with thin translucent panes in browser. Same 3.3 x 2.78 x 0.6m collider envelope retained; Blender exporter still review-only and may show simpler generic primitive until separately authored.",
+  "execution": {
+    "browserTest": false,
+    "rapierTest": false,
+    "blenderHeadless": false,
+    "formGate": "PENDING",
+    "runtimeGate": "PENDING",
+    "ownerReview": "PENDING"
+  },
+  "deployment": "No Vercel action and no merge to main"
+}
