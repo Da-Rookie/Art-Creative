@@ -13,7 +13,8 @@ const read = (p) => { must(existsSync(p), "missing source " + p); return readFil
 const obj = (p) => JSON.parse(read(p));
 
 must(authority.schema === "deddrop.m4.source-authority.v1", "unsupported authority contract");
-must(authority.branch === "feat/engine-foundation", "unknown authoring branch");
+must(authority.localWorkspaceOnly === true, "local IDE workspace policy is not enabled");
+must(authority.criticalWarning?.startsWith("Local IDE workspace only:"), "local workspace authority warning is missing");
 must(authority.ownerDecision === "DEC-024", "M2 owner approval not captured");
 must(authority.directOldBlenderEntryPointForbidden === true, "legacy standalone Blender path not forbidden");
 
