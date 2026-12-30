@@ -1,4 +1,4 @@
-# ART CREATIVE — CROSS-ARTIFACT RE-AUDIT V1.1
+> **Historical evidence notice — 31 Dec 2026:** This audit records the state and publication decisions at the time it was written. Its hosted-repository, branch, commit and publication references are retained as historical evidence only. For current work, open the project folder in an IDE and follow `LOCAL_WORKSPACE.md`; do not synchronize with a remote.\n\n# ART CREATIVE — CROSS-ARTIFACT RE-AUDIT V1.1
 ## DedDrop Underground Interactive 3D Experience
 
 | Field | Value |
