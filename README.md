@@ -8,14 +8,15 @@ Art Creative is a browser-native, third-person 3D exploration experience. The pl
 
 ## Start here
 
-1. **[Project Recovery & Continuation Plan](./PROJECT_RECOVERY_PLAN.md)** — current project reality, what is trustworthy, what is unresolved, and the order of work.
-2. **[Agent Handoff](./AGENT_HANDOFF.md)** — operating instructions and the handoff contract for the next agent.
-3. **[Repository Cleanup Ledger](./production/REPOSITORY_CLEANUP_LEDGER.md)** — inventory and evidence-based cleanup candidates.
-4. **[Documentation Governance](./docs/README.md)** — decision precedence and document ownership.
-5. **[Decision Register](./docs/DECISION_REGISTER.md)** — owner decisions and their exact scope.
-6. **[Active Geometry Authority](./production/M4_ACTIVE_GEOMETRY_AUTHORITY.json)** — current spatial source map.
-7. **[M4 Blender Production Handoff](./production/M4_WORK_BLENDER_PRODUCTION_HANDOFF.md)** — native authoring workflow and constraints.
-8. **[M5 Runtime GLB Adoption Status](./production/M5_RUNTIME_GLB_ADOPTION_STATUS.md)** — runtime GLB integration and verification boundaries.
+1. **[Current Project Status](./PROJECT_STATUS.md)** — canonical current snapshot, gate truth, branch state and next actions.
+2. **[Project Recovery & Continuation Plan](./PROJECT_RECOVERY_PLAN.md)** — recovery rationale and execution order.
+3. **[Agent Handoff](./AGENT_HANDOFF.md)** — operating instructions and the handoff contract for the next agent.
+4. **[Repository Cleanup Ledger](./production/REPOSITORY_CLEANUP_LEDGER.md)** — inventory and evidence-based cleanup candidates.
+5. **[Documentation Governance](./docs/README.md)** — decision precedence and document ownership.
+6. **[Decision Register](./docs/DECISION_REGISTER.md)** — owner decisions and their exact scope.
+7. **[Active Geometry Authority](./production/M4_ACTIVE_GEOMETRY_AUTHORITY.json)** — current spatial source map.
+8. **[M4 Blender Production Handoff](./production/M4_WORK_BLENDER_PRODUCTION_HANDOFF.md)** — native authoring workflow and constraints.
+9. **[M5 Runtime GLB Adoption Status](./production/M5_RUNTIME_GLB_ADOPTION_STATUS.md)** — runtime GLB integration and verification boundaries.
 
 ## Product invariants
 
