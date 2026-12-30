@@ -1,33 +1,51 @@
-# Art Creative / DedDrop — Documentation Correction Bundle V1.1
+# Art Creative — DedDrop
 
-# Art Creative / DedDrop — Playable V3 → M4 Blender Production
+**Project status:** Active development / recovery and consolidation  
+**Current execution branch:** `codex` (temporary workspace for the current repository audit and cleanup)  
+**Integration branch:** `main` (the next agent's starting point after the reviewed work is merged)
 
-**CURRENT — 20 October 2026:** The Product Owner accepted the connected Bookstore V3 → Stair V3 → HQ V2 browser blockout after mobile walkthrough and all stair/portal/facade repair retests. M4 Blender authoring is the next stage; this does NOT imply Form Gate or Runtime Gate PASS.
+Art Creative is a browser-native, third-person 3D exploration experience. The player enters a classic bookstore, discovers a concealed bookshelf passage, descends a physically traversable stairwell, and reaches the DedDrop headquarters directly beneath the bookstore.
 
-**NEW CHATGPT WORK START:** [Active Geometry Authority](./production/M4_ACTIVE_GEOMETRY_AUTHORITY.json) → [M4 Work Production Handoff](./production/M4_WORK_BLENDER_PRODUCTION_HANDOFF.md) → [Owner Decisions](./docs/DECISION_REGISTER.md). Use only existing branch `feat/engine-foundation`.
+## Start here
 
-Do not author from obsolete M2 room-layout packets or standalone legacy Blender CLI. Run `node scripts/verify-m4-source-authority.mjs`, export LIVE `src/world/layout.ts` geometry using `scripts/export-connected-blockout.mts`, and drive Blender with `scripts/blender/m2_two_rooms_blockout.py`. The original logo bytes, fixed 30-riser connected stair, and HQ V2 anchors must not change. No Vercel check, merge, purchase or public deployment without approval.
+1. **[Project Recovery & Continuation Plan](./PROJECT_RECOVERY_PLAN.md)** — current project reality, what is trustworthy, what is unresolved, and the order of work.
+2. **[Agent Handoff](./AGENT_HANDOFF.md)** — operating instructions and the handoff contract for the next agent.
+3. **[Repository Cleanup Ledger](./production/REPOSITORY_CLEANUP_LEDGER.md)** — inventory and evidence-based cleanup candidates.
+4. **[Documentation Governance](./docs/README.md)** — decision precedence and document ownership.
+5. **[Decision Register](./docs/DECISION_REGISTER.md)** — owner decisions and their exact scope.
+6. **[Active Geometry Authority](./production/M4_ACTIVE_GEOMETRY_AUTHORITY.json)** — current spatial source map.
+7. **[M4 Blender Production Handoff](./production/M4_WORK_BLENDER_PRODUCTION_HANDOFF.md)** — native authoring workflow and constraints.
+8. **[M5 Runtime GLB Adoption Status](./production/M5_RUNTIME_GLB_ADOPTION_STATUS.md)** — runtime GLB integration and verification boundaries.
 
----
+## Product invariants
 
+- Preserve the original DedDrop logo byte-for-byte at `public/assets/brand/deddrop/deddrop-logo-original.jpeg`.
+- Preserve the connected physical route: street → bookstore → secret shelf opening → stairs → underground HQ, including reverse traversal.
+- Current spatial baseline is Bookstore V3 → Stair V3 → HQ V2, subject to the active authority and decision register.
+- Keep the visual direction grounded, warm and realistic; no cyberpunk reinterpretation.
+- Do not claim Form, Runtime or release gates passed without current evidence and owner approval.
 
-> **Documentation package v1.1, published for review; NOT a completed playable app.**
-> This documentation was prepared from the agreed concept and revised drafts. Technical values and production gates still require formal validation.
+## Current engineering stack
 
-**Art Creative** is an original third-person browser-native interactive 3D experience. Enter a classic bookstore, reveal a secret shelving passage, descend a real U-return stairwell, and explore the **DedDrop** HQ **directly underneath the bookstore**.
+React, Vite, TypeScript, Three.js, React Three Fiber, Drei, Rapier and Zustand. Exact versions are pinned in `package.json` and `package-lock.json`.
 
-- [Documentation index and governance](./docs/README.md)
-- [Scope V2.1 — reconstructed draft](./docs/SCOPE.md)
-- [PRD V1.1 — reconstructed draft](./docs/PRD.md)
-- [Project Blueprint V1.1 — reconstructed draft](./docs/BLUEPRINT.md)
-- [World Design V1.1](./docs/WORLD_DESIGN.md)
-- [Interaction Specification V1.1](./docs/INTERACTION_SPEC.md)
-- [Technical Architecture V1.1](./docs/TECH_ARCHITECTURE.md)
-- [Asset Guide V1.1](./docs/ASSET_GUIDE.md)
-- [Performance Budget V1.1](./docs/PERFORMANCE_BUDGET.md)
-- [Decision Register](./docs/DECISION_REGISTER.md)
-- [Cross-artifact Audit](./docs/DOCUMENTATION_AUDIT.md)
+## Local development
 
-The complete unchanged user-provided logo JPEG is copied to [`public/assets/brand/deddrop/deddrop-logo-original.jpeg`](./public/assets/brand/deddrop/deddrop-logo-original.jpeg) in this package. SHA-256: `b93279dc28105205aa8f6242b55b1f004f20056cae0a2a7f639a6ba11747542f`.
+Requires Node.js 22.12+ and npm 11.9.0 as recorded in the engineering setup.
 
-**Important:** The proposed X/Y/Z numbers are unapproved dimensional blockout hypotheses. The required Blender floor/section plans and Function/Form/Runtime approvals, benchmark evidence, rights review, and implementation do not yet exist.
+```sh
+npm ci
+npm run dev
+npm run typecheck
+npm run lint
+npm test
+npm run build
+```
+
+Browser E2E and production smoke checks are separate commands documented in `ENGINEERING.md`. A command is not considered passed until it is actually run and its result recorded against the exact commit.
+
+## Important status boundary
+
+The repository contains a playable engineering/runtime foundation and GLB runtime integration, alongside extensive Blender production sources, checkpoints and review evidence. This does **not** by itself establish that the latest scene has passed visual review, Form Gate, Runtime Gate, target-device performance checks or release QA. See the recovery plan for the current decision path.
+
+Historical documents and execution journals are retained as records. If they mention an old branch, old status or superseded workflow, follow the explicit current handoff and active authority rather than treating historical wording as a current instruction.
