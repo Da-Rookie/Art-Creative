@@ -1,5 +1,7 @@
 # DedDrop engineering prototype
 
+> **Historical engineering snapshot (2026-10-20).** This file records an earlier baseline and is retained as provenance. For current operation, local IDE rules and current status, follow `LOCAL_WORKSPACE.md`, `PROJECT_STATUS.md`, and `production/M4_ACTIVE_GEOMETRY_AUTHORITY.json`. Older statements here about branches, missing GLB tiers, Blender availability, and pending M2 owner approval must not override newer dated evidence or active manifests.
+
 Status: **M0/M1 implementation + M2 evidence + M3 validation candidate**, 2026-10-20.
 Product Owner: Eko Prasetyo Pratomo. Function, Form and Runtime approvals remain pending.
 The V1.1 source documents and original logo are unchanged. This is not final art or a release.
