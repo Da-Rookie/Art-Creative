@@ -3,9 +3,9 @@
 
 ## CURRENT M4 WORK ENTRYPOINT — DEC-024 (2026-10-20)
 
-**STOP: Older foundation and new-branch instructions below are HISTORICAL V1 handoff, not the current executable source of truth.** The Product Owner has accepted the current connected Bookstore V3 → Stair V3 → HQ V2 M2 blockout after mobile forward/reverse walkthrough and safety/visual fixes. This authorizes M4 Blender asset authoring, not Form PASS or final Runtime certification.
+> **Current local IDE override (31 Dec 2026):** Open the project folder directly in an IDE. Use local files as the only working context. Do not access hosted repositories, remotes, branches, PRs, or synchronize. All branch/remote instructions retained below are historical records only. Read `LOCAL_WORKSPACE.md` first.\n\n**STOP: Older foundation and new-branch instructions below are HISTORICAL V1 handoff, not the current executable source of truth.** The Product Owner has accepted the current connected Bookstore V3 → Stair V3 → HQ V2 M2 blockout after mobile forward/reverse walkthrough and safety/visual fixes. This authorizes M4 Blender asset authoring, not Form PASS or final Runtime certification.
 
-Current authority, in order: `production/M4_ACTIVE_GEOMETRY_AUTHORITY.json` → `production/M4_WORK_BLENDER_PRODUCTION_HANDOFF.md` → `docs/DECISION_REGISTER.md` DEC-020..024 → LIVE `src/world/layout.ts` → active Bookstore V3 / Stair V3 / HQ V2 manifests. Keep current feature branch `feat/engine-foundation`; do not start from old `main` or rebuild the greybox.
+Current authority, in order: `production/M4_ACTIVE_GEOMETRY_AUTHORITY.json` → `production/M4_WORK_BLENDER_PRODUCTION_HANDOFF.md` → `docs/DECISION_REGISTER.md` DEC-020..024 → LIVE `src/world/layout.ts` → active Bookstore V3 / Stair V3 / HQ V2 manifests. Use the local project folder as the workspace; do not require a hosted repository or branch. Do not rebuild the accepted greybox.
 
 Mandatory current source gate: `node scripts/verify-m4-source-authority.mjs`. For Blender, export the LIVE browser geometry with `node --import tsx scripts/export-connected-blockout.mts`, preflight the active `scripts/blender/m2_two_rooms_blockout.py` driver and call it through Blender headless as specified in the M4 Work handoff.
 
@@ -20,13 +20,13 @@ Old `production/rooms/*/room-layout.json`, `production/M4_HEADLESS_RUNBOOK.md`, 
 | Purpose | Transfer documented project context into executable, reviewable Work milestones |
 | State | **Execution brief** — implementation authorized only when explicitly requested through the Work prompt; production gates remain pending |
 | Created | 2026-10-20 |
-| Repo | `https://github.com/Da-Rookie/Art-Creative` (private) |
+| Working context | Standalone local IDE workspace |
 | Baseline | Documentation V1.1 on `main` |
 | Agent policy | [`../AGENTS.md`](../AGENTS.md) |
 | Product decisions | [`DECISION_REGISTER.md`](./DECISION_REGISTER.md) |
 | Source of truth | [`README.md`](./README.md) |
 
-> **How to use:** This is a handoff for an agent with access to a development environment, 3D authoring tools and connected GitHub. The goal is code, assets, playable scenes and measured QA, **not** another planning-only document. Do not misrepresent development scaffolds as finished AAA art. A completed handoff is not a release approval.
+ > **How to use:** This is a handoff for an agent working directly in the opened local project folder with available development and 3D authoring tools. The goal is code, assets, playable scenes and measured QA, **not** another planning-only document. Do not misrepresent development scaffolds as finished AAA art. A completed handoff is not a release approval.
 
 ---
 
@@ -46,10 +46,10 @@ Old `production/rooms/*/room-layout.json`, `production/M4_HEADLESS_RUNBOOK.md`, 
 
 ## 2. Required intake / first execution sequence
 
-1. Inspect repository HEAD, branch, file tree and `package.json` if present. Do not assume source code exists.
+1. Inspect the opened local folder, file tree and `package.json` if present. Do not assume source code exists.
 2. Read `AGENTS.md`, `docs/README.md`, `docs/DECISION_REGISTER.md`, `docs/DOCUMENTATION_AUDIT.md`, then all domain documentation and `docs/WORLD_BLOCKOUT_PROPOSAL.json`.
 3. Build a concise requirement-to-system/acceptance trace: **locked / proposed / open**, P0/P1/P2, test method and gating dependency.
-4. Establish a feature branch from the latest `main` (`feat/engine-foundation` or similarly descriptive), preserving `main` and current documents.
+4. Preserve the local working state before editing; do not create or synchronize remote branches.
 5. Check local development capabilities: Node tooling, compatible dependency versions, browser runner, Blender availability, Build 3D Game Rooms skill and its validators, asset-export tools. **Report only tools actually available**.
 6. Begin reversible foundation engineering now: application scaffold, 3D Canvas, physics world, character/camera proxy, controllable movement, collision-debug mode, loading/error handling and basic tests. Record setup/build commands.
 7. In parallel, construct the **Function Gate evidence package**, geometry-backed floor plans and the 3D blockout to test the proposed basement and U-return stair.
@@ -134,13 +134,13 @@ At intake and in build QA, check the **raw local JPEG bytes** against the expect
 
 ## 6. Milestone implementation plan
 
-### M0 — Intake, branch and quality foundation
+### M0 — Local intake and quality foundation
 
 **Work allowed immediately with handoff authorization.**
 
 Deliver:
 - Verified repository baseline and list of pending approvals.
-- Named feature branch from current `main`.
+- Local working copy with a recoverable baseline.
 - Dependency compatibility note, package manager, committed lockfile.
 - Running React/Vite/TS + R3F + Rapier application.
 - Commands that actually work: lint, typecheck, build, smoke/unit test.
@@ -230,7 +230,7 @@ Deliver:
 - Real frame time/FPS data per tested hardware; loading times and any limitations.
 - License/attribution/provenance review (especially logo, third-party meshes, animation packs, textures/fonts).
 - Security/secret/dependency checks; production build.
-- Owner-facing handoff: branch/PR, preview (if authorized), runbook, known issues and release checklist.
+- Owner-facing handoff: local file change summary, preview (if authorized), runbook, known issues and release checklist.
 
 **Exit:** explicit Runtime Gate sign-off, merge/deploy approvals and reproducible release instructions.
 
@@ -247,7 +247,7 @@ Deliver:
 | HB-05 | Meshy/paid asset credits | **Not authorized** | Per-task reference, price and cost approval |
 | HB-06 | Commercial/public use rights to logo/assets | **Open** | Rights/provenance confirmation |
 | HB-07 | Performance target hardware and budget | **Unbenchmarked** | Representative browser hardware captures |
-| HB-08 | Public production deployment and final branch merge | **Not authorized by handoff** | Explicit approval after Runtime Gate |
+| HB-08 | Public production deployment | **Not authorized by handoff** | Explicit approval after Runtime Gate |
 
 **Not blockers to M0/M1:** incomplete art approvals, exact basement geometry, character final look, Meshy availability or deployment domain. Build reversible software/greybox groundwork and tests while those wait.
 
@@ -275,15 +275,14 @@ Every module or slice must have testable acceptance, not self-attested complianc
 
 ---
 
-## 9. Branches, commits, PRs and protected files
+## 9. Local file changes and protected assets
 
-- Keep current `main` stable. Develop on `feat/engine-foundation` or a similarly descriptive branch based on latest HEAD.
-- Make small logical commits; never force-push/overwrite existing work unnecessarily.
-- Preserve original `docs/` decisions and include explicit change rationale if a technical correction is needed.
+- Work directly in the opened project folder. Do not access hosted repositories, remotes, branches, or PRs.
+- Make small logical file changes and preserve a recoverable local baseline.
+- Preserve original `docs/` decisions and include explicit rationale for technical corrections.
 - Do **not** alter the original logo JPEG, including recompression or re-export.
-- Keep asset binaries, test evidence and builds reasonably organized; do not commit secrets, large generated caches or `node_modules`.
-- A feature branch commit is allowed within the user's implementation handoff; a merge to `main` and public deployment require **separate explicit approval**.
-- Work should provide a reviewable PR when supported. If tools lack branch or PR ability, report constraints rather than claim a PR exists.
+- Keep asset binaries, test evidence and builds organized; do not include secrets, large generated caches or `node_modules`.
+- Local Git is optional and must not be used for synchronization. Do not reset, clean, rewrite history or discard local changes.
 
 ---
 
@@ -294,7 +293,7 @@ At each material milestone report:
 | Topic | Required entry |
 |---|---|
 | Current stage | M0–M6 |
-| Branch + commit | GitHub links and latest SHA |
+| Local file state | Paths changed and local change summary |
 | Working features | Verified in real browser vs proxy |
 | Files/modules | Actual files changed |
 | Test evidence | Commands, outcomes and screen captures |
@@ -311,12 +310,12 @@ Do not spend the whole run repeating prior planning, requesting generic permissi
 ## 11. First Work delivery expected
 
 **In the first substantive execution pass**, aim to:
-1. Show a valid repo/decision intake.
-2. Create implementation branch.
+1. Show a valid local workspace/decision intake.
+2. Establish a safe local working baseline.
 3. Make a runnable, tested TypeScript/R3F/Rapier foundation.
 4. Demonstrate the controllable third-person physics proxy and camera, or explicitly report the environment blocker preventing a browser demo.
 5. Begin a **true** dimensioned Function-Gate layout/camera/physics clearance package.
-6. Commit and provide the branch link plus test outcomes.
+6. Record changed local paths plus test outcomes.
 7. Request only the **precise outstanding Function/visual/spend approval** needed for the next gated step.
 
 **Do not treat this first pass as permission to deploy publicly.** Continue milestone execution after review.
