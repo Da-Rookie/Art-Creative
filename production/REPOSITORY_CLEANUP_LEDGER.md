@@ -87,3 +87,35 @@ Each pair has one copy under `production/generated/m4-production/review/glb/` an
 ## 6. Deletion authorization rule
 
 This ledger is not permission to delete anything. A candidate becomes eligible only after all references and unique provenance are accounted for, a deterministic replacement or archive destination is identified, and the resulting diff can be validated. No gate, approval, receipt, or historical finding may be changed merely to make the project appear complete.
+
+
+## Follow-up audit — 31 December 2026
+
+### Blender native lineage: six tracked files
+
+The recursive tree at the audited `codex` HEAD contains exactly six `.blend` files:
+
+| File | Current classification | Evidence / limitation |
+|---|---|---|
+| `production/generated/m2-pair/deddrop-M2-V3-CONNECTED-BLOCKOUT.blend` | Historical connected blockout baseline | Separate M2-era source; not the detailed M4 candidate. |
+| `production/generated/m4-production/checkpoints/4894bca-original.blend` | Immutable recovery checkpoint | Historical source snapshot referenced by the execution journal. |
+| `production/generated/m4-production/checkpoints/ab97b2c-command.blend` | Immutable recovery checkpoint | Historical continuation checkpoint; preserve pending exact receipt mapping. |
+| `production/generated/m4-production/deddrop-M4-high-fidelity-review.blend` | M4 baseline/corrected candidate | The 17 Nov refined manifest records SHA-256 `90ba7675…219dced2` for the baseline file. |
+| `production/generated/m4-production/deddrop-M4-high-fidelity-review-refined-20261117.blend` | Refined immutable working candidate | Manifest records SHA-256 `4158c2d5…79d14b14`; scoped native audit and 15 GLB exports cite this hash. |
+| `production/generated/m4-production/recovery/a12af55-native.blend` | Raw recovery checkpoint | Manifest and recovery receipt record SHA-256 `a12af55f…96da70a8`; not the refined export source. |
+
+The refined candidate is the strongest documented source for the existing 15 M4 review GLBs because the GLB receipt records its exact native SHA-256. This is provenance evidence, **not proof that the candidate currently passes Form Gate**. The raw recovery file is a separate checkpoint and must not be substituted without rebasing dependencies and producing a new receipt.
+
+### Runtime GLB lineage
+
+The tree contains 31 GLBs: 15 M4 review exports, 15 public runtime copies, and one earlier M2 connected-blockout review export. The 15 review/runtime tier pairs have matching Git blobs in the initial duplicate audit. The runtime manifest identifies the review file as each public asset's source and records the native source hash. Preserve both locations for now: review provenance and public serving are distinct roles.
+
+The GLB receipt describes the exports as `FORM_REVIEW_ONLY_NOT_RUNTIME_REPLACEMENT`; the later public runtime manifest describes the same source assets as `OWNER_APPROVED_FOR_RUNTIME_VISUAL_REVIEW`. These statements are not necessarily contradictory: one describes the export's original M4 purpose, the other its later owner-authorized use for runtime visual review. Neither means final Form or Runtime Gate approval.
+
+### Active authority conflict
+
+`production/M4_ACTIVE_GEOMETRY_AUTHORITY.json` now correctly records the temporary execution branch `codex`, but its `workFirstRun` commands still instruct a checkout of `feat/engine-foundation`. The M4 handoff also says that branch is the only working branch. Those are stale operational instructions for this transition and must be corrected or clearly marked historical before the next agent handoff. The geometry authority itself remains `src/world/layout.ts` plus the listed V3/V2 manifests; do not change geometry based on this branch-name cleanup.
+
+### Cleanup decision
+
+**No Blender or GLB files are approved for deletion.** Current evidence supports provenance roles for the refined native, raw recovery checkpoint, review GLBs and runtime GLBs. The remaining checkpoints and M2 export require exact reference/receipt mapping before any deletion or relocation can be considered.
