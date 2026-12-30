@@ -3,9 +3,7 @@
   "updatedAt": "2026-12-31",
   "ownerDecision": "DEC-024",
   "stage": "M2_OWNER_ACCEPTED_M4_FORM_AUTHORING_AUTHORIZED",
-  "repository": "Da-Rookie/Art-Creative",
-  "branch": "codex",
-  "criticalWarning": "Current transition: the present repository audit/refactor/cleanup is performed on temporary branch codex, based on main. Do not switch to feat/engine-foundation for this work. After owner-approved integration, the next agent starts from main. M4 Blender must consume live connected V3 geometry. Old room-layout snapshots and the m4_blender_review.py standalone CLI are HISTORICAL ONLY.",
+  "criticalWarning": "Local IDE workspace only: use files present in the opened project folder. Do not access hosted repositories, remotes, branches, or perform synchronization. M4 Blender must consume live connected V3 geometry. Old room-layout snapshots and the m4_blender_review.py standalone CLI are HISTORICAL ONLY.",
   "sourcePriority": [
     {
       "rank": 1,
@@ -119,13 +117,14 @@
     "M5 Runtime Gate"
   ],
   "workFirstRun": [
-    "git status --short && git branch --show-current",
-    "git fetch origin && git switch codex && git pull --ff-only",
+    "pwd && find . -maxdepth 2 -type f | sort | head -200",
     "node scripts/verify-m4-source-authority.mjs",
-    "npm ci && npm run typecheck && npm run lint && npm test && npm run build",
+    "npm ci (only if dependencies are absent and package installation is authorized)",
+    "npm run typecheck && npm run lint && npm test && npm run build",
     "node --import tsx scripts/export-connected-blockout.mts",
     "python scripts/blender/m2_two_rooms_blockout.py --repo-root . --preflight-only",
     "blender -b -t 4 --python-exit-code 1 --python scripts/blender/m2_two_rooms_blockout.py -- --repo-root . --export-glb --render"
   ],
-  "directOldBlenderEntryPointForbidden": true
+  "directOldBlenderEntryPointForbidden": true,
+  "localWorkspaceOnly": true
 }
