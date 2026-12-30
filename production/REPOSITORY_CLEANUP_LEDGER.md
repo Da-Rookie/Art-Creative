@@ -171,3 +171,36 @@ No file deletion has yet been made in this cleanup pass. The repository contains
 - Preserved the existing validation job commands and workflow-dispatch trigger; no test logic or gate criteria were changed.
 - The workflow file was fetched again after the commit and verified to contain both intended branch names.
 - This edit does not prove CI passed. A workflow run must execute against the new HEAD before reporting any validation result.
+
+
+## Local IDE handoff consolidation — 31 December 2026
+
+### Owner requirement
+
+The project must be usable by an agent opening the project folder directly in an IDE. The local files are the working context. Current instructions must not direct an agent to a hosted repository, account, remote, branch, pull request, or synchronization command. Local Git is optional and must not be used for synchronization.
+
+### Files updated for the local-first workflow
+
+- Added `LOCAL_WORKSPACE.md` as the mandatory local operating contract.
+- Updated root `README.md` to make the local workspace guide the first navigation item.
+- Updated `AGENTS.md` to remove active branch/PR workflow and make the opened folder the working context.
+- Replaced `AGENT_HANDOFF.md` with a file-first handoff contract.
+- Rewrote `PROJECT_RECOVERY_PLAN.md` around local IDE continuation.
+- Rewrote `PROJECT_STATUS.md` without active branch/PR state.
+- Updated `docs/README.md` governance metadata and current override; older publication details remain historical context.
+- Updated `docs/IMPLEMENTATION_HANDOFF.md` to mark old branch workflow as historical and make local file changes the active workflow.
+- Added historical-evidence notices to `docs/DOCUMENTATION_AUDIT.md` and `production/M5_RUNTIME_GLB_ADOPTION_STATUS.md`.
+- Removed repository/branch identity and remote synchronization commands from `production/M4_ACTIVE_GEOMETRY_AUTHORITY.json`; its first-run sequence now uses local commands.
+- Updated `production/M4_WORK_BLENDER_PRODUCTION_HANDOFF.md` to start from the opened local folder.
+
+### Verification performed
+
+- Re-fetched all 12 active entry/handoff/authority files after the edits.
+- Confirmed the active geometry authority remains valid JSON.
+- Searched the active files for direct remote synchronization commands and hosted repository URLs. Remaining branch/hosted-service mentions are explicit historical notices or prohibitions, not active instructions.
+- No production asset, Blender source, GLB, receipt, manifest, gate evidence, or historical journal was deleted.
+- No local IDE runtime, Node/npm install, TypeScript/lint/test/build, browser, or Blender execution was performed as part of this documentation-only pass.
+
+### Important transfer limitation
+
+These edits update the current cleanup working copy. They do not automatically alter an already-open local IDE folder. The owner must ensure the updated local-first documentation files are present in the folder handed to the next agent. The next agent must not be instructed to retrieve them from a hosted repository; if the files are not present locally, report the missing paths and wait for the owner to provide the intended local project snapshot.
