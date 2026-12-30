@@ -1,6 +1,6 @@
 {
   "schema": "deddrop.m4.source-authority.v1",
-  "updatedAt": "2026-10-20",
+  "updatedAt": "2026-12-31",
   "ownerDecision": "DEC-024",
   "stage": "M2_OWNER_ACCEPTED_M4_FORM_AUTHORING_AUTHORIZED",
   "repository": "Da-Rookie/Art-Creative",
@@ -120,6 +120,7 @@
   ],
   "workFirstRun": [
     "git status --short && git branch --show-current",
+    "git fetch origin && git switch codex && git pull --ff-only",
     "node scripts/verify-m4-source-authority.mjs",
     "npm ci && npm run typecheck && npm run lint && npm test && npm run build",
     "node --import tsx scripts/export-connected-blockout.mts",
