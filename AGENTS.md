@@ -1,5 +1,7 @@
 # AGENTS.md — Art Creative / DedDrop
 
+> **31 Dec 2026 transition override:** The current assistant performs the repository audit/refactor/cleanup on temporary branch `codex`. After owner-reviewed integration into `main`, the next agent must start from `main`. Older present-tense references below to `feat/engine-foundation` are historical and superseded for this transition. See `PROJECT_RECOVERY_PLAN.md` and `AGENT_HANDOFF.md`.
+
 **Status:** Agent operating instructions · v1.0 · 2026-10-20  
 **Repository:** `Da-Rookie/Art-Creative` (private)  
 **Scope:** Entire repository unless a more-specific `AGENTS.md` overrides a local implementation convention without conflicting with these protected requirements.
