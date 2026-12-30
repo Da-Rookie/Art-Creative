@@ -2,9 +2,9 @@
 
 **Last updated:** 31 December 2026  
 **Repository:** `Da-Rookie/Art-Creative` (private)  
-**Active working branch:** `codex`  
-**Protected integration branch:** `main`  
-**Purpose:** Single-entry handoff for the next agent and controlled repository cleanup.
+**Current execution branch (this assistant):** `codex`  
+**Final integration / next-agent starting branch:** `main`  
+**Purpose:** Record the work performed on `codex`, then hand the completed and reviewed result to the next agent through `main`.
 
 > This file is the current transition instruction. Where older documents still name `feat/engine-foundation` as the active branch or contain older stage descriptions, treat those statements as historical until reconciled in a documented audit. Do not infer that production gates passed from this handoff.
 
@@ -18,7 +18,7 @@ At the time of this handoff, GitHub reported:
 | `feat/engine-foundation` | `9e2124f8f621bf6e8562ec35249d6819be5b8b44` |
 | `codex` | `85aa5a03ae353ae816b78e59a158a68b61d2b78a` |
 
-The owner authorized using the existing `codex` branch. It was behind `main` and had no unique commits ahead of `main`; it was therefore advanced by a **fast-forward** to the exact `main` SHA. No force update was used. `main` was not modified.
+The owner authorized using the existing `codex` branch as a temporary working branch for the current assistant to perform the repository audit, cleanup and documentation refactor. It was behind `main` and had no unique commits ahead of `main`; it was therefore advanced by a **fast-forward** to the exact `main` SHA. No force update was used. `main` was not modified. The current assistant is expected to finish the work on `codex`, validate it, and prepare a reviewable PR into `main`. The next agent is expected to continue from `main` after the owner-approved integration—not from `codex`.
 
 **Next agent must re-fetch branch HEADs before any write.** The hashes above are a checkpoint, not a permanent assumption. Do not reset, force-push, delete or merge branches without checking current refs and obtaining the required authorization.
 
@@ -129,7 +129,7 @@ Classify every candidate before changing it:
 
 For each proposed move/delete, record path, classification, reason, reference search, replacement path, hash/size where applicable, and validation. Prefer moving genuinely obsolete documentation to a clearly named archive over deleting evidence. Keep binary assets intact until their references and recovery role are proven.
 
-## 7. Required cleanup sequence on `codex`
+## 7. Required cleanup sequence on `codex` (current assistant's responsibility)
 
 1. Re-fetch current branch heads and confirm `codex` is still based on current `main`. If it diverged, stop and report the divergence before rewriting anything.
 2. Build a complete recursive file inventory with path, type, size and Git blob SHA. Identify LFS pointers separately.
@@ -139,9 +139,9 @@ For each proposed move/delete, record path, classification, reason, reference se
 6. Establish a concise canonical documentation entry point and maintain domain-specific source docs. Add/maintain the transition handoff.
 7. Apply only proven-safe moves/deletions in small commits. Preserve original logo, runtime GLBs, Blender source/checkpoints, manifests, owner evidence and decision records.
 8. Run available static checks, tests and build; if the environment cannot execute them, state that clearly and leave the relevant gate pending.
-9. Review the complete diff and open a PR from `codex` to `main`. Do not merge or deploy without explicit owner permission.
+9. Review the complete diff and prepare a PR from `codex` to `main`. Do not merge or deploy without explicit owner permission. Once merged with owner approval, `main` becomes the source branch for the next agent.
 
-## 8. Next-agent deliverables
+## 8. Next-agent handoff deliverables (after current work is integrated into `main`)
 
 The next agent should provide:
 - Exact current branch HEADs and whether `codex` remains aligned with `main`.
