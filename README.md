@@ -8,7 +8,7 @@ Art Creative is a browser-native, third-person 3D exploration experience. The pl
 ## Start here
 
 1. **[Local IDE Workspace](./LOCAL_WORKSPACE.md)** — mandatory file-first operating rules; no hosted repository or remote branch dependency.
-2. **[Current Project Status](./PROJECT_STATUS.md)** — canonical current snapshot, gate truth, branch state and next actions.
+2. **[Current Project Status](./PROJECT_STATUS.md)** — canonical current snapshot, gate truth, cleanup state and next actions.
 2. **[Project Recovery & Continuation Plan](./PROJECT_RECOVERY_PLAN.md)** — recovery rationale and execution order.
 3. **[Agent Handoff](./AGENT_HANDOFF.md)** — operating instructions and the handoff contract for the next agent.
 4. **[Repository Cleanup Ledger](./production/REPOSITORY_CLEANUP_LEDGER.md)** — inventory and evidence-based cleanup candidates.
