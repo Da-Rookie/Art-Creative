@@ -139,3 +139,27 @@ The cleanup objective is a smaller, clearer repository and an honest runtime pre
 
 ### Current status
 No file deletion has yet been made in this cleanup pass. The repository contains candidates requiring reference-graph verification; deleting them before that check would risk removing the only editable source, audit trail, or recovery point. The next pass is to classify files path-by-path, then remove only proven dead files and validate the resulting tree.
+
+
+## Follow-up execution — transition documentation consolidation (31 December 2026)
+
+### Confirmed changes on `codex`
+
+- Added `PROJECT_STATUS.md` as a concise current-state index for branch state, product invariants, asset authority, gate truth, cleanup status and next actions.
+- Updated the root `README.md` so the current status index is the first navigation item.
+- Updated `production/M4_ACTIVE_GEOMETRY_AUTHORITY.json` so its `workFirstRun` sequence explicitly checks out and fast-forwards the current temporary `codex` workspace before running source checks. The next agent remains directed to `main` after reviewed integration.
+- Updated the top-level transition notice in `production/M4_WORK_BLENDER_PRODUCTION_HANDOFF.md`; removed the inaccurate repository visibility label and clarified that historical branch commands later in that document are not current checkout instructions.
+
+### Cleanup decisions from this pass
+
+- No binary asset or source file was deleted. The duplicate groups remain unapproved for deletion because path-level references and provenance roles have not all been resolved.
+- No production gate status was changed. M4 Form, M5 Runtime and M6 QA remain pending based on the evidence currently available.
+- No local checkout or project execution environment was available in this pass. Therefore `npm ci`, typecheck, lint, unit tests, build, Playwright/browser E2E and Blender execution were **not run** against the resulting HEAD. Do not infer their status from earlier commits.
+
+### Remaining cleanup work
+
+1. Reconcile the remaining current-instruction conflicts in `AGENTS.md`, `docs/README.md`, and other operational handoffs without rewriting historical records.
+2. Trace all scripts against package scripts, source imports, CI workflows, documentation commands and production receipts before classifying any as unused.
+3. Complete path-level reference mapping for all GLB/Blend files and duplicate groups.
+4. Only then remove genuinely dead text/config/script files in small, reviewable batches. No current binary deletion is justified.
+5. Validate the final candidate in a real checkout and prepare a PR to `main`; no merge has been performed.
