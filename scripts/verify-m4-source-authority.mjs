@@ -1,6 +1,6 @@
 /**
- * Non-Blender, non-runtime CI tripwire for current DedDrop M4 source authority.
- * Can verify repository files/byte hashes only; it does not certify visuals,
+ * Non-Blender, non-runtime static check for current DedDrop M4 source authority.
+ * Can verify local workspace files/byte hashes only; it does not certify visuals,
  * physics, Blender Form, M5 Runtime or owner acceptance independently.
  * node scripts/verify-m4-source-authority.mjs
  */
