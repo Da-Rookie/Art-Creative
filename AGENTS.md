@@ -73,7 +73,7 @@ If a file is missing, investigate and report the gap; never invent approval or p
 
 ## Work authorization and hard stop gates
 
-**Authorized when the Product Owner hands work to the agent:** inspect repository; plan milestones; create an isolated feature branch; create tooling/scaffold; implement and test player controller, camera, movement, colliders, state machines, loading, diagnostics and a clearly labeled greybox **validation prototype**; commit incremental engineering work to the feature branch. Do not wait for every design approval to perform these reversible tasks.
+**Authorized when the Product Owner hands work to the agent:** inspect the local workspace; plan milestones; preserve a recoverable local working copy; create tooling/scaffold; implement and test player controller, camera, movement, colliders, state machines, loading, diagnostics and a clearly labeled greybox **validation prototype**; commit incremental engineering work to the feature branch. Do not wait for every design approval to perform these reversible tasks.
 
 **Require specific approval before crossing these boundaries:**
 1. **Function Gate:** approve actual dimensioned, geometry-backed bookstore/HQ floor and ceiling plans, stair sections/headroom, opening schedule, player/camera clearance, room and prop manifests. Do not claim pass based only on `WORLD_BLOCKOUT_PROPOSAL.json` or a document diagram.
@@ -81,7 +81,7 @@ If a file is missing, investigate and report the gap; never invent approval or p
 3. **Form Gate:** obtain reviewed Blender source and validated geometry/asset evidence before marking authored rooms and rig production-final.
 4. **Runtime Gate and public production deployment:** actual loaded browser tests, end-to-end forward/reverse route, scene/collider synchronization, real measured performance and owner approval. No auto-public deploy, DNS changes or production secrets without approval.
 5. **Locked scope/brand changes:** explicit Product Owner decision and registered supersession.
-6. **Merge to `main`:** use a reviewable PR and obtain explicit permission for merge unless the user instructs otherwise for the specific change.
+6. **Local handoff:** preserve a clear, reviewable set of local file changes. Do not merge branches, create PRs, or synchronize with a remote as part of the IDE workflow.
 
 If an approval is pending, **continue parallel, reversible engineering** and record the blocker rather than pretending to have passed a gate.
 
