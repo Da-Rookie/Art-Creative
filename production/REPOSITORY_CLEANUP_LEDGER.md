@@ -119,3 +119,23 @@ The GLB receipt describes the exports as `FORM_REVIEW_ONLY_NOT_RUNTIME_REPLACEME
 ### Cleanup decision
 
 **No Blender or GLB files are approved for deletion.** Current evidence supports provenance roles for the refined native, raw recovery checkpoint, review GLBs and runtime GLBs. The remaining checkpoints and M2 export require exact reference/receipt mapping before any deletion or relocation can be considered.
+
+## Follow-up clarification — cleanup intent and runtime honesty (31 December 2026)
+
+The cleanup objective is a smaller, clearer repository and an honest runtime presentation, not visual completion at any cost.
+
+### Runtime presentation rule
+- Render the currently admitted GLB assets and the already-defined structural shell as they are; do not invent missing Blender geometry or add decorative/cover meshes to hide absent details.
+- If an asset is absent or incomplete, preserve that visible/in-game limitation for owner review and record the gap.
+- Keep collision authority separate from visual geometry. `World.tsx` creates Rapier colliders from `worldBoxes`; `StructuralShell.tsx` renders the visible shell selected from the same layout. This is an intentional split in the current code, not evidence by itself that the Bookstore floor is correct or incorrect.
+- Bookstore floor is currently defined in `src/world/layout.ts` as `shop.floor`, with top at Y=0 and thickness 0.2 m. The Bookstore GLB is explicitly classified as detail-only in `public/assets/deddrop/runtime/manifest.json`. Any change to this arrangement requires a demonstrated mismatch, not a speculative patch.
+
+### File cleanup rule
+- Remove files only when the audit proves they are unused, redundant in function, and have no unique production/provenance/evidence value.
+- Exact byte duplicates are candidates, not automatic deletions. A path may be referenced by scripts, manifests, Blender authoring receipts, owner-review packages, historical evidence, or external workflows.
+- Preserve active runtime assets and their source/provenance records. For duplicate review/runtime GLBs, preserve both copies until the review package's archival role is formally retired and the manifests/scripts are updated consistently.
+- For each deletion, record: exact path, evidence of no references, why its role is superseded, replacement path (if any), and validation performed after deletion.
+- Do not delete native Blender checkpoints, review renders, gate evidence, receipts, or historical journals merely because they are old or not imported by the web runtime.
+
+### Current status
+No file deletion has yet been made in this cleanup pass. The repository contains candidates requiring reference-graph verification; deleting them before that check would risk removing the only editable source, audit trail, or recovery point. The next pass is to classify files path-by-path, then remove only proven dead files and validate the resulting tree.
