@@ -163,3 +163,11 @@ No file deletion has yet been made in this cleanup pass. The repository contains
 3. Complete path-level reference mapping for all GLB/Blend files and duplicate groups.
 4. Only then remove genuinely dead text/config/script files in small, reviewable batches. No current binary deletion is justified.
 5. Validate the final candidate in a real checkout and prepare a PR to `main`; no merge has been performed.
+
+
+## CI branch-alignment correction — 31 December 2026
+
+- Updated `.github/workflows/validate.yml` push triggers from the retired `feat/engine-foundation` branch to `main` and the temporary cleanup branch `codex`.
+- Preserved the existing validation job commands and workflow-dispatch trigger; no test logic or gate criteria were changed.
+- The workflow file was fetched again after the commit and verified to contain both intended branch names.
+- This edit does not prove CI passed. A workflow run must execute against the new HEAD before reporting any validation result.
