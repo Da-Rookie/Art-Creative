@@ -1,4 +1,4 @@
-# M5 Runtime GLB Adoption — Review Checkpoint
+> **Historical checkpoint notice — 31 Dec 2026:** Branch names, commit identifiers, CI runs and hosted-service references in this file describe earlier recorded validation attempts. Preserve them as evidence; do not treat them as current IDE instructions or retrieve a remote version. Current work must follow `LOCAL_WORKSPACE.md` and the local files.\n\n# M5 Runtime GLB Adoption — Review Checkpoint
 
 ## Runtime review follow-up — 21 Dec 2026
 
