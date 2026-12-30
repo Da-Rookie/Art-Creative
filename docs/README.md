@@ -1,4 +1,6 @@
 # ART CREATIVE — DOCUMENTATION GOVERNANCE
+
+> **31 Dec 2026 transition notice:** This governance document contains historical branch and stage wording. For current repository recovery, use the root `PROJECT_RECOVERY_PLAN.md` and `AGENT_HANDOFF.md`. The current assistant is working on `codex`; the next agent is intended to continue from `main` after owner-approved integration. Historical decision/evidence records below remain records and must not be silently rewritten.
 ## Master Source of Truth · DedDrop Underground Interactive 3D Experience
 
 ## CURRENT GEOMETRY & WORK HANDOFF OVERRIDE — 20 Oct 2026
