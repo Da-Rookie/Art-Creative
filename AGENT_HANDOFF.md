@@ -1,88 +1,71 @@
-# DedDrop — Agent Transition & Repository Cleanup Handoff
+# DedDrop — Local IDE Agent Handoff
 
-**Last updated:** 31 December 2026  
-**Repository:** `Da-Rookie/Art-Creative` (private)  
-**Current execution branch (this assistant):** `codex`  
-**Final integration / next-agent starting branch:** `main`  
-**Purpose:** Record the work performed on `codex`, then hand the completed and reviewed result to the next agent through `main`.
+**Updated:** 31 December 2026  
+**Working context:** the opened local Art Creative project folder  
+**Purpose:** enable the next agent to continue from files alone, without hosted repository, account, branch, remote, or PR context.
 
-> This file is the current transition instruction. Where older documents still name `feat/engine-foundation` as the active branch or contain older stage descriptions, treat those statements as historical until reconciled in a documented audit. Do not infer that production gates passed from this handoff.
+> **Operating rule:** Read `LOCAL_WORKSPACE.md` first. This file supersedes historical branch/remote instructions elsewhere. Historical commit IDs, branch names, and publication notes remain evidence only; they are not instructions to synchronize or retrieve anything.
 
-## 1. Confirmed Git state
+## 1. Start from the files
 
-At the time of this handoff, GitHub reported:
+Read in this order:
 
-| Branch | HEAD |
-|---|---|
-| `main` | `85aa5a03ae353ae816b78e59a158a68b61d2b78a` |
-| `feat/engine-foundation` | `9e2124f8f621bf6e8562ec35249d6819be5b8b44` |
-| `codex` | `85aa5a03ae353ae816b78e59a158a68b61d2b78a` |
+1. `LOCAL_WORKSPACE.md` — local-only operating contract.
+2. `README.md` — project entry point.
+3. `AGENTS.md` — protected product and engineering rules.
+4. `PROJECT_STATUS.md` — current status snapshot and pending gates.
+5. `PROJECT_RECOVERY_PLAN.md` — recovery rationale and continuation sequence.
+6. `production/M4_ACTIVE_GEOMETRY_AUTHORITY.json` — active geometry/source map.
+7. `production/M4_WORK_BLENDER_PRODUCTION_HANDOFF.md` — Blender production constraints.
+8. `docs/DECISION_REGISTER.md` and relevant domain specifications.
+9. `production/REPOSITORY_CLEANUP_LEDGER.md` — audit findings and preservation decisions.
 
-The owner authorized using the existing `codex` branch as a temporary working branch for the current assistant to perform the repository audit, cleanup and documentation refactor. It was behind `main` and had no unique commits ahead of `main`; it was therefore advanced by a **fast-forward** to the exact `main` SHA. No force update was used. `main` was not modified. The current assistant is expected to finish the work on `codex`, validate it, and prepare a reviewable PR into `main`. The next agent is expected to continue from `main` after the owner-approved integration—not from `codex`.
-
-**Next agent must re-fetch branch HEADs before any write.** The hashes above are a checkpoint, not a permanent assumption. Do not reset, force-push, delete or merge branches without checking current refs and obtaining the required authorization.
+If any listed file is absent from the opened folder, report the missing path. Do not fetch it from a hosted service.
 
 ## 2. Product identity and immutable direction
 
 Art Creative is the parent project. DedDrop is its underground headquarters and the destination of a playable, browser-native third-person 3D experience.
 
-Required journey: bounded street → classic warm vintage bookstore → discover the concealed book/shelf → physically traversable opening → real stairwell → underground DedDrop HQ directly beneath the bookstore → reverse traversal back to the street.
+Required journey: bounded street → classic warm vintage bookstore → concealed bookshelf passage → physically traversable stairwell → underground DedDrop HQ directly beneath the bookstore → reverse traversal.
 
 Preserve:
-- Original DedDrop logo file byte-for-byte: `public/assets/brand/deddrop/deddrop-logo-original.jpeg`.
+- Original logo at `public/assets/brand/deddrop/deddrop-logo-original.jpeg`, byte-for-byte.
 - Locked SHA-256: `b93279dc28105205aa8f6242b55b1f004f20056cae0a2a7f639a6ba11747542f`.
-- One continuous physical world; do not replace the stairs or passage with teleport/scene switching.
-- Bookstore V3 → Stair V3 → HQ V2 spatial source and accepted mobile fixes.
-- No cyberpunk visual direction. Aim for believable, warm, grounded, high-fidelity environments; Tropical Daylight is the default and golden-hour is a cinematic variant.
-- Desktop and mobile controls.
-- HQ's 16 zones and original layout intent.
-- No unapproved combat, multiplayer, large open city, account backend or unrelated scope expansion.
+- One continuous physical world; no teleport/scene-switch substitute for the stairs.
+- Bookstore V3 → Stair V3 → HQ V2 source geometry and accepted mobile fixes.
+- Grounded, warm, realistic visual direction; no cyberpunk reinterpretation.
+- Desktop and mobile controls, HQ 16-zone intent, and reverse traversal.
+- No unapproved combat, multiplayer, large open city, account backend, or unrelated scope expansion.
 
 ## 3. Current source-of-truth hierarchy
 
-Read these files before changing code, assets or documents:
+1. Latest explicit Product Owner decisions in local project records.
+2. Active source and manifests named in `production/M4_ACTIVE_GEOMETRY_AUTHORITY.json`.
+3. `PROJECT_STATUS.md`, `AGENTS.md`, and `LOCAL_WORKSPACE.md`.
+4. Decision register and relevant domain specifications under `docs/`.
+5. Historical execution journals and evidence, retained as records rather than current commands.
 
-1. `AGENTS.md` — protected invariants and operating rules.
-2. **This file** — current branch transition and next-agent handoff.
-3. `production/M4_ACTIVE_GEOMETRY_AUTHORITY.json` — active geometry and authoring source map.
-4. `production/M4_WORK_BLENDER_PRODUCTION_HANDOFF.md` — Blender source-authority and production workflow; its old branch wording must be interpreted as superseded by this handoff.
-5. `docs/DECISION_REGISTER.md` — owner decisions and their exact limits, especially DEC-020 through DEC-024.
-6. `docs/DOCUMENTATION_AUDIT.md` — known contradictions and corrections.
-7. `src/world/layout.ts` and active machine-readable room manifests — live runtime geometry.
-8. `production/M5_RUNTIME_GLB_ADOPTION_STATUS.md` — runtime GLB adoption and verification boundaries.
-9. Relevant source code, tests, asset manifests and evidence.
-
-When statements conflict, latest explicit owner decisions and live code/evidence govern. Preserve uncertainty; do not silently convert proposals into approvals.
+Resolve conflicts by authority and date. Never turn a proposal into an approval or erase a historical result.
 
 ## 4. Runtime and asset status
 
-The repository contains a React + Vite + TypeScript application using Three.js, React Three Fiber, Drei, Rapier and Zustand. Exact dependency versions are pinned in `package.json` and `package-lock.json`.
+The project uses React, Vite, TypeScript, Three.js, React Three Fiber, Drei, Rapier and Zustand. Exact versions are recorded in `package.json` and `package-lock.json`.
 
-The current M5 GLB review candidate uses 15 runtime GLB assets:
-- Bookstore: Low / Medium / High
-- Facade: Low / Medium / High
-- HQ: Low / Medium / High
-- Secret shelf: Low / Medium / High
-- Stairs: Low / Medium / High
+The runtime asset family includes 15 GLBs across Bookstore, facade, HQ, secret shelf and stairs, each with Low/Medium/High tiers. Runtime copies and review-source copies have distinct serving and provenance roles. Preserve them until all references and evidence roles are traced.
 
-Runtime GLBs are under `public/assets/deddrop/runtime/`; review-source GLBs and production evidence are under `production/generated/m4-production/review/`. The runtime visual geometry and Rapier collider/layout authority are separate. Do not remove or replace either without tracing all runtime references and preserving the intended physical route.
-
-The M5 status document records build and asset-integrity evidence for specific earlier commits, but also explicitly records unrun checks. A previous successful preview build is not proof that the current branch HEAD has passed all tests or that the current scene has been visually validated.
+Runtime visual geometry and Rapier collider/layout authority are separate. A model loading successfully does not prove alignment, collision correctness, or traversability.
 
 ## 5. Gate and verification truth
 
-Do not mark any gate passed just to clear pending flags.
-
-- **M2 connected blockout:** owner accepted for progression after mobile walkthrough and fixes. This is not a blanket Form or Runtime approval.
-- **M4 Form:** not established as passed by this handoff. Check the latest evidence matrix and current native asset receipts.
-- **M5 Runtime:** GLB adoption exists, but live browser/WebGL visual inspection, route verification and target-device profiling must be checked against the exact current commit.
-- **M6 QA/release:** do not claim complete without current tests, genuine desktop/mobile round-trip evidence, integrity checks, rights review and explicit owner approval.
-- **Rights and provenance:** preserve records and confirm rights before release.
+- **M2 connected blockout:** owner accepted for progression after mobile walkthrough and fixes; this is not blanket Form or Runtime approval.
+- **M4 Form:** pending unless current native asset, topology/material/UV, provenance and owner-review evidence proves otherwise.
+- **M5 Runtime:** pending unless current local browser/WebGL visual review, complete forward/reverse route and device checks prove otherwise.
+- **M6 QA/release:** pending unless regression, rights/provenance, device evidence and owner approval are established.
 - **Performance:** no FPS or production-performance claims without representative hardware measurements.
 
-Useful package commands:
+Useful local commands (run only when the toolchain is present and package installation is authorized):
+
 ```sh
-npm ci
 npm run verify:m4-source
 npm run verify:brand
 npm run verify:runtime-assets
@@ -91,67 +74,40 @@ npm run lint
 npm test
 npm run build
 npm run test:production
-npx playwright install chromium
 npm run test:e2e
 ```
-Run commands in a real checkout with supported Node/npm versions. Record exact commit, environment, command and observed output. Do not state tests passed if they were not executed.
 
-## 6. Repository inventory and cleanup policy
+Record exact command, environment, output and local file state. Do not state tests passed if they were not executed.
 
-A recursive tree audit at the synchronized checkpoint found **468 entries**:
-- `production/`: 328
-- `scripts/`: 36
-- `public/`: 23
-- `tests/`: 20
-- `src/`: 29
-- `docs/`: 16
-- plus root configuration and governance files.
+## 6. Cleanup and evidence preservation
 
-The tree contains, among other things:
-- Current runtime source and public GLB tiers.
-- Editable Blender source/checkpoints and recovery scenes.
-- M4 review GLBs, renders, manifests, hash receipts and owner-review evidence.
-- Older M2/M4 snapshots, historic execution journals and retired workflow references.
-- Blender authoring scripts, runtime verification scripts and tests.
+Do not mass-delete `production/generated`, `production/evidence`, Blender scenes, GLBs, images, JSON receipts, manifests, scripts, tests or historical journals.
 
-**Do not mass-delete `production/generated`, `production/evidence`, old Blender scenes, GLBs, images, JSON receipts or scripts.** Generated does not mean disposable. Some files are the only preserved source, provenance, recovery checkpoint or evidence for previous work.
+Classify every candidate as ACTIVE, AUTHORITATIVE EVIDENCE, HISTORICAL, DUPLICATE, UNUSED CANDIDATE, or GENERATED/REPRODUCIBLE. A deletion requires:
+- exact local path;
+- complete reference search across source, scripts, manifests, docs and workflows;
+- proof that no unique provenance, recovery or evidence role remains;
+- replacement/archive path where applicable;
+- validation after the change.
 
-Classify every candidate before changing it:
+Prefer a clear archive or supersession note over deleting records. Preserve original logo, runtime GLBs, Blender source/checkpoints, receipts, owner decisions and gate evidence.
 
-| Classification | Meaning | Action |
-|---|---|---|
-| ACTIVE | Used by current runtime, authoring, tests, or source-of-truth workflow | Preserve; update references only with a validated replacement |
-| AUTHORITATIVE EVIDENCE | Hash, review, owner decision, gate, recovery or provenance record | Preserve; never rewrite history |
-| HISTORICAL | Superseded but useful to explain prior decisions or failures | Keep in an archive/history location or mark clearly; do not delete by default |
-| DUPLICATE | Byte-identical or semantically redundant copy with proven replacement and no unique metadata | Candidate for consolidation only after reference and provenance checks |
-| UNUSED CANDIDATE | No active references found | Requires search across code, scripts, docs, workflows and external manifests before removal |
-| GENERATED/REPRODUCIBLE | Can be regenerated deterministically | Verify exact reproduction, inputs, tooling and recovery value before considering removal |
+## 7. Required next work
 
-For each proposed move/delete, record path, classification, reason, reference search, replacement path, hash/size where applicable, and validation. Prefer moving genuinely obsolete documentation to a clearly named archive over deleting evidence. Keep binary assets intact until their references and recovery role are proven.
+1. Finish path-level reference mapping for scripts, assets, manifests, tests and workflows.
+2. Reconcile active documentation and label old remote/branch instructions as historical.
+3. Identify genuinely dead files only after reference and provenance checks.
+4. Make small, reversible local file changes; retain a change log.
+5. Run available local checks and report unavailable tooling honestly.
+6. Prepare the folder for an IDE agent to open and continue without remote setup.
 
-## 7. Required cleanup sequence on `codex` (current assistant's responsibility)
+## 8. Handoff report
 
-1. Re-fetch current branch heads and confirm `codex` is still based on current `main`. If it diverged, stop and report the divergence before rewriting anything.
-2. Build a complete recursive file inventory with path, type, size and Git blob SHA. Identify LFS pointers separately.
-3. Inspect all root docs, `docs/`, `production/`, `scripts/`, `src/`, `public/`, `tests/` and workflow files. Search references before classifying assets as unused.
-4. Produce a cleanup ledger first. No irreversible deletion in the initial audit pass.
-5. Reconcile stale branch names, dates, stage labels and contradictions in top-level navigation/agent instructions. Preserve historical records, adding supersession notices rather than rewriting historical evidence.
-6. Establish a concise canonical documentation entry point and maintain domain-specific source docs. Add/maintain the transition handoff.
-7. Apply only proven-safe moves/deletions in small commits. Preserve original logo, runtime GLBs, Blender source/checkpoints, manifests, owner evidence and decision records.
-8. Run available static checks, tests and build; if the environment cannot execute them, state that clearly and leave the relevant gate pending.
-9. Review the complete diff and prepare a PR from `codex` to `main`. Do not merge or deploy without explicit owner permission. Once merged with owner approval, `main` becomes the source branch for the next agent.
+Report:
+- exact local paths changed, added, moved or removed;
+- evidence preserved and candidates deliberately retained;
+- commands actually run and observed outcomes;
+- M2, M4 Form, M5 Runtime and M6 QA status separately;
+- unresolved local dependencies, toolchain gaps and owner decisions.
 
-## 8. Next-agent handoff deliverables (after current work is integrated into `main`)
-
-The next agent should provide:
-- Exact current branch HEADs and whether `codex` remains aligned with `main`.
-- Complete inventory and cleanup ledger.
-- A dependency/reference map for every candidate deletion or move.
-- A concise documentation map with one obvious starting point.
-- List of contradictions corrected and historical records retained.
-- Exact files changed, commit hashes and PR URL.
-- Commands actually executed and raw pass/fail/blocked outcomes.
-- Separate status for M2, M4 Form, M5 Runtime and M6 QA.
-- Remaining owner decisions and blockers.
-
-**Do not claim the repository is clean, the handoff is complete, or DedDrop is production-ready until those deliverables are supported by evidence.**
+**The handoff is complete only when the folder itself is understandable and executable as far as the available local environment allows. No remote repository or branch is required.**
